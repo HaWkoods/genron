@@ -56282,6 +56282,483 @@
       "status": "draft",
       "source": "volumes/N-260/web.tex",
       "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001824",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "状態・観測・予測のモデル",
+      "statement": "空でない状態集合 $S$，許容されるパラメータの集合 $\\Theta$，観測値集合 $Y$，写像 $h:\\Theta\\times S\\to Y$ を定める．$h(\\theta,s)$ は状態 $s$ とパラメータ $\\theta$ のもとでの観測値を表す．予測対象の集合 $Z$ と写像 $g:\\Theta\\times S\\to Z$ を別に指定してよい．これらの集合及び写像の選択をモデルの仮定とする．",
+      "assumptions": [],
+      "position": [
+        50,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001764"
+      ],
+      "status": "draft",
+      "source": "volumes/N-50/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001825",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "観測による識別可能性",
+      "statement": "空でない集合 $D$ と写像 $H:D\\to Y$，$G:D\\to Z$ を取る．任意の $u,v\\in D$ に対して $H(u)=H(v)$ ならば $G(u)=G(v)$ となるとき，$G$ は $H$ により識別可能であるという．特に $G=\\operatorname{id}_D$ の場合を状態の識別可能性という．",
+      "assumptions": [],
+      "position": [
+        50,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001824"
+      ],
+      "status": "draft",
+      "source": "volumes/N-50/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001826",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "識別可能性と写像の分解",
+      "statement": "$G$ が $H$ により識別可能であることと，$G=q\\circ H$ を満たす写像 $q:H(D)\\to Z$ が存在することは同値である．ここで $H$ の終域を $H(D)$ に制限する．そのような $q$ は一意である．",
+      "assumptions": [],
+      "position": [
+        50,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001825"
+      ],
+      "status": "draft",
+      "source": "volumes/N-50/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001827",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "積の観測と和の識別不能性",
+      "statement": "$D=(0,\\infty)^2$，$H(u,v)=uv$，$G(u,v)=u+v$ とする．$(1,4),(2,2)$ の観測値はいずれも4であるが予測値は5と4で異なる．従って和は識別できない．一方，$D$ を $u=v$ を満たす点に制限すれば $G=2\\sqrt H$ となる．",
+      "assumptions": [],
+      "position": [
+        50,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001826"
+      ],
+      "status": "draft",
+      "source": "volumes/N-50/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001828",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "損失函数と期待損失",
+      "statement": "決定集合 $A$，確率空間 $(\\Omega,\\mathcal F,P)$，各 $a\\in A$ に対し可測な非負函数 $\\ell(a,\\cdot)$ を与える．$R(a)=\\mathbb E[\\ell(a,\\cdot)]$ を期待損失という．$R(a_*)\\leq R(a)$ が任意の $a\\in A$ について成り立つとき $a_*$ を最適決定という．以下，有限値の期待損失を扱う場合はその有限性を仮定する．",
+      "assumptions": [],
+      "position": [
+        50,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001764"
+      ],
+      "status": "draft",
+      "source": "volumes/N-50/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001829",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "凸損失の期待値",
+      "statement": "$A$ が実線形空間の凸部分集合であり，各 $\\omega$ に対し $\\ell(\\cdot,\\omega)$ が凸函数で，各 $a$ の期待損失が有限ならば $R$ は凸函数である．各相異なる $a,b\\in A$ と $0<t<1$ に対し凸性の不等号が狭義となる $\\omega$ の集合が正の確率を持つなら $R$ は狭義凸であり，最適決定は存在すれば一意である．",
+      "assumptions": [],
+      "position": [
+        50,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001828",
+        "K-001790",
+        "K-001765",
+        "K-000786"
+      ],
+      "status": "draft",
+      "source": "volumes/N-50/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001830",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二乗損失の最適な定数予測",
+      "statement": "二次可積分な実確率変数 $X$ について $R(a)=\\mathbb E[(X-a)^2]$ とする．任意の $a\\in\\mathbb R$ に対し $R(a)=\\operatorname{Var}(X)+(a-\\mathbb EX)^2$ であり，唯一の最適決定は $a=\\mathbb EX$ である．",
+      "assumptions": [],
+      "position": [
+        50,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001828",
+        "K-001768",
+        "K-001769",
+        "K-001765"
+      ],
+      "status": "draft",
+      "source": "volumes/N-50/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001831",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限観測に対する仮定の識別",
+      "statement": "$n\\geq1$ とし，相異なる実数 $x_1,\\ldots,x_n$ に対する実数値 $y_1,\\ldots,y_n$ が与えられたとする．これらを通る次数 $n-1$ 以下の多項式はただ一つ存在するが，次数制限を除けば一意でない．",
+      "assumptions": [],
+      "position": [
+        50,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001825"
+      ],
+      "status": "draft",
+      "source": "volumes/N-50/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001832",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "条件付き期待値",
+      "statement": "確率空間 $(\\Omega,\\mathcal F,P)$，部分 $\\sigma$-加法族 $\\mathcal G\\subseteq\\mathcal F$，実可積分確率変数 $X$ を取る．$\\mathcal G$-可測な実可積分函数 $Y$ が任意の $B\\in\\mathcal G$ に対して $\\int_B Y\\,dP=\\int_B X\\,dP$ を満たすとき，$Y$ を $\\mathcal G$ に関する $X$ の条件付き期待値という．これを $\\mathbb E[X\\mid\\mathcal G]$ と記す．以下，条件付き期待値の等式は特に断らない限りほとんど至る所の等式である．",
+      "assumptions": [],
+      "position": [
+        287,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000182",
+        "K-001690",
+        "K-001764",
+        "K-000826"
+      ],
+      "status": "draft",
+      "source": "volumes/N-287/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001833",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "条件付き期待値の存在と一意性",
+      "statement": "任意の実可積分確率変数 $X$ と部分 $\\sigma$-加法族 $\\mathcal G$ に対して条件付き期待値が存在し，ほとんど至る所の相等を除いて一意である．",
+      "assumptions": [],
+      "position": [
+        287,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001832",
+        "K-000917",
+        "K-000786",
+        "K-000873",
+        "K-000825"
+      ],
+      "status": "draft",
+      "source": "volumes/N-287/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001834",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "条件付き期待値の線形性と単調性",
+      "statement": "実可積分な $X,Z$ と実数 $a,b$ に対して $\\mathbb E[aX+bZ\\mid\\mathcal G]=a\\mathbb E[X\\mid\\mathcal G]+b\\mathbb E[Z\\mid\\mathcal G]$ である．$X\\leq Z$ なら $\\mathbb E[X\\mid\\mathcal G]\\leq\\mathbb E[Z\\mid\\mathcal G]$ である．また $X$ 自身が $\\mathcal G$-可測なら $\\mathbb E[X\\mid\\mathcal G]=X$ である．",
+      "assumptions": [],
+      "position": [
+        287,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001833",
+        "K-000828",
+        "K-000786"
+      ],
+      "status": "draft",
+      "source": "volumes/N-287/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001835",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "期待値の保存と絶対値評価",
+      "statement": "$\\mathbb E(\\mathbb E[X\\mid\\mathcal G])=\\mathbb EX$，$|\\mathbb E[X\\mid\\mathcal G]|\\leq\\mathbb E[|X|\\mid\\mathcal G]$，従って $\\mathbb E|\\mathbb E[X\\mid\\mathcal G]|\\leq\\mathbb E|X|$ である．",
+      "assumptions": [],
+      "position": [
+        287,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001834",
+        "K-001765"
+      ],
+      "status": "draft",
+      "source": "volumes/N-287/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001836",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "既知の有界函数の取り出し",
+      "statement": "$U$ を有界な実 $\\mathcal G$-可測函数，$X$ を実可積分確率変数とすると $\\mathbb E[UX\\mid\\mathcal G]=U\\mathbb E[X\\mid\\mathcal G]$ である．",
+      "assumptions": [],
+      "position": [
+        287,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001833",
+        "K-000760",
+        "K-000761",
+        "K-000858",
+        "K-000828"
+      ],
+      "status": "draft",
+      "source": "volumes/N-287/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001837",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "条件付き期待値の塔の性質",
+      "statement": "$\\mathcal H\\subseteq\\mathcal G\\subseteq\\mathcal F$ を $\\sigma$-加法族とする．実可積分な $X$ に対し $\\mathbb E[\\mathbb E[X\\mid\\mathcal G]\\mid\\mathcal H]=\\mathbb E[X\\mid\\mathcal H]$ であり，$\\mathbb E[\\mathbb E[X\\mid\\mathcal H]\\mid\\mathcal G]=\\mathbb E[X\\mid\\mathcal H]$ である．",
+      "assumptions": [],
+      "position": [
+        287,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001833",
+        "K-001834"
+      ],
+      "status": "draft",
+      "source": "volumes/N-287/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001838",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限分割に関する条件付き期待値",
+      "statement": "$\\Omega=B_1\\sqcup\\cdots\\sqcup B_m$ を可測な有限分割とし，$\\mathcal G=\\sigma(B_1,\\ldots,B_m)$ とする．$P(B_j)>0$ なら $c_j=P(B_j)^{-1}\\int_{B_j}X\\,dP$，そうでなければ $c_j=0$ と置くと $\\mathbb E[X\\mid\\mathcal G]=\\sum_j c_j\\mathbf1_{B_j}$ である．",
+      "assumptions": [],
+      "position": [
+        287,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001833",
+        "K-000187",
+        "K-000825",
+        "K-000828"
+      ],
+      "status": "draft",
+      "source": "volumes/N-287/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001839",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二次可積分条件付き期待値の最良近似",
+      "statement": "$X$ を二次可積分とし $Y=\\mathbb E[X\\mid\\mathcal G]$ と置く．$Y$ は二次可積分であり，任意の二次可積分な $\\mathcal G$-可測実函数 $V$ に対して $\\mathbb E[(X-V)^2]=\\mathbb E[(X-Y)^2]+\\mathbb E[(Y-V)^2]$ が成立する．従って $Y$ は平均二乗誤差をほとんど至る所の相等を除いて一意に最小にする．",
+      "assumptions": [],
+      "position": [
+        287,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001836",
+        "K-001768",
+        "K-000875",
+        "K-000784",
+        "K-000858",
+        "K-000786"
+      ],
+      "status": "draft",
+      "source": "volumes/N-287/web.tex",
+      "review": "2026-11-30 初稿・構造点検．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -57104,7 +57581,7 @@
       "number": 50,
       "title": "数理モデルと仮定",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         285,
         43
@@ -57113,7 +57590,8 @@
         "抽象化・状態変数・評価基準・識別"
       ],
       "treatise": "T-50",
-      "display_index": 1
+      "display_index": 1,
+      "web_only": true
     },
     {
       "number": 51,
@@ -60990,16 +61468,18 @@
       "number": 287,
       "title": "条件付き期待値",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         285,
-        172
+        172,
+        173
       ],
       "goals": [
         "条件付き期待値の存在・塔の性質"
       ],
       "treatise": "T-41",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true
     },
     {
       "number": 288,
