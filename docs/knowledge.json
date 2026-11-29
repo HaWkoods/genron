@@ -55723,6 +55723,531 @@
       "status": "draft",
       "source": "volumes/N-286/web.tex",
       "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001807",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "付値環を支配する局所環の存在",
+      "statement": "体拡大 $L/K$ と $K$ の非Archimedes絶対値の付値環 $A$，極大イデアル $\\mathfrak m$ に対し，$A\\subseteq B\\subseteq L$，$\\mathfrak n\\cap A=\\mathfrak m$ を満たす局所環 $(B,\\mathfrak n)$ で，任意の $x\\in L^\\times$ に対して $x\\in B$ 又は $x^{-1}\\in B$ が成り立つものが存在する．",
+      "assumptions": [],
+      "position": [
+        199,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001665",
+        "K-000131",
+        "K-001137",
+        "K-001138",
+        "K-001520",
+        "K-001139"
+      ],
+      "status": "draft",
+      "source": "volumes/N-199/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001808",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "延長付値環の値群",
+      "statement": "前命題の $B$ に対し $\\Gamma=L^\\times/B^\\times$ を加法記法で表し，$w(x)\\geq w(y)$ を $x/y\\in B$ により定めると全順序Abel群となる．$w(0)=+\\infty$ とすれば $w(x+y)\\geq\\min(w(x),w(y))$ である．また $B\\cap K=A$ であり，$K^\\times/A^\\times$ は $\\Gamma$ に順序を保って埋め込まれる．",
+      "assumptions": [],
+      "position": [
+        199,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001807",
+        "K-001665",
+        "K-001666",
+        "K-000068"
+      ],
+      "status": "draft",
+      "source": "volumes/N-199/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001809",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "代数拡大における値群の有理化",
+      "statement": "$L/K$ が代数拡大なら，前項の各 $\\gamma\\in\\Gamma$ に対して $n\\gamma=w(a)$ となる正整数 $n$ と $a\\in K^\\times$ が存在する．従って $|x|_L=|a|_K^{1/n}$ ($x\\ne0$，$nw(x)=w(a)$)，$|0|_L=0$ は $K$ の絶対値を延長する非Archimedes絶対値である．",
+      "assumptions": [],
+      "position": [
+        199,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001808",
+        "K-001306"
+      ],
+      "status": "draft",
+      "source": "volumes/N-199/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001810",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Archimedes絶対値の正規化",
+      "statement": "Archimedes絶対値付き体 $K$ は標数零であり，ある $0<s\\leq1$ に対して $|q|=|q|_\\infty^s$ ($q\\in\\mathbb Q$) となる．また $\\|x\\|=|x|^{1/s}$ は $K$ 上の絶対値であり，通常の $\\mathbb Q$ の絶対値を延長する．",
+      "assumptions": [],
+      "position": [
+        199,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001662",
+        "K-001591",
+        "K-000706"
+      ],
+      "status": "draft",
+      "source": "volumes/N-199/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001811",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "完備Archimedes体の分類（Ostrowskiの定理）",
+      "statement": "完備Archimedes絶対値付き体は，ある $0<s\\leq1$ に対して通常の絶対値の $s$ 乗を入れた $\\mathbb R$ 又は $\\mathbb C$ と等長体同型である．",
+      "assumptions": [],
+      "position": [
+        199,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001810",
+        "K-001732",
+        "K-001775",
+        "K-000850",
+        "K-000719",
+        "K-000720"
+      ],
+      "status": "draft",
+      "source": "volumes/N-199/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001812",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限次拡大への絶対値の延長定理",
+      "statement": "完備絶対値付き体 $K$ の任意の有限次拡大 $L/K$ に対して $K$ の絶対値は $L$ にただ一つ延長できる．延長された絶対値に関して $L$ は完備である．",
+      "assumptions": [],
+      "position": [
+        199,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001809",
+        "K-001811",
+        "K-001755",
+        "K-001412",
+        "K-001775"
+      ],
+      "status": "draft",
+      "source": "volumes/N-199/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001813",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "ノルムによる延長絶対値の表示",
+      "statement": "上の仮定で $n=[L:K]$ とし，$N_{L/K}(x)$ を $L$ 上の $x$ による乗法の $K$ 線形写像の行列式とする．延長絶対値は\n\\[\n |x|_L=|N_{L/K}(x)|_K^{1/n}\n\\]\nで表される．",
+      "assumptions": [],
+      "position": [
+        199,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001812",
+        "K-000687",
+        "K-000689",
+        "K-001307",
+        "K-001308",
+        "K-001190"
+      ],
+      "status": "draft",
+      "source": "volumes/N-199/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001814",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "数体の実埋込みと複素埋込み",
+      "statement": "数体 $K$ の $\\mathbb C$ への $\\mathbb Q$ 埋込みのうち実数に値を取るものを実埋込み，そうでないものを非実埋込みという．実埋込みの個数を $r_1$，共役による非実埋込みの対の個数を $r_2$ とする．",
+      "assumptions": [],
+      "position": [
+        260,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001598",
+        "K-000718",
+        "K-001416",
+        "K-001775"
+      ],
+      "status": "draft",
+      "source": "volumes/N-260/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001815",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "数体の次数と埋込み数",
+      "statement": "数体 $K$ の次数 $n=[K:\\mathbb Q]$ に対し $n=r_1+2r_2$ が成り立つ．",
+      "assumptions": [],
+      "position": [
+        260,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001814",
+        "K-001414",
+        "K-001416",
+        "K-001775"
+      ],
+      "status": "draft",
+      "source": "volumes/N-260/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001816",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Minkowski埋込み",
+      "statement": "実埋込みを $\\sigma_1,\\ldots,\\sigma_{r_1}$，非実埋込みの共役対から一つずつ選んだものを $\\tau_1,\\ldots,\\tau_{r_2}$ とする．\n\\[\n \\iota:K\\longrightarrow V_K=\\mathbb R^{r_1}\\times\\mathbb C^{r_2},\\qquad\n x\\longmapsto(\\sigma_i(x),\\tau_j(x))\n\\]\nをMinkowski埋込みという．$V_K$ は複素成分を実部・虚部の二座標として扱う $n$ 次元実線形空間とする．",
+      "assumptions": [],
+      "position": [
+        260,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001815",
+        "K-000716"
+      ],
+      "status": "draft",
+      "source": "volumes/N-260/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001817",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有理基底の実基底性",
+      "statement": "$K$ の任意の $\\mathbb Q$ 基底 $(b_1,\\ldots,b_n)$ に対し $(\\iota(b_1),\\ldots,\\iota(b_n))$ は $V_K$ の実基底である．",
+      "assumptions": [],
+      "position": [
+        260,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001816",
+        "K-001602",
+        "K-001600",
+        "K-000691"
+      ],
+      "status": "draft",
+      "source": "volumes/N-260/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001818",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "格子と基本平行体",
+      "statement": "$n$ 次元実線形空間 $V$ の実基底 $(v_1,\\ldots,v_n)$ に対し $\\Lambda=\\sum_i\\mathbb Z v_i$ を格子といい，$\\{\\sum_i t_i v_i:0\\leq t_i<1\\}$ をその基底に関する基本平行体という．座標が固定された $\\mathbb R^n$ では $\\operatorname{covol}(\\Lambda)=|\\det(v_1,\\ldots,v_n)|$ を共体積という．",
+      "assumptions": [],
+      "position": [
+        260,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000600",
+        "K-000687"
+      ],
+      "status": "draft",
+      "source": "volumes/N-260/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001819",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "格子の離散性と基本平行体による分割",
+      "statement": "格子は閉かつ離散な部分集合であり，任意の有界集合との共通部分は有限である．また $V$ の任意の点はある格子点と基本平行体の点との和に一意に表される．共体積は格子の基底の選択によらない．",
+      "assumptions": [],
+      "position": [
+        260,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001818",
+        "K-000848",
+        "K-000689",
+        "K-000691"
+      ],
+      "status": "draft",
+      "source": "volumes/N-260/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001820",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "整数環の格子表示",
+      "statement": "数体 $K$ の整数環 $\\mathcal O_K$ のMinkowski像 $\\iota(\\mathcal O_K)$ は $V_K$ の格子である．",
+      "assumptions": [],
+      "position": [
+        260,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001817",
+        "K-001818",
+        "K-001603"
+      ],
+      "status": "draft",
+      "source": "volumes/N-260/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001821",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "整数環の共体積と判別式",
+      "statement": "複素成分を実部・虚部の二座標で測る共体積について\n\\[\n \\operatorname{covol}(\\iota(\\mathcal O_K))=2^{-r_2}\\sqrt{|\\Delta_K|}\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        260,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001817",
+        "K-001820",
+        "K-001604",
+        "K-000689"
+      ],
+      "status": "draft",
+      "source": "volumes/N-260/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001822",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "数体のノルムの座標表示",
+      "statement": "$x\\in K$ に対して\n\\[\n |N_{K/\\mathbb Q}(x)|=\\prod_{i=1}^{r_1}|\\sigma_i(x)|\\prod_{j=1}^{r_2}|\\tau_j(x)|^2\n\\]\nである．従って整数環の非零元について右辺は1以上である．",
+      "assumptions": [],
+      "position": [
+        260,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001815",
+        "K-001600",
+        "K-001601"
+      ],
+      "status": "draft",
+      "source": "volumes/N-260/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001823",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "Gaussian整数の格子",
+      "statement": "$K=\\mathbb Q(i)$ の整数環は $\\mathbb Z[i]$ であり，Minkowski像の共体積は1，判別式は $-4$ である．",
+      "assumptions": [],
+      "position": [
+        260,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001820",
+        "K-001821",
+        "K-001599",
+        "K-001601"
+      ],
+      "status": "draft",
+      "source": "volumes/N-260/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -59016,16 +59541,22 @@
       "number": 199,
       "title": "絶対値の有限拡大への延長",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         198,
-        132
+        132,
+        196,
+        138,
+        140,
+        153,
+        99
       ],
       "goals": [
         "完備体の有限拡大・延長の存在と一意性"
       ],
       "treatise": "T-28",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true
     },
     {
       "number": 200,
@@ -59994,7 +60525,7 @@
       "number": 260,
       "title": "数体の埋込みと格子",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         37,
         153,
@@ -60004,7 +60535,8 @@
         "実複素埋込み・格子・共体積"
       ],
       "treatise": "T-37",
-      "display_index": 4
+      "display_index": 4,
+      "web_only": true
     },
     {
       "number": 261,

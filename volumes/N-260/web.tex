@@ -1,0 +1,201 @@
+% Web専用初稿．独立査読及び正式CLI検証未了．
+% 参照・範囲：Neukirch, Algebraic Number Theory, I（数体の埋込み・格子の幾何）．共体積は行列式で定義し，Lebesgue体積との一致は後続の変数変換で扱う．
+\section{数体の埋込みと格子}
+% genron:begin K-001814
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001598
+% genron:use K-000718
+% genron:use K-001416
+% genron:use K-001775
+\begin{defn}[数体の実埋込みと複素埋込み]
+数体 $K$ の $\mathbb C$ への $\mathbb Q$ 埋込みのうち実数に値を取るものを実埋込み，そうでないものを非実埋込みという．実埋込みの個数を $r_1$，共役による非実埋込みの対の個数を $r_2$ とする．
+\end{defn}
+% genron:end K-001814
+% genron:begin K-001815
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001814
+% genron:use K-001414
+% genron:use K-001416
+% genron:use K-001775
+\begin{prop}[数体の次数と埋込み数]
+数体 $K$ の次数 $n=[K:\mathbb Q]$ に対し $n=r_1+2r_2$ が成り立つ．
+\end{prop}
+\begin{proof}
+標数零の有限次拡大は分離的であり，$\mathbb C$ は代数閉体なので埋込みは $n$ 個存在する．複素共役との合成はその有限集合の対合を定め，固定点は実埋込みに限る．固定点以外は二元の軌道をなすので結論を得る．
+\end{proof}
+% genron:end K-001815
+% genron:begin K-001816
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001815
+% genron:use K-000716
+\begin{defn}[Minkowski埋込み]
+実埋込みを $\sigma_1,\ldots,\sigma_{r_1}$，非実埋込みの共役対から一つずつ選んだものを $\tau_1,\ldots,\tau_{r_2}$ とする．
+\[
+ \iota:K\longrightarrow V_K=\mathbb R^{r_1}\times\mathbb C^{r_2},\qquad
+ x\longmapsto(\sigma_i(x),\tau_j(x))
+\]
+をMinkowski埋込みという．$V_K$ は複素成分を実部・虚部の二座標として扱う $n$ 次元実線形空間とする．
+\end{defn}
+% genron:end K-001816
+% genron:begin K-001817
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001816
+% genron:use K-001602
+% genron:use K-001600
+% genron:use K-000691
+\begin{prop}[有理基底の実基底性]
+$K$ の任意の $\mathbb Q$ 基底 $(b_1,\ldots,b_n)$ に対し $(\iota(b_1),\ldots,\iota(b_n))$ は $V_K$ の実基底である．
+\end{prop}
+\begin{proof}
+全ての埋込みを $\rho_1,\ldots,\rho_n$ とし，複素行列 $M=(\rho_i(b_j))_{i,j}$ を作る．トレースの定義から $(\operatorname{Tr}(b_jb_k))_{j,k}=M^{\mathsf T}M$ である．トレース形式の非退化性により $\det M\ne0$ である．Minkowski座標行列を $D$ とすれば，複素座標の実部・虚部の二行を和 $u+iv$ と差 $u-iv$ に変換し，行を必要に応じ並べ替えると $M$ になる．各二行変換の行列式は $-2i$ で非零であるから $\det D\ne0$ となり，実基底性が従う．
+\end{proof}
+% genron:end K-001817
+% genron:begin K-001818
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000600
+% genron:use K-000687
+\begin{defn}[格子と基本平行体]
+$n$ 次元実線形空間 $V$ の実基底 $(v_1,\ldots,v_n)$ に対し $\Lambda=\sum_i\mathbb Z v_i$ を格子といい，$\{\sum_i t_i v_i:0\leq t_i<1\}$ をその基底に関する基本平行体という．座標が固定された $\mathbb R^n$ では $\operatorname{covol}(\Lambda)=|\det(v_1,\ldots,v_n)|$ を共体積という．
+\end{defn}
+% genron:end K-001818
+% genron:begin K-001819
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001818
+% genron:use K-000848
+% genron:use K-000689
+% genron:use K-000691
+\begin{prop}[格子の離散性と基本平行体による分割]
+格子は閉かつ離散な部分集合であり，任意の有界集合との共通部分は有限である．また $V$ の任意の点はある格子点と基本平行体の点との和に一意に表される．共体積は格子の基底の選択によらない．
+\end{prop}
+\begin{proof}
+基底による座標写像は線形同相であり，格子を $\mathbb Z^n$ に移す．有界集合は有界集合に移るから格子点は有限個しかない．また整数座標の点の周囲には他の整数座標点を含まない開球があり，整数座標集合は閉である．任意の実数座標 $a_i$ を $\lfloor a_i\rfloor+t_i$ ($0\leq t_i<1$) と一意に分解すれば基本平行体の主張が従う．同じ格子の二基底を結ぶ行列とその逆は整数係数を持つので行列式は互いに逆の整数，すなわち $\pm1$ である．行列式の積公式から共体積は不変である．
+\end{proof}
+% genron:end K-001819
+% genron:begin K-001820
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001817
+% genron:use K-001818
+% genron:use K-001603
+\begin{prop}[整数環の格子表示]
+数体 $K$ の整数環 $\mathcal O_K$ のMinkowski像 $\iota(\mathcal O_K)$ は $V_K$ の格子である．
+\end{prop}
+\begin{proof}
+整基底 $(\omega_1,\ldots,\omega_n)$ は $K$ の有理基底でもある．そのMinkowski像は前命題により実基底となる．整数環の像はこれらの整数線形結合全体であるから格子である．
+\end{proof}
+% genron:end K-001820
+% genron:begin K-001821
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001817
+% genron:use K-001820
+% genron:use K-001604
+% genron:use K-000689
+\begin{prop}[整数環の共体積と判別式]
+複素成分を実部・虚部の二座標で測る共体積について
+\[
+ \operatorname{covol}(\iota(\mathcal O_K))=2^{-r_2}\sqrt{|\Delta_K|}
+\]
+である．
+\end{prop}
+\begin{proof}
+整基底を使って前の行列 $M,D$ を作る．$\Delta_K=\det(M^{\mathsf T}M)=(\det M)^2$ なので $|\det M|=\sqrt{|\Delta_K|}$ である．各複素共役対の二行変換は絶対値2の行列式を持ち，行の並べ替えは行列式の絶対値を変えない．従って $|\det M|=2^{r_2}|\det D|$ であり結論を得る．なおここでの共体積は行列式による量であり，Lebesgue測度としての平行体の体積との一致は変数変換の理論で扱う．
+\end{proof}
+% genron:end K-001821
+% genron:begin K-001822
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001815
+% genron:use K-001600
+% genron:use K-001601
+\begin{prop}[数体のノルムの座標表示]
+$x\in K$ に対して
+\[
+ |N_{K/\mathbb Q}(x)|=\prod_{i=1}^{r_1}|\sigma_i(x)|\prod_{j=1}^{r_2}|\tau_j(x)|^2
+\]
+である．従って整数環の非零元について右辺は1以上である．
+\end{prop}
+\begin{proof}
+数体のノルムの定義において非実埋込みの対の積は $\tau_j(x)\overline{\tau_j(x)}=|\tau_j(x)|^2$ である．非零代数的整数のノルムは零でない整数なので絶対値は1以上である．
+\end{proof}
+% genron:end K-001822
+% genron:begin K-001823
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001820
+% genron:use K-001821
+% genron:use K-001599
+% genron:use K-001601
+\begin{example}[Gaussian整数の格子]
+$K=\mathbb Q(i)$ の整数環は $\mathbb Z[i]$ であり，Minkowski像の共体積は1，判別式は $-4$ である．
+\end{example}
+\begin{proof}
+$a+bi$ ($a,b\in\mathbb Q$) が整なら $2a$ 及び $2b$ は整数である．後者は $i(a+bi)$ のトレースから従う．ノルム $a^2+b^2$ も整数であるから $(2a)^2+(2b)^2$ は4の倍数であり，平方の法4での剰余を調べると両方とも偶数である．従って $a,b\in\mathbb Z$ である．逆に $a+bi$ は $X^2-2aX+a^2+b^2$ の根なので整である．基底 $1,i$ は通常の実二座標の単位基底を与え，共体積は1である．トレース行列は対角成分 $2,-2$，非対角成分0なので判別式は $-4$ である．
+\end{proof}
+% genron:end K-001823
