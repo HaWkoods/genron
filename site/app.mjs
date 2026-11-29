@@ -735,7 +735,7 @@ function showFigureCatalogue(restore){
  function updateGroups(){filter();const active=Boolean(search.value.trim()||select.value);for(const g of groups){g.el.open=active&&!g.el.hidden;for(const sub of g.subgroups)sub.el.open=active&&!sub.el.hidden}}
  search.addEventListener("input",updateGroups);select.addEventListener("change",updateGroups);
  const clear=button("絞り込み解除",()=>{search.value="";select.value="";updateGroups()});
- tools.append(select,clear);article.append(search,tools,count,empty,body);layout.append(side,article);main.replaceChildren(layout);filter();
+ tools.append(select,clear);article.append(search,tools,count,empty,body);layout.append(side,article);main.replaceChildren(layout);updateGroups();
  if(restore!==null)requestAnimationFrame(()=>window.scrollTo(0,restore));
 }
 function showError(e){main.replaceChildren(node("p","error",String(e.message??e)),anchor("検索・総目次へ戻る",root.href))}
