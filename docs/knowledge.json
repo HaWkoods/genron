@@ -52220,6 +52220,1082 @@
       "status": "draft",
       "source": "volumes/N-356/web.tex",
       "review": "2026-11-28 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001690",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "確率空間と事象",
+      "statement": "測度空間 $(\\Omega,\\mathcal F,P)$ で $P(\\Omega)=1$ を満たすものを確率空間という．$\\Omega$ を標本空間，$\\mathcal F$ の元を事象といい，$P(A)$ を事象 $A$ の確率という．",
+      "assumptions": [],
+      "position": [
+        41,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000748"
+      ],
+      "status": "draft",
+      "source": "volumes/N-41/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001691",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "確率の基本公式",
+      "statement": "確率空間の事象 $A,B$ に対し $P(A^c)=1-P(A)$，$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ である．また任意の事象列 $(A_n)$ に対して $P(\\bigcup_n A_n)\\leq\\sum_n P(A_n)$ である．",
+      "assumptions": [],
+      "position": [
+        41,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000749",
+        "K-001690"
+      ],
+      "status": "draft",
+      "source": "volumes/N-41/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001692",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限標本空間の確率測度",
+      "statement": "有限集合 $\\Omega$ に対して非負実数 $w_\\omega$ ($\\omega\\in\\Omega$) が $\\sum_{\\omega\\in\\Omega}w_\\omega=1$ を満たすなら，$P(A)=\\sum_{\\omega\\in A}w_\\omega$ は $\\mathcal P(\\Omega)$ 上の確率測度である．逆に任意のそのような確率測度はこの形に一意に表される．",
+      "assumptions": [],
+      "position": [
+        41,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001690",
+        "K-000748"
+      ],
+      "status": "draft",
+      "source": "volumes/N-41/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001693",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "条件付き確率",
+      "statement": "$P(B)>0$ である事象 $B$ に対し $P(A\\mid B)=P(A\\cap B)/P(B)$ と定める．",
+      "assumptions": [],
+      "position": [
+        41,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001690"
+      ],
+      "status": "draft",
+      "source": "volumes/N-41/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001694",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "条件付き確率と全確率の公式",
+      "statement": "$P(B)>0$ なら $A\\mapsto P(A\\mid B)$ は確率測度である．互いに素な事象列 $(B_n)$ が $\\Omega$ を分割し，各 $P(B_n)>0$ なら $P(A)=\\sum_n P(A\\mid B_n)P(B_n)$ である．さらに $P(A)>0$ なら $P(B_j\\mid A)=P(A\\mid B_j)P(B_j)/P(A)$ である．",
+      "assumptions": [],
+      "position": [
+        41,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001693",
+        "K-000748"
+      ],
+      "status": "draft",
+      "source": "volumes/N-41/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001695",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "事象族の独立性",
+      "statement": "事象族 $(A_i)_{i\\in I}$ が独立であるとは，任意の空でない有限部分集合 $J\\subseteq I$ に対して $P(\\bigcap_{j\\in J}A_j)=\\prod_{j\\in J}P(A_j)$ が成り立つことをいう．",
+      "assumptions": [],
+      "position": [
+        41,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001690"
+      ],
+      "status": "draft",
+      "source": "volumes/N-41/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001696",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "独立な事象の補集合",
+      "statement": "独立な事象族の任意の部分族について，一部又は全部を補集合で置き換えても独立である．",
+      "assumptions": [],
+      "position": [
+        41,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001695",
+        "K-001691"
+      ],
+      "status": "draft",
+      "source": "volumes/N-41/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001697",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "対ごとの独立性と独立性の相違",
+      "statement": "$\\Omega=\\{(0,0),(0,1),(1,0),(1,1)\\}$ に一様確率を入れる．$A=\\{(x,y):x=0\\}$，$B=\\{(x,y):y=0\\}$，$C=\\{(x,y):x=y\\}$ とすると，任意の二事象は独立であるが三事象は独立でない．",
+      "assumptions": [],
+      "position": [
+        41,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001692",
+        "K-001695"
+      ],
+      "status": "draft",
+      "source": "volumes/N-41/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001698",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "分岐指数と剰余次数",
+      "statement": "Dedekind整域 $A\\subseteq B$ を取り，$B$ は有限生成 $A$ 加群であると仮定する．$K,L$ をそれぞれの分数体とする．非零素イデアル $\\mathfrak p\\subset A$ に対して $\\mathfrak p B=\\prod_{i=1}^g\\mathfrak P_i^{e_i}$ と分解するとき，$e_i$ を分岐指数，$f_i=[B/\\mathfrak P_i:A/\\mathfrak p]$ を剰余次数という．",
+      "assumptions": [],
+      "position": [
+        264,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001630",
+        "K-001678",
+        "K-001520",
+        "K-001190"
+      ],
+      "status": "draft",
+      "source": "volumes/N-264/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001699",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "素イデアルの分解と縮約",
+      "statement": "前項の仮定の下で，$\\mathfrak p B$ は非零真イデアルであり，その素因子は $\\mathfrak P\\cap A=\\mathfrak p$ を満たす素イデアル $\\mathfrak P$ に限り，かつそれらをすべて含む．各剰余次数は有限である．",
+      "assumptions": [],
+      "position": [
+        264,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001698",
+        "K-001520",
+        "K-001678"
+      ],
+      "status": "draft",
+      "source": "volumes/N-264/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001700",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "分岐指数と剰余次数の基本等式",
+      "statement": "前項の仮定の下で $\\sum_{i=1}^g e_i f_i=[L:K]$ が成り立つ．",
+      "assumptions": [],
+      "position": [
+        264,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001699",
+        "K-001634",
+        "K-001390",
+        "K-001276",
+        "K-001633",
+        "K-001133",
+        "K-001676"
+      ],
+      "status": "draft",
+      "source": "volumes/N-264/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001701",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Galois群による素因子の推移性",
+      "statement": "さらに $L/K$ が有限Galois拡大で $B$ が $A$ の $L$ における整閉包なら，$\\operatorname{Gal}(L/K)$ は $\\mathfrak p$ の上の素イデアル集合に推移的に作用する．",
+      "assumptions": [],
+      "position": [
+        264,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001699",
+        "K-001554",
+        "K-001432",
+        "K-001276"
+      ],
+      "status": "draft",
+      "source": "volumes/N-264/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001702",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Galois拡大の基本等式",
+      "statement": "前項の仮定の下で分岐指数と剰余次数は素因子によらず一定であり，$efg=[L:K]$ となる．",
+      "assumptions": [],
+      "position": [
+        264,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001700",
+        "K-001701"
+      ],
+      "status": "draft",
+      "source": "volumes/N-264/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001703",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "二次整数環における素数の分解",
+      "statement": "$B=\\mathbb Z[i]$ において $2,3,5$ の生成するイデアルの分解はそれぞれ $(2)=(1+i)^2$（イデアルの等号），$(3)$ は素イデアル，$(5)=(2+i)(2-i)$ である．分岐指数及び剰余次数は順に $(2,1)$，$(1,2)$，二つの $(1,1)$ である．",
+      "assumptions": [],
+      "position": [
+        264,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001698",
+        "K-001700",
+        "K-001238",
+        "K-001120",
+        "K-001121",
+        "K-001126"
+      ],
+      "status": "draft",
+      "source": "volumes/N-264/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001704",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "定義可能部分集合",
+      "statement": "集合 $M$ に対し $\\operatorname{Def}(M)$ を，構造 $(M,\\in|_{M\\times M})$ の一階論理式と有限個の $M$ 内のパラメータによって定義できる $M$ の部分集合全体とする．特に $\\operatorname{Def}(\\varnothing)=\\{\\varnothing\\}$ と定める．",
+      "assumptions": [],
+      "position": [
+        338,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001258",
+        "K-001376",
+        "K-001374"
+      ],
+      "status": "draft",
+      "source": "volumes/N-338/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001705",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "定義可能部分集合族の存在",
+      "statement": "$\\operatorname{Def}(M)$ は集合であり，$\\operatorname{Def}(M)\\subseteq\\mathcal P(M)$ である．また $M$ 自身は $\\operatorname{Def}(M)$ に属する．",
+      "assumptions": [],
+      "position": [
+        338,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001704",
+        "K-001375",
+        "K-001376"
+      ],
+      "status": "draft",
+      "source": "volumes/N-338/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001706",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "推移集合の定義可能部分集合族",
+      "statement": "$M$ が推移的なら $M\\subseteq\\operatorname{Def}(M)$ であり，$\\operatorname{Def}(M)$ も推移的である．",
+      "assumptions": [],
+      "position": [
+        338,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001705",
+        "K-001538"
+      ],
+      "status": "draft",
+      "source": "volumes/N-338/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001707",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "構成可能階層",
+      "statement": "順序数に沿って $L_0=\\varnothing$，$L_{\\alpha+1}=\\operatorname{Def}(L_\\alpha)$，零でない極限順序数 $\\lambda$ に対して $L_\\lambda=\\bigcup_{\\beta<\\lambda}L_\\beta$ と定める．構成可能集合の類 $L$ を，ある順序数 $\\alpha$ に対し $x\\in L_\\alpha$ を満たす集合 $x$ の類とする．",
+      "assumptions": [],
+      "position": [
+        338,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001705",
+        "K-001569",
+        "K-001541"
+      ],
+      "status": "draft",
+      "source": "volumes/N-338/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001708",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "構成可能階層の単調性と推移性",
+      "statement": "各 $L_\\alpha$ は推移的集合であり，$\\alpha\\leq\\beta$ なら $L_\\alpha\\subseteq L_\\beta$ である．また $L_\\alpha\\subseteq V_\\alpha$ である．",
+      "assumptions": [],
+      "position": [
+        338,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001706",
+        "K-001707",
+        "K-001638",
+        "K-000123"
+      ],
+      "status": "draft",
+      "source": "volumes/N-338/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001709",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "構成可能階層と順序数",
+      "statement": "任意の順序数 $\\alpha$ について $L_\\alpha\\cap\\mathrm{Ord}=\\alpha$ である．特に全ての順序数は $L$ に属する．",
+      "assumptions": [],
+      "position": [
+        338,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001708",
+        "K-001682",
+        "K-001538",
+        "K-001541",
+        "K-001642"
+      ],
+      "status": "draft",
+      "source": "volumes/N-338/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001710",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "相対的無矛盾性のモデル論的帰着",
+      "statement": "構成可能集合の類 $L$ が ZFC と一般連続体仮説の各公理を満たすことを ZF 内で公理ごとに証明できるなら，外部で $\\operatorname{Con}(\\mathrm{ZF})$ を仮定すると $\\operatorname{Con}(\\mathrm{ZFC}+\\mathrm{GCH})$ が従う．ここではこの前件（内部モデル定理）は証明しない．",
+      "assumptions": [],
+      "position": [
+        338,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001707",
+        "K-001377",
+        "K-001684"
+      ],
+      "status": "draft",
+      "source": "volumes/N-338/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001711",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "強制順序と稠密集合",
+      "statement": "空でない半順序集合 $(\\mathbb P,\\leq)$ を取り，$q\\leq p$ を $q$ が $p$ より強い条件であると読む．全ての $p\\in\\mathbb P$ に対して $q\\leq p$ を満たす $q\\in D$ が存在する部分集合 $D$ を稠密集合という．二条件が両立するとは共通の強い条件を持つことをいう．",
+      "assumptions": [],
+      "position": [
+        339,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000068"
+      ],
+      "status": "draft",
+      "source": "volumes/N-339/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001712",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "順序フィルターとジェネリック性",
+      "statement": "$\\mathbb P$ の空でない部分集合 $G$ が上方閉であり，任意の $p,q\\in G$ に対して $r\\in G$，$r\\leq p,q$ が存在するとき順序フィルターという．稠密部分集合の指定された族 $\\mathcal D$ の全てと交わる順序フィルターを $\\mathcal D$-ジェネリックと呼ぶ．",
+      "assumptions": [],
+      "position": [
+        339,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001711"
+      ],
+      "status": "draft",
+      "source": "volumes/N-339/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001713",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "可算個の稠密集合を満たすフィルター",
+      "statement": "$\\mathcal D$ が可算個の稠密集合からなるとき，任意の $p_0\\in\\mathbb P$ を含む $\\mathcal D$-ジェネリックな順序フィルターが存在する．",
+      "assumptions": [],
+      "position": [
+        339,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001712",
+        "K-000124",
+        "K-001377"
+      ],
+      "status": "draft",
+      "source": "volumes/N-339/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001714",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "モデルに対するジェネリックフィルター",
+      "statement": "$M$ を推移集合モデルとし $\\mathbb P\\in M$ を $M$ 内で定められた半順序集合とする．$M$ に属する全ての稠密部分集合と交わる順序フィルターを $M$-ジェネリックという．",
+      "assumptions": [],
+      "position": [
+        339,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001712",
+        "K-001681"
+      ],
+      "status": "draft",
+      "source": "volumes/N-339/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001715",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "可算推移モデル上のジェネリック性",
+      "statement": "外部から見て可算な推移集合モデル $M$ と $\\mathbb P\\in M$ に対し，任意の条件を含む $M$-ジェネリックな順序フィルターが外部に存在する．",
+      "assumptions": [],
+      "position": [
+        339,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001713",
+        "K-001714",
+        "K-001682"
+      ],
+      "status": "draft",
+      "source": "volumes/N-339/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001716",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "強制名とその評価",
+      "statement": "$\\mathbb P$-名は整礎的に定義する集合であり，各元は $(\\sigma,p)$ の形を持ち，$\\sigma$ はより低い階数の $\\mathbb P$-名，$p\\in\\mathbb P$ である．フィルター $G$ に対し $\\tau^G=\\{\\sigma^G:(\\sigma,p)\\in\\tau,\\ p\\in G\\}$ と再帰的に定める．$M[G]$ を $M$ に属する名の評価全体とする．",
+      "assumptions": [],
+      "position": [
+        339,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001714",
+        "K-001569",
+        "K-001636",
+        "K-001642"
+      ],
+      "status": "draft",
+      "source": "volumes/N-339/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001717",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "標準名と基礎モデルの埋込み",
+      "statement": "$\\mathbb P$ が最大元 $1$ を持ち $M$ が ZFC の推移集合モデルなら，任意の $x\\in M$ に対し標準名 $\\check x=\\{(\\check y,1):y\\in x\\}\\in M$ が存在し，$\\check x^G=x$ である．従って $M\\subseteq M[G]$ である．",
+      "assumptions": [],
+      "position": [
+        339,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001716",
+        "K-001377",
+        "K-001682"
+      ],
+      "status": "draft",
+      "source": "volumes/N-339/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001718",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "Cohen条件による新しい二進列",
+      "statement": "$M$ を可算推移 ZFC モデルとし，$\\mathbb P$ を有限部分函数 $p:\\mathbb N\\rightharpoonup\\{0,1\\}$ 全体とし，拡張を強い条件とする．$M$-ジェネリック $G$ に対して $c=\\bigcup G$ は全域二進列であり $c\\notin M$ である．",
+      "assumptions": [],
+      "position": [
+        339,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001715",
+        "K-001717"
+      ],
+      "status": "draft",
+      "source": "volumes/N-339/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001719",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cohen条件の決定する座標",
+      "statement": "前例の $\\mathbb P$ について，$p$ を含む全ての $M$-ジェネリックフィルターの合併 $c$ に対して $c(n)=b$ となるための必要十分条件は $n\\in\\operatorname{dom}p$ かつ $p(n)=b$ である．",
+      "assumptions": [],
+      "position": [
+        339,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001718",
+        "K-001715"
+      ],
+      "status": "draft",
+      "source": "volumes/N-339/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001720",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "局所持上げの存在",
+      "statement": "Abel群の層の短完全列 $0\\to A\\xrightarrow{i}B\\xrightarrow{p}C\\to0$ と $s\\in C(X)$ に対し，開被覆 $(U_j)$ と切断 $b_j\\in B(U_j)$ を選んで $p(b_j)=s|_{U_j}$ とできる．",
+      "assumptions": [],
+      "position": [
+        357,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001386",
+        "K-001185",
+        "K-000526"
+      ],
+      "status": "draft",
+      "source": "volumes/N-357/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001721",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "局所持上げの差の余サイクル",
+      "statement": "前項の局所持上げに対し，共通部分上で $i(a_{jk})=b_k-b_j$ を満たす $a_{jk}\\in A(U_j\\cap U_k)$ が一意に存在する．族 $a$ は Čech 1-余サイクルである．そのコホモロジー類は同じ被覆上の局所持上げの選択によらない．",
+      "assumptions": [],
+      "position": [
+        357,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001720",
+        "K-001383",
+        "K-001650",
+        "K-001651"
+      ],
+      "status": "draft",
+      "source": "volumes/N-357/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001722",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "貼り合わせ障害の消滅条件",
+      "statement": "前項の余サイクルが $\\check H^1(\\mathcal U,A)$ で零となることと，$s$ が大域切断 $b\\in B(X)$ に持ち上がることは同値である．",
+      "assumptions": [],
+      "position": [
+        357,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001721",
+        "K-000526",
+        "K-001651"
+      ],
+      "status": "draft",
+      "source": "volumes/N-357/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001723",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "障害類と細分",
+      "statement": "局所持上げの差から得られる類は細分と両立し，写像 $C(X)\\to\\check H^1(X,A)$ を定める．これは群準同型であり，その核は $p(B(X))$ である．",
+      "assumptions": [],
+      "position": [
+        357,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001721",
+        "K-001722",
+        "K-001654",
+        "K-001655"
+      ],
+      "status": "draft",
+      "source": "volumes/N-357/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001724",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "導来函手による障害の表示",
+      "statement": "層係数コホモロジーの連結準同型 $\\partial:C(X)\\to H^1(X,A)$ に対し $\\partial s=0$ と $s\\in p(B(X))$ は同値である．",
+      "assumptions": [],
+      "position": [
+        357,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001588",
+        "K-001722"
+      ],
+      "status": "draft",
+      "source": "volumes/N-357/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001725",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "円周上の連続対数の障害",
+      "statement": "$X=S^1$ とし，実数値連続函数の加法群の層を $\\mathcal R$，$S^1$ 値連続函数の乗法群の層を $\\mathcal T$ とする．$0\\to\\underline{\\mathbb Z}_X\\to\\mathcal R\\xrightarrow{\\exp(2\\pi i\\,\\cdot)}\\mathcal T\\to0$ は Abel群の層の短完全列であるが，恒等写像 $s(z)=z$ は大域持上げを持たない．従ってその障害類は零でない．",
+      "assumptions": [],
+      "position": [
+        357,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001720",
+        "K-001723",
+        "K-001724",
+        "K-001493",
+        "K-000366"
+      ],
+      "status": "draft",
+      "source": "volumes/N-357/web.tex",
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
     }
   ],
   "notes": [
@@ -52898,7 +53974,7 @@
       "number": 41,
       "title": "確率空間",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         161
       ],
@@ -52906,7 +53982,8 @@
         "確率測度・事象・独立事象"
       ],
       "treatise": "T-41",
-      "display_index": 1
+      "display_index": 1,
+      "web_only": true
     },
     {
       "number": 42,
@@ -56540,7 +57617,7 @@
       "number": 264,
       "title": "分岐と剰余次数",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         259,
         133
@@ -56549,7 +57626,8 @@
         "素イデアルの分解・分岐指数"
       ],
       "treatise": "T-37",
-      "display_index": 8
+      "display_index": 8,
+      "web_only": true
     },
     {
       "number": 265,
@@ -57705,7 +58783,7 @@
       "number": 338,
       "title": "構成可能集合",
       "area": "数学の研究",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         337
       ],
@@ -57713,13 +58791,14 @@
         "L階層・構成可能性・相対的無矛盾性入門"
       ],
       "treatise": "T-49",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true
     },
     {
       "number": 339,
       "title": "強制法の初歩",
       "area": "数学の研究",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         337,
         90
@@ -57728,7 +58807,8 @@
         "半順序・generic filter・名前・強制関係"
       ],
       "treatise": "T-49",
-      "display_index": 8
+      "display_index": 8,
+      "web_only": true
     },
     {
       "number": 340,
@@ -58014,7 +59094,7 @@
       "number": 357,
       "title": "局所から大域への障害",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         356,
         349
@@ -58023,7 +59103,8 @@
         "貼り合わせ障害・連結準同型・具体例"
       ],
       "treatise": "T-52",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true
     }
   ],
   "parts": [

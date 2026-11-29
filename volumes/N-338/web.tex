@@ -1,0 +1,131 @@
+% Web専用初稿．独立査読・文献該当箇所照合未了．
+\section{構成可能集合}
+% genron:begin K-001704
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001258
+% genron:use K-001376
+% genron:use K-001374
+\begin{defn}[定義可能部分集合]
+集合 $M$ に対し $\operatorname{Def}(M)$ を，構造 $(M,\in|_{M\times M})$ の一階論理式と有限個の $M$ 内のパラメータによって定義できる $M$ の部分集合全体とする．特に $\operatorname{Def}(\varnothing)=\{\varnothing\}$ と定める．
+\end{defn}
+% genron:end K-001704
+% genron:begin K-001705
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001704
+% genron:use K-001375
+% genron:use K-001376
+\begin{prop}[定義可能部分集合族の存在]
+$\operatorname{Def}(M)$ は集合であり，$\operatorname{Def}(M)\subseteq\mathcal P(M)$ である．また $M$ 自身は $\operatorname{Def}(M)$ に属する．
+\end{prop}
+\begin{proof}
+一階論理式は有限の記号列として集合をなす．集合構造についての充足関係は論理式の構成に関する再帰で定義できる．従って冪集合 $\mathcal P(M)$ から「ある式と有限パラメータにより定義される」という条件で分出すればよい．$x=x$ により $M$ 自身が定義される．空集合の場合は定義による．
+\end{proof}
+% genron:end K-001705
+% genron:begin K-001706
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001705
+% genron:use K-001538
+\begin{prop}[推移集合の定義可能部分集合族]
+$M$ が推移的なら $M\subseteq\operatorname{Def}(M)$ であり，$\operatorname{Def}(M)$ も推移的である．
+\end{prop}
+\begin{proof}
+$a\in M$ なら推移性により $a\subseteq M$ である．$x\in a$ を式としてパラメータ $a$ を許すと $a$ が定義される．従って $M\subseteq\operatorname{Def}(M)$ である．$b\in\operatorname{Def}(M)$ 及び $a\in b$ なら $b\subseteq M$ より $a\in M\subseteq\operatorname{Def}(M)$ となる．
+\end{proof}
+% genron:end K-001706
+% genron:begin K-001707
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001705
+% genron:use K-001569
+% genron:use K-001541
+\begin{defn}[構成可能階層]
+順序数に沿って $L_0=\varnothing$，$L_{\alpha+1}=\operatorname{Def}(L_\alpha)$，零でない極限順序数 $\lambda$ に対して $L_\lambda=\bigcup_{\beta<\lambda}L_\beta$ と定める．構成可能集合の類 $L$ を，ある順序数 $\alpha$ に対し $x\in L_\alpha$ を満たす集合 $x$ の類とする．
+\end{defn}
+% genron:end K-001707
+% genron:begin K-001708
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001706
+% genron:use K-001707
+% genron:use K-001638
+% genron:use K-000123
+\begin{prop}[構成可能階層の単調性と推移性]
+各 $L_\alpha$ は推移的集合であり，$\alpha\leq\beta$ なら $L_\alpha\subseteq L_\beta$ である．また $L_\alpha\subseteq V_\alpha$ である．
+\end{prop}
+\begin{proof}
+超限帰納法を行う．零段階では明らかである．後続段階の推移性と直前の段階からの包含は前命題に従い，$L_{\alpha+1}\subseteq\mathcal P(L_\alpha)\subseteq\mathcal P(V_\alpha)$ である．極限段階では増大する推移集合族の合併は推移的であり，包含も $V_\lambda$ の定義から従う．
+\end{proof}
+% genron:end K-001708
+% genron:begin K-001709
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001708
+% genron:use K-001682
+% genron:use K-001538
+% genron:use K-001541
+% genron:use K-001642
+\begin{prop}[構成可能階層と順序数]
+任意の順序数 $\alpha$ について $L_\alpha\cap\mathrm{Ord}=\alpha$ である．特に全ての順序数は $L$ に属する．
+\end{prop}
+\begin{proof}
+順序数であるという性質は推移性と，元が推移的であることにより有界論理式で表される（正則性の下で推移的かつ元が推移的な集合は順序数である）．この性質は推移集合に対し絶対的である．帰納法で $L_\alpha\cap\mathrm{Ord}=\alpha$ と仮定すると，この部分集合は $L_\alpha$ 上で定義可能なので $\alpha\in L_{\alpha+1}$ である．一方 $L_{\alpha+1}\subseteq V_{\alpha+1}$ であり，順序数の階数は自身に等しい（階数の再帰式から超限帰納法で従う）から，$\alpha$ より大きな順序数はそこに属さない．極限の場合は合併を取ればよい．
+\end{proof}
+% genron:end K-001709
+% genron:begin K-001710
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001707
+% genron:use K-001377
+% genron:use K-001684
+\begin{prop}[相対的無矛盾性のモデル論的帰着]
+構成可能集合の類 $L$ が ZFC と一般連続体仮説の各公理を満たすことを ZF 内で公理ごとに証明できるなら，外部で $\operatorname{Con}(\mathrm{ZF})$ を仮定すると $\operatorname{Con}(\mathrm{ZFC}+\mathrm{GCH})$ が従う．ここではこの前件（内部モデル定理）は証明しない．
+\end{prop}
+\begin{proof}
+仮に後者の理論に矛盾の有限証明があるなら，その証明で使う公理は有限個である．各式の量化を構成可能集合に制限する相対化を施す．ZF 内で $L$ が空でないことは上の構成から従い，論理規則は相対化された解釈で健全である．前件により使われた有限個の公理の相対化が ZF で証明できるので，ZF に矛盾の有限証明が得られる．矛盾である．この命題は真の類に対する一括の真理述語を仮定するものではない．
+\end{proof}
+% genron:end K-001710
