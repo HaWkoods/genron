@@ -195,7 +195,7 @@ try{
  await page.locator(".web-catalogue").waitFor();
  assert.equal(await page.locator(".catalogue-entry").count(),planData.entries.filter(e=>["example","worked_example"].includes(e.heading_kind)).length);
  assert.equal(await page.locator("#catalogue-K-000315").count(),0);
- assert.match(await page.locator("#catalogue-K-000164 .web-statement-title").innerText(),/^例 /);
+ assert.match(await page.locator("#catalogue-K-000164 .web-statement-title").textContent(),/^例 /);
  assert.equal(await page.locator(".catalogue-group[open],.catalogue-treatise[open],.catalogue-note[open]").count(),0);
  await page.locator(".catalogue-search").fill("K-000151");
  const worked=page.locator("#catalogue-K-000151");
@@ -218,7 +218,7 @@ try{
 
  assert.equal(await page.locator(".pdf-shell").count(),0);
  const statementRef=page.locator("#catalogue-K-000060 .catalogue-reference");
- assert.equal(await statementRef.innerText(),"選択公理");
+ assert.equal(await statementRef.textContent(),"選択公理");
  assert.match(await statementRef.getAttribute("href"),/view=web/);
  await page.locator(".catalogue-search").fill("K-000060");
  assert.equal(await page.locator(".catalogue-entry:visible").count(),1);
