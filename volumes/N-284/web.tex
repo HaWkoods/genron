@@ -1,0 +1,240 @@
+% Web専用初稿．独立査読及び正式CLI検証未了．
+% 参照文献：Durrett, Probability: Theory and Examples, version 5 (2019), §1.2（Theorem 1.2.1）, §1.3, §2.1（独立性）．所蔵PDFのテキスト抽出を照合．
+\section{確率変数と分布}
+% genron:begin K-001736
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001690
+% genron:use K-000755
+% genron:use K-000756
+\begin{defn}[確率変数]
+確率空間 $(\Omega,\mathcal F,P)$ と可測空間 $(E,\mathcal E)$ を取る．可測写像 $X:(\Omega,\mathcal F)\to(E,\mathcal E)$ を $E$ 値確率変数という．特に $E=\mathbb R$ にBorel加法族 $\mathcal B(\mathbb R)$ を入れたものを実確率変数という．$\{X\in B\}=X^{-1}(B)$ と略記する．
+\end{defn}
+% genron:end K-001736
+% genron:begin K-001737
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001736
+% genron:use K-000182
+% genron:use K-000046
+\begin{prop}[確率変数が生成する加法族]
+$E$ 値確率変数 $X$ に対し $\sigma(X)=\{X^{-1}(B):B\in\mathcal E\}$ は $\Omega$ 上の $\sigma$-加法族である．これは $X$ を可測とする最小の $\sigma$-加法族であり，$\sigma(X)\subseteq\mathcal F$ である．
+\end{prop}
+\begin{proof}
+逆像は全体集合，補集合及び可算合併を保存するから $\sigma(X)$ は $\sigma$-加法族である．$X$ はこの加法族に関して可測である．一方，$X$ を可測とする任意の加法族は定義により全ての $X^{-1}(B)$ を含む．
+\end{proof}
+% genron:end K-001737
+% genron:begin K-001738
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001736
+% genron:use K-000748
+\begin{defn}[確率変数の分布]
+$E$ 値確率変数 $X$ に対し $\mu_X(B)=P(X^{-1}(B))$ ($B\in\mathcal E$) と定める．$\mu_X$ を $X$ の分布（像測度）という．二つの確率変数の値域可測空間が同じで分布が一致するとき，同分布であるという．
+\end{defn}
+% genron:end K-001738
+% genron:begin K-001739
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001738
+% genron:use K-000755
+% genron:use K-000748
+\begin{prop}[分布の確率測度性と可測写像による変換]
+$\mu_X$ は $(E,\mathcal E)$ 上の確率測度である．可測写像 $g:E\to F$ に対し $g\circ X$ は確率変数であり，$\mu_{g\circ X}(B)=\mu_X(g^{-1}(B))$ が成り立つ．
+\end{prop}
+\begin{proof}
+逆像は空集合及び互いに素な合併を保存するので，$P$ の測度性から $\mu_X$ の測度性が従う．$\mu_X(E)=P(\Omega)=1$ である．合成の逆像は逆像の合成となるから可測性及び第二式が従う．
+\end{proof}
+% genron:end K-001739
+% genron:begin K-001740
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001738
+% genron:use K-000757
+\begin{defn}[分布函数]
+実確率変数 $X$ の分布函数を $F_X(t)=P(X\leq t)=\mu_X((-\infty,t])$ ($t\in\mathbb R$) と定める．
+\end{defn}
+% genron:end K-001740
+% genron:begin K-001741
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001740
+% genron:use K-000749
+% genron:use K-000751
+% genron:use K-000752
+% genron:use K-001691
+\begin{prop}[分布函数の基本性質]
+実確率変数 $X$ の分布函数 $F=F_X$ は単調増加（広義）かつ右連続であり，$\lim_{t\to-\infty}F(t)=0$，$\lim_{t\to+\infty}F(t)=1$ を満たす．左極限 $F(t-)=\sup_{s<t}F(s)$ に対して
+\[
+ P(X=t)=F(t)-F(t-),\qquad P(a<X\leq b)=F(b)-F(a)
+\]
+が成り立つ ($a<b$)．
+\end{prop}
+\begin{proof}
+$s\leq t$ なら $\{X\leq s\}\subseteq\{X\leq t\}$ だから単調である．$t_n\downarrow t$ なら $\{X\leq t_n\}$ は $\{X\leq t\}$ に減少するので上からの連続性により $F(t_n)\to F(t)$ となる．同様に $n\to\infty$ で $\{X\leq n\}$ は $\Omega$ に増加し，$\{X\leq-n\}$ は空集合に減少する．$s_n\uparrow t$ ($s_n<t$) なら $\{X\leq s_n\}$ は $\{X<t\}$ に増加するから $F(t-)=P(X<t)$ である．最後の二式は互いに素な分割の加法性による．
+\end{proof}
+% genron:end K-001741
+% genron:begin K-001742
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000187
+% genron:use K-000749
+% genron:use K-000751
+% genron:use K-000752
+% genron:use K-000756
+\begin{prop}[半直線による有限Borel測度の決定]
+実直線上の二つの有限Borel測度 $\mu,\nu$ が任意の $t\in\mathbb R$ に対し $\mu((-\infty,t])=\nu((-\infty,t])$ を満たすなら $\mu=\nu$ である．
+\end{prop}
+\begin{proof}
+半直線 $(-\infty,t]$ の有限個から生成される集合代数の合併を $\mathcal A$ とする．その各元は有限個の半開区間及び端の半直線の互いに素な合併で表される．全体の測度も下からの連続性で一致するので，差を取ることにより $\mathcal A$ 上で両測度は一致する．$\rho=\mu+\nu$ は有限測度である．Borel集合 $B$ が任意の $\varepsilon>0$ に対し $A\in\mathcal A$，$\rho(B\mathbin{\triangle}A)<\varepsilon$ を持つとき，近似可能と呼ぶ．近似可能な集合族は補集合で閉じる．列 $B_j$ が近似可能なら，$B=\bigcup_j B_j$ と置き，有限性と下からの連続性から $\rho(B\setminus\bigcup_{j=1}^n B_j)<\varepsilon/2$ となる $n\geq1$ を選べる．各 $j\leq n$ で $\rho(B_j\triangle A_j)<\varepsilon/(2n)$ となる $A_j\in\mathcal A$ を選ぶと
+\[
+ \rho(B\triangle\bigcup_{j=1}^n A_j)<\varepsilon
+\]
+となる．従って近似可能な集合族は $\sigma$-加法族であり $\mathcal A$ を含む．半直線がBorel加法族を生成するので全Borel集合は近似可能である．この近似と $\mu(A)=\nu(A)$ により
+\[
+ |\mu(B)-\nu(B)|\leq\rho(B\triangle A)<\varepsilon
+\]
+となり，$\varepsilon$ の任意性から結論を得る．
+\end{proof}
+% genron:end K-001742
+% genron:begin K-001743
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001739
+% genron:use K-001740
+% genron:use K-001742
+\begin{prop}[分布函数による同分布の判定]
+実確率変数 $X,Y$ は，その定義される確率空間が異なる場合も含めて，$F_X(t)=F_Y(t)$ が全ての $t\in\mathbb R$ に対して成立するとき，かつそのときに限り同分布である．
+\end{prop}
+\begin{proof}
+分布は確率測度であるから，分布函数の一致より前命題を適用すれば $\mu_X=\mu_Y$ となる．逆は分布函数の定義から明らかである．
+\end{proof}
+% genron:end K-001743
+% genron:begin K-001744
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001736
+% genron:use K-001695
+\begin{defn}[確率変数族の独立性]
+同一確率空間上の確率変数族 $(X_i)_{i\in I}$ が独立であるとは，任意の空でない有限部分集合 $J\subseteq I$ 及び各 $i\in J$ の値域の可測集合 $B_i$ に対して
+\[
+ P\left(\bigcap_{i\in J}\{X_i\in B_i\}\right)
+ =\prod_{i\in J}P(X_i\in B_i)
+\]
+が成立することをいう．
+\end{defn}
+% genron:end K-001744
+% genron:begin K-001745
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001744
+% genron:use K-001742
+% genron:use K-001740
+\begin{prop}[分布函数による独立性の判定]
+実確率変数族 $(X_i)_{i\in I}$ が独立であるための必要十分条件は，任意の空でない有限部分集合 $J\subseteq I$ と実数 $t_i$ ($i\in J$) に対して
+\[
+ P(X_i\leq t_i\ (\forall i\in J))=\prod_{i\in J}F_{X_i}(t_i)
+\]
+が成立することである．
+\end{prop}
+\begin{proof}
+必要性は定義による．十分性を示すため $J$ を固定し，その元を $1,\ldots,m$ と番号づける．初めは全ての $B_i$ が半直線である場合に等式が成立する．第 $k$ 座標以外の集合を固定し，$C=\bigcap_{i\ne k}\{X_i\in B_i\}$，$c=\prod_{i\ne k}P(X_i\in B_i)$ とする．$B\mapsto P(C\cap\{X_k\in B\})$ と $B\mapsto c\mu_{X_k}(B)$ は有限Borel測度である．第 $k$ 座標に半直線を入れる場合に両者が一致すれば，半直線による有限Borel測度の決定により全Borel集合で一致する．第1座標から順にこの議論を適用すると，全座標に任意のBorel集合を入れた場合にも等式が成立する．$m=1$ の場合は空の積を1，空の共通部分を $\Omega$ と解釈する．
+\end{proof}
+% genron:end K-001745
+% genron:begin K-001746
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001744
+% genron:use K-001739
+\begin{prop}[独立な確率変数の可測変換]
+独立な確率変数族 $(X_i)$ と，それぞれの値域上の可測写像 $g_i$ に対して $(g_i(X_i))$ も独立である．
+\end{prop}
+\begin{proof}
+任意の有限個の添字と変換後の値域の可測集合 $B_i$ を取ると，$\{g_i(X_i)\in B_i\}=\{X_i\in g_i^{-1}(B_i)\}$ である．各逆像は可測集合であるから，もとの独立性を適用すれば積の公式が得られる．
+\end{proof}
+% genron:end K-001746
+% genron:begin K-001747
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001738
+% genron:use K-001744
+% genron:use K-001692
+\begin{example}[同分布性と独立性の相違]
+$\Omega=\{0,1\}^2$ に一様確率を入れ，$X(x,y)=x$，$Y(x,y)=y$，$Z(x,y)=x$ とする．三変数は全て同分布である．$X,Y$ は独立であるが $X,Z$ は独立でない．
+\end{example}
+\begin{proof}
+各変数は0と1をそれぞれ確率 $1/2$ で取るから同分布である．任意のBorel集合 $B,C$ に対して，$X\in B,Y\in C$ を満たす標本の個数は $(B\cap\{0,1\})$ と $(C\cap\{0,1\})$ の元の個数の積であるから $X,Y$ は独立である．一方 $P(X=1,Z=1)=1/2$ は $P(X=1)P(Z=1)=1/4$ と一致しない．分布函数は各変数の分布を決めるが，変数間の依存関係を決めるものではない．
+\end{proof}
+% genron:end K-001747

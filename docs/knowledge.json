@@ -53296,6 +53296,673 @@
       "status": "draft",
       "source": "volumes/N-357/web.tex",
       "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+    },
+    {
+      "id": "K-001726",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "完備絶対値付き体",
+      "statement": "絶対値付き体 $(K,|\\cdot|)$ が距離 $d(x,y)=|x-y|$ に関して完備であるとき，完備絶対値付き体という．体準同型 $\\iota:K\\to L$ が $|\\iota(x)|_L=|x|_K$ を満たすとき等長体準同型という．特に等長体準同型は単射である．",
+      "assumptions": [],
+      "position": [
+        197,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001591",
+        "K-001593",
+        "K-000769",
+        "K-000772"
+      ],
+      "status": "draft",
+      "source": "volumes/N-197/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001727",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cauchy列の有界性と絶対値の極限",
+      "statement": "絶対値付き体 $K$ の任意のCauchy列 $(a_n)$ は有界であり，実数列 $(|a_n|)$ は収束する．その極限が正なら，十分大きな $n$ について $|a_n|\\geq c>0$ となる．",
+      "assumptions": [],
+      "position": [
+        197,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000738",
+        "K-001592",
+        "K-000770"
+      ],
+      "status": "draft",
+      "source": "volumes/N-197/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001728",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cauchy列の環と零列のイデアル",
+      "statement": "$K$ のCauchy列全体を $C(K)$，零に収束する列全体を $N(K)$ とする．項ごとの加法・乗法によって $C(K)$ は可換環となり，$N(K)$ は真イデアルとなる．",
+      "assumptions": [],
+      "position": [
+        197,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001727",
+        "K-000738",
+        "K-001591",
+        "K-001592",
+        "K-000448"
+      ],
+      "status": "draft",
+      "source": "volumes/N-197/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001729",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cauchy列の商による体の構成",
+      "statement": "$N(K)$ は $C(K)$ の極大イデアルであり，$\\widehat K=C(K)/N(K)$ は体となる．定数列による写像 $\\iota:K\\to\\widehat K$ は単射体準同型である．",
+      "assumptions": [],
+      "position": [
+        197,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001728",
+        "K-001727",
+        "K-001592",
+        "K-000448"
+      ],
+      "status": "draft",
+      "source": "volumes/N-197/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001730",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "完備化への絶対値の延長",
+      "statement": "$\\widehat K$ 上で $|[a]|_{\\widehat K}=\\lim_n|a_n|$ と定めると絶対値となり，$\\iota$ は等長体準同型となる．$K$ の絶対値が非Archimedes的なら延長された絶対値も非Archimedes的である．",
+      "assumptions": [],
+      "position": [
+        197,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001729",
+        "K-001727",
+        "K-001591",
+        "K-001592",
+        "K-001594",
+        "K-000763"
+      ],
+      "status": "draft",
+      "source": "volumes/N-197/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001731",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "絶対値付き体の完備化の存在",
+      "statement": "上の $\\widehat K$ は完備絶対値付き体であり，$\\iota(K)$ は $\\widehat K$ において稠密である．この組 $(\\widehat K,\\iota)$ を $K$ の完備化という．",
+      "assumptions": [],
+      "position": [
+        197,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001730",
+        "K-000773",
+        "K-000772"
+      ],
+      "status": "draft",
+      "source": "volumes/N-197/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001732",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "絶対値付き体の完備化の普遍性",
+      "statement": "$L$ を完備絶対値付き体，$f:K\\to L$ を等長体準同型とする．$F\\circ\\iota=f$ を満たす等長体準同型 $F:\\widehat K\\to L$ がただ一つ存在する．さらに $F(\\widehat K)=\\overline{f(K)}$ である．",
+      "assumptions": [],
+      "position": [
+        197,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001731",
+        "K-000739",
+        "K-000771",
+        "K-001593"
+      ],
+      "status": "draft",
+      "source": "volumes/N-197/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001733",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "絶対値付き体の完備化の一意性",
+      "statement": "二つの完備絶対値付き体 $L_1,L_2$ と稠密な等長体準同型 $\\iota_j:K\\to L_j$ ($j=1,2$) が与えられたとき，$\\varphi\\circ\\iota_1=\\iota_2$ を満たす等長体同型 $\\varphi:L_1\\to L_2$ がただ一つ存在する．",
+      "assumptions": [],
+      "position": [
+        197,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001732"
+      ],
+      "status": "draft",
+      "source": "volumes/N-197/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001734",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "非Archimedes完備化の値群",
+      "statement": "非Archimedes絶対値付き体 $K$ の完備化において，任意の $\\alpha\\in\\widehat K\\setminus\\{0\\}$ に対して $|\\alpha|_{\\widehat K}=|a|_K$ を満たす $a\\in K\\setminus\\{0\\}$ が存在する．また $K$ の付値環とその極大イデアルによる剰余体は，$\\widehat K$ の対応する剰余体と標準的に同型である．",
+      "assumptions": [],
+      "position": [
+        197,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001730",
+        "K-001731",
+        "K-001596"
+      ],
+      "status": "draft",
+      "source": "volumes/N-197/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001735",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "通常の絶対値と5進絶対値",
+      "statement": "有理数体 $\\mathbb Q$ に通常の絶対値を入れた場合の完備化は $\\mathbb R$ である．一方，$x=5^k a/b\\ne0$ ($5\\nmid a,b$) に対して $|x|_5=5^{-k}$，$|0|_5=0$ と定めた絶対値による完備化を $\\mathbb Q_5$ と書く．$\\mathbb Q_5$ において $\\sum_{j=0}^\\infty5^j=-1/4$ である．",
+      "assumptions": [],
+      "position": [
+        197,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001733",
+        "K-001730",
+        "K-000648",
+        "K-000770"
+      ],
+      "status": "draft",
+      "source": "volumes/N-197/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001736",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "確率変数",
+      "statement": "確率空間 $(\\Omega,\\mathcal F,P)$ と可測空間 $(E,\\mathcal E)$ を取る．可測写像 $X:(\\Omega,\\mathcal F)\\to(E,\\mathcal E)$ を $E$ 値確率変数という．特に $E=\\mathbb R$ にBorel加法族 $\\mathcal B(\\mathbb R)$ を入れたものを実確率変数という．$\\{X\\in B\\}=X^{-1}(B)$ と略記する．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001690",
+        "K-000755",
+        "K-000756"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001737",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "確率変数が生成する加法族",
+      "statement": "$E$ 値確率変数 $X$ に対し $\\sigma(X)=\\{X^{-1}(B):B\\in\\mathcal E\\}$ は $\\Omega$ 上の $\\sigma$-加法族である．これは $X$ を可測とする最小の $\\sigma$-加法族であり，$\\sigma(X)\\subseteq\\mathcal F$ である．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001736",
+        "K-000182",
+        "K-000046"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001738",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "確率変数の分布",
+      "statement": "$E$ 値確率変数 $X$ に対し $\\mu_X(B)=P(X^{-1}(B))$ ($B\\in\\mathcal E$) と定める．$\\mu_X$ を $X$ の分布（像測度）という．二つの確率変数の値域可測空間が同じで分布が一致するとき，同分布であるという．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001736",
+        "K-000748"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001739",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "分布の確率測度性と可測写像による変換",
+      "statement": "$\\mu_X$ は $(E,\\mathcal E)$ 上の確率測度である．可測写像 $g:E\\to F$ に対し $g\\circ X$ は確率変数であり，$\\mu_{g\\circ X}(B)=\\mu_X(g^{-1}(B))$ が成り立つ．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001738",
+        "K-000755",
+        "K-000748"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001740",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "分布函数",
+      "statement": "実確率変数 $X$ の分布函数を $F_X(t)=P(X\\leq t)=\\mu_X((-\\infty,t])$ ($t\\in\\mathbb R$) と定める．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001738",
+        "K-000757"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001741",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "分布函数の基本性質",
+      "statement": "実確率変数 $X$ の分布函数 $F=F_X$ は単調増加（広義）かつ右連続であり，$\\lim_{t\\to-\\infty}F(t)=0$，$\\lim_{t\\to+\\infty}F(t)=1$ を満たす．左極限 $F(t-)=\\sup_{s<t}F(s)$ に対して\n\\[\n P(X=t)=F(t)-F(t-),\\qquad P(a<X\\leq b)=F(b)-F(a)\n\\]\nが成り立つ ($a<b$)．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001740",
+        "K-000749",
+        "K-000751",
+        "K-000752",
+        "K-001691"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001742",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "半直線による有限Borel測度の決定",
+      "statement": "実直線上の二つの有限Borel測度 $\\mu,\\nu$ が任意の $t\\in\\mathbb R$ に対し $\\mu((-\\infty,t])=\\nu((-\\infty,t])$ を満たすなら $\\mu=\\nu$ である．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000187",
+        "K-000749",
+        "K-000751",
+        "K-000752",
+        "K-000756"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001743",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "分布函数による同分布の判定",
+      "statement": "実確率変数 $X,Y$ は，その定義される確率空間が異なる場合も含めて，$F_X(t)=F_Y(t)$ が全ての $t\\in\\mathbb R$ に対して成立するとき，かつそのときに限り同分布である．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001739",
+        "K-001740",
+        "K-001742"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001744",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "確率変数族の独立性",
+      "statement": "同一確率空間上の確率変数族 $(X_i)_{i\\in I}$ が独立であるとは，任意の空でない有限部分集合 $J\\subseteq I$ 及び各 $i\\in J$ の値域の可測集合 $B_i$ に対して\n\\[\n P\\left(\\bigcap_{i\\in J}\\{X_i\\in B_i\\}\\right)\n =\\prod_{i\\in J}P(X_i\\in B_i)\n\\]\nが成立することをいう．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001736",
+        "K-001695"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001745",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "分布函数による独立性の判定",
+      "statement": "実確率変数族 $(X_i)_{i\\in I}$ が独立であるための必要十分条件は，任意の空でない有限部分集合 $J\\subseteq I$ と実数 $t_i$ ($i\\in J$) に対して\n\\[\n P(X_i\\leq t_i\\ (\\forall i\\in J))=\\prod_{i\\in J}F_{X_i}(t_i)\n\\]\nが成立することである．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001744",
+        "K-001742",
+        "K-001740"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001746",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "独立な確率変数の可測変換",
+      "statement": "独立な確率変数族 $(X_i)$ と，それぞれの値域上の可測写像 $g_i$ に対して $(g_i(X_i))$ も独立である．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001744",
+        "K-001739"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001747",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "同分布性と独立性の相違",
+      "statement": "$\\Omega=\\{0,1\\}^2$ に一様確率を入れ，$X(x,y)=x$，$Y(x,y)=y$，$Z(x,y)=x$ とする．三変数は全て同分布である．$X,Y$ は独立であるが $X,Z$ は独立でない．",
+      "assumptions": [],
+      "position": [
+        284,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001738",
+        "K-001744",
+        "K-001692"
+      ],
+      "status": "draft",
+      "source": "volumes/N-284/web.tex",
+      "review": "2026-11-29 初稿．所蔵文献の関連箇所を参照．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -56549,7 +57216,7 @@
       "number": 197,
       "title": "絶対値付き体の完備化",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         28,
         85
@@ -56558,7 +57225,8 @@
         "体演算の延長・完備化の普遍性"
       ],
       "treatise": "T-28",
-      "display_index": 3
+      "display_index": 3,
+      "web_only": true
     },
     {
       "number": 198,
@@ -57930,7 +58598,7 @@
       "number": 284,
       "title": "確率変数と分布",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         41,
         165
@@ -57939,7 +58607,8 @@
         "分布・分布函数・独立変数"
       ],
       "treatise": "T-41",
-      "display_index": 2
+      "display_index": 2,
+      "web_only": true
     },
     {
       "number": 285,
