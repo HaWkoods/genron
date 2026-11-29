@@ -149,3 +149,5 @@ dialog{border:1px solid #c6cdd0;border-radius:10px;padding:24px;width:min(820px,
 
 /* Motivation-oriented problems, separate from worked examples. */
 .theory-problems{max-width:920px;margin:0 auto;min-width:0}.theory-problem{border-bottom:1px solid var(--line,#d5d9dd);padding:1rem 0}.theory-disclosure>summary{cursor:pointer;overflow-wrap:anywhere}.theory-disclosure[open]>summary{margin-bottom:1rem}.theory-problem .web-section-title{margin-top:1.3rem}.theory-problem .web-paragraph{overflow-wrap:anywhere}.theory-problem .web-proof{margin:1rem 0}
+
+.theory-question{margin:.6rem 0 1rem;min-width:0}.theory-hint>summary{cursor:pointer;color:var(--muted,#5c6672)}.theory-question .web-paragraph{line-height:1.85}

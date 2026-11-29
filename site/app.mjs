@@ -653,9 +653,9 @@ function showCatalogue(info,restore){
 function showTheoryProblems(restore){
  const params=new URL(location.href).searchParams;
  const article=node("section","web-article theory-problems");
- article.append(node("h1","web-part-title","理論の目的と応用"),node("p","muted","具体的な問題から出発し，解答の後に一般の理論への接続とその位置付けを述べる．既習事項の確認を目的とする演習ではなく，理論を学ぶ目的を明らかにする問題集である．"));
+ article.append(node("h1","web-part-title","理論の目的と応用"),node("p","muted","問題文は対象理論の前提知識のみで理解できるように記述する．解答の後に一般の理論への接続とその位置付けを述べる．"));
  const tools=node("div","path-tools"),search=node("input","search theory-search"),area=node("select","theory-area"),count=node("p","meta"),list=node("div","theory-list");
- search.type="search";search.placeholder="問題名・理論名・知識名を検索";search.setAttribute("aria-label","理論の問題を検索");search.value=params.get("q")??"";
+ search.type="search";search.placeholder="問題文・理論名・知識名を検索";search.setAttribute("aria-label","理論の問題を検索");search.value=params.get("q")??"";
  area.setAttribute("aria-label","分野");const opt=(v,t)=>{const o=node("option","",t);o.value=v;return o};
  area.append(opt("","全分野"));for(const a of new Set((data.problems??[]).map(p=>p.area)))area.append(opt(a,a));area.value=params.get("area")??"";
  tools.append(search,area);article.append(tools,count,list);main.replaceChildren(article);
@@ -668,17 +668,16 @@ function showTheoryProblems(restore){
   count.textContent=matches.length+"題";
   for(const p of matches){
    const card=node("section","theory-problem");card.id="problem-"+p.id;
-   card.append(node("p","meta",p.area+"　｜　考察問題（初稿）"));
-   const d=node("details","theory-disclosure");d.append(node("summary","web-note-title",p.title));card.append(d);list.append(card);
-   let rendered=false;
-   d.addEventListener("toggle",()=>{if(!d.open||rendered)return;rendered=true;
-    const field=(title,tex,target=d)=>{target.append(node("h4","web-section-title",title));renderBookText(target,tex,{})};
-    field("問題",p.question);
-    const hint=node("details","theory-hint");hint.append(node("summary","","用いる知識（ヒント）"));const refs=node("ul");
-    for(const id of p.refs){const e=entries.get(id),li=node("li"),a=anchor(e.title,webUrl("id",id),"web-citation");bindPreview(a,e);li.append(a);if(notes.get(e.position[0])?.review_status==="draft")li.append(node("span","meta","（草稿）"));refs.append(li)}hint.append(refs);d.append(hint);
-    const ans=node("details","web-proof theory-answer");ans.append(node("summary","","解答・考察"));const body=node("div","proof-body");renderBookText(body,p.solution,{});ans.append(body);d.append(ans);ans.addEventListener("toggle",()=>{if(ans.open)fitMath(body)});
-    field("問題の背景",p.background);field("理論の位置付け・目的",p.purpose);fitMath(d);
-   });
+   card.append(node("p","meta","問題 "+((data.problems??[]).indexOf(p)+1)+"　｜　"+p.area+"（初稿）"));
+   const question=node("div","theory-question");renderBookText(question,p.question,{});card.append(question);
+   const hint=node("details","theory-hint");hint.append(node("summary","","参照する知識"));const refs=node("ul");
+   for(const id of p.refs){const e=entries.get(id),li=node("li"),a=anchor(e.title,webUrl("id",id),"web-citation");bindPreview(a,e);li.append(a);if(notes.get(e.position[0])?.review_status==="draft")li.append(node("span","meta","（草稿）"));refs.append(li)}hint.append(refs);card.append(hint);
+   const ans=node("details","web-proof theory-answer");ans.append(node("summary","","解答・考察"));const body=node("div","proof-body");ans.append(body);card.append(ans);
+   let rendered=false;ans.addEventListener("toggle",()=>{if(!ans.open)return;if(!rendered){rendered=true;
+    renderBookText(body,p.solution,{});
+    body.append(node("h4","web-section-title","理論の位置付け・発展"));renderBookText(body,p.purpose,{});
+   }fitMath(body)});
+   list.append(card);fitMath(question);
   }
   if(!matches.length)list.append(node("p","muted","一致する問題がありません．"));
  }
