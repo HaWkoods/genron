@@ -25,6 +25,10 @@ try{
  const planData=JSON.parse(fs.readFileSync(path.join(base,"data.json"),"utf8"));
  assert.equal(await page.locator(".part-group").count(),planData.parts.length);
  assert.equal(await page.locator(".treatise-group").count(),planData.treatises.length);
+ assert.equal(await page.locator(".part-group[open],.treatise-group[open]").count(),0,"Classifications initially closed");
+ await page.locator(".part-summary").first().click();
+ assert.equal(await page.locator(".part-group[open]").count(),1);
+ assert.equal(await page.locator(".treatise-group[open]").count(),0);
  assert.equal(await page.locator(".note-result").count(),planData.plan.length);
  assert.equal(await page.locator('.note-result[data-status="planned"] a[href*="note="]').count()>0,true,"Published prerequisites may link to Web notes");
  assert.equal(await page.locator('.note-result[data-status="planned"] > a[href*="note="]').count(),0);
@@ -192,6 +196,8 @@ try{
  assert.equal(await page.locator(".catalogue-entry").count(),planData.entries.filter(e=>["example","worked_example"].includes(e.heading_kind)).length);
  assert.equal(await page.locator("#catalogue-K-000315").count(),0);
  assert.match(await page.locator("#catalogue-K-000164 .web-statement-title").innerText(),/^例 /);
+ assert.equal(await page.locator(".catalogue-group[open],.catalogue-treatise[open],.catalogue-note[open]").count(),0);
+ await page.locator(".catalogue-search").fill("K-000151");
  const worked=page.locator("#catalogue-K-000151");
  assert.match(await worked.locator(".web-statement-title").innerText(),/^例題 /);
  assert.match(await worked.locator(".worked-question").innerText(),/すべて求めよ/);
@@ -219,11 +225,13 @@ try{
  await statementRef.click();
  await page.locator("#K-000060.web-entry").waitFor();
  await page.goto(origin+"?note=notation");
- await page.locator(".notation-table").first().waitFor();
+ await page.locator(".catalogue-group").first().waitFor();
+ assert.equal(await page.locator(".catalogue-group[open]").count(),0);
  assert.equal(await page.locator(".notation-table tbody tr").count(),planData.notation.flatMap(g=>g.rows).length);
  assert.equal(await page.locator(".notation-symbol a").count(),0);
  assert.equal(await page.locator(".notation-reference").count(),planData.notation.flatMap(g=>g.rows).filter(r=>r.id!==null).length);
  const webNotationRef=page.locator(".notation-reference").filter({hasText:/^全称量化$/});
+ await page.locator(".catalogue-search").fill("全称量化");
  await webNotationRef.hover();
  await page.locator("#preview:not([hidden])").waitFor();
  assert.match(await page.locator("#preview .foot a").getAttribute("href"),/view=web/);
@@ -231,7 +239,7 @@ try{
  await page.locator("#K-000002.web-entry").waitFor();
  await page.setViewportSize({width:390,height:844});
  await page.goto(origin+"?note=notation");
- await page.locator(".notation-table").first().waitFor();
+ await page.locator(".catalogue-group").first().waitFor();
  assert.ok(await page.locator(".web-catalogue").evaluate(el=>el.scrollWidth<=el.clientWidth+1),"Native notation must not overflow horizontally");
  await page.locator(".catalogue-search").fill("全称量化");
  assert.ok(await page.locator(".notation-table tbody tr:visible").count()>0);
@@ -448,7 +456,8 @@ try{
  const catalogueFigures=planData.entries.flatMap(e=>(e.figures??[]).map(f=>({...f,owner:e})));
  const expectedIds=catalogueFigures.map(f=>f.figure_id).sort();
  assert.deepEqual(await page.locator(".figure-item").evaluateAll(els=>els.map(e=>e.dataset.figure).sort()),expectedIds,"All and only public figures appear");
- assert.equal(await page.locator(".figure-item:visible").count(),expectedIds.length);
+ assert.equal(await page.locator(".figure-part[open],.figure-treatise[open]").count(),0);
+ assert.equal(await page.locator(".figure-item:visible").count(),0);
  const galleryFixture=catalogueFigures[0];
  if(galleryFixture){
   const item=page.locator(".figure-item[data-figure='"+galleryFixture.figure_id+"']");
