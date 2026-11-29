@@ -1,0 +1,218 @@
+% Web専用初稿．独立査読及び正式CLI検証未了．
+% 参照文献：Neukirch, Algebraic Number Theory, Chapter II, §4 (4.1), pp. 123–124; §2（p進絶対値と完備化）．所蔵PDFのテキスト抽出を照合．
+\section{絶対値付き体の完備化}
+% genron:begin K-001726
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001591
+% genron:use K-001593
+% genron:use K-000769
+% genron:use K-000772
+\begin{defn}[完備絶対値付き体]
+絶対値付き体 $(K,|\cdot|)$ が距離 $d(x,y)=|x-y|$ に関して完備であるとき，完備絶対値付き体という．体準同型 $\iota:K\to L$ が $|\iota(x)|_L=|x|_K$ を満たすとき等長体準同型という．特に等長体準同型は単射である．
+\end{defn}
+% genron:end K-001726
+% genron:begin K-001727
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000738
+% genron:use K-001592
+% genron:use K-000770
+\begin{prop}[Cauchy列の有界性と絶対値の極限]
+絶対値付き体 $K$ の任意のCauchy列 $(a_n)$ は有界であり，実数列 $(|a_n|)$ は収束する．その極限が正なら，十分大きな $n$ について $|a_n|\geq c>0$ となる．
+\end{prop}
+\begin{proof}
+ある $N$ 以降で $|a_n-a_N|<1$ となるから $|a_n|\leq|a_N|+1$ である．有限個の初項も含めて上界を取れる．逆三角不等式 $\big||a_n|-|a_m|\big|\leq|a_n-a_m|$ により $(|a_n|)$ は実数のCauchy列であり，実数の完備性から極限 $\ell\geq0$ を持つ．$\ell>0$ なら十分後で $|a_n|\geq\ell/2$ となる．
+\end{proof}
+% genron:end K-001727
+% genron:begin K-001728
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001727
+% genron:use K-000738
+% genron:use K-001591
+% genron:use K-001592
+% genron:use K-000327
+\begin{prop}[Cauchy列の環と零列のイデアル]
+$K$ のCauchy列全体を $C(K)$，零に収束する列全体を $N(K)$ とする．項ごとの加法・乗法によって $C(K)$ は可換環となり，$N(K)$ は真イデアルとなる．
+\end{prop}
+\begin{proof}
+和と加法逆元のCauchy性は三角不等式から従う．Cauchy列 $a,b$ の絶対値をともに $M\geq1$ で抑えると
+\[
+ |a_nb_n-a_mb_m|\leq M|b_n-b_m|+M|a_n-a_m|
+\]
+であるから積もCauchy列である．環の公理は各成分において成立し，単位元は定数列 $1$ である．零列の差は零列である．$b_n\to0$ かつ $a\in C(K)$ なら $|a_nb_n|\leq M|b_n|\to0$ である．従って $N(K)$ はイデアルであり，定数列 $1$ を含まない．
+\end{proof}
+% genron:end K-001728
+% genron:begin K-001729
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001728
+% genron:use K-001727
+% genron:use K-001592
+% genron:use K-000330
+% genron:use K-000447
+\begin{prop}[Cauchy列の商による体の構成]
+$N(K)$ は $C(K)$ の極大イデアルであり，$\widehat K=C(K)/N(K)$ は体となる．定数列による写像 $\iota:K\to\widehat K$ は単射体準同型である．
+\end{prop}
+\begin{proof}
+零でない類 $[a]$ を取る．$a$ は零列でないから $\lim_n|a_n|=\ell>0$ である．十分大きい $n$ で $|a_n|\geq\ell/2$ とし，その範囲で $b_n=a_n^{-1}$，それ以前では $b_n=0$ と定める．十分大きい $m,n$ について
+\[
+ |b_n-b_m|=\frac{|a_n-a_m|}{|a_na_m|}
+ \leq\frac{4}{\ell^2}|a_n-a_m|
+\]
+であるから $b$ はCauchy列である．$a_nb_n=1$ が十分後で成立するので $[a][b]=1$ である．従って商環は体であり $N(K)$ は極大イデアルである．定数列の演算は $K$ の演算を保存する．定数列 $x$ が零列なら $|x|=0$ すなわち $x=0$ である．
+\end{proof}
+% genron:end K-001729
+% genron:begin K-001730
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001729
+% genron:use K-001727
+% genron:use K-001591
+% genron:use K-001592
+% genron:use K-001594
+% genron:use K-000763
+\begin{prop}[完備化への絶対値の延長]
+$\widehat K$ 上で $|[a]|_{\widehat K}=\lim_n|a_n|$ と定めると絶対値となり，$\iota$ は等長体準同型となる．$K$ の絶対値が非Archimedes的なら延長された絶対値も非Archimedes的である．
+\end{prop}
+\begin{proof}
+$[a]=[b]$ なら $|a_n-b_n|\to0$ であり，逆三角不等式から二つの極限が一致する．極限が零であることと $[a]=0$ は同値である．乗法性及び三角不等式は各項での等式又は不等式の極限を取れば得られる．定数列の絶対値はもとの絶対値と一致する．非Archimedesの場合には各項で $|a_n+b_n|\leq\max(|a_n|,|b_n|)$ が成立する．最大値は実数二変数の連続函数である（例えば $\max(s,t)=(s+t+|s-t|)/2$）から極限でも同じ不等式が成立する．
+\end{proof}
+% genron:end K-001730
+% genron:begin K-001731
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001730
+% genron:use K-000773
+% genron:use K-000772
+\begin{prop}[絶対値付き体の完備化の存在]
+上の $\widehat K$ は完備絶対値付き体であり，$\iota(K)$ は $\widehat K$ において稠密である．この組 $(\widehat K,\iota)$ を $K$ の完備化という．
+\end{prop}
+\begin{proof}
+距離は
+\[
+ d_{\widehat K}([a],[b])=|[a]-[b]|_{\widehat K}
+ =\lim_n|a_n-b_n|
+\]
+である．また $[a]=[b]$ であることは $|a_n-b_n|\to0$ と同値である．従ってこの距離空間と定数列の埋込みは，\GenronRef{K-000773} によって構成された距離完備化そのものである．同命題により完備性及び稠密性を得る．
+\end{proof}
+% genron:end K-001731
+% genron:begin K-001732
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001731
+% genron:use K-000739
+% genron:use K-000771
+% genron:use K-001593
+\begin{prop}[絶対値付き体の完備化の普遍性]
+$L$ を完備絶対値付き体，$f:K\to L$ を等長体準同型とする．$F\circ\iota=f$ を満たす等長体準同型 $F:\widehat K\to L$ がただ一つ存在する．さらに $F(\widehat K)=\overline{f(K)}$ である．
+\end{prop}
+\begin{proof}
+$F([a])=\lim_n f(a_n)$ と定める．等長性により像の列はCauchy列であり，$L$ の完備性から極限が存在する．同値な列は距離が零に収束するので同じ極限を持つ．$L$ の加法及び乗法は連続であるから，$F$ は和と積を保存し，定数列 $1$ を $1$ へ移す．また逆三角不等式から
+\[
+ |F([a])|_L=\lim_n|f(a_n)|_L=\lim_n|a_n|_K
+\]
+である．よって等長体準同型である．$\iota(K)$ は稠密であり等長写像は連続なので延長は一意である．像は完備距離空間に等長であるから $L$ の閉部分集合であり $f(K)$ を含む．逆に像の各元は $f(a_n)$ の極限だから $\overline{f(K)}$ に属する．
+\end{proof}
+% genron:end K-001732
+% genron:begin K-001733
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001732
+\begin{prop}[絶対値付き体の完備化の一意性]
+二つの完備絶対値付き体 $L_1,L_2$ と稠密な等長体準同型 $\iota_j:K\to L_j$ ($j=1,2$) が与えられたとき，$\varphi\circ\iota_1=\iota_2$ を満たす等長体同型 $\varphi:L_1\to L_2$ がただ一つ存在する．
+\end{prop}
+\begin{proof}
+前命題をそれぞれの $\iota_j$ に適用して等長体準同型 $F_j:\widehat K\to L_j$ を得る．像は $\overline{\iota_j(K)}=L_j$ だから全射である．$\varphi=F_2\circ F_1^{-1}$ は所要の同型であり，稠密部分体上の一致と連続性から一意性が従う．
+\end{proof}
+% genron:end K-001733
+% genron:begin K-001734
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001730
+% genron:use K-001731
+% genron:use K-001596
+\begin{prop}[非Archimedes完備化の値群]
+非Archimedes絶対値付き体 $K$ の完備化において，任意の $\alpha\in\widehat K\setminus\{0\}$ に対して $|\alpha|_{\widehat K}=|a|_K$ を満たす $a\in K\setminus\{0\}$ が存在する．また $K$ の付値環とその極大イデアルによる剰余体は，$\widehat K$ の対応する剰余体と標準的に同型である．
+\end{prop}
+\begin{proof}
+稠密性により $|\alpha-\iota(a)|<|\alpha|$ となる $a$ を取れば，強三角不等式により $|\iota(a)|=|\alpha|$ となる．次に $\mathcal O_K=\{a:|a|\leq1\}$，$\mathfrak m_K=\{a:|a|<1\}$ と置き，$\widehat K$ に対しても同様に定める．強三角不等式と乗法性からこれらはそれぞれ部分環とそのイデアルである．$|a|=1$ の元は逆元も部分環に属するので，イデアル外の元は単元であり，商は体である．$\iota$ により誘導される商の写像の核は零である．$|\alpha|\leq1$ なら $|\alpha-\iota(a)|<1$ となる $a$ を稠密性から取れる．$|a|\leq1$ であり，$\alpha$ と $\iota(a)$ は商において同じ類を表す．よって全射でもある．
+\end{proof}
+% genron:end K-001734
+% genron:begin K-001735
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001733
+% genron:use K-001730
+% genron:use K-000648
+% genron:use K-000770
+% genron:use K-001216
+% genron:use K-001214
+\begin{example}[通常の絶対値と5進絶対値]
+有理数体 $\mathbb Q$ に通常の絶対値を入れた場合の完備化は $\mathbb R$ である．一方，$x=5^k a/b\ne0$ ($5\nmid a,b$) に対して $|x|_5=5^{-k}$，$|0|_5=0$ と定めた絶対値による完備化を $\mathbb Q_5$ と書く．$\mathbb Q_5$ において $\sum_{j=0}^\infty5^j=-1/4$ である．
+\end{example}
+\begin{proof}
+通常の絶対値に関する $\mathbb Q$ の $\mathbb R$ への埋込みは稠密かつ等長であり，$\mathbb R$ は完備だから前命題を適用できる．非零有理数 $x=a/b$ に対する指数 $v_5(a)-v_5(b)$ は素因数分解の一意性により表示によらない．5の指数は有理数の積に対して加法的であり，和の指数は二元の指数の最小値以上になる（分母を5と互いに素な形に通分すれば分かる）．従って $|\cdot|_5$ は非Archimedes絶対値である．部分和 $s_n=(5^{n+1}-1)/4$ について $|s_n+1/4|_5=5^{-(n+1)}\to0$ だから，その極限は $\mathbb Q$ の元 $-1/4$ に一致する．通常の絶対値では同じ部分和は正の無限大へ発散する．
+\end{proof}
+% genron:end K-001735

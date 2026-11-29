@@ -1,0 +1,121 @@
+% Web専用初稿．独立査読・文献該当箇所照合未了．
+\section{分岐と剰余次数}
+% genron:begin K-001698
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001630
+% genron:use K-001678
+% genron:use K-001520
+% genron:use K-001190
+\begin{defn}[分岐指数と剰余次数]
+Dedekind整域 $A\subseteq B$ を取り，$B$ は有限生成 $A$ 加群であると仮定する．$K,L$ をそれぞれの分数体とする．非零素イデアル $\mathfrak p\subset A$ に対して $\mathfrak p B=\prod_{i=1}^g\mathfrak P_i^{e_i}$ と分解するとき，$e_i$ を分岐指数，$f_i=[B/\mathfrak P_i:A/\mathfrak p]$ を剰余次数という．
+\end{defn}
+% genron:end K-001698
+% genron:begin K-001699
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001698
+% genron:use K-001520
+% genron:use K-001678
+\begin{prop}[素イデアルの分解と縮約]
+前項の仮定の下で，$\mathfrak p B$ は非零真イデアルであり，その素因子は $\mathfrak P\cap A=\mathfrak p$ を満たす素イデアル $\mathfrak P$ に限り，かつそれらをすべて含む．各剰余次数は有限である．
+\end{prop}
+\begin{proof}
+有限生成加群であることから $B/A$ の拡大は整である（有限生成代数に対する行列式技巧を $B$ 自身に適用する）．持上げにより $\mathfrak p$ の上の素イデアルが存在するので $\mathfrak p B$ は真イデアルであり，$A\subseteq B$ より非零である．$\mathfrak P$ が $\mathfrak pB$ を含むことと $\mathfrak P\cap A$ が $\mathfrak p$ を含むことは同値で，後者は $\mathfrak p$ の極大性により等号に等しい．素性と一意分解から前者は素因子であることと同値である．$B/\mathfrak P$ は有限生成 $A/\mathfrak p$ 加群でもあるから有限次元である．
+\end{proof}
+% genron:end K-001699
+% genron:begin K-001700
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001699
+% genron:use K-001634
+% genron:use K-001390
+% genron:use K-001276
+% genron:use K-001633
+% genron:use K-001133
+% genron:use K-001676
+\begin{prop}[分岐指数と剰余次数の基本等式]
+前項の仮定の下で $\sum_{i=1}^g e_i f_i=[L:K]$ が成り立つ．
+\end{prop}
+\begin{proof}
+$S=A\setminus\mathfrak p$ とおき $R=S^{-1}A$，$C=S^{-1}B$ とする．$R$ は離散付値環であり，$C$ は有限生成捩れのない $R$ 加群であるから自由である．$K\otimes_A B=S_0^{-1}B$ ($S_0=A\setminus\{0\}$) は有限次元 $K$ 代数で整域である．非零元による乗法は単射線形写像なので全射となり，この代数は体，従って $L$ である．よって $C$ の階数は $n=[L:K]$ である．従って $C/\mathfrak p C$ の $A/\mathfrak p$ 上の次元は $n$ である．一方，中国剰余定理により $C/\mathfrak p C\simeq\prod_i C/(\mathfrak P_i C)^{e_i}$ となる．各因子をさらに $\mathfrak P_i C$ で局所化しても変わらない：商環は唯一の極大イデアルを持ち，その外の元は単元である．従って因子は $B_{\mathfrak P_i}/\mathfrak P_i^{e_i}B_{\mathfrak P_i}$ に同型である．離散付値環の一様化元を $\pi_i$ とすると，$(\pi_i^j)/(\pi_i^{j+1})$ は $B/\mathfrak P_i$ 上一次元である ($0\leq j<e_i$)．この濾過の各商の $A/\mathfrak p$ 上の次元は $f_i$ なので，次元の加法性から各因子の次元は $e_i f_i$ となる．和を取ればよい．
+\end{proof}
+% genron:end K-001700
+% genron:begin K-001701
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001699
+% genron:use K-001554
+% genron:use K-001432
+% genron:use K-001276
+\begin{prop}[Galois群による素因子の推移性]
+さらに $L/K$ が有限Galois拡大で $B$ が $A$ の $L$ における整閉包なら，$\operatorname{Gal}(L/K)$ は $\mathfrak p$ の上の素イデアル集合に推移的に作用する．
+\end{prop}
+\begin{proof}
+各自己同型は整性を保存するから $B$ と $\mathfrak p B$ を保存する．二つ以上の軌道があると仮定し，一つの軌道の素イデアルでは $x\equiv0$，他の軌道では $x\equiv1$ となる $x\in B$ を中国剰余定理で取る．$N=\prod_{\sigma\in\operatorname{Gal}(L/K)}\sigma(x)$ は不変であり $K\cap B=A$（$A$ は整閉）に属する．最初の軌道の素イデアルで $N\equiv0$ なので $N\in\mathfrak p$ である．他の軌道の素イデアルでは $N\equiv1$ となり矛盾する．
+\end{proof}
+% genron:end K-001701
+% genron:begin K-001702
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001700
+% genron:use K-001701
+\begin{prop}[Galois拡大の基本等式]
+前項の仮定の下で分岐指数と剰余次数は素因子によらず一定であり，$efg=[L:K]$ となる．
+\end{prop}
+\begin{proof}
+自己同型は $\mathfrak p B$ の素イデアル分解を置換し，一意性により指数を保存する．また剰余体の $A/\mathfrak p$ 上の同型を誘導するので次数も保存する．推移性によりそれぞれ一定である．基本等式を適用する．
+\end{proof}
+% genron:end K-001702
+% genron:begin K-001703
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001698
+% genron:use K-001700
+% genron:use K-001238
+% genron:use K-001120
+% genron:use K-001121
+% genron:use K-001126
+\begin{example}[二次整数環における素数の分解]
+$B=\mathbb Z[i]$ において $2,3,5$ の生成するイデアルの分解はそれぞれ $(2)=(1+i)^2$（イデアルの等号），$(3)$ は素イデアル，$(5)=(2+i)(2-i)$ である．分岐指数及び剰余次数は順に $(2,1)$，$(1,2)$，二つの $(1,1)$ である．
+\end{example}
+\begin{proof}
+複素数の実部と虚部を最寄りの整数に丸める除法により $B$ はノルム $a^2+b^2$ に関するEuclid整域であり，従ってDedekind整域である．$(1+i)^2$ の生成元 $2i$ は $2$ の単元倍である．$B/(3)\simeq\mathbb F_3[X]/(X^2+1)$ は二次体である（$\mathbb F_3$ に根を持たない）．$5=(2+i)(2-i)$ で両因子のノルムは5であり，素元である．商はそれぞれ $i$ を $-2$ 又は $2$ に写すことにより $\mathbb F_5$ に同型である．$B/(1+i)\simeq\mathbb F_2$ も同様である．
+\end{proof}
+% genron:end K-001703

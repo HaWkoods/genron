@@ -1,0 +1,217 @@
+% Web専用初稿．独立査読及び正式CLI検証未了．
+% 参照・範囲：有限次元実ノルム空間の既出結果に基づく独立の証明．Jensenの有限和版を扱い，積分版は後続で扱う．
+\section{凸集合と凸函数}
+% genron:begin K-001784
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000600
+\begin{defn}[凸集合と凸結合]
+実線形空間 $E$ の部分集合 $C$ が，任意の $x,y\in C$ と $0\leq t\leq1$ に対して $(1-t)x+ty\in C$ を満たすとき凸集合という．有限個の点 $x_i$ と $\lambda_i\geq0$，$\sum_i\lambda_i=1$ に対する $\sum_i\lambda_ix_i$ を凸結合という．
+\end{defn}
+% genron:end K-001784
+% genron:begin K-001785
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001784
+\begin{prop}[有限凸結合による凸性の判定]
+集合 $C$ が凸であることと，$C$ の点の任意の空でない有限凸結合が $C$ に属することは同値である．
+\end{prop}
+\begin{proof}
+必要性は項数についての帰納法による．最後の係数が1なら自明であり，そうでなければ残りの係数をその和で割って一つの凸結合を作り，最後の点との二点の凸結合とみなす．十分性は二項の場合である．
+\end{proof}
+% genron:end K-001785
+% genron:begin K-001786
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001784
+\begin{defn}[凸包]
+$A\subseteq E$ を含む全ての凸集合の共通部分を $\operatorname{conv}(A)$ と書き，$A$ の凸包という．
+\end{defn}
+% genron:end K-001786
+% genron:begin K-001787
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001785
+% genron:use K-001786
+\begin{prop}[凸包の有限和表示]
+$\operatorname{conv}(A)$ は $A$ の点の有限凸結合全体に等しい．$A=\varnothing$ の場合の凸包は空集合である．
+\end{prop}
+\begin{proof}
+有限凸結合の凸結合は係数を掛け合わせて展開すると再び有限凸結合となる．従って右辺は凸であり $A$ を含む．逆に $A$ を含む任意の凸集合は有限凸結合を含むので，右辺は凸包に含まれる．
+\end{proof}
+% genron:end K-001787
+% genron:begin K-001788
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001787
+% genron:use K-000604
+% genron:use K-000638
+% genron:use K-000600
+\begin{prop}[Carathéodoryの定理]
+$E$ が $d$ 次元実線形空間なら，$\operatorname{conv}(A)$ の任意の点は $A$ の高々 $d+1$ 個の点の凸結合で表される．
+\end{prop}
+\begin{proof}
+正の係数による表示 $x=\sum_{i=1}^m\lambda_i x_i$ を取り $m>d+1$ とする．$E\times\mathbb R$ の $m$ 個のベクトル $(x_i,1)$ は線形従属だから，すべては零でない係数 $c_i$ に対して $\sum_i c_ix_i=0$，$\sum_i c_i=0$ が成り立つ．正の $c_i$ が少なくとも一つある．$s=\min_{c_i>0}\lambda_i/c_i$ とし，$\lambda_i'=\lambda_i-sc_i$ と置く．係数は非負で和は1，表示する点は変わらず，少なくとも一係数は零になる．これを有限回繰り返す．
+\end{proof}
+% genron:end K-001788
+% genron:begin K-001789
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001788
+% genron:use K-000380
+% genron:use K-000850
+% genron:use K-000376
+\begin{prop}[コンパクト集合の凸包]
+有限次元実ノルム空間のコンパクト部分集合 $A$ の凸包はコンパクトである．
+\end{prop}
+\begin{proof}
+$A=\varnothing$ なら自明である．$d=\dim E$ とし，$\Delta=\{(\lambda_1,\ldots,\lambda_{d+1}):\lambda_i\geq0,\ \sum_i\lambda_i=1\}$ と置く．これは閉有界でコンパクトである．$A^{d+1}\times\Delta$ もコンパクトであり，連続写像 $(x,\lambda)\mapsto\sum_i\lambda_i x_i$ の像はCarathéodoryの定理により凸包である．
+\end{proof}
+% genron:end K-001789
+% genron:begin K-001790
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001784
+\begin{defn}[凸函数]
+凸集合 $C\subseteq E$ 上の実数値函数 $f$ が
+\[
+ f((1-t)x+ty)\leq(1-t)f(x)+tf(y)
+\]
+を満たすとき凸函数という．$x\ne y$，$0<t<1$ の場合に常に狭義不等号が成り立つなら狭義凸函数という．集合 $\{(x,r)\in C\times\mathbb R:r\geq f(x)\}$ を上グラフという．
+\end{defn}
+% genron:end K-001790
+% genron:begin K-001791
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001790
+\begin{prop}[上グラフによる凸性の判定]
+函数 $f:C\to\mathbb R$ が凸であることと，その上グラフが凸であることは同値である．
+\end{prop}
+\begin{proof}
+凸性を仮定すると $r\geq f(x)$，$s\geq f(y)$ より $(1-t)r+ts\geq f((1-t)x+ty)$ となる．逆に上グラフの点 $(x,f(x)),(y,f(y))$ の凸結合が上グラフに属することが函数の凸性である．
+\end{proof}
+% genron:end K-001791
+% genron:begin K-001792
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001785
+% genron:use K-001790
+\begin{prop}[Jensenの不等式（有限和）]
+凸函数 $f$ と有限凸結合 $x=\sum_i\lambda_i x_i$ に対して $f(x)\leq\sum_i\lambda_i f(x_i)$ が成り立つ．$f$ が狭義凸なら等号成立は正の係数を持つ全ての点が一致することと同値である．
+\end{prop}
+\begin{proof}
+通常の不等式は二点の凸性を項数に関して帰納的に適用すればよい．狭義凸の場合に正係数を持つ異なる点が二つあれば，その二点をまず係数の和で正規化して結合する．この段階の不等式は狭義であり，残りを通常の凸性で結合すれば最終不等式も狭義となる．全ての正係数の点が同じなら等号は明らかである．
+\end{proof}
+% genron:end K-001792
+% genron:begin K-001793
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001790
+\begin{prop}[一変数凸函数の割線勾配]
+区間上の凸函数 $f$ と $a<b<c$ に対して
+\[
+ \frac{f(b)-f(a)}{b-a}\leq\frac{f(c)-f(a)}{c-a}
+ \leq\frac{f(c)-f(b)}{c-b}
+\]
+である．逆に最初の不等式が全ての三点で成立すれば $f$ は凸である．
+\end{prop}
+\begin{proof}
+$b=(1-t)a+tc$，$t=(b-a)/(c-a)$ と書き凸性を適用する．得られる不等式を移項し正の数で割ると二つの勾配不等式を得る．逆向きも同じ変形である．
+\end{proof}
+% genron:end K-001793
+% genron:begin K-001794
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001790
+% genron:use K-001792
+% genron:use K-000848
+\begin{prop}[凸函数の内部における連続性]
+有限次元実ノルム空間の凸集合 $C$ 上の実数値凸函数 $f$ は $C$ の内部で連続である．
+\end{prop}
+\begin{proof}
+内点 $a$ の周囲に座標最大値ノルムによる閉立方体 $a+[-r,r]^d\subset C$ を取る．立方体の各点は頂点の凸結合であり，Jensenの不等式により $f$ は頂点での最大値 $M$ 以下である．$0<\|h\|_0\leq r$ に対し $t=\|h\|_0/r$ と置けば $a\pm h/t$ は立方体に属する．凸性から $f(a\pm h)\leq f(a)+t(M-f(a))$ である．また $2f(a)\leq f(a+h)+f(a-h)$ なので $|f(a+h)-f(a)|\leq t(M-f(a))$ を得る．従って $h\to0$ で連続である．零次元の場合は自明である．
+\end{proof}
+% genron:end K-001794
+% genron:begin K-001795
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001792
+\begin{example}[二乗和の最小値]
+実数 $x_1,\ldots,x_n$ の和が $s$ であるとき $\sum_i x_i^2$ の最小値は $s^2/n$ であり，全ての $x_i=s/n$ のときに限り実現される ($n\geq1$)．
+\end{example}
+\begin{proof}
+$f(x)=x^2$ について $(1-t)x^2+ty^2-((1-t)x+ty)^2=t(1-t)(x-y)^2$ だから狭義凸である．等重みのJensenの不等式と等号条件を適用する．
+\end{proof}
+% genron:end K-001795

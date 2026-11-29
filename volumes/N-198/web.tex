@@ -1,0 +1,164 @@
+% Web専用初稿．独立査読及び正式CLI検証未了．
+% 参照文献：Neukirch, Algebraic Number Theory, II §4（完備体の有限拡大との接続）．ノルム同値性の証明は以下で独立に与える．
+\section{完備体上の有限次元空間}
+% genron:begin K-001748
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001591
+% genron:use K-000600
+% genron:use K-001593
+\begin{defn}[絶対値付き体上のノルム]
+絶対値付き体 $K$ 上の線形空間 $E$ に対し，写像 $\|\cdot\|:E\to\mathbb R_{\geq0}$ が $\|x\|=0\Leftrightarrow x=0$，$\|ax\|=|a|\|x\|$，$\|x+y\|\leq\|x\|+\|y\|$ を満たすときノルムという．距離 $d(x,y)=\|x-y\|$ を備える．二つのノルムが同値であるとは，正定数 $c,C$ が存在し $c\|x\|_1\leq\|x\|_2\leq C\|x\|_1$ が全ての $x$ に対して成立することをいう．
+\end{defn}
+% genron:end K-001748
+% genron:begin K-001749
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001748
+% genron:use K-000769
+% genron:use K-000600
+\begin{prop}[座標最大値ノルム]
+有限次元 $K$ 線形空間 $E$ の基底 $(e_1,\ldots,e_n)$ に関し $\|\sum_i a_i e_i\|_0=\max_i|a_i|$ とおくとノルムである．$E=0$ の場合は零元のノルムを零とする．$K$ が完備ならこのノルムについて $E$ も完備である．
+\end{prop}
+\begin{proof}
+各公理は絶対値の公理及び座標表示の一意性から従う．座標最大値ノルムでCauchy列となることは各座標の列がCauchy列であることと同値である．$K$ が完備なら各座標の極限を取れる．座標の数は有限であるため，それらを成分とするベクトルへのノルム収束が従う．
+\end{proof}
+% genron:end K-001749
+% genron:begin K-001750
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001748
+% genron:use K-001749
+\begin{prop}[座標による上からの評価]
+$E$ の任意のノルム $\|\cdot\|$ と基底に関する座標最大値ノルム $\|\cdot\|_0$ に対して，ある定数 $C>0$ が存在し $\|x\|\leq C\|x\|_0$ が全ての $x\in E$ について成立する．
+\end{prop}
+\begin{proof}
+$x=\sum_i a_i e_i$ とすれば $\|x\|\leq\sum_i |a_i|\|e_i\|\leq(\sum_i\|e_i\|)\|x\|_0$ である．零空間では任意の正定数でよい．
+\end{proof}
+% genron:end K-001750
+% genron:begin K-001751
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001748
+% genron:use K-000771
+\begin{prop}[閉部分空間と一次元の拡張]
+ノルム空間 $E$ の閉線形部分空間 $M$ と $v\in E\setminus M$ に対し，$\delta=\inf_{m\in M}\|v-m\|>0$ であり，$m\in M$，$a\in K$ なら
+\[
+ |a|\leq\delta^{-1}\|m+av\|,\qquad
+ \|m\|\leq(1+\|v\|/\delta)\|m+av\|
+\]
+である．
+\end{prop}
+\begin{proof}
+$M$ が閉で $v\notin M$ だから $v$ のある開球は $M$ と交わらない．従って $\delta>0$ である．$a\ne0$ なら $\|m+av\|=|a|\|v+a^{-1}m\|\geq|a|\delta$ であり，$a=0$ の場合も第一式は成立する．第二式は $\|m\|\leq\|m+av\|+|a|\|v\|$ と第一式から従う．
+\end{proof}
+% genron:end K-001751
+% genron:begin K-001752
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001749
+% genron:use K-001750
+% genron:use K-001751
+% genron:use K-000771
+% genron:use K-000604
+\begin{prop}[有限次元空間のノルム同値性と完備性]
+$K$ を完備絶対値付き体とする．有限次元 $K$ 線形空間 $E$ 上の任意のノルムは座標最大値ノルムと同値であり，$E$ はそのノルムについて完備である．特に任意の二つのノルムは同値である．
+\end{prop}
+\begin{proof}
+次元に関する帰納法を用いる．零次元は明らかである．基底の最後の元を $v$ とし，それ以前の元の張る部分空間を $M$ とする．帰納法により制限ノルムについて $M$ は完備である．従って $M$ は $E$ の閉部分集合である．前命題の $\delta>0$ を取る．帰納法の下からの評価 $\|m\|_0\leq D\|m\|$ と前命題により
+\[
+ \|m+av\|_0=\max(\|m\|_0,|a|)
+ \leq\max(D(1+\|v\|/\delta),\delta^{-1})\|m+av\|.
+\]
+$M=0$ の場合は任意の $D>0$ としてよい．上からの評価と合わせて同値性が従う．二つの同値なノルムではCauchy列と収束列が一致するので，座標最大値ノルムの完備性から $E$ の完備性が従う．二つの任意のノルムの同値性は評価の合成による．
+\end{proof}
+% genron:end K-001752
+% genron:begin K-001753
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001752
+% genron:use K-000771
+\begin{prop}[有限次元部分空間の閉性]
+完備絶対値付き体 $K$ 上の任意のノルム空間 $E$ の有限次元線形部分空間は閉集合である．$E$ 自身が完備である必要はない．
+\end{prop}
+\begin{proof}
+制限ノルムは部分空間のノルムである．前命題によりこの部分空間は完備であるから，距離空間の完備部分集合の閉性を適用する．
+\end{proof}
+% genron:end K-001753
+% genron:begin K-001754
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001752
+% genron:use K-000600
+\begin{prop}[有限次元空間の線形写像の連続性]
+完備絶対値付き体 $K$ 上の有限次元ノルム空間 $E$ から任意のノルム空間 $F$ への線形写像 $T$ に対し，ある $C>0$ が存在して $\|Tx\|\leq C\|x\|$ である．従って $T$ は連続であり，有限次元空間間の線形全単射は同相写像である．
+\end{prop}
+\begin{proof}
+基底 $(e_i)$ に関し $\|Tx\|\leq\sum_i|a_i|\|Te_i\|\leq D\|x\|_0$ となる．ノルム同値性により $\|x\|_0\leq C_0\|x\|$ だから所要の評価を得る．$D=0$ 又は零空間の場合にも正の上界を選べる．全単射の逆写像も有限次元空間を定義域とする線形写像なので連続である．
+\end{proof}
+% genron:end K-001754
+% genron:begin K-001755
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001752
+% genron:use K-001591
+% genron:use K-001190
+\begin{prop}[有限次体拡大における絶対値の一意性]
+完備絶対値付き体 $K$ の有限次拡大 $L/K$ に対して，$K$ の絶対値を延長する絶対値は高々一つである．そのような延長が存在すれば $L$ は完備である．
+\end{prop}
+\begin{proof}
+延長された絶対値は $K$ 線形空間 $L$ のノルムであるから完備性は前命題による．二つの延長 $|\cdot|_1,|\cdot|_2$ があれば同値性から $c|x|_1\leq|x|_2\leq C|x|_1$ となる．$x\ne0$ とし $x^m$ にこの評価を適用すると
+\[
+ c^{1/m}\leq |x|_2/|x|_1\leq C^{1/m}.
+\]
+両端は $m\to\infty$ で1に収束するので一致する．零元についても一致する．ここでは延長の存在を主張していない．
+\end{proof}
+% genron:end K-001755

@@ -252,7 +252,7 @@ function showKnowledgePath(){
   const ordered=[...groups].sort(([a],[b])=>sign*((byPlan.get(a)?.depth??0)-(byPlan.get(b)?.depth??0))||a-b);
   const counts=node("p","meta path-summary",groups.size+"冊・"+related.size+"関連知識項目（対象を含む）");
   output.append(counts);
-  const index=node("details","path-index");index.append(node("summary","","関連ノート目次"));index.open=true;
+  const index=node("details","path-index");index.append(node("summary","","関連ノート目次"));index.open=false;
   const indexList=node("ol","path-index-list");index.append(indexList);output.append(index);
   const list=node("div","path-notes web-article");
   for(const [no,items] of ordered){
@@ -334,11 +334,11 @@ function showHome(){
   if(!q&&mode!=="entry"&&mode!=="examples"&&parts.length){
    for(const p of parts){
     const ts=treatises.filter(t=>t.part===p.id),ns=found.filter(n=>ts.some(t=>t.id===n.treatise));if(!ns.length)continue;
-    const pd=node("details","part-group"),ps=node("summary","part-summary");ps.append(node("span","group-id",p.id),node("strong","",p.title));pd.append(ps);pd.open=ns.some(n=>notes.has(n.number));
+    const pd=node("details","part-group"),ps=node("summary","part-summary");ps.append(node("span","group-id",p.id),node("strong","",p.title));pd.append(ps);pd.open=false;
     for(const t of ts){
      const items=ns.filter(n=>n.treatise===t.id);if(!items.length)continue;
      const td=node("details","treatise-group"),tsum=node("summary","treatise-summary");tsum.append(node("span","group-id",t.id),node("strong","",t.title));td.append(tsum);
-     td.open=items.some(n=>notes.has(n.number));td.append(node("p","treatise-goals",t.goals.join("；")));
+     td.open=false;td.append(node("p","treatise-goals",t.goals.join("；")));
      for(const n of items)td.append(noteCard(n,false));pd.append(td)
     }list.append(pd)
    }
@@ -595,8 +595,8 @@ function showCatalogue(info,restore){
  const groups=[];
  if(isNotation){
   for(const [i,g] of (data.notation??[]).entries()){
-   const section=node("section","catalogue-group"),id="notation-group-"+(i+1);section.id=id;
-   section.append(node("h2","web-treatise",g.title));side.append(anchor(g.title,"#"+id));
+   const section=node("details","catalogue-group"),id="notation-group-"+(i+1);section.id=id;
+   section.append(node("summary","web-treatise",g.title));const groupLink=anchor(g.title,"#"+id);groupLink.addEventListener("click",()=>{section.open=true});side.append(groupLink);
    const table=node("table","notation-table"),head=node("thead"),hr=node("tr");
    for(const label of ["記号","対象・意味"]){const th=node("th","",label);th.scope="col";hr.append(th)}
    head.append(hr);const tbody=node("tbody");table.append(head,tbody);section.append(table);body.append(section);
@@ -613,13 +613,13 @@ function showCatalogue(info,restore){
  }else{
   const all=data.entries.filter(e=>isExample(e)===examplesOnly);
   for(const p of data.parts){
-   const section=node("section","catalogue-group");section.id="catalogue-"+p.id;
-   section.append(node("h2","web-treatise",p.id+"　"+p.title));
+   const section=node("details","catalogue-group");section.id="catalogue-"+p.id;
+   section.append(node("summary","web-treatise",p.id+"　"+p.title));
    const subgroups=[];
    for(const t of data.treatises.filter(t=>t.part===p.id)){
-    const treatise=node("section","catalogue-treatise");treatise.append(node("h3","web-section-title",t.id+"　"+t.title));const items=[];
+    const treatise=node("details","catalogue-treatise");treatise.append(node("summary","web-section-title",t.id+"　"+t.title));const items=[];
     for(const n of data.notes.filter(n=>n.treatise===t.id).sort((a,b)=>noteNumber(a).localeCompare(noteNumber(b),undefined,{numeric:true}))){
-     const chapter=node("section","catalogue-note");chapter.id="catalogue-N-"+n.number;chapter.append(node("h4","web-note-title",noteNumber(n)+"　"+n.title));
+     const chapter=node("details","catalogue-note");chapter.id="catalogue-N-"+n.number;chapter.append(node("summary","web-note-title",noteNumber(n)+"　"+n.title));
      const rows=all.filter(e=>e.position[0]===n.number).sort((a,b)=>{for(let i=0;i<4;i++){const d=a.position[i]-b.position[i];if(d)return d}return 0});
      const noteItems=[];
      for(const e of rows){
@@ -636,16 +636,17 @@ function showCatalogue(info,restore){
     }
     if(items.length){section.append(treatise);subgroups.push({el:treatise,items})}
    }
-   if(subgroups.length){body.append(section);side.append(anchor(p.title,"#"+section.id));groups.push({el:section,items:subgroups})}
+   if(subgroups.length){body.append(section);const groupLink=anchor(p.title,"#"+section.id);groupLink.addEventListener("click",()=>{section.open=true});side.append(groupLink);groups.push({el:section,items:subgroups})}
   }
  }
  const normalize=s=>String(s).normalize("NFKC").toLowerCase();
  function filter(){
   hidePreview();const terms=normalize(search.value.trim()).split(/\s+/).filter(Boolean);
-  const visit=g=>{const n=g.items?g.items.reduce((sum,x)=>sum+visit(x),0):Number(terms.every(q=>normalize(g.text).includes(q)));g.el.hidden=!n;return n};
+  const visit=g=>{const n=g.items?g.items.reduce((sum,x)=>sum+visit(x),0):Number(terms.every(q=>normalize(g.text).includes(q)));g.el.hidden=!n;if(g.el.tagName==="DETAILS"&&terms.length)g.el.open=Boolean(n);return n};
   const n=groups.reduce((sum,g)=>sum+visit(g),0);count.textContent=n+"項目";fitMath(article);
  }
- search.addEventListener("input",filter);layout.append(side,article);main.replaceChildren(layout);filter();
+ search.addEventListener("input",()=>{if(!search.value.trim())for(const d of body.querySelectorAll("details.catalogue-group,details.catalogue-treatise,details.catalogue-note"))d.open=false;filter()});layout.append(side,article);main.replaceChildren(layout);filter();
+  body.addEventListener("toggle",e=>{if(e.target.open)fitMath(e.target)},true);
  requestAnimationFrame(()=>{fitMath(article);if(restore!==null)window.scrollTo(0,restore)});
 }
 
@@ -696,11 +697,11 @@ function showFigureCatalogue(restore){
  article.append(node("p","web-running","数学原論　｜　索引"),node("h1","web-part-title","図・図式一覧"),node("p","muted","公開本文の図・図式を部・篇別に集録する．各図から対応する定義・命題等の本文へ移動できる．"));
  const groups=[];
  for(const part of data.parts){
-  const section=node("section","figure-part");section.id="figures-"+part.id;
-  section.append(node("h2","web-treatise",part.id+"　"+part.title));
+  const section=node("details","figure-part");section.id="figures-"+part.id;
+  section.append(node("summary","web-treatise",part.id+"　"+part.title));
   const subgroups=[];
   for(const t of data.treatises.filter(t=>t.part===part.id)){
-   const subsection=node("section","figure-treatise");subsection.append(node("h3","web-section-title",t.id+"　"+t.title));
+   const subsection=node("details","figure-treatise");subsection.append(node("summary","web-section-title",t.id+"　"+t.title));
    const grid=node("div","figure-grid"),items=[];
    for(const n of data.notes.filter(n=>n.treatise===t.id).sort((a,b)=>noteNumber(a).localeCompare(noteNumber(b),undefined,{numeric:true}))){
     const owners=data.entries.filter(e=>e.position[0]===n.number&&e.figures?.length).sort(compareEntryPosition);
@@ -720,7 +721,7 @@ function showFigureCatalogue(restore){
    }
    if(items.length){subsection.append(grid);section.append(subsection);subgroups.push({el:subsection,items})}
   }
-  if(subgroups.length){option(part.id,part.title);const link=anchor(part.title,"#"+section.id);side.append(link);body.append(section);groups.push({part:part.id,el:section,link,subgroups})}
+  if(subgroups.length){option(part.id,part.title);const link=anchor(part.title,"#"+section.id);link.addEventListener("click",()=>{section.open=true});side.append(link);body.append(section);groups.push({part:part.id,el:section,link,subgroups})}
  }
  const preferred=params.get("part")??"";select.value=groups.some(g=>g.part===preferred)?preferred:"";
  const total=figureIndex.size;
@@ -731,9 +732,10 @@ function showFigureCatalogue(restore){
   count.textContent=visible+" / "+total+" 図・図式";empty.hidden=visible!==0;
   const u=new URL(root);u.searchParams.set("note","figures");if(search.value)u.searchParams.set("q",search.value);if(select.value)u.searchParams.set("part",select.value);history.replaceState(history.state,"",u);
  }
- search.addEventListener("input",filter);select.addEventListener("change",filter);
- const clear=button("絞り込み解除",()=>{search.value="";select.value="";filter()});
- tools.append(select,clear);article.append(search,tools,count,empty,body);layout.append(side,article);main.replaceChildren(layout);filter();
+ function updateGroups(){filter();const active=Boolean(search.value.trim()||select.value);for(const g of groups){g.el.open=active&&!g.el.hidden;for(const sub of g.subgroups)sub.el.open=active&&!sub.el.hidden}}
+ search.addEventListener("input",updateGroups);select.addEventListener("change",updateGroups);
+ const clear=button("絞り込み解除",()=>{search.value="";select.value="";updateGroups()});
+ tools.append(select,clear);article.append(search,tools,count,empty,body);layout.append(side,article);main.replaceChildren(layout);updateGroups();
  if(restore!==null)requestAnimationFrame(()=>window.scrollTo(0,restore));
 }
 function showError(e){main.replaceChildren(node("p","error",String(e.message??e)),anchor("検索・総目次へ戻る",root.href))}

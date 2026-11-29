@@ -151,3 +151,8 @@ dialog{border:1px solid #c6cdd0;border-radius:10px;padding:24px;width:min(820px,
 .theory-problems{max-width:920px;margin:0 auto;min-width:0}.theory-problem{border-bottom:1px solid var(--line,#d5d9dd);padding:1rem 0}.theory-disclosure>summary{cursor:pointer;overflow-wrap:anywhere}.theory-disclosure[open]>summary{margin-bottom:1rem}.theory-problem .web-section-title{margin-top:1.3rem}.theory-problem .web-paragraph{overflow-wrap:anywhere}.theory-problem .web-proof{margin:1rem 0}
 
 .theory-question{margin:.6rem 0 1rem;min-width:0}.theory-hint>summary{cursor:pointer;color:var(--muted,#5c6672)}.theory-question .web-paragraph{line-height:1.85}
+
+/* Classification disclosures: native keyboard-accessible summaries. */
+.catalogue-group>summary,.catalogue-treatise>summary,.catalogue-note>summary,.figure-part>summary,.figure-treatise>summary{cursor:pointer;list-style-position:inside;font-weight:600;overflow-wrap:anywhere}
+.catalogue-group>summary:focus-visible,.catalogue-treatise>summary:focus-visible,.catalogue-note>summary:focus-visible,.figure-part>summary:focus-visible,.figure-treatise>summary:focus-visible{outline:2px solid #3076ac;outline-offset:3px}
+.catalogue-group:not([open])>summary,.figure-part:not([open])>summary{margin-bottom:.65em}

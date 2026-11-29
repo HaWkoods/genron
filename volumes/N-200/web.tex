@@ -1,0 +1,161 @@
+% Web専用初稿．独立査読及び正式CLI検証未了．
+% 参照文献：Neukirch, Algebraic Number Theory, II §3–4, 特に (4.6) Henselの補題．単根版と離散付値の場合の因子持上げを直接証明する．
+\section{離散付値とHenselの補題}
+% genron:begin K-001756
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001661
+% genron:use K-001666
+\begin{defn}[離散的な絶対値と一様化元]
+非Archimedes絶対値付き体 $K$ の値群がある $0<r<1$ により $|K^\times|=r^{\mathbb Z}$ と表されるとき離散的であるという．$|\pi|=r$ となる $\pi\in K$ を一様化元と呼ぶ．$x\ne0$ に対して $|x|=r^{v(x)}$ と定まる整数 $v(x)$ を正規化付値とし，$v(0)=+\infty$ とする．
+\end{defn}
+% genron:end K-001756
+% genron:begin K-001757
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001756
+% genron:use K-001664
+% genron:use K-001665
+% genron:use K-001631
+\begin{prop}[離散付値環の構造]
+離散的な絶対値付き体の付値環 $\mathcal O=\{x:|x|\leq1\}$ は離散付値環である．その非零イデアルは $(\pi^n)$ ($n\geq0$) に限り，唯一の極大イデアルは $\mathfrak m=(\pi)$ である．
+\end{prop}
+\begin{proof}
+$x\in\mathcal O\setminus\{0\}$ なら $v(x)=n\geq0$ であり $u=x\pi^{-n}$ は $|u|=1$ を満たす．従って $u,u^{-1}\in\mathcal O$ で $x=u\pi^n$ と一意な指数により表される．非零イデアル $I$ の非零元の付値の最小値を $n$ とすると，その付値を持つ元の単元倍として $\pi^n\in I$ となる．任意の元の付値は $n$ 以上なので $I=(\pi^n)$ である．非単元全体は $v(x)\geq1$ となる元全体，すなわち $(\pi)$ である．
+\end{proof}
+% genron:end K-001757
+% genron:begin K-001758
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001757
+% genron:use K-001726
+% genron:use K-000771
+% genron:use K-001592
+\begin{prop}[完備付値環と剰余類の整合族]
+$K$ を完備かつ離散的とする．$\mathcal O$ は完備であり，$x\mapsto (x\bmod\pi^n)_{n\geq1}$ は $\mathcal O$ と，剰余写像に関して整合する列 $(x_n\in\mathcal O/(\pi^n))$ 全体の環との同型である．
+\end{prop}
+\begin{proof}
+$\mathcal O$ は絶対値の連続性により閉であるから完備である．写像は環準同型で，核は全ての $n$ で $|x|\leq r^n$ となる元，すなわち零のみである．整合族の各 $x_n$ の代表元 $a_n$ を選ぶと，$m\geq n$ で $a_m-a_n\in(\pi^n)$ だから $|a_m-a_n|\leq r^n$ となる．よって $a_n$ はCauchy列であり $\mathcal O$ に極限 $a$ を持つ．閉球 $\{x:|x-a_n|\leq r^n\}$ は閉であるので $a-a_n\in(\pi^n)$ となる．従って任意の整合族が像に属する．
+\end{proof}
+% genron:end K-001758
+% genron:begin K-001759
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001664
+% genron:use K-001662
+% genron:use K-000350
+% genron:use K-001413
+\begin{prop}[多項式の差と一次近似]
+非Archimedes絶対値付き体の付値環 $\mathcal O$ 上の多項式 $f$ と $a,h\in\mathcal O$ に対して
+\[
+ f(a+h)=f(a)+hf'(a)+h^2g,\qquad
+ f'(a+h)-f'(a)\in h\mathcal O
+\]
+となる $g\in\mathcal O$ が存在する．また $f$ は $\mathcal O$ 上で $|f(a)-f(b)|\leq|a-b|$ を満たす．ここで $f'$ は形式微分である．
+\end{prop}
+\begin{proof}
+各単項式 $(a+h)^j$ を展開すると定数項及び $h$ の一次項を除く全ての項が $h^2$ の倍元である．整数係数は $\mathcal O$ に属するので $g$ も $\mathcal O$ に属する．形式微分した多項式についても差は $h$ の倍元である．一般に $a^j-b^j=(a-b)\sum_{\ell=0}^{j-1}a^{j-1-\ell}b^\ell$ なので $f(a)-f(b)\in(a-b)\mathcal O$ となり，絶対値の評価が従う．
+\end{proof}
+% genron:end K-001759
+% genron:begin K-001760
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001759
+% genron:use K-001663
+% genron:use K-001665
+% genron:use K-001726
+% genron:use K-000771
+\begin{prop}[Henselの補題（単根の持上げ）]
+$K$ を完備非Archimedes絶対値付き体，$\mathcal O$ をその付値環，$\mathfrak m$ を極大イデアルとする．$f\in\mathcal O[X]$ と $a_0\in\mathcal O$ が $|f(a_0)|<1$，$|f'(a_0)|=1$ を満たすなら，$f(a)=0$，$a-a_0\in\mathfrak m$ を満たす $a\in\mathcal O$ がただ一つ存在する．
+\end{prop}
+\begin{proof}
+$a_{n+1}=a_n-f(a_n)/f'(a_n)$ と定める．$|f'(a_n)|=1$ なら増分 $h_n=-f(a_n)/f'(a_n)$ は $\mathcal O$ に属し，$|h_n|=|f(a_n)|<1$ である．前命題より $|f(a_{n+1})|\leq|f(a_n)|^2$，また $|f'(a_{n+1})-f'(a_n)|<1$ なので $|f'(a_{n+1})|=1$ となる．帰納法により $\eta=|f(a_0)|<1$ とおけば $|h_n|\leq\eta^{2^n}$ である．強三角不等式により $m>n$ で $|a_m-a_n|\leq\eta^{2^n}$ となる．$\mathcal O$ は閉で完備なので極限 $a$ が存在し，$|a-a_0|\leq\eta<1$，連続性から $f(a)=0$ である．別の根 $b$ が $b-a_0\in\mathfrak m$ を満たすなら $|b-a|<1$ であり $|f'(a)|=1$ である．前命題により $f(b)-f(a)=(b-a)(f'(a)+(b-a)g)$ となるが第二因子は絶対値1なので零にならない．従って $b=a$ である．
+\end{proof}
+% genron:end K-001760
+% genron:begin K-001761
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001236
+% genron:use K-000604
+% genron:use K-000606
+\begin{prop}[互いに素な多項式による線形方程式]
+体 $k$ 上の互いに素なモニック多項式 $g,h$ の次数をそれぞれ $m,n>0$ とする．任意の次数 $m+n$ 未満の多項式 $w$ に対し $uh+vg=w$，$\deg u<m$，$\deg v<n$ を満たす $u,v$ がただ一組存在する（零多項式も許す）．
+\end{prop}
+\begin{proof}
+左辺を定める線形写像の定義域と値域はともに次元 $m+n$ である．$uh+vg=0$ なら $g\mid uh$ であり，互除法によるBezout等式から $g\mid u$ となる．次数条件より $u=0$，従って $v=0$ である．単射の同次元線形写像は全射である．
+\end{proof}
+% genron:end K-001761
+% genron:begin K-001762
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001758
+% genron:use K-001761
+% genron:use K-001665
+\begin{prop}[Henselの補題（互いに素な因子の持上げ）]
+$K$ を完備離散付値体，$\mathcal O$ を付値環，$k=\mathcal O/(\pi)$ を剰余体とする．モニック多項式 $f\in\mathcal O[X]$ の剰余 $\bar f$ が互いに素なモニック多項式 $\bar g,\bar h\in k[X]$ の積に分解されるなら，$f=gh$，$g\bmod\pi=\bar g$，$h\bmod\pi=\bar h$ を満たすモニック多項式 $g,h\in\mathcal O[X]$ がただ一組存在する．
+\end{prop}
+\begin{proof}
+次数 $m,n$ がともに正の場合を考える（次数零ならモニック定数は1なので明らか）．モニックな代表 $g_1,h_1$ を取る．$f\equiv g_jh_j\pmod{\pi^j}$ が成立しているとし $w=(f-g_jh_j)/\pi^j$ とおく．最高次項が消えるから $\deg w<m+n$ である．前命題を剰余体に適用して $\bar u\bar h+\bar v\bar g=\bar w$，$\deg\bar u<m$，$\deg\bar v<n$ を解き，その次数条件を保つ代表 $u,v$ を取る．$g_{j+1}=g_j+\pi^j u$，$h_{j+1}=h_j+\pi^j v$ とするとモニック性と次数が保たれ，積を展開すれば $f\equiv g_{j+1}h_{j+1}\pmod{\pi^{j+1}}$ となる．各係数の列はCauchy列で $\mathcal O$ に極限を持ち，有限個の係数の和と積の連続性から $f=gh$ となる．別の二因子が $\pi^j$ を法として一致すれば，次の剰余への差は前命題の同次方程式を満たすので零である．$\pi$ を法とする一致から帰納法により全ての $\pi^j$ を法として一致し，係数の差は零である．
+\end{proof}
+% genron:end K-001762
+% genron:begin K-001763
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001760
+% genron:use K-001735
+% genron:use K-001214
+\begin{example}[5進体における平方根の存在]
+方程式 $x^2=6$ は $\mathbb Q$ では解を持たないが，5進体 $\mathbb Q_5$ では二つの解を持つ．
+\end{example}
+\begin{proof}
+有理数の平方の素因数指数は偶数であるため6は有理数の平方ではない．一方 $f(X)=X^2-6$，$a_0=1$ とすると $|f(1)|_5=1/5$，$|f'(1)|_5=|2|_5=1$ である．単根の持上げにより $1$ と法5で合同な根 $a$ が存在する．$-a$ も根で $a\ne0$ だから相異なる．$(x-a)(x+a)=0$ より他にはない．
+\end{proof}
+% genron:end K-001763
