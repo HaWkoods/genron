@@ -50,7 +50,7 @@
 % genron:use K-000738
 % genron:use K-001591
 % genron:use K-001592
-% genron:use K-000448
+% genron:use K-000327
 \begin{prop}[Cauchy列の環と零列のイデアル]
 $K$ のCauchy列全体を $C(K)$，零に収束する列全体を $N(K)$ とする．項ごとの加法・乗法によって $C(K)$ は可換環となり，$N(K)$ は真イデアルとなる．
 \end{prop}
@@ -74,7 +74,8 @@ $K$ のCauchy列全体を $C(K)$，零に収束する列全体を $N(K)$ とす�
 % genron:use K-001728
 % genron:use K-001727
 % genron:use K-001592
-% genron:use K-000448
+% genron:use K-000330
+% genron:use K-000447
 \begin{prop}[Cauchy列の商による体の構成]
 $N(K)$ は $C(K)$ の極大イデアルであり，$\widehat K=C(K)/N(K)$ は体となる．定数列による写像 $\iota:K\to\widehat K$ は単射体準同型である．
 \end{prop}
@@ -206,10 +207,12 @@ $F([a])=\lim_n f(a_n)$ と定める．等長性により像の列はCauchy列で
 % genron:use K-001730
 % genron:use K-000648
 % genron:use K-000770
+% genron:use K-001216
+% genron:use K-001214
 \begin{example}[通常の絶対値と5進絶対値]
 有理数体 $\mathbb Q$ に通常の絶対値を入れた場合の完備化は $\mathbb R$ である．一方，$x=5^k a/b\ne0$ ($5\nmid a,b$) に対して $|x|_5=5^{-k}$，$|0|_5=0$ と定めた絶対値による完備化を $\mathbb Q_5$ と書く．$\mathbb Q_5$ において $\sum_{j=0}^\infty5^j=-1/4$ である．
 \end{example}
 \begin{proof}
-通常の絶対値に関する $\mathbb Q$ の $\mathbb R$ への埋込みは稠密かつ等長であり，$\mathbb R$ は完備だから前命題を適用できる．5の指数は有理数の積に対して加法的であり，和の指数は二元の指数の最小値以上になる（分母を5と互いに素な形に通分すれば分かる）．従って $|\cdot|_5$ は非Archimedes絶対値である．部分和 $s_n=(5^{n+1}-1)/4$ について $|s_n+1/4|_5=5^{-(n+1)}\to0$ だから，その極限は $\mathbb Q$ の元 $-1/4$ に一致する．通常の絶対値では同じ部分和は正の無限大へ発散する．
+通常の絶対値に関する $\mathbb Q$ の $\mathbb R$ への埋込みは稠密かつ等長であり，$\mathbb R$ は完備だから前命題を適用できる．非零有理数 $x=a/b$ に対する指数 $v_5(a)-v_5(b)$ は素因数分解の一意性により表示によらない．5の指数は有理数の積に対して加法的であり，和の指数は二元の指数の最小値以上になる（分母を5と互いに素な形に通分すれば分かる）．従って $|\cdot|_5$ は非Archimedes絶対値である．部分和 $s_n=(5^{n+1}-1)/4$ について $|s_n+1/4|_5=5^{-(n+1)}\to0$ だから，その極限は $\mathbb Q$ の元 $-1/4$ に一致する．通常の絶対値では同じ部分和は正の無限大へ発散する．
 \end{proof}
 % genron:end K-001735

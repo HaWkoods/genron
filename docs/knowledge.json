@@ -53384,7 +53384,7 @@
         "K-000738",
         "K-001591",
         "K-001592",
-        "K-000448"
+        "K-000327"
       ],
       "status": "draft",
       "source": "volumes/N-197/web.tex",
@@ -53415,7 +53415,8 @@
         "K-001728",
         "K-001727",
         "K-001592",
-        "K-000448"
+        "K-000330",
+        "K-000447"
       ],
       "status": "draft",
       "source": "volumes/N-197/web.tex",
@@ -53598,7 +53599,9 @@
         "K-001733",
         "K-001730",
         "K-000648",
-        "K-000770"
+        "K-000770",
+        "K-001216",
+        "K-001214"
       ],
       "status": "draft",
       "source": "volumes/N-197/web.tex",
@@ -53609,7 +53612,7 @@
       "kind": "definition",
       "heading_kind": "definition",
       "title": "確率変数",
-      "statement": "確率空間 $(\\Omega,\\mathcal F,P)$ と可測空間 $(E,\\mathcal E)$ を取る．可測写像 $X:(\\Omega,\\mathcal F)\\to(E,\\mathcal E)$ を $E$ 値確率変数という．特に $E=\\mathbb R$ にBorel加法族 $\\mathcal B(\\mathbb R)$ を入れたものを実確率変数という．$\\{X\\in B\\}=X^{-1}(B)$ と略記する．",
+      "statement": "確率空間 $(\\Omega,\\mathcal F,P)$ と可測空間 $(E,\\mathcal E)$ を取る．可測写像 $X:(\\Omega,\\mathcal F)\\to(E,\\mathcal E)$ を $E$ 値確率変数という．特に $E=\\mathbb R$ にBorel加法族 $\\mathcal B(\\mathbb R)=\\sigma(\\{(-\\infty,t]:t\\in\\mathbb R\\})$ を入れたものを実確率変数という．$\\{X\\in B\\}=X^{-1}(B)$ と略記する．",
       "assumptions": [],
       "position": [
         284,
@@ -53628,7 +53631,8 @@
         "K-000024",
         "K-001690",
         "K-000755",
-        "K-000756"
+        "K-000756",
+        "K-000187"
       ],
       "status": "draft",
       "source": "volumes/N-284/web.tex",
@@ -57219,7 +57223,9 @@
       "status": "draft",
       "depends_on": [
         28,
-        85
+        85,
+        22,
+        76
       ],
       "goals": [
         "体演算の延長・完備化の普遍性"
