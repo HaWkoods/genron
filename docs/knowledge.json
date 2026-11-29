@@ -54818,6 +54818,911 @@
       "status": "draft",
       "source": "volumes/N-153/web.tex",
       "review": "2026-11-30 初稿．コンパクト性による代数学の基本定理の証明．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001776",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "確率過程と有限次元分布",
+      "statement": "集合 $T$ と確率空間 $(\\Omega,\\mathcal F,P)$ を取る．実確率変数の族 $(X_t)_{t\\in T}$ を実数値確率過程という．有限部分集合 $J\\subseteq T$ に対し写像 $X_J:\\Omega\\to\\mathbb R^J$，$\\omega\\mapsto(X_t(\\omega))_{t\\in J}$ の分布 $\\mu_J$ を有限次元分布という．$\\mathbb R^J$ には有限直積のBorel加法族を入れる．",
+      "assumptions": [],
+      "position": [
+        42,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001736",
+        "K-001738",
+        "K-000862"
+      ],
+      "status": "draft",
+      "source": "volumes/N-42/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001777",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限次元分布の整合性",
+      "statement": "$J\\subseteq H\\subseteq T$ が有限なら，座標射影 $p_{HJ}:\\mathbb R^H\\to\\mathbb R^J$ に対し $(p_{HJ})_*\\mu_H=\\mu_J$ である．",
+      "assumptions": [],
+      "position": [
+        42,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001776",
+        "K-001739"
+      ],
+      "status": "draft",
+      "source": "volumes/N-42/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001778",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "標準経路空間と柱状集合",
+      "statement": "$\\Omega_T=\\mathbb R^T$ とし，$p_J:\\Omega_T\\to\\mathbb R^J$ を有限座標射影とする．$p_J^{-1}(B)$ ($B$ はBorel集合) の形の集合を柱状集合といい，その全体の生成する $\\sigma$-加法族を柱状加法族という．",
+      "assumptions": [],
+      "position": [
+        42,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001776",
+        "K-000187"
+      ],
+      "status": "draft",
+      "source": "volumes/N-42/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001779",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "柱状集合上の有限加法的確率",
+      "statement": "各有限 $J$ 上の確率測度 $\\mu_J$ が整合的であるとする．柱状集合全体は集合代数であり，$P_0(p_J^{-1}(B))=\\mu_J(B)$ は表示によらない有限加法的確率である．",
+      "assumptions": [],
+      "position": [
+        42,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001777",
+        "K-001778",
+        "K-000182"
+      ],
+      "status": "draft",
+      "source": "volumes/N-42/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001780",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限次元Borel測度のコンパクト近似",
+      "statement": "$\\mathbb R^n$ 上の有限Borel測度 $\\mu$ に対し，任意のBorel集合 $B$ と $\\varepsilon>0$ についてコンパクト集合 $C\\subseteq B$ が存在して $\\mu(B\\setminus C)<\\varepsilon$ となる．",
+      "assumptions": [],
+      "position": [
+        42,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000850",
+        "K-000751",
+        "K-000752",
+        "K-000187"
+      ],
+      "status": "draft",
+      "source": "volumes/N-42/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001781",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "柱状前測度の可算加法性",
+      "statement": "前項の整合的有限次元分布から得られる $P_0$ は前測度である．",
+      "assumptions": [],
+      "position": [
+        42,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001779",
+        "K-001780",
+        "K-000816",
+        "K-000850"
+      ],
+      "status": "draft",
+      "source": "volumes/N-42/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001782",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Kolmogorov拡張定理（実数値の場合）",
+      "statement": "任意の集合 $T$ の各有限部分集合 $J$ に対して $\\mathbb R^J$ 上のBorel確率測度 $\\mu_J$ が与えられ，座標射影に関して整合的であるとする．柱状加法族を備えた $\\mathbb R^T$ 上に，有限次元分布が $\\mu_J$ となる確率測度がただ一つ存在する．従ってこれらの分布を持つ確率過程が存在する．",
+      "assumptions": [],
+      "position": [
+        42,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001781",
+        "K-000818",
+        "K-000823"
+      ],
+      "status": "draft",
+      "source": "volumes/N-42/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001783",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "無限回の独立な試行",
+      "statement": "$p\\in[0,1]$ とする．任意の添字集合 $T$ に対し，値1を確率 $p$，値0を確率 $1-p$ で取る独立な確率変数族 $(X_t)_{t\\in T}$ が存在する．",
+      "assumptions": [],
+      "position": [
+        42,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001782",
+        "K-000865",
+        "K-001744"
+      ],
+      "status": "draft",
+      "source": "volumes/N-42/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001784",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "凸集合と凸結合",
+      "statement": "実線形空間 $E$ の部分集合 $C$ が，任意の $x,y\\in C$ と $0\\leq t\\leq1$ に対して $(1-t)x+ty\\in C$ を満たすとき凸集合という．有限個の点 $x_i$ と $\\lambda_i\\geq0$，$\\sum_i\\lambda_i=1$ に対する $\\sum_i\\lambda_ix_i$ を凸結合という．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000600"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001785",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限凸結合による凸性の判定",
+      "statement": "集合 $C$ が凸であることと，$C$ の点の任意の空でない有限凸結合が $C$ に属することは同値である．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001786",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "凸包",
+      "statement": "$A\\subseteq E$ を含む全ての凸集合の共通部分を $\\operatorname{conv}(A)$ と書き，$A$ の凸包という．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001787",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "凸包の有限和表示",
+      "statement": "$\\operatorname{conv}(A)$ は $A$ の点の有限凸結合全体に等しい．$A=\\varnothing$ の場合の凸包は空集合である．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001785",
+        "K-001786"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001788",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Carathéodoryの定理",
+      "statement": "$E$ が $d$ 次元実線形空間なら，$\\operatorname{conv}(A)$ の任意の点は $A$ の高々 $d+1$ 個の点の凸結合で表される．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001787",
+        "K-000604",
+        "K-000638"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001789",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト集合の凸包",
+      "statement": "有限次元実ノルム空間のコンパクト部分集合 $A$ の凸包はコンパクトである．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001788",
+        "K-000380",
+        "K-000850"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001790",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "凸函数",
+      "statement": "凸集合 $C\\subseteq E$ 上の実数値函数 $f$ が\n\\[\n f((1-t)x+ty)\\leq(1-t)f(x)+tf(y)\n\\]\nを満たすとき凸函数という．$x\\ne y$，$0<t<1$ の場合に常に狭義不等号が成り立つなら狭義凸函数という．集合 $\\{(x,r)\\in C\\times\\mathbb R:r\\geq f(x)\\}$ を上グラフという．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001791",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "上グラフによる凸性の判定",
+      "statement": "函数 $f:C\\to\\mathbb R$ が凸であることと，その上グラフが凸であることは同値である．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001790"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001792",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Jensenの不等式（有限和）",
+      "statement": "凸函数 $f$ と有限凸結合 $x=\\sum_i\\lambda_i x_i$ に対して $f(x)\\leq\\sum_i\\lambda_i f(x_i)$ が成り立つ．$f$ が狭義凸なら等号成立は正の係数を持つ全ての点が一致することと同値である．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001785",
+        "K-001790"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001793",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一変数凸函数の割線勾配",
+      "statement": "区間上の凸函数 $f$ と $a<b<c$ に対して\n\\[\n \\frac{f(b)-f(a)}{b-a}\\leq\\frac{f(c)-f(a)}{c-a}\n \\leq\\frac{f(c)-f(b)}{c-b}\n\\]\nである．逆に最初の不等式が全ての三点で成立すれば $f$ は凸である．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001790"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001794",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "凸函数の内部における連続性",
+      "statement": "有限次元実ノルム空間の凸集合 $C$ 上の実数値凸函数 $f$ は $C$ の内部で連続である．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001790",
+        "K-001792",
+        "K-000848"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001795",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "二乗和の最小値",
+      "statement": "実数 $x_1,\\ldots,x_n$ の和が $s$ であるとき $\\sum_i x_i^2$ の最小値は $s^2/n$ であり，全ての $x_i=s/n$ のときに限り実現される ($n\\geq1$)．",
+      "assumptions": [],
+      "position": [
+        43,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001792"
+      ],
+      "status": "draft",
+      "source": "volumes/N-43/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001796",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "確率変数列の収束",
+      "statement": "同一確率空間上の実確率変数 $X_n,X$ について，$P(X_n\\to X)=1$ のとき概収束という．任意の $\\varepsilon>0$ で $P(|X_n-X|\\geq\\varepsilon)\\to0$ のとき確率収束という．$p\\geq1$ を実数とし，$\\mathbb E|X|^p,\\mathbb E|X_n|^p<\\infty$ かつ $\\mathbb E|X_n-X|^p\\to0$ のとき $L^p$ 収束という．ここで実数冪は通常の非負実数冪とする．",
+      "assumptions": [],
+      "position": [
+        286,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001736",
+        "K-001764",
+        "K-000759"
+      ],
+      "status": "draft",
+      "source": "volumes/N-286/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001797",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "概収束の事象表示",
+      "statement": "$A_{n,k}=\\{|X_n-X|\\geq1/k\\}$ ($k\\geq1$) とおく．$X_n\\to X$ が成立しない点の集合は $\\bigcup_{k\\geq1}\\bigcap_{N\\geq1}\\bigcup_{n\\geq N}A_{n,k}$ である．特に収束事象は可測である．",
+      "assumptions": [],
+      "position": [
+        286,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001796",
+        "K-000183",
+        "K-000757"
+      ],
+      "status": "draft",
+      "source": "volumes/N-286/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001798",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "概収束から確率収束",
+      "statement": "概収束は確率収束を導く．",
+      "assumptions": [],
+      "position": [
+        286,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001797",
+        "K-000752",
+        "K-000749"
+      ],
+      "status": "draft",
+      "source": "volumes/N-286/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001799",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lp収束から確率収束",
+      "statement": "$p\\geq1$ に対して $L^p$ 収束は確率収束を導く．",
+      "assumptions": [],
+      "position": [
+        286,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001796",
+        "K-001772"
+      ],
+      "status": "draft",
+      "source": "volumes/N-286/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001800",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "可算事象のBorel–Cantelli補題（第一）",
+      "statement": "事象列 $(A_n)$ が $\\sum_n P(A_n)<\\infty$ を満たすなら $P(\\bigcap_N\\bigcup_{n\\geq N}A_n)=0$ である．",
+      "assumptions": [],
+      "position": [
+        286,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001691",
+        "K-000752"
+      ],
+      "status": "draft",
+      "source": "volumes/N-286/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001801",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "確率収束の部分列判定",
+      "statement": "$X_n$ が $X$ に確率収束することと，任意の部分列が $X$ に概収束する更なる部分列を持つことは同値である．",
+      "assumptions": [],
+      "position": [
+        286,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001798",
+        "K-001800"
+      ],
+      "status": "draft",
+      "source": "volumes/N-286/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001802",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "確率収束の極限の一意性",
+      "statement": "$X_n$ が $X$ と $Y$ の両方に確率収束するなら $P(X=Y)=1$ である．",
+      "assumptions": [],
+      "position": [
+        286,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001796",
+        "K-001691"
+      ],
+      "status": "draft",
+      "source": "volumes/N-286/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001803",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "連続写像による確率収束の保存",
+      "statement": "$X_n$ が $X$ に確率収束し $g:\\mathbb R\\to\\mathbb R$ が連続なら $g(X_n)$ は $g(X)$ に確率収束する．",
+      "assumptions": [],
+      "position": [
+        286,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001801",
+        "K-000755"
+      ],
+      "status": "draft",
+      "source": "volumes/N-286/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001804",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "優函数の存在とLp収束",
+      "statement": "$X_n$ が $X$ に確率収束し，ある非負確率変数 $Z$ が $\\mathbb E Z^p<\\infty$ ($p\\geq1$) を満たして全ての $n$ について $|X_n|\\leq Z$ がほとんど至る所成立するなら，$X_n$ は $X$ に $L^p$ 収束する．",
+      "assumptions": [],
+      "position": [
+        286,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001801",
+        "K-000858",
+        "K-000824"
+      ],
+      "status": "draft",
+      "source": "volumes/N-286/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001805",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "概収束とLp収束の相違",
+      "statement": "$\\Omega=(0,1]$ 上に一様確率を入れ，$X_n=n\\mathbf1_{(0,1/n]}$ とおく．$X_n$ は零に概収束するが $L^1$ 収束しない．",
+      "assumptions": [],
+      "position": [
+        286,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001796"
+      ],
+      "status": "draft",
+      "source": "volumes/N-286/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-001806",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "確率収束は概収束を導かない",
+      "statement": "同じ一様確率空間上で，各 $k=1,2,\\ldots$ に対し区間 $(j/2^k,(j+1)/2^k]$ ($0\\leq j<2^k$) の指示函数を順に並べた列を $Y_n$ とする．$Y_n$ は零に確率収束し全ての $p\\geq1$ について $L^p$ 収束するが，いずれの点でも零に収束しない．",
+      "assumptions": [],
+      "position": [
+        286,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001796"
+      ],
+      "status": "draft",
+      "source": "volumes/N-286/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -55511,31 +56416,35 @@
       "number": 42,
       "title": "確率過程と有限次元分布",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         284,
-        169
+        169,
+        153
       ],
       "goals": [
         "確率過程・Kolmogorov拡張"
       ],
       "treatise": "T-42",
-      "display_index": 1
+      "display_index": 1,
+      "web_only": true
     },
     {
       "number": 43,
       "title": "凸集合と凸函数",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         153,
-        81
+        81,
+        97
       ],
       "goals": [
         "凸包・凸函数・Jensen不等式"
       ],
       "treatise": "T-43",
-      "display_index": 1
+      "display_index": 1,
+      "web_only": true
     },
     {
       "number": 44,
@@ -59494,7 +60403,7 @@
       "number": 286,
       "title": "確率変数列の収束",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         285,
         168
@@ -59503,7 +60412,8 @@
         "確率収束・概収束・L^p収束"
       ],
       "treatise": "T-41",
-      "display_index": 4
+      "display_index": 4,
+      "web_only": true
     },
     {
       "number": 287,

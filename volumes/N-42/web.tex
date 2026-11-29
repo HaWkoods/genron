@@ -1,0 +1,149 @@
+% Web専用初稿．独立査読及び正式CLI検証未了．
+% 参照・範囲：Durrett, Probability: Theory and Examples, §2.1, Appendix A.3．実数値過程に限定して任意の添字集合について証明する．
+\section{確率過程と有限次元分布}
+% genron:begin K-001776
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001736
+% genron:use K-001738
+% genron:use K-000862
+\begin{defn}[確率過程と有限次元分布]
+集合 $T$ と確率空間 $(\Omega,\mathcal F,P)$ を取る．実確率変数の族 $(X_t)_{t\in T}$ を実数値確率過程という．有限部分集合 $J\subseteq T$ に対し写像 $X_J:\Omega\to\mathbb R^J$，$\omega\mapsto(X_t(\omega))_{t\in J}$ の分布 $\mu_J$ を有限次元分布という．$\mathbb R^J$ には有限直積のBorel加法族を入れる．
+\end{defn}
+% genron:end K-001776
+% genron:begin K-001777
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001776
+% genron:use K-001739
+\begin{prop}[有限次元分布の整合性]
+$J\subseteq H\subseteq T$ が有限なら，座標射影 $p_{HJ}:\mathbb R^H\to\mathbb R^J$ に対し $(p_{HJ})_*\mu_H=\mu_J$ である．
+\end{prop}
+\begin{proof}
+有限直積の可測性は各座標の逆像から従う．$p_{HJ}\circ X_H=X_J$ なので分布の変換公式を適用する．
+\end{proof}
+% genron:end K-001777
+% genron:begin K-001778
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001776
+% genron:use K-000187
+\begin{defn}[標準経路空間と柱状集合]
+$\Omega_T=\mathbb R^T$ とし，$p_J:\Omega_T\to\mathbb R^J$ を有限座標射影とする．$p_J^{-1}(B)$ ($B$ はBorel集合) の形の集合を柱状集合といい，その全体の生成する $\sigma$-加法族を柱状加法族という．
+\end{defn}
+% genron:end K-001778
+% genron:begin K-001779
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001777
+% genron:use K-001778
+% genron:use K-000182
+\begin{prop}[柱状集合上の有限加法的確率]
+各有限 $J$ 上の確率測度 $\mu_J$ が整合的であるとする．柱状集合全体は集合代数であり，$P_0(p_J^{-1}(B))=\mu_J(B)$ は表示によらない有限加法的確率である．
+\end{prop}
+\begin{proof}
+有限個の柱状集合を共通の有限座標集合 $H$ に引き戻すと，和・差・補集合は $\mathbb R^H$ 上の対応する演算になる．$p_H$ は全射だから，同じ柱状集合の二つの表示は共通座標上で等しい．整合性により値も一致する．互いに素な柱状集合も共通座標上で互いに素であり，$\mu_H$ の有限加法性を適用できる．
+\end{proof}
+% genron:end K-001779
+% genron:begin K-001780
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000850
+% genron:use K-000751
+% genron:use K-000752
+% genron:use K-000187
+\begin{prop}[有限次元Borel測度のコンパクト近似]
+$\mathbb R^n$ 上の有限Borel測度 $\mu$ に対し，任意のBorel集合 $B$ と $\varepsilon>0$ についてコンパクト集合 $C\subseteq B$ が存在して $\mu(B\setminus C)<\varepsilon$ となる．
+\end{prop}
+\begin{proof}
+各Borel集合 $B$ が閉集合 $F\subseteq B$ と開集合 $G\supseteq B$ により $\mu(G\setminus F)<\varepsilon$ と近似できることを示す．閉集合 $F$ は距離が $1/n$ 未満の開近傍の減少列の共通部分であり，上からの連続性により近似可能である（空集合は自明）．近似可能な集合族は補集合で閉じる．$B=\bigcup_j B_j$ の外側は各 $B_j$ を開集合で誤差 $\varepsilon 2^{-j-2}$ 以下に近似して合併する．内側は有限個の $B_j$ の合併が $B$ を測度の誤差 $\varepsilon/4$ 以下で近似するように取り，その有限個を閉集合で近似して合併する．全誤差を $\varepsilon$ 未満にできるのでこの族は $\sigma$-加法族であり，全Borel集合を含む．最後に閉近似を十分大きい閉球で切れば，閉有界集合のコンパクト性と測度の有限性から所要の $C$ を得る．有限直積のBorel加法族と通常のEuclid位相のBorel加法族は，有理数端点の開長方形が可算な開基となることから一致する．
+\end{proof}
+% genron:end K-001780
+% genron:begin K-001781
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001779
+% genron:use K-001780
+% genron:use K-000816
+% genron:use K-000850
+\begin{prop}[柱状前測度の可算加法性]
+前項の整合的有限次元分布から得られる $P_0$ は前測度である．
+\end{prop}
+\begin{proof}
+柱状集合の減少列 $A_n$ の共通部分が空なら $P_0(A_n)\to0$ を示せば十分である．実際，互いに素な列の合併が集合代数に属する場合は合併から有限部分和を除いた減少列にこの性質を適用すればよい．反対に $P_0(A_n)\geq\varepsilon>0$ と仮定する．$A_n=p_{J_n}^{-1}(B_n)$ と表し，$J_n$ は増加列となるよう座標を追加する．コンパクト $C_n\subseteq B_n$ を $\mu_{J_n}(B_n\setminus C_n)<\varepsilon 2^{-n-1}$ となるよう取る．$D_n=p_{J_n}^{-1}(C_n)$ とすると $\bigcap_{j=1}^n D_j$ は空でない：$A_n\subseteq A_j$ なのでその確率の下界は $P_0(A_n)-\sum_{j\leq n}P_0(A_j\setminus D_j)>\varepsilon/2$ である．この有限共通部分から点 $x^{(n)}$ を一つずつ取る．$J=\bigcup_n J_n$ は高々可算である．各 $t\in J$ の座標は，十分大きな $n$ で $C_j$ のコンパクトな座標射影に属する（$t\in J_j$ を固定）．可算個の座標について順次収束部分列を取り対角部分列を作ると，各座標で収束する部分列が得られる．有限 $J$ の場合は有限回でよい．極限の座標族 $x$ は各 $J_j$ 上で閉集合 $C_j$ に属する．$T\setminus J$ では零を入れると $\Omega_T$ の点を得て，全ての $A_j$ に属する．これは仮定に反する．
+\end{proof}
+% genron:end K-001781
+% genron:begin K-001782
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001781
+% genron:use K-000818
+% genron:use K-000823
+\begin{prop}[Kolmogorov拡張定理（実数値の場合）]
+任意の集合 $T$ の各有限部分集合 $J$ に対して $\mathbb R^J$ 上のBorel確率測度 $\mu_J$ が与えられ，座標射影に関して整合的であるとする．柱状加法族を備えた $\mathbb R^T$ 上に，有限次元分布が $\mu_J$ となる確率測度がただ一つ存在する．従ってこれらの分布を持つ確率過程が存在する．
+\end{prop}
+\begin{proof}
+前測度 $P_0$ に測度拡張定理を適用する．全空間での値が1なので有限前測度であり，一意性も拡張定理に従う．標準座標函数 $X_t(x)=x_t$ は柱状加法族に関して可測であり，構成から指定された有限次元分布を持つ．
+\end{proof}
+% genron:end K-001782
+% genron:begin K-001783
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001782
+% genron:use K-000865
+% genron:use K-001744
+\begin{example}[無限回の独立な試行]
+$p\in[0,1]$ とする．任意の添字集合 $T$ に対し，値1を確率 $p$，値0を確率 $1-p$ で取る独立な確率変数族 $(X_t)_{t\in T}$ が存在する．
+\end{example}
+\begin{proof}
+各有限 $J$ について $\{0,1\}^J$ 上に各点の確率を $\prod_{t\in J}w(x_t)$ ($w(1)=p,w(0)=1-p$) とする有限分布を取り，$\mathbb R^J$ のBorel測度とみなす．座標を消去する際に $w(0)+w(1)=1$ となるので整合的である．拡張定理で得る実数値座標を $\mathbf1_{\{X_t=1\}}$ に置き換えれば，各点で0又は1を取る族になり，有限次元分布は変わらない．独立性は有限次元分布の積表示から従う．
+\end{proof}
+% genron:end K-001783
