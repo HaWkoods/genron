@@ -18,10 +18,11 @@ const publicIds=new Set(entries.map(e=>e.id));
 for(const n of published)if(!entries.some(e=>e.position[0]===n.number))throw Error("Published note without entries N-"+n.number);
 for(const e of entries)for(const d of e.depends_on)if(!publicIds.has(d))throw Error("Unpublished prerequisite "+e.id+" -> "+d);
 // A preview is a publication decision, not mathematical verification.
-const check=spawnSync(process.execPath,["scripts/knowledge.mjs","check"],{cwd:root,encoding:"utf8"});
+const check=spawnSync(process.execPath,["scripts/knowledge.mjs","check"],{cwd:root,encoding:"utf8",maxBuffer:64*1024*1024});
 if(check.stdout)process.stdout.write(check.stdout);
 if(check.stderr)process.stderr.write(check.stderr);
-if(check.error||check.status!==0)throw Error("Ledger validation failed");
+if(check.error)throw new Error("Ledger validation process failed: "+check.error.message,{cause:check.error});
+if(check.status!==0)throw Error("Ledger validation failed (exit "+check.status+", signal "+check.signal+")");
 const unexpected=(check.stderr??"").split(/\r?\n/).filter(Boolean).filter(line=>!/^WARNING UNVERIFIED_DEPENDENCY: K-\d+ -> K-\d+ \(draft\)$/.test(line));
 if(unexpected.length)throw Error("Unexpected ledger warnings: "+unexpected.join("\n"));
 fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
