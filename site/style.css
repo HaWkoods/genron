@@ -146,3 +146,6 @@ dialog{border:1px solid #c6cdd0;border-radius:10px;padding:24px;width:min(820px,
 .figure-source{margin:auto 0 .4em;font-size:.78em;line-height:1.6;color:var(--muted)}
 .figure-actions{display:flex;gap:14px;flex-wrap:wrap;margin:0;font:12px/1.7 system-ui,sans-serif}
 @media(max-width:600px){.figure-grid{grid-template-columns:minmax(0,1fr)}.figure-visual{min-height:130px;aspect-ratio:auto}.figure-catalogue{padding:20px 15px}}
+
+/* Motivation-oriented problems, separate from worked examples. */
+.theory-problems{max-width:920px;margin:0 auto;min-width:0}.theory-problem{border-bottom:1px solid var(--line,#d5d9dd);padding:1rem 0}.theory-disclosure>summary{cursor:pointer;overflow-wrap:anywhere}.theory-disclosure[open]>summary{margin-bottom:1rem}.theory-problem .web-section-title{margin-top:1.3rem}.theory-problem .web-paragraph{overflow-wrap:anywhere}.theory-problem .web-proof{margin:1rem 0}

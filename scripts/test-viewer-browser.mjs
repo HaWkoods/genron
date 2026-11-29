@@ -162,9 +162,25 @@ try{
  await page.goto(origin+"?note=statements");
  const ledgerSearch=page.locator(".catalogue-search");
  await ledgerSearch.fill("整基底の存在");
- const ledgerStatement=page.locator(".catalogue-statement").filter({has:page.locator("a[href*='id=K-001190']")}).first();
+ const ledgerStatement=page.locator("#catalogue-K-001603 .catalogue-statement");
  await ledgerStatement.waitFor();
  assert.ok(await ledgerStatement.locator(".katex").count()>=3);
+
+ await page.goto(origin+"?note=problems");
+ await page.locator(".theory-problem").first().waitFor();
+ assert.equal(await page.locator(".theory-problem").count(),planData.problems.length);
+ assert.equal(await page.locator(".theory-disclosure[open]").count(),0);
+ await page.getByRole("searchbox",{name:"理論の問題を検索"}).fill("Galois対応");
+ const problem=page.locator("#problem-galois");
+ await problem.locator("summary").first().click();
+ await problem.locator(".web-citation").first().waitFor();
+ assert.equal(await problem.locator(".theory-answer[open]").count(),0);
+ await problem.locator(".theory-answer summary").click();
+ assert.ok(await problem.locator(".theory-answer .katex").count()>0);
+ assert.ok(await problem.locator(".web-citation[href*='id=K-001554']").count());
+ await page.getByRole("searchbox",{name:"理論の問題を検索"}).fill("");
+ await page.getByRole("combobox",{name:"分野"}).selectOption("解析学");
+ assert.equal(await page.locator(".theory-problem").count(),planData.problems.filter(p=>p.area==="解析学").length);
  // Separate example catalogue: no theorem entries, and worked solutions are closed.
  await page.goto(origin+"?note=examples");
  await page.locator(".web-catalogue").waitFor();

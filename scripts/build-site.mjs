@@ -92,7 +92,14 @@ for(const n of published){
  const knowledgeGraph=graph({...ledger,entries},"knowledge");
  if(knowledgeGraph.unordered.length)throw Error("Cyclic published knowledge graph");
  const knowledgeDepth=new Map(knowledgeGraph.layers.flatMap((ids,i)=>ids.map(id=>[id,i])));
+ const problems=JSON.parse(fs.readFileSync(path.join(root,"site/problems.json"),"utf8"));
+ const problemIds=new Set();
+ for(const p of problems){
+  if(!/^[a-z0-9-]+$/.test(p.id)||problemIds.has(p.id)||!["area","title","background","question","solution","purpose"].every(k=>typeof p[k]==="string"&&p[k].trim())||!Array.isArray(p.refs)||!p.refs.length||new Set(p.refs).size!==p.refs.length||p.refs.some(id=>!publicIds.has(id))||p.status!=="draft")throw Error("Invalid theory problem "+p.id);
+  for(const k of ["background","question","solution","purpose"])if((p[k].match(/(?<!\\)\$/g)??[]).length%2)throw Error("Unbalanced math in problem "+p.id);
+  problemIds.add(p.id);
+ }
  const publicEntries=entries.map(({id,kind,heading_kind,problem_tex,title,statement,assumptions,position,depends_on})=>({id,heading_kind:headingKind({kind,heading_kind}),problem_tex,display_number:entryDisplayNumber(ledger,{position}),kind,title,statement,assumptions,position,depends_on,knowledge_depth:knowledgeDepth.get(id),webProof:webProofs.get(id),figures:figuresById.get(id)??[],preview:{statement:previewParts(statement),assumptions:previewParts(assumptions.join("；"))}}));
- fs.writeFileSync(path.join(out,"data.json"),JSON.stringify({referenceOrigin:base.origin,referencePath:base.pathname,notes:publicNotes,aliases:ledger.note_aliases??{},entries:publicEntries,notation:webNotation,parts:ledger.parts??[],treatises:ledger.treatises??[],plan})+"\n");
+ fs.writeFileSync(path.join(out,"data.json"),JSON.stringify({referenceOrigin:base.origin,referencePath:base.pathname,notes:publicNotes,aliases:ledger.note_aliases??{},entries:publicEntries,problems,notation:webNotation,parts:ledger.parts??[],treatises:ledger.treatises??[],plan})+"\n");
  fs.writeFileSync(path.join(out,".nojekyll"),"");
  console.log("Web-only site: "+published.length+" notes, "+entries.length+" entries; no PDF assets.");

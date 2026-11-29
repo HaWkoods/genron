@@ -102,7 +102,7 @@ document.fonts?.ready.then(()=>{if(active)positionPreview(active);fitMath($("#se
 addEventListener("scroll",()=>{if(active)positionPreview(active)},{passive:true,capture:true});
 function bindPreview(a,e){a.addEventListener("pointerenter",ev=>{if(ev.pointerType!=="touch")showPreview(a,e)});a.addEventListener("pointerleave",deferClose);a.addEventListener("focus",()=>{if(a.matches(":focus-visible"))showPreview(a,e)});a.addEventListener("blur",deferClose);a.addEventListener("click",ev=>{if(!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&isTouch()&&(!pinned||active!==a)){ev.preventDefault();showPreview(a,e,true)}})}
 function button(txt,fn){const b=node("button","",txt);b.type="button";b.onclick=fn;return b}
-function routeInfo(){const p=new URL(location.href).searchParams;const id=p.get("id");if(id){const e=entries.get(id);if(!e)throw Error("未登録の知識ID："+id);const figure=p.get("figure");if(figure&&figureIndex.get(figure)?.owner.id!==id)throw Error("未登録の図・図式："+figure);return {n:e.position[0],id,figure,page:null}}const n=p.get("note");if(n==="statements"||n==="notation"||n==="examples"||n==="figures")return {n,page:parseInt(p.get("page"),10)||1};const alias=data.aliases?.[n];if(alias)return {n:alias.number,id:alias.first,page:null};if(n&&notes.has(Number(n)))return {n:Number(n),page:parseInt(p.get("page"),10)||1};if(n)throw Error("未掲載ノート："+n);return null}
+function routeInfo(){const p=new URL(location.href).searchParams;const id=p.get("id");if(id){const e=entries.get(id);if(!e)throw Error("未登録の知識ID："+id);const figure=p.get("figure");if(figure&&figureIndex.get(figure)?.owner.id!==id)throw Error("未登録の図・図式："+figure);return {n:e.position[0],id,figure,page:null}}const n=p.get("note");if(n==="statements"||n==="notation"||n==="examples"||n==="figures"||n==="problems")return {n,page:parseInt(p.get("page"),10)||1};const alias=data.aliases?.[n];if(alias)return {n:alias.number,id:alias.first,page:null};if(n&&notes.has(Number(n)))return {n:Number(n),page:parseInt(p.get("page"),10)||1};if(n)throw Error("未掲載ノート："+n);return null}
 
 function showMap(){
  const plan=data.plan??[], by=new Map(plan.map(n=>[n.number,n])), parts=data.parts??[], ts=data.treatises??[];
@@ -649,6 +649,42 @@ function showCatalogue(info,restore){
  requestAnimationFrame(()=>{fitMath(article);if(restore!==null)window.scrollTo(0,restore)});
 }
 
+
+function showTheoryProblems(restore){
+ const params=new URL(location.href).searchParams;
+ const article=node("section","web-article theory-problems");
+ article.append(node("h1","web-part-title","理論の目的と応用"),node("p","muted","既習事項の確認を目的とする演習ではなく，何を解決するためにその理論が必要となるかを考える問題集である．本文の知識を参照し，問題の背景と解決の方法，理論の位置付けを示す．"));
+ const tools=node("div","path-tools"),search=node("input","search theory-search"),area=node("select","theory-area"),count=node("p","meta"),list=node("div","theory-list");
+ search.type="search";search.placeholder="問題名・理論名・知識名を検索";search.setAttribute("aria-label","理論の問題を検索");search.value=params.get("q")??"";
+ area.setAttribute("aria-label","分野");const opt=(v,t)=>{const o=node("option","",t);o.value=v;return o};
+ area.append(opt("","全分野"));for(const a of new Set((data.problems??[]).map(p=>p.area)))area.append(opt(a,a));area.value=params.get("area")??"";
+ tools.append(search,area);article.append(tools,count,list);main.replaceChildren(article);
+ const norm=s=>String(s).normalize("NFKC").toLowerCase();
+ function update(){
+  hidePreview();list.replaceChildren();
+  const u=new URL(url("note","problems"));if(search.value)u.searchParams.set("q",search.value);if(area.value)u.searchParams.set("area",area.value);history.replaceState(history.state,"",u);
+  const terms=norm(search.value).trim().split(/\s+/).filter(Boolean);
+  const matches=(data.problems??[]).filter(p=>(!area.value||p.area===area.value)&&terms.every(t=>norm([p.title,p.area,p.background,p.question,p.purpose,...p.refs.map(id=>entries.get(id)?.title)].join(" ")).includes(t)));
+  count.textContent=matches.length+"題";
+  for(const p of matches){
+   const card=node("section","theory-problem");card.id="problem-"+p.id;
+   card.append(node("p","meta",p.area+"　｜　考察問題（初稿）"));
+   const d=node("details","theory-disclosure");d.append(node("summary","web-note-title",p.title));card.append(d);list.append(card);
+   let rendered=false;
+   d.addEventListener("toggle",()=>{if(!d.open||rendered)return;rendered=true;
+    const field=(title,tex,target=d)=>{target.append(node("h4","web-section-title",title));renderBookText(target,tex,{})};
+    field("問題の背景",p.background);field("問題",p.question);
+    d.append(node("h4","web-section-title","用いる知識"));const refs=node("ul");
+    for(const id of p.refs){const e=entries.get(id),li=node("li"),a=anchor(e.title,webUrl("id",id),"web-citation");bindPreview(a,e);li.append(a);if(notes.get(e.position[0])?.review_status==="draft")li.append(node("span","meta","（草稿）"));refs.append(li)}d.append(refs);
+    const ans=node("details","web-proof theory-answer");ans.append(node("summary","","解答・考察"));const body=node("div","proof-body");renderBookText(body,p.solution,{});ans.append(body);d.append(ans);ans.addEventListener("toggle",()=>{if(ans.open)fitMath(body)});
+    field("理論の位置付け・目的",p.purpose);fitMath(d);
+   });
+  }
+  if(!matches.length)list.append(node("p","muted","一致する問題がありません．"));
+ }
+ search.oninput=area.onchange=update;update();if(restore!==null)requestAnimationFrame(()=>window.scrollTo(0,restore));
+}
+
 function showFigureCatalogue(restore){
  const layout=node("div","reader web-reader figure-reader"),side=node("aside","sidebar web-toc"),article=node("article","web-article figure-catalogue");
  const params=new URL(location.href).searchParams;
@@ -713,7 +749,7 @@ async function render(restore=null){
   if(p.searchParams.get("view")==="map"){showMap();return}
   if(p.searchParams.get("view")==="knowledge-path"){showKnowledgePath();if(restore!==null)window.scrollTo(0,restore);return}
   const info=routeInfo();
-  if(info){if(info.n==="figures")showFigureCatalogue(restore);else if(typeof info.n==="string")showCatalogue(info,restore);else showWeb(info,restore)}
+  if(info){if(info.n==="problems")showTheoryProblems(restore);else if(info.n==="figures")showFigureCatalogue(restore);else if(typeof info.n==="string")showCatalogue(info,restore);else showWeb(info,restore)}
   else{showHome();if(restore!==null)window.scrollTo(0,restore)}
  }catch(e){showError(e)}
 }
