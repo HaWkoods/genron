@@ -36,8 +36,8 @@ function historical(ref){
  return {ledger:JSON.parse(git("show",sha+":"+ledgerPath)),sources};
 }
 function diagnostics(result){
- for(const w of result.warnings)console.warn("WARNING "+w);
  for(const e of result.errors)console.error("ERROR "+e);
+ for(const w of result.warnings)console.warn("WARNING "+w);
  return result.errors.length===0;
 }
 function main(){
