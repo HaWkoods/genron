@@ -138,3 +138,5 @@
 2026-11-29の全76問の見直し：16問を問題集から除き，14問の問題文・解答又は理論的考察を改訂して60問とした．削除した恒久問題IDは compact, uniform, sheaf, orbit, inverse-quintic, primitive-radicals, lagrange-product, cayley-inverse, integral-log-square, darboux-jump, polynomial-finite-field, log-series, continuous-irrational, harmonic-coefficient, tensor-torsion-zero, lagrange-sphere-product であり，再利用しない．旧内容はGit履歴に保存する．残した問題の恒久IDと既存の知識項目・本文を維持する．問題番号は表示順に振り直される．問題集は台帳本体の知識DAGとは別管理とし，今回の見直しでは台帳本体・通常の例題を変更しない．公開は別途ユーザーの指示に従う．
 
 - 2026-11-30 ユーザー指定：現時点で既存の草稿ノートはすべてユーザー承認済みとみなし，後続ノートの執筆に利用可能な前提とする．既存草稿の再査読を着手条件とせず，未執筆ノートの最小階層から制作を続ける．実施していない独立査読・機械検査を実施済みとは称さず，発見した誤りは随時修正する．承認と公開は別であり，明示要請なしに main へマージしない．
+
+- 2026-11-30 台帳取得手順：`docs/knowledge.json` は大容量のため GitHub Contents API 経由の取得で本文が空になる場合がある．その場合は対象ブランチを明示してパスから blob SHA を取得し，Git Blob API により同一 SHA の本文を直接取得する．JSON の解析成功，項目数及び対象ブランチを確認してから変更する．空応答を空ファイルと解釈して上書きしない．2026-11-30 に analysis-manuscripts の台帳全文の取得と JSON 解析に成功した．
