@@ -173,7 +173,9 @@ try{
  await page.getByRole("searchbox",{name:"理論の問題を検索"}).fill("Galois対応");
  const problem=page.locator("#problem-galois");
  await problem.locator("summary").first().click();
+ await problem.locator(".theory-hint summary").click();
  await problem.locator(".web-citation").first().waitFor();
+ assert.equal(await problem.locator(".web-section-title").first().innerText(),"問題");
  assert.equal(await problem.locator(".theory-answer[open]").count(),0);
  await problem.locator(".theory-answer summary").click();
  assert.ok(await problem.locator(".theory-answer .katex").count()>0);

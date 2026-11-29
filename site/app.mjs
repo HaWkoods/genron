@@ -653,7 +653,7 @@ function showCatalogue(info,restore){
 function showTheoryProblems(restore){
  const params=new URL(location.href).searchParams;
  const article=node("section","web-article theory-problems");
- article.append(node("h1","web-part-title","理論の目的と応用"),node("p","muted","既習事項の確認を目的とする演習ではなく，何を解決するためにその理論が必要となるかを考える問題集である．本文の知識を参照し，問題の背景と解決の方法，理論の位置付けを示す．"));
+ article.append(node("h1","web-part-title","理論の目的と応用"),node("p","muted","具体的な問題から出発し，解答の後に一般の理論への接続とその位置付けを述べる．既習事項の確認を目的とする演習ではなく，理論を学ぶ目的を明らかにする問題集である．"));
  const tools=node("div","path-tools"),search=node("input","search theory-search"),area=node("select","theory-area"),count=node("p","meta"),list=node("div","theory-list");
  search.type="search";search.placeholder="問題名・理論名・知識名を検索";search.setAttribute("aria-label","理論の問題を検索");search.value=params.get("q")??"";
  area.setAttribute("aria-label","分野");const opt=(v,t)=>{const o=node("option","",t);o.value=v;return o};
@@ -673,11 +673,11 @@ function showTheoryProblems(restore){
    let rendered=false;
    d.addEventListener("toggle",()=>{if(!d.open||rendered)return;rendered=true;
     const field=(title,tex,target=d)=>{target.append(node("h4","web-section-title",title));renderBookText(target,tex,{})};
-    field("問題の背景",p.background);field("問題",p.question);
-    d.append(node("h4","web-section-title","用いる知識"));const refs=node("ul");
-    for(const id of p.refs){const e=entries.get(id),li=node("li"),a=anchor(e.title,webUrl("id",id),"web-citation");bindPreview(a,e);li.append(a);if(notes.get(e.position[0])?.review_status==="draft")li.append(node("span","meta","（草稿）"));refs.append(li)}d.append(refs);
+    field("問題",p.question);
+    const hint=node("details","theory-hint");hint.append(node("summary","","用いる知識（ヒント）"));const refs=node("ul");
+    for(const id of p.refs){const e=entries.get(id),li=node("li"),a=anchor(e.title,webUrl("id",id),"web-citation");bindPreview(a,e);li.append(a);if(notes.get(e.position[0])?.review_status==="draft")li.append(node("span","meta","（草稿）"));refs.append(li)}hint.append(refs);d.append(hint);
     const ans=node("details","web-proof theory-answer");ans.append(node("summary","","解答・考察"));const body=node("div","proof-body");renderBookText(body,p.solution,{});ans.append(body);d.append(ans);ans.addEventListener("toggle",()=>{if(ans.open)fitMath(body)});
-    field("理論の位置付け・目的",p.purpose);fitMath(d);
+    field("問題の背景",p.background);field("理論の位置付け・目的",p.purpose);fitMath(d);
    });
   }
   if(!matches.length)list.append(node("p","muted","一致する問題がありません．"));
