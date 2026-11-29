@@ -1,0 +1,168 @@
+% Web専用草稿．独立査読未了．
+% 所蔵資料を検索したが当該箇所の本文未確認．既出知識による独自の論証．
+\section{条件付き期待値}
+
+% genron:begin K-001832
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000182
+% genron:use K-001690
+% genron:use K-001764
+% genron:use K-000826
+\begin{defn}[条件付き期待値]
+確率空間 $(\Omega,\mathcal F,P)$，部分 $\sigma$-加法族 $\mathcal G\subseteq\mathcal F$，実可積分確率変数 $X$ を取る．$\mathcal G$-可測な実可積分函数 $Y$ が任意の $B\in\mathcal G$ に対して $\int_B Y\,dP=\int_B X\,dP$ を満たすとき，$Y$ を $\mathcal G$ に関する $X$ の条件付き期待値という．これを $\mathbb E[X\mid\mathcal G]$ と記す．以下，条件付き期待値の等式は特に断らない限りほとんど至る所の等式である．
+\end{defn}
+% genron:end K-001832
+
+% genron:begin K-001833
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001832
+% genron:use K-000917
+% genron:use K-000786
+% genron:use K-000873
+% genron:use K-000825
+\begin{prop}[条件付き期待値の存在と一意性]
+任意の実可積分確率変数 $X$ と部分 $\sigma$-加法族 $\mathcal G$ に対して条件付き期待値が存在し，ほとんど至る所の相等を除いて一意である．
+\end{prop}
+\begin{proof}
+$(\Omega,\mathcal G)$ 上で $\mu=P|_{\mathcal G}$，$\nu_\pm(B)=\int_B X^\pm\,dP$ と定める．$\nu_\pm$ は有限非負測度で $\mu$ に関し絶対連続である．\GenronRef{K-000917} により非負可積分な $\mathcal G$-可測密度 $f_\pm$ が存在する．無限値の集合を零に変更し $Y=f_+-f_-$ とすれば定義を満たす．一意性について，二つの解の差を $W$ とする．$B=\{W>0\}\in\mathcal G$ に対して $\int_B W\,dP=0$ なので $P(B)=0$ である．同様に $P(W<0)=0$ となる．
+\end{proof}
+% genron:end K-001833
+
+% genron:begin K-001834
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001833
+% genron:use K-000828
+% genron:use K-000786
+\begin{prop}[条件付き期待値の線形性と単調性]
+実可積分な $X,Z$ と実数 $a,b$ に対して $\mathbb E[aX+bZ\mid\mathcal G]=a\mathbb E[X\mid\mathcal G]+b\mathbb E[Z\mid\mathcal G]$ である．$X\leq Z$ なら $\mathbb E[X\mid\mathcal G]\leq\mathbb E[Z\mid\mathcal G]$ である．また $X$ 自身が $\mathcal G$-可測なら $\mathbb E[X\mid\mathcal G]=X$ である．
+\end{prop}
+\begin{proof}
+線形性と最後の等式は定義の積分等式と一意性による．$X\geq0$ の場合，条件付き期待値 $Y$ に対し $B=\{Y<0\}\in\mathcal G$ と置くと $\int_B Y\,dP=\int_B X\,dP\geq0$ であり，非負積分が零となる条件から $P(B)=0$ である．これを $Z-X$ に適用する．
+\end{proof}
+% genron:end K-001834
+
+% genron:begin K-001835
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001834
+% genron:use K-001765
+\begin{prop}[期待値の保存と絶対値評価]
+$\mathbb E(\mathbb E[X\mid\mathcal G])=\mathbb EX$，$|\mathbb E[X\mid\mathcal G]|\leq\mathbb E[|X|\mid\mathcal G]$，従って $\mathbb E|\mathbb E[X\mid\mathcal G]|\leq\mathbb E|X|$ である．
+\end{prop}
+\begin{proof}
+第一式は $B=\Omega$ として得られる．$-|X|\leq X\leq|X|$ に線形性と単調性を適用すれば第二式を得る．両辺の期待値を取れば第三式を得る．
+\end{proof}
+% genron:end K-001835
+
+% genron:begin K-001836
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001833
+% genron:use K-000760
+% genron:use K-000761
+% genron:use K-000858
+% genron:use K-000828
+\begin{prop}[既知の有界函数の取り出し]
+$U$ を有界な実 $\mathcal G$-可測函数，$X$ を実可積分確率変数とすると $\mathbb E[UX\mid\mathcal G]=U\mathbb E[X\mid\mathcal G]$ である．
+\end{prop}
+\begin{proof}
+$Y=\mathbb E[X\mid\mathcal G]$ と置く．$U$ が $\mathcal G$-可測単函数なら任意の $B\in\mathcal G$ について $\int_B UY\,dP=\int_B UX\,dP$ が定義と線形性から従う．一般には $U$ に各点で収束する一様有界な $\mathcal G$-可測単函数列を取り，$|Y|,|X|$ の定数倍を支配函数として \GenronRef{K-000858} を適用する．一意性から結論を得る．
+\end{proof}
+% genron:end K-001836
+
+% genron:begin K-001837
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001833
+% genron:use K-001834
+\begin{prop}[条件付き期待値の塔の性質]
+$\mathcal H\subseteq\mathcal G\subseteq\mathcal F$ を $\sigma$-加法族とする．実可積分な $X$ に対し $\mathbb E[\mathbb E[X\mid\mathcal G]\mid\mathcal H]=\mathbb E[X\mid\mathcal H]$ であり，$\mathbb E[\mathbb E[X\mid\mathcal H]\mid\mathcal G]=\mathbb E[X\mid\mathcal H]$ である．
+\end{prop}
+\begin{proof}
+第一式の左辺を $Z$ とする．$B\in\mathcal H$ なら $B\in\mathcal G$ であるから $\int_B Z\,dP=\int_B\mathbb E[X\mid\mathcal G]\,dP=\int_B X\,dP$ であり，一意性を適用する．第二式は内側の函数が $\mathcal G$-可測であることによる．
+\end{proof}
+% genron:end K-001837
+
+% genron:begin K-001838
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001833
+% genron:use K-000187
+% genron:use K-000825
+% genron:use K-000828
+\begin{prop}[有限分割に関する条件付き期待値]
+$\Omega=B_1\sqcup\cdots\sqcup B_m$ を可測な有限分割とし，$\mathcal G=\sigma(B_1,\ldots,B_m)$ とする．$P(B_j)>0$ なら $c_j=P(B_j)^{-1}\int_{B_j}X\,dP$，そうでなければ $c_j=0$ と置くと $\mathbb E[X\mid\mathcal G]=\sum_j c_j\mathbf1_{B_j}$ である．
+\end{prop}
+\begin{proof}
+右辺は $\mathcal G$-可測かつ可積分である．$\mathcal G$ の各集合は分割の元の和集合であるから，各 $B_j$ 上の積分の相等を確認すれば足りる．正の確率を持つ元では定義による．零確率の元では両積分が零である．
+\end{proof}
+% genron:end K-001838
+
+% genron:begin K-001839
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001836
+% genron:use K-001768
+% genron:use K-000875
+% genron:use K-000784
+% genron:use K-000858
+% genron:use K-000786
+\begin{prop}[二次可積分条件付き期待値の最良近似]
+$X$ を二次可積分とし $Y=\mathbb E[X\mid\mathcal G]$ と置く．$Y$ は二次可積分であり，任意の二次可積分な $\mathcal G$-可測実函数 $V$ に対して $\mathbb E[(X-V)^2]=\mathbb E[(X-Y)^2]+\mathbb E[(Y-V)^2]$ が成立する．従って $Y$ は平均二乗誤差をほとんど至る所の相等を除いて一意に最小にする．
+\end{prop}
+\begin{proof}
+$U_n=Y\mathbf1_{\{|Y|\leq n\}}$ は有界で $\mathcal G$-可測である．取り出しと期待値の保存より $A_n=\mathbb E[Y^2\mathbf1_{\{|Y|\leq n\}}]=\mathbb E[XU_n]$ である．Cauchy–Schwarzの不等式により $A_n\leq(\mathbb EX^2)^{1/2}A_n^{1/2}$ であり，$A_n\leq\mathbb EX^2$ を得る．単調収束により $\mathbb EY^2\leq\mathbb EX^2$ となる．任意の二次可積分な $\mathcal G$-可測函数 $W$ の切断 $W_n=W\mathbf1_{\{|W|\leq n\}}$ に対して $\mathbb E[(X-Y)W_n]=0$ である．Cauchy–Schwarzと優収束により $W_n\to W$ が二乗平均で成立するので $\mathbb E[(X-Y)W]=0$ となる．$W=Y-V$ と置いて平方を展開すれば等式を得る．最後の項が零となる条件から一意性も従う．
+\end{proof}
+% genron:end K-001839
+
