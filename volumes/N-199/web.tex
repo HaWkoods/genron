@@ -16,6 +16,8 @@
 % genron:use K-001138
 % genron:use K-001520
 % genron:use K-001139
+% genron:use K-000448
+% genron:use K-001426
 \begin{prop}[付値環を支配する局所環の存在]
 体拡大 $L/K$ と $K$ の非Archimedes絶対値の付値環 $A$，極大イデアル $\mathfrak m$ に対し，$A\subseteq B\subseteq L$，$\mathfrak n\cap A=\mathfrak m$ を満たす局所環 $(B,\mathfrak n)$ で，任意の $x\in L^\times$ に対して $x\in B$ 又は $x^{-1}\in B$ が成り立つものが存在する．
 \end{prop}
@@ -36,6 +38,7 @@
 % genron:use K-001665
 % genron:use K-001666
 % genron:use K-000068
+% genron:use K-000267
 \begin{prop}[延長付値環の値群]
 前命題の $B$ に対し $\Gamma=L^\times/B^\times$ を加法記法で表し，$w(x)\geq w(y)$ を $x/y\in B$ により定めると全順序Abel群となる．$w(0)=+\infty$ とすれば $w(x+y)\geq\min(w(x),w(y))$ である．また $B\cap K=A$ であり，$K^\times/A^\times$ は $\Gamma$ に順序を保って埋め込まれる．
 \end{prop}
@@ -54,6 +57,7 @@
 % genron:use K-000024
 % genron:use K-001808
 % genron:use K-001306
+% genron:use K-000927
 \begin{prop}[代数拡大における値群の有理化]
 $L/K$ が代数拡大なら，前項の各 $\gamma\in\Gamma$ に対して $n\gamma=w(a)$ となる正整数 $n$ と $a\in K^\times$ が存在する．従って $|x|_L=|a|_K^{1/n}$ ($x\ne0$，$nw(x)=w(a)$)，$|0|_L=0$ は $K$ の絶対値を延長する非Archimedes絶対値である．
 \end{prop}
@@ -73,6 +77,12 @@ $x\ne0$ が満たす非零多項式関係 $\sum_i c_i x^i=0$ を取る．零で�
 % genron:use K-001662
 % genron:use K-001591
 % genron:use K-000706
+% genron:use K-000929
+% genron:use K-000930
+% genron:use K-000890
+% genron:use K-001210
+% genron:use K-000596
+% genron:use K-000763
 \begin{prop}[Archimedes絶対値の正規化]
 Archimedes絶対値付き体 $K$ は標数零であり，ある $0<s\leq1$ に対して $|q|=|q|_\infty^s$ ($q\in\mathbb Q$) となる．また $\|x\|=|x|^{1/s}$ は $K$ 上の絶対値であり，通常の $\mathbb Q$ の絶対値を延長する．
 \end{prop}
@@ -81,7 +91,7 @@ Archimedes絶対値付き体 $K$ は標数零であり，ある $0<s\leq1$ に�
 \[
  |a|^m\leq C(1+m\log_b a)|b|^{m\log_b a}.
 \]
-$m$ 乗根を取って極限を取ると $|a|\leq |b|^{\log_b a}=a^s$，$s=\log_b|b|>0$ である．逆に $b^m$ を $a$ 進表示し，同じ評価を行う．$|a|\leq1$ なら右辺は $m$ の一次式以下となり $|b|>1$ に反する．従って $|a|>1$ であり，上と役割を交換した不等式から $|a|\geq a^s$ となる．乗法性で全有理数に拡張できる．$|b|\leq b$ より $s\leq1$ である．ここで使う通常の正実数冪及び対数は，正の整数乗根と有理数による上限近似で定義できるものとし，桁数の評価は $b^k\leq a^m<b^{k+1}$ からも直接得られる．次に二項展開と整数係数の絶対値の公式により
+$m$ 乗根を取って極限を取ると $|a|\leq |b|^{\log_b a}=a^s$，$s=\log_b|b|>0$ である．逆に $b^m$ を $a$ 進表示し，同じ評価を行う．$|a|\leq1$ なら右辺は $m$ の一次式以下となり $|b|>1$ に反する．従って $|a|>1$ であり，上と役割を交換した不等式から $|a|\geq a^s$ となる．乗法性で全有理数に拡張できる．$|b|\leq b$ より $s\leq1$ である．ここで $\log_b$ は狭義増加連続函数 $t\mapsto b^t$ の逆函数である．その値域が $(0,\infty)$ 全体となることは $b^n\to\infty$，$b^{-n}\to0$ と中間値の定理から従う．桁数の評価は $b^k\leq a^m<b^{k+1}$ から従う．次に二項展開と整数係数の絶対値の公式により
 \[
  |x+y|^n\leq\sum_{j=0}^n\left(\binom nj\|x\|^j\|y\|^{n-j}\right)^s
  \leq(n+1)(\|x\|+\|y\|)^{ns}.
@@ -104,6 +114,9 @@ $ns$ 乗根を取り $n\to\infty$ とすれば $\|\cdot\|$ の三角不等式が
 % genron:use K-000850
 % genron:use K-000719
 % genron:use K-000720
+% genron:use K-000376
+% genron:use K-000800
+% genron:use K-001755
 \begin{prop}[完備Archimedes体の分類（Ostrowskiの定理）]
 完備Archimedes絶対値付き体は，ある $0<s\leq1$ に対して通常の絶対値の $s$ 乗を入れた $\mathbb R$ 又は $\mathbb C$ と等長体同型である．
 \end{prop}
@@ -155,6 +168,9 @@ $ns$ 乗根を取り $n\to\infty$ とすれば $\|\cdot\|$ の三角不等式が
 % genron:use K-001307
 % genron:use K-001308
 % genron:use K-001190
+% genron:use K-001191
+% genron:use K-001406
+% genron:use K-001408
 \begin{prop}[ノルムによる延長絶対値の表示]
 上の仮定で $n=[L:K]$ とし，$N_{L/K}(x)$ を $L$ 上の $x$ による乗法の $K$ 線形写像の行列式とする．延長絶対値は
 \[

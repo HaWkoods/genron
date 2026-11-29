@@ -13,8 +13,10 @@
 % genron:use K-001736
 % genron:use K-001764
 % genron:use K-000759
+% genron:use K-000929
+% genron:use K-000930
 \begin{defn}[確率変数列の収束]
-同一確率空間上の実確率変数 $X_n,X$ について，$P(X_n\to X)=1$ のとき概収束という．任意の $\varepsilon>0$ で $P(|X_n-X|\geq\varepsilon)\to0$ のとき確率収束という．$p\geq1$ を実数とし，$\mathbb E|X|^p,\mathbb E|X_n|^p<\infty$ かつ $\mathbb E|X_n-X|^p\to0$ のとき $L^p$ 収束という．ここで実数冪は通常の非負実数冪とする．
+同一確率空間上の実確率変数 $X_n,X$ について，$P(X_n\to X)=1$ のとき概収束という．任意の $\varepsilon>0$ で $P(|X_n-X|\geq\varepsilon)\to0$ のとき確率収束という．$p\geq1$ を実数とし，$\mathbb E|X|^p,\mathbb E|X_n|^p<\infty$ かつ $\mathbb E|X_n-X|^p\to0$ のとき $L^p$ 収束という．実数冪は先に定義した非負実数冪を用いる．
 \end{defn}
 % genron:end K-001796
 % genron:begin K-001797
@@ -178,11 +180,16 @@ $X_n$ が $X$ に確率収束し，ある非負確率変数 $Z$ が $\mathbb E Z
 % genron:use K-000017
 % genron:use K-000024
 % genron:use K-001796
+% genron:use K-000816
+% genron:use K-000818
+% genron:use K-000178
+% genron:use K-000850
+% genron:use K-001765
 \begin{example}[概収束とLp収束の相違]
-$\Omega=(0,1]$ 上に一様確率を入れ，$X_n=n\mathbf1_{(0,1/n]}$ とおく．$X_n$ は零に概収束するが $L^1$ 収束しない．
+$\Omega=(0,1]$ 上に，各二進半開区間 $(j/2^k,(j+1)/2^k]$ の確率を $2^{-k}$ とする確率測度を入れ，$X_n=2^n\mathbf1_{(0,2^{-n}]}$ とおく．$X_n$ は零に概収束するが $L^1$ 収束しない．
 \end{example}
 \begin{proof}
-各 $\omega>0$ について十分大きな $n$ で $X_n(\omega)=0$ である．しかし $\mathbb E|X_n|=n(1/n)=1$ である．ここで一様確率とは区間の長さを与えるBorel確率測度をいう．その存在はここでは仮定している（後続のLebesgue測度の構成で実現される）．
+まずこの確率測度を構成する．二進半開区間の有限合併全体は集合代数であり，共通の二進細分における区間数と区間長の積を値とする有限加法的確率 $P_0$ が定まる．これは前測度である．実際，集合代数の減少列 $A_n$ で $P_0(A_n)\geq\varepsilon>0$ と仮定する．各 $A_n$ を有限個の二進半開区間の互いに素な合併として，各区間の左端を十分小さい正の二進有理数だけ右へ移動し，集合代数の元 $D_n\subseteq A_n$ で閉包が $A_n$ に含まれ，$P_0(A_n\setminus D_n)<\varepsilon 2^{-n-1}$ となるものを得る．減少性と有限加法性により $\bigcap_{j=1}^n D_j$ は空でない（その確率は $\varepsilon-\sum_{j=1}^n\varepsilon 2^{-j-1}>0$ 以上である）．従ってコンパクト集合 $\overline{D_j}\subseteq A_j$ の族は有限交叉性を持つので共通点を持つ．よって $\bigcap_n A_n\ne\varnothing$ である．これは空集合への減少列に関する連続性を示し，有限加法性と合わせると前測度性が従う．測度拡張定理により生成加法族に確率測度 $P$ が存在する．この加法族は $(0,1]$ のBorel加法族である（開集合は含まれる二進半開区間の可算合併である）．各 $\omega>0$ に対して十分大きな $n$ で $X_n(\omega)=0$ であるが，$\mathbb E|X_n|=2^n2^{-n}=1$ なので $L^1$ 収束しない．
 \end{proof}
 % genron:end K-001805
 % genron:begin K-001806
@@ -195,10 +202,12 @@ $\Omega=(0,1]$ 上に一様確率を入れ，$X_n=n\mathbf1_{(0,1/n]}$ とおく
 % genron:use K-000017
 % genron:use K-000024
 % genron:use K-001796
+% genron:use K-001805
+% genron:use K-001765
 \begin{example}[確率収束は概収束を導かない]
 同じ一様確率空間上で，各 $k=1,2,\ldots$ に対し区間 $(j/2^k,(j+1)/2^k]$ ($0\leq j<2^k$) の指示函数を順に並べた列を $Y_n$ とする．$Y_n$ は零に確率収束し全ての $p\geq1$ について $L^p$ 収束するが，いずれの点でも零に収束しない．
 \end{example}
 \begin{proof}
-第 $k$ 段階の各函数の非零事象の確率は $2^{-k}$ である．$Y_n^p=Y_n$ だから期待値も $2^{-k}$ であり，$n\to\infty$ で零に収束する．一方各点は各段階でちょうど一つの区間に属するので，無限回値1を取る． この例も一様確率の存在を仮定している．
+第 $k$ 段階の各函数の非零事象の確率は $2^{-k}$ である．$Y_n^p=Y_n$ だから期待値も $2^{-k}$ であり，$n\to\infty$ で零に収束する．一方各点は各段階でちょうど一つの区間に属するので，無限回値1を取る．確率空間は前例で構成したものを用いる．
 \end{proof}
 % genron:end K-001806
