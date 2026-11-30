@@ -184,7 +184,7 @@ Riemann多様体 $(M,g)$ において $|v|_g=\sqrt{g_p(v,v)}$ は各 $T_pM$ 上�
 % genron:use K-002163
 % genron:use K-000968
 % genron:use K-000970
-\begin{defn}[区分的滑らかな曲線と長さ]
+\begin{defn}[区分的 C^1 級曲線と長さ]
 連続写像 $\gamma:[a,b]\to M$ が区分的 $C^1$ 級であるとは，有限分割 $a=t_0<\cdots<t_k=b$ の各閉区間で $C^1$ 級（端点は片側微分）であることをいう．その長さを
 \[
  L_g(\gamma)=\sum_{i=1}^k\int_{t_{i-1}}^{t_i}|\dot\gamma(t)|_g\,dt
@@ -219,6 +219,7 @@ Riemann多様体 $(M,g)$ において $|v|_g=\sqrt{g_p(v,v)}$ は各 $T_pM$ 上�
 % genron:end K-002214
 
 % genron:begin K-002215
+% genron:use K-000709
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -238,7 +239,7 @@ Riemann多様体 $(M,g)$ において $|v|_g=\sqrt{g_p(v,v)}$ は各 $T_pM$ 上�
 \[
  c|T_px(v)|\leq |v|_g\leq C|T_px(v)|
 \]
-が成り立つ．右辺と左辺の座標ベクトルの長さは Euclid ノルムである．
+が成り立つ．座標ベクトルの長さは Euclid ノルムである．
 \end{prop}
 \begin{proof}
 $n=0$ なら任意の正定数でよい．$n\geq1$ とする．$K\times S^{n-1}$ はコンパクトであり，$(p,u)\mapsto\sqrt{u^{\mathsf T}G_x(p)u}$ は連続かつ正である．その像は $\mathbb R$ のコンパクト集合であるから，正の最小値 $c$ と最大値 $C$ を持つ．非零座標ベクトルをそのノルムで割って単位球面上に移せば結論を得る．零ベクトルの場合は自明である．
@@ -246,6 +247,7 @@ $n=0$ なら任意の正定数でよい．$n\geq1$ とする．$K\times S^{n-1}$
 % genron:end K-002215
 
 % genron:begin K-002216
+% genron:use K-002214
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -259,7 +261,7 @@ $n=0$ なら任意の正定数でよい．$n\geq1$ とする．$K\times S^{n-1}$
 % genron:use K-000365
 % genron:use K-002163
 % genron:use K-002213
-\begin{prop}[連結多様体の区分的滑らかな道]
+\begin{prop}[連結多様体の区分的 C^1 級の道]
 連結な滑らかな多様体の任意の二点は区分的 $C^1$ 級曲線によって結ばれる．
 \end{prop}
 \begin{proof}
@@ -289,6 +291,9 @@ $n=0$ なら任意の正定数でよい．$n\geq1$ とする．$K\times S^{n-1}$
 % genron:end K-002217
 
 % genron:begin K-002218
+% genron:use K-000377
+% genron:use K-000376
+% genron:use K-000850
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -352,6 +357,8 @@ $\mathbb R^n$ の標準計量 $g_p(v,w)=\sum_i v_iw_i$ の Riemann距離は通�
 % genron:end K-002219
 
 % genron:begin K-002220
+% genron:use K-001939
+% genron:use K-001938
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
