@@ -276,10 +276,9 @@ try{
  await page.goto(origin+"?note=1&view=web");
  await page.locator(".web-article").waitFor();
  const firstNote=planData.plan.find(n=>n.number===1);
- const firstPart=planData.treatises.find(t=>t.id===firstNote.treatise).part;
- const partNotes=planData.plan.filter(n=>planData.treatises.some(t=>t.id===n.treatise&&t.part===firstPart));
- assert.equal(await page.locator(".web-chapter").count(),1);
- assert.equal(await page.locator(".web-entry").count(),planData.entries.filter(e=>e.position[0]===1).length);
+ const firstMembers=planData.notes.filter(n=>n.treatise===firstNote.treatise);
+ assert.equal(await page.locator(".web-chapter").count(),firstMembers.length);
+ assert.equal(await page.locator(".web-entry").count(),planData.entries.filter(e=>firstMembers.some(n=>n.number===e.position[0])).length);
  assert.equal(await page.locator(".pdf-shell").count(),0);
  const logic=page.locator("#K-000001");
 
@@ -345,21 +344,20 @@ try{
  assert.equal(await page.locator(".pdf-shell").count(),0);
  assert.deepEqual(errors,[],"Web citation navigation errors");
 
- // Each reader page contains one note; check every published note and its entries.
- const partFor=n=>planData.treatises.find(t=>t.id===n.treatise)?.part;
+ // Each reader page contains exactly the published notes in one T classification.
  const fullBrowser=process.env.GENRON_BROWSER_FULL==="1";
  const coveredNotes=new Set();
  const coveredFigures=new Set();
- for(const part of planData.parts){
-  const partMembers=planData.notes.filter(n=>partFor(n)===part.id);
-  for(const representative of partMembers){
-  const members=[representative];
+ for(const treatise of planData.treatises){
+  const members=planData.notes.filter(n=>n.treatise===treatise.id);
+  if(!members.length)continue;
+  const representative=members[0];
   await page.goto(origin+"?note="+representative.number);
   await page.locator("#N-"+representative.number+" .web-entry").first().waitFor();
   const expected=planData.entries.filter(e=>members.some(n=>n.number===e.position[0]));
-  assert.deepEqual(await page.locator(".web-entry").evaluateAll(els=>els.map(e=>e.id).sort()),expected.map(e=>e.id).sort(),"All published entries in "+part.id);
+  assert.deepEqual(await page.locator(".web-entry").evaluateAll(els=>els.map(e=>e.id).sort()),expected.map(e=>e.id).sort(),"All published entries in "+treatise.id);
   const actual=await page.locator(".web-chapter").evaluateAll(els=>els.filter(e=>e.querySelector(".web-entry")).map(e=>Number(e.id.slice(2))).sort((a,b)=>a-b));
-  assert.deepEqual(actual,members.map(n=>n.number).sort((a,b)=>a-b),"All published notes in "+part.id);
+  assert.deepEqual(actual,members.map(n=>n.number).sort((a,b)=>a-b),"All published notes in "+treatise.id);
   for(const n of members){
    coveredNotes.add(n.number);
    assert.equal(await page.locator("#N-"+n.number+" .web-draft-status").count(),n.review_status==="draft"?1:0);
@@ -390,11 +388,12 @@ try{
    assert.ok(f.alt&&f.caption,"Accessible diagram "+f.src);
    if(!coveredFigures.has(f.src)){const response=await page.request.get(origin+f.src);assert.equal(response.status(),200);assert.match(response.headers()["content-type"],/image\/svg\+xml/);assert.ok(await page.evaluate(async src=>{const img=new Image();img.src=src;await img.decode();return img.naturalWidth>0},f.src),"SVG decodes "+f.src);coveredFigures.add(f.src)}
   }
-  // One individual legacy URL per part exercises the common router.
-  await page.goto(origin+"?note="+representative.number+"&view=pdf&page=1");
-  await page.locator("#N-"+representative.number+" .web-entry").first().waitFor();
+  // A second note URL in the same T classification must open the same set of chapters.
+  const alternate=members.at(-1);
+  await page.goto(origin+"?note="+alternate.number+"&view=pdf&page=1");
+  await page.locator("#N-"+alternate.number+" .web-entry").first().waitFor();
+  assert.deepEqual(await page.locator(".web-chapter").evaluateAll(els=>els.map(e=>Number(e.id.slice(2))).sort((a,b)=>a-b)),members.map(n=>n.number).sort((a,b)=>a-b),"Same T page from another note URL");
   assert.equal(await page.locator(".pdf-shell,.web-legacy").count(),0);
- }
  }
  assert.equal(coveredNotes.size,planData.notes.length,"Every public note covered");
  // Verify actual open/close behavior at a narrow viewport and in the related-note reader.
@@ -504,7 +503,7 @@ try{
    }
   }
  }
- console.log("Part-level coverage: "+coveredNotes.size+" notes; "+coveredFigures.size+" figures; exhaustive individual routes: "+fullBrowser);
+ console.log( "T-classification coverage: "+coveredNotes.size+" notes; "+coveredFigures.size+" figures; exhaustive individual routes: "+fullBrowser);
  for(const name of ["statements","notation","examples"]){
   await page.goto(origin+"?note="+name+"&view=pdf&page=1");
   await page.locator(".web-catalogue").waitFor();
