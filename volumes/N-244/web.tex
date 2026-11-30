@@ -1,0 +1,249 @@
+% 2026-12-01 Web専用初稿．所蔵文献検索実施，本文照合・独立査読未了．
+\section{測地線の変分}
+
+% genron:begin K-002632
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002544
+% genron:use K-002545
+\begin{defn}[曲線の変分と変分ベクトル場]
+Riemann 多様体 $(M,g)$ の滑らかな曲線 $\gamma:[a,b]\to M$（$a<b$）に対し，滑らかな写像 $F:(-\epsilon,\epsilon)\times[a,b]\to M$ で $F(0,t)=\gamma(t)$ を満たすものを変分という．$T=\partial_t F$，$V=\partial_s F$ と置き，$J(t)=V(0,t)$ を変分ベクトル場という．全ての $s$ に対し $F(s,a)=\gamma(a)$，$F(s,b)=\gamma(b)$ なら固定端点変分という．
+\end{defn}
+% genron:end K-002632
+
+% genron:begin K-002633
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002632
+% genron:use K-002450
+% genron:use K-002544
+% genron:use K-002552
+\begin{prop}[変分に沿う共変微分の交換公式]
+変分 $F$ に沿う滑らかなベクトル場 $W$ に対し，Levi-Civita 接続から定まる共変微分は
+\[
+D_sT=D_tV,\qquad (D_sD_t-D_tD_s)W=R(V,T)W
+\]
+を満たす．
+\end{prop}
+\begin{proof}
+座標内で $D_i W^k=\partial_i W^k+\Gamma^k_{\ell m}(F)\partial_i F^\ell W^m$（$i=s,t$）と定める．座標変換に関して曲線に沿う共変微分と同じ変換則を満たす．第一式は混合偏微分の交換と $\Gamma^k_{\ell m}=\Gamma^k_{m\ell}$ から従う．第二式について $A_i{}^k_m=\Gamma^k_{\ell m}(F)\partial_i F^\ell$ と置くと，左辺は $(\partial_s A_t-\partial_t A_s+A_sA_t-A_tA_s)W$ である．連鎖律で展開すれば混合偏微分の項は相殺され，残りは曲率の座標表示 $R(V,T)W$ に一致する．座標近傍ごとに成立するので全域で成立する．
+\end{proof}
+% genron:end K-002633
+
+% genron:begin K-002634
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002632
+% genron:use K-002212
+\begin{defn}[曲線のエネルギー]
+滑らかな曲線 $\gamma:[a,b]\to M$ のエネルギーを
+\[
+E(\gamma)=\frac12\int_a^b g(\dot\gamma,\dot\gamma)\,dt
+\]
+と定める．変分 $F$ に対して $E(s)=E(F(s,\cdot))$ と書く．
+\end{defn}
+% genron:end K-002634
+
+% genron:begin K-002635
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002633
+% genron:use K-002634
+% genron:use K-002450
+\begin{prop}[エネルギーの第一変分公式]
+任意の変分について
+\[
+E'(0)=[g(J,\dot\gamma)]_a^b-\int_a^b g(J,D_t\dot\gamma)\,dt
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+コンパクトな積分区間上の滑らかさにより積分を微分できる．計量との両立性及び共変微分の交換公式から $E'(s)=\int_a^b g(D_sT,T)\,dt=\int_a^b g(D_tV,T)\,dt$ となる．積の微分公式 $\partial_t g(V,T)=g(D_tV,T)+g(V,D_tT)$ を積分し，$s=0$ とすればよい．
+\end{proof}
+% genron:end K-002635
+
+% genron:begin K-002636
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002635
+% genron:use K-002545
+\begin{prop}[測地線とエネルギーの停留性]
+曲線 $\gamma$ が測地線であるための必要十分条件は，全ての固定端点変分に対し $E'(0)=0$ となることである．
+\end{prop}
+\begin{proof}
+測地線なら第一変分公式の両項が零になる．逆に $D_t\dot\gamma$ がある内点で零でないとする．その点の近傍で正となる非負の滑らかな函数 $\chi$ を，区間内部にコンパクトな台を持つように取る．その台を曲線が一つの座標近傍に入る区間に限定する．$J=\chi D_t\dot\gamma$ と置く．座標 $x$ において $x(F(s,t))=x(\gamma(t))+s\,T_{\gamma(t)}x(J(t))$ と定め，台の外では $F(s,t)=\gamma(t)$ とする．台のコンパクト性により十分小さい共通の $\epsilon$ が取れ，これは滑らかな固定端点変分となる．第一変分公式から $E'(0)=-\int_a^b\chi|D_t\dot\gamma|_g^2dt<0$ となり矛盾する．従って内点で加速度は零であり，連続性から端点でも零である．
+\end{proof}
+% genron:end K-002636
+
+% genron:begin K-002637
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002633
+% genron:use K-002635
+% genron:use K-002545
+% genron:use K-002553
+\begin{prop}[固定端点変分に対する第二変分公式]
+$\gamma$ が測地線で $F$ が固定端点変分なら
+\[
+E''(0)=\int_a^b\left(|D_tJ|_g^2-g(R(J,\dot\gamma)\dot\gamma,J)\right)\,dt
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+第一変分公式の積分前の表示 $E'(s)=\int_a^b g(D_tV,T)dt$ を再度微分する．交換公式により
+\[
+E''(s)=\int_a^b\{g(D_tD_sV,T)+g(R(V,T)V,T)+g(D_tV,D_tV)\}\,dt.
+\]
+第一項を部分積分すると，固定端点条件によって $D_sV$ も両端で零であり，$s=0$ では $D_tT=0$ なので積分は零になる．曲率の最後の二変数に関する反対称性により $g(R(J,\dot\gamma)J,\dot\gamma)=-g(R(J,\dot\gamma)\dot\gamma,J)$ である．これを代入する．
+\end{proof}
+% genron:end K-002637
+
+% genron:begin K-002638
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002637
+% genron:use K-002552
+\begin{defn}[測地線の指数形式]
+測地線 $\gamma$ に沿う滑らかなベクトル場 $J,W$ で両端において零となるものに対し，
+\[
+I_\gamma(J,W)=\int_a^b\{g(D_tJ,D_tW)-g(R(J,\dot\gamma)\dot\gamma,W)\}\,dt
+\]
+と定める．これを指数形式という．
+\end{defn}
+% genron:end K-002638
+
+% genron:begin K-002639
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002638
+% genron:use K-002553
+% genron:use K-002554
+% genron:use K-002450
+\begin{prop}[指数形式の対称性と非正曲率]
+指数形式は対称双線形形式である．$\gamma$ に沿う全ての断面曲率が非正なら，非零の固定端点ベクトル場 $J$ に対して $I_\gamma(J,J)>0$ となる．
+\end{prop}
+\begin{proof}
+双線形性は各演算の線形性から明らかである．曲率テンソルの対称性により $g(R(J,T)T,W)=g(R(W,T)T,J)$ なので対称性を得る．断面曲率の定義から $J,T$ が一次独立なら $g(R(J,T)T,J)\leq0$ であり，一次従属なら反対称性によって零である．従って $I_\gamma(J,J)\geq\int_a^b|D_tJ|_g^2dt$ である．右辺が零なら連続性により $D_tJ=0$ であり，計量との両立性から $|J|_g^2$ は一定となる．端点で零であるから $J=0$ となる．
+\end{proof}
+% genron:end K-002639
+
+% genron:begin K-002640
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002544
+% genron:use K-002545
+% genron:use K-002552
+\begin{defn}[Jacobi場]
+測地線 $\gamma$ に沿う滑らかなベクトル場 $J$ が
+\[
+D_t^2J+R(J,\dot\gamma)\dot\gamma=0
+\]
+を満たすとき Jacobi 場という．
+\end{defn}
+% genron:end K-002640
+
+% genron:begin K-002641
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002640
+% genron:use K-002633
+\begin{prop}[測地線の変分とJacobi方程式]
+変分 $F$ の各曲線 $t\mapsto F(s,t)$ が測地線であるなら，その変分ベクトル場は Jacobi 場である．
+\end{prop}
+\begin{proof}
+$D_tT=0$ を $s$ で共変微分すると $0=D_sD_tT=D_tD_sT+R(V,T)T=D_t^2V+R(V,T)T$ となる．$s=0$ と置けば主張を得る．
+\end{proof}
+% genron:end K-002641
+
+% genron:begin K-002642
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002638
+% genron:use K-002640
+% genron:use K-002450
+\begin{prop}[Jacobi場と指数形式の核]
+両端で零となる滑らかなベクトル場 $J$ が Jacobi 場であるための必要十分条件は，全ての両端で零となる滑らかなベクトル場 $W$ に対して $I_\gamma(J,W)=0$ となることである．
+\end{prop}
+\begin{proof}
+部分積分と端点条件から
+\[
+I_\gamma(J,W)=-\int_a^b g(D_t^2J+R(J,\dot\gamma)\dot\gamma,W)\,dt
+\]
+である．従って Jacobi 場なら右辺は零である．逆に左辺が全ての $W$ で零なら，$A=D_t^2J+R(J,\dot\gamma)\dot\gamma$ として $W=\chi A$ を取る．ここで $\chi$ は任意の非負の滑らかな函数で台が区間内部にあるものとする．$\int\chi|A|_g^2dt=0$ より内点で $A=0$ となり，連続性から端点でも成立する．
+\end{proof}
+% genron:end K-002642
+
+% genron:begin K-002643
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002641
+% genron:use K-002220
+% genron:use K-002452
+\begin{example}[球面上の非零の固定端点Jacobi場]
+単位球面 $S^n$（$n\ge2$）上で直交する単位ベクトル $p,u,w$ を取り，$\gamma(t)=\cos(t)p+\sin(t)u$（$0\le t\le\pi$）とする．このとき $J(t)=\sin(t)w$ は両端で零となる非零の Jacobi 場である．
+\end{example}
+\begin{proof}
+$F(s,t)=\cos(t)p+\sin(t)(\cos(s)u+\sin(s)w)$ と置く．各曲線は単位速度の大円であり，その Euclid 加速度は $-F$ で球面の法線方向にある．誘導計量の Levi-Civita 接続は Euclid 微分の接方向成分である（計量との両立性と無捩率性から一意性で確認できる）ので，これらは測地線である．両端は $p,-p$ に固定され，$\partial_sF(0,t)=\sin(t)w$ である．測地線の変分と Jacobi 方程式により結論を得る．
+\end{proof}
+% genron:end K-002643
+

@@ -80690,6 +80690,352 @@
       "status": "draft",
       "source": "volumes/N-342/web.tex",
       "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002632",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "曲線の変分と変分ベクトル場",
+      "statement": "Riemann 多様体 $(M,g)$ の滑らかな曲線 $\\gamma:[a,b]\\to M$（$a<b$）に対し，滑らかな写像 $F:(-\\epsilon,\\epsilon)\\times[a,b]\\to M$ で $F(0,t)=\\gamma(t)$ を満たすものを変分という．$T=\\partial_t F$，$V=\\partial_s F$ と置き，$J(t)=V(0,t)$ を変分ベクトル場という．全ての $s$ に対し $F(s,a)=\\gamma(a)$，$F(s,b)=\\gamma(b)$ なら固定端点変分という．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002544",
+        "K-002545"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002633",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "変分に沿う共変微分の交換公式",
+      "statement": "変分 $F$ に沿う滑らかなベクトル場 $W$ に対し，Levi-Civita 接続から定まる共変微分は\n\\[\nD_sT=D_tV,\\qquad (D_sD_t-D_tD_s)W=R(V,T)W\n\\]\nを満たす．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002632",
+        "K-002450",
+        "K-002544",
+        "K-002552"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002634",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "曲線のエネルギー",
+      "statement": "滑らかな曲線 $\\gamma:[a,b]\\to M$ のエネルギーを\n\\[\nE(\\gamma)=\\frac12\\int_a^b g(\\dot\\gamma,\\dot\\gamma)\\,dt\n\\]\nと定める．変分 $F$ に対して $E(s)=E(F(s,\\cdot))$ と書く．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002632",
+        "K-002212"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002635",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "エネルギーの第一変分公式",
+      "statement": "任意の変分について\n\\[\nE'(0)=[g(J,\\dot\\gamma)]_a^b-\\int_a^b g(J,D_t\\dot\\gamma)\\,dt\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002633",
+        "K-002634",
+        "K-002450"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002636",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "測地線とエネルギーの停留性",
+      "statement": "曲線 $\\gamma$ が測地線であるための必要十分条件は，全ての固定端点変分に対し $E'(0)=0$ となることである．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002635",
+        "K-002545"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002637",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "固定端点変分に対する第二変分公式",
+      "statement": "$\\gamma$ が測地線で $F$ が固定端点変分なら\n\\[\nE''(0)=\\int_a^b\\left(|D_tJ|_g^2-g(R(J,\\dot\\gamma)\\dot\\gamma,J)\\right)\\,dt\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002633",
+        "K-002635",
+        "K-002545",
+        "K-002553"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002638",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "測地線の指数形式",
+      "statement": "測地線 $\\gamma$ に沿う滑らかなベクトル場 $J,W$ で両端において零となるものに対し，\n\\[\nI_\\gamma(J,W)=\\int_a^b\\{g(D_tJ,D_tW)-g(R(J,\\dot\\gamma)\\dot\\gamma,W)\\}\\,dt\n\\]\nと定める．これを指数形式という．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002637",
+        "K-002552"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002639",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "指数形式の対称性と非正曲率",
+      "statement": "指数形式は対称双線形形式である．$\\gamma$ に沿う全ての断面曲率が非正なら，非零の固定端点ベクトル場 $J$ に対して $I_\\gamma(J,J)>0$ となる．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002638",
+        "K-002553",
+        "K-002554",
+        "K-002450"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002640",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Jacobi場",
+      "statement": "測地線 $\\gamma$ に沿う滑らかなベクトル場 $J$ が\n\\[\nD_t^2J+R(J,\\dot\\gamma)\\dot\\gamma=0\n\\]\nを満たすとき Jacobi 場という．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002544",
+        "K-002545",
+        "K-002552"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002641",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "測地線の変分とJacobi方程式",
+      "statement": "変分 $F$ の各曲線 $t\\mapsto F(s,t)$ が測地線であるなら，その変分ベクトル場は Jacobi 場である．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002640",
+        "K-002633"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002642",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Jacobi場と指数形式の核",
+      "statement": "両端で零となる滑らかなベクトル場 $J$ が Jacobi 場であるための必要十分条件は，全ての両端で零となる滑らかなベクトル場 $W$ に対して $I_\\gamma(J,W)=0$ となることである．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002638",
+        "K-002640",
+        "K-002450"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002643",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "球面上の非零の固定端点Jacobi場",
+      "statement": "単位球面 $S^n$（$n\\ge2$）上で直交する単位ベクトル $p,u,w$ を取り，$\\gamma(t)=\\cos(t)p+\\sin(t)u$（$0\\le t\\le\\pi$）とする．このとき $J(t)=\\sin(t)w$ は両端で零となる非零の Jacobi 場である．",
+      "assumptions": [],
+      "position": [
+        244,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002641",
+        "K-002220",
+        "K-002452"
+      ],
+      "status": "draft",
+      "source": "volumes/N-244/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
     }
   ],
   "notes": [
@@ -84737,7 +85083,7 @@
       "number": 244,
       "title": "測地線の変分",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         242,
         243
@@ -84746,7 +85092,9 @@
         "第一・第二変分・Jacobi場"
       ],
       "treatise": "T-34",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 245,
