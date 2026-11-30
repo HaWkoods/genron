@@ -1,0 +1,92 @@
+% Web専用草稿．独立査読未了．
+\section{微分多様体}
+
+% genron:begin K-001879
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000947
+% genron:use K-000948
+% genron:use K-000897
+\begin{defn}[微分構造]
+$n$ 次元位相多様体 $M$ の座標近傍の族が $M$ を覆い，任意の二座標の重なりにおける座標変換が $C^1$ 級微分同相であるとき，これを $C^1$ 級座標系という．極大なそのような族を $C^1$ 級微分構造という．
+\end{defn}
+% genron:end K-001879
+
+% genron:begin K-001880
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001879
+% genron:use K-000896
+\begin{prop}[極大座標系の一意性]
+任意の $C^1$ 級座標系は一意の極大 $C^1$ 級座標系に含まれる．
+\end{prop}
+\begin{proof}
+元の各座標と両立する全ての座標を集める．二つの新座標の共通部分の各点では元の座標を介して変換を二つの $C^1$ 級写像の合成と書ける．逆も同様である．従ってこの族は座標系であり，極大性と一意性はその取り方による．
+\end{proof}
+% genron:end K-001880
+
+% genron:begin K-001881
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001880
+\begin{defn}[多様体間の微分可能写像]
+微分多様体間の連続写像 $f:M\to N$ の各点近傍の座標表示 $\psi\circ f\circ\varphi^{-1}$ が $C^1$ 級であるとき $f$ を $C^1$ 級という．逆も $C^1$ 級である全単射を微分同相という．
+\end{defn}
+% genron:end K-001881
+
+% genron:begin K-001882
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001881
+% genron:use K-000896
+\begin{prop}[座標によらない微分可能性]
+微分可能性は座標の選択によらず，$C^1$ 級写像の合成は $C^1$ 級である．
+\end{prop}
+\begin{proof}
+座標表示の左右に座標変換を合成すればよい．連鎖律により結論を得る．
+\end{proof}
+% genron:end K-001882
+
+% genron:begin K-001883
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001879
+% genron:use K-000952
+\begin{example}[球面の微分構造]
+$S^n$ の半球 $\{\pm x_i>0\}$ に第 $i$ 座標を除く座標を入れると $C^1$ 級座標系を得る．
+\end{example}
+\begin{proof}
+逆表示は欠落座標を $\pm\sqrt{1-\sum_{j\ne i}x_j^2}$ として補うので開単位球上で $C^1$ 級である．
+\end{proof}
+% genron:end K-001883
+

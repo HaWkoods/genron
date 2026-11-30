@@ -57897,6 +57897,1533 @@
       "status": "draft",
       "source": "volumes/N-341/web.tex",
       "review": "2026-11-30 初稿・自己点検．独立査読・文献照合・正式CLI未了．"
+    },
+    {
+      "id": "K-001879",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "微分構造",
+      "statement": "$n$ 次元位相多様体 $M$ の座標近傍の族が $M$ を覆い，任意の二座標の重なりにおける座標変換が $C^1$ 級微分同相であるとき，これを $C^1$ 級座標系という．極大なそのような族を $C^1$ 級微分構造という．",
+      "assumptions": [],
+      "position": [
+        33,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000947",
+        "K-000948",
+        "K-000897"
+      ],
+      "status": "draft",
+      "source": "volumes/N-33/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001880",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "極大座標系の一意性",
+      "statement": "任意の $C^1$ 級座標系は一意の極大 $C^1$ 級座標系に含まれる．",
+      "assumptions": [],
+      "position": [
+        33,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001879",
+        "K-000896"
+      ],
+      "status": "draft",
+      "source": "volumes/N-33/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001881",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "多様体間の微分可能写像",
+      "statement": "微分多様体間の連続写像 $f:M\\to N$ の各点近傍の座標表示 $\\psi\\circ f\\circ\\varphi^{-1}$ が $C^1$ 級であるとき $f$ を $C^1$ 級という．逆も $C^1$ 級である全単射を微分同相という．",
+      "assumptions": [],
+      "position": [
+        33,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001880"
+      ],
+      "status": "draft",
+      "source": "volumes/N-33/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001882",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "座標によらない微分可能性",
+      "statement": "微分可能性は座標の選択によらず，$C^1$ 級写像の合成は $C^1$ 級である．",
+      "assumptions": [],
+      "position": [
+        33,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001881",
+        "K-000896"
+      ],
+      "status": "draft",
+      "source": "volumes/N-33/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001883",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "球面の微分構造",
+      "statement": "$S^n$ の半球 $\\{\\pm x_i>0\\}$ に第 $i$ 座標を除く座標を入れると $C^1$ 級座標系を得る．",
+      "assumptions": [],
+      "position": [
+        33,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001879",
+        "K-000952"
+      ],
+      "status": "draft",
+      "source": "volumes/N-33/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001884",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "有限状態一期間市場",
+      "statement": "有限非空状態集合 $\\Omega$ の各点に正の確率を与える．安全資産を基準として割引した $d$ 個の資産の初期価格 $s\\in\\mathbb R^d$ と終端価格 $S(\\omega)\\in\\mathbb R^d$ を取る．保有量 $h$ の零初期費用の利得を $G_h(\\omega)=h\\cdot(S(\\omega)-s)$ とする．",
+      "assumptions": [],
+      "position": [
+        46,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001764"
+      ],
+      "status": "draft",
+      "source": "volumes/N-46/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001885",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "裁定と無裁定",
+      "statement": "全状態で $G_h\\geq0$ かつ少なくとも一状態で $G_h>0$ となる $h$ を裁定といい，そのような $h$ が存在しないことを無裁定という．",
+      "assumptions": [],
+      "position": [
+        46,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001884"
+      ],
+      "status": "draft",
+      "source": "volumes/N-46/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001886",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限状態市場の無裁定条件",
+      "statement": "無裁定と，全状態に正の重み $q_\\omega$ を与え $\\sum q_\\omega=1$，$\\sum q_\\omega S(\\omega)=s$ を満たせることは同値である．",
+      "assumptions": [],
+      "position": [
+        46,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001885",
+        "K-001789",
+        "K-000879"
+      ],
+      "status": "draft",
+      "source": "volumes/N-46/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001887",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "二状態市場",
+      "statement": "終端価格が $u>d$ の二値を取る一資産市場は $d<s<u$ のときかつそのときに限り無裁定である．上昇状態の重みは $(s-d)/(u-d)$ となる．",
+      "assumptions": [],
+      "position": [
+        46,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001886"
+      ],
+      "status": "draft",
+      "source": "volumes/N-46/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001888",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "局所Lipschitz写像と零集合",
+      "statement": "開集合 $U\\subset\\mathbb R^n$ 上の局所Lipschitz写像 $T:U\\to\\mathbb R^n$ は零集合を零集合に写す．",
+      "assumptions": [],
+      "position": [
+        160,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000775",
+        "K-000776",
+        "K-001021"
+      ],
+      "status": "draft",
+      "source": "volumes/N-160/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001889",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "微分同相と可測性",
+      "statement": "開集合間の $C^1$ 級微分同相はLebesgue可測集合及び零集合を双方向に保存する．",
+      "assumptions": [],
+      "position": [
+        160,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001888",
+        "K-000976",
+        "K-001020"
+      ],
+      "status": "draft",
+      "source": "volumes/N-160/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001890",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一変数変数変換",
+      "statement": "開区間間の $C^1$ 級微分同相 $\\phi:I\\to J$ と非負可測函数 $f$ に対して $\\int_J f=\\int_I(f\\circ\\phi)|\\phi'|$ が成立する．",
+      "assumptions": [],
+      "position": [
+        160,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001889",
+        "K-001006",
+        "K-000823",
+        "K-000784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-160/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001891",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一座標変換と正則線形変換",
+      "statement": "第 $i$ 座標のみを変える $C^1$ 級微分同相 $T$ に対する変数変換係数は $|\\partial_iT_i|$ であり，正則線形写像 $A$ の係数は $|\\det A|$ である．",
+      "assumptions": [],
+      "position": [
+        160,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001890",
+        "K-000900",
+        "K-000689",
+        "K-001021"
+      ],
+      "status": "draft",
+      "source": "volumes/N-160/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001892",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "多変数の変数変換公式",
+      "statement": "開集合 $U,V\\subset\\mathbb R^n$ 間の $C^1$ 級微分同相 $\\Phi:U\\to V$ と非負Lebesgue可測函数 $f$ に対し $\\int_V f=\\int_U(f\\circ\\Phi)|\\det D\\Phi|$ が成立する．実又は複素可測函数について絶対可積分性は両辺で同値であり，その場合も等式が成立する．",
+      "assumptions": [],
+      "position": [
+        160,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001891",
+        "K-000978",
+        "K-000896",
+        "K-000784",
+        "K-001020"
+      ],
+      "status": "draft",
+      "source": "volumes/N-160/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001893",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "極座標積分",
+      "statement": "非負可測函数 $f$ について $\\int_{\\mathbb R^2}f=\\int_0^{2\\pi}\\int_0^\\infty f(r\\cos\\theta,r\\sin\\theta)r\\,dr\\,d\\theta$ である．",
+      "assumptions": [],
+      "position": [
+        160,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001892",
+        "K-000900"
+      ],
+      "status": "draft",
+      "source": "volumes/N-160/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001894",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "可換群上の畳込み",
+      "statement": "第二可算局所コンパクトHausdorff可換群 $G$ のHaar測度 $\\mu$ に関し $f,g\\in L^1(G)$ に対し $(f*g)(x)=\\int_G f(y)g(x-y)\\,d\\mu(y)$ と定める（積分不能な零集合上では零とする）．",
+      "assumptions": [],
+      "position": [
+        203,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001034",
+        "K-000932",
+        "K-000900"
+      ],
+      "status": "draft",
+      "source": "volumes/N-203/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001895",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "畳込みのノルム評価",
+      "statement": "畳込みは $L^1$ の同値類上で定まり $\\|f*g\\|_1\\leq\\|f\\|_1\\|g\\|_1$ である．",
+      "assumptions": [],
+      "position": [
+        203,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001894",
+        "K-000900",
+        "K-000901"
+      ],
+      "status": "draft",
+      "source": "volumes/N-203/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001896",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "可換Banach群代数",
+      "statement": "$L^1(G)$ は畳込みを積とする可換Banach代数である．",
+      "assumptions": [],
+      "position": [
+        203,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001895",
+        "K-000936",
+        "K-001041",
+        "K-000901"
+      ],
+      "status": "draft",
+      "source": "volumes/N-203/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001897",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Euclid群の近似単位",
+      "statement": "$G=\\mathbb R^n$ とし $u_\\epsilon=\\mathbf1_{B(0,\\epsilon)}/m(B(0,\\epsilon))$ とする．連続コンパクト台函数 $f$ に対し $u_\\epsilon*f\\to f$ が $L^1$ で成立する．",
+      "assumptions": [],
+      "position": [
+        203,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001895",
+        "K-001021"
+      ],
+      "status": "draft",
+      "source": "volumes/N-203/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001898",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "連続指標と双対群",
+      "statement": "局所コンパクトHausdorff可換群 $G$ から単位円群 $\\mathbb T=\\{z\\in\\mathbb C:|z|=1\\}$ への連続準同型を連続指標という．その全体 $\\widehat G$ を点ごとの積による群とし，コンパクト集合上一様収束の位相を入れる．",
+      "assumptions": [],
+      "position": [
+        207,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000382",
+        "K-000719",
+        "K-000504"
+      ],
+      "status": "draft",
+      "source": "volumes/N-207/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001899",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "双対群の位相群構造",
+      "statement": "$\\widehat G$ はHausdorff可換位相群である．",
+      "assumptions": [],
+      "position": [
+        207,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001898",
+        "K-000720"
+      ],
+      "status": "draft",
+      "source": "volumes/N-207/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001900",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限巡回群の双対",
+      "statement": "$G=\\mathbb Z/n\\mathbb Z$ ($n\\geq1$) に離散位相を入れると $\\widehat G$ は位相群として $G$ に同型である．",
+      "assumptions": [],
+      "position": [
+        207,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001899"
+      ],
+      "status": "draft",
+      "source": "volumes/N-207/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001901",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "評価指標",
+      "statement": "各 $x\\in G$ に対し $\\chi\\mapsto\\chi(x)$ は $\\widehat G$ 上の連続指標であり，$x$ から評価指標への対応は群準同型である．",
+      "assumptions": [],
+      "position": [
+        207,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001899"
+      ],
+      "status": "draft",
+      "source": "volumes/N-207/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001902",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "被覆写像",
+      "statement": "連続全射 $p:E\\to B$ が各 $b\\in B$ に開近傍 $U$ を持ち，$p^{-1}(U)$ が互いに素な開集合の和であり各開集合から $U$ への制限が同相であるとき被覆写像という．",
+      "assumptions": [],
+      "position": [
+        217,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000947"
+      ],
+      "status": "draft",
+      "source": "volumes/N-217/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001903",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "道の持上げ",
+      "statement": "道 $\\alpha:[0,1]\\to B$ と $e\\in p^{-1}(\\alpha(0))$ に対し，$\\widetilde\\alpha(0)=e$，$p\\widetilde\\alpha=\\alpha$ を満たす道はただ一つ存在する．",
+      "assumptions": [],
+      "position": [
+        217,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001902",
+        "K-000801",
+        "K-000366",
+        "K-000262"
+      ],
+      "status": "draft",
+      "source": "volumes/N-217/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001904",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "持上げの一意性",
+      "statement": "連結空間から $B$ への連続写像の二つの持上げが一点で一致すれば全点で一致する．",
+      "assumptions": [],
+      "position": [
+        217,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001902",
+        "K-000366"
+      ],
+      "status": "draft",
+      "source": "volumes/N-217/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001905",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "円周の被覆",
+      "statement": "$p:\\mathbb R\\to S^1$，$p(t)=(\\cos2\\pi t,\\sin2\\pi t)$ は被覆写像である．",
+      "assumptions": [],
+      "position": [
+        217,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001902"
+      ],
+      "status": "draft",
+      "source": "volumes/N-217/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001906",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "特異ホモロジー群",
+      "statement": "位相空間 $X$ の特異鎖複体に対し $H_n(X)=\\ker\\partial_n/\\operatorname{im}\\partial_{n+1}$ と定める．連続写像 $f$ の鎖写像が誘導する準同型を $H_n(f)$ とする．",
+      "assumptions": [],
+      "position": [
+        221,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001842",
+        "K-001843",
+        "K-000538",
+        "K-000539"
+      ],
+      "status": "draft",
+      "source": "volumes/N-221/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001907",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "鎖ホモトピーと誘導写像",
+      "statement": "鎖写像 $f,g:C_\\bullet\\to D_\\bullet$ に対し準同型 $P_n:C_n\\to D_{n+1}$ が $g-f=\\partial P+P\\partial$ を満たせば，両者の誘導するホモロジー写像は等しい．",
+      "assumptions": [],
+      "position": [
+        221,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001906"
+      ],
+      "status": "draft",
+      "source": "volumes/N-221/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001908",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "ホモトピー不変性",
+      "statement": "ホモトピックな連続写像 $f,g:X\\to Y$ は同じ特異ホモロジー写像を誘導する．",
+      "assumptions": [],
+      "position": [
+        221,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001907",
+        "K-001841",
+        "K-000943"
+      ],
+      "status": "draft",
+      "source": "volumes/N-221/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001909",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "可縮空間のホモロジー",
+      "statement": "非空可縮空間の特異ホモロジー群は $H_0\\cong\\mathbb Z$，$H_n=0$ ($n>0$) である．",
+      "assumptions": [],
+      "position": [
+        221,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001908",
+        "K-001844"
+      ],
+      "status": "draft",
+      "source": "volumes/N-221/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001910",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Blichfeldtの格子点補題",
+      "statement": "全階数格子 $\\Lambda\\subset\\mathbb R^n$ の基本半開平行体の体積を $v$ とする．可測集合 $E$ が $m(E)>v$ を満たせば相異なる $x,y\\in E$ で $x-y\\in\\Lambda$ となるものが存在する．",
+      "assumptions": [],
+      "position": [
+        261,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001818",
+        "K-001819",
+        "K-001020",
+        "K-000784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-261/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001911",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Minkowskiの凸体定理",
+      "statement": "原点対称な可測凸集合 $C\\subset\\mathbb R^n$ が $m(C)>2^nv$ を満たすなら非零格子点を含む．",
+      "assumptions": [],
+      "position": [
+        261,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001910",
+        "K-001784",
+        "K-001021"
+      ],
+      "status": "draft",
+      "source": "volumes/N-261/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001912",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト凸体の等号の場合",
+      "statement": "コンパクトな原点対称凸集合 $C$ が $m(C)\\geq2^nv$ を満たすなら非零格子点を含む．",
+      "assumptions": [],
+      "position": [
+        261,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001911",
+        "K-001819"
+      ],
+      "status": "draft",
+      "source": "volumes/N-261/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001913",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "素イデアルに付随する完備化",
+      "statement": "数体 $K$ の整数環 $A$ の非零素イデアル $\\mathfrak p$ に対し局所環 $A_{\\mathfrak p}$ の離散付値を $v_{\\mathfrak p}$ とする．$0<r<1$ を固定して $|x|_{\\mathfrak p}=r^{v_{\\mathfrak p}(x)}$ ($x\\ne0$)，$|0|_{\\mathfrak p}=0$ と定め，完備化を $K_{\\mathfrak p}$ と記す．",
+      "assumptions": [],
+      "position": [
+        265,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001631",
+        "K-001139",
+        "K-001731",
+        "K-001698"
+      ],
+      "status": "draft",
+      "source": "volumes/N-265/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001914",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "数体の完備化の局所体性",
+      "statement": "$K_{\\mathfrak p}$ は非Archimedes局所体であり，剰余体は $A/\\mathfrak p$ と同型である．",
+      "assumptions": [],
+      "position": [
+        265,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001913",
+        "K-001734",
+        "K-001820",
+        "K-001853"
+      ],
+      "status": "draft",
+      "source": "volumes/N-265/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001915",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "分解群と慣性群",
+      "statement": "有限Galois数体拡大 $L/K$ と $L$ の非零素イデアル $\\mathfrak P$ に対し $D_{\\mathfrak P}=\\{\\sigma:\\sigma\\mathfrak P=\\mathfrak P\\}$ を分解群という．その剰余体への作用の核を慣性群 $I_{\\mathfrak P}$ という．",
+      "assumptions": [],
+      "position": [
+        265,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001701",
+        "K-000282"
+      ],
+      "status": "draft",
+      "source": "volumes/N-265/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001916",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "分解群の位数と完備化への作用",
+      "statement": "$\\mathfrak P$ の下の素イデアルを $\\mathfrak p$ とし分岐指数を $e$，剰余次数を $f$ とすると $|D_{\\mathfrak P}|=ef$ である．各分解群の元は $L_{\\mathfrak P}$ の連続体自己同型に一意に延長される．",
+      "assumptions": [],
+      "position": [
+        265,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001913",
+        "K-001915",
+        "K-001702",
+        "K-001732"
+      ],
+      "status": "draft",
+      "source": "volumes/N-265/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001917",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "連続時間の適合過程とマルチンゲール",
+      "statement": "確率空間上の増加する部分 $\\sigma$-加法族族 $(\\mathcal F_t)_{t\\geq0}$ をフィルトレーションという．各 $X_t$ が $\\mathcal F_t$ 可測なら適合という．実可積分な適合過程で $s\\leq t$ に対し $\\mathbb E[X_t\\mid\\mathcal F_s]=X_s$ となるものをマルチンゲールという．",
+      "assumptions": [],
+      "position": [
+        293,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001864",
+        "K-001865",
+        "K-001776"
+      ],
+      "status": "draft",
+      "source": "volumes/N-293/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001918",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "連続時間の停止時刻",
+      "statement": "$\\tau:\\Omega\\to[0,\\infty]$ が各 $t\\geq0$ について $\\{\\tau\\leq t\\}\\in\\mathcal F_t$ を満たすとき停止時刻という．",
+      "assumptions": [],
+      "position": [
+        293,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001917"
+      ],
+      "status": "draft",
+      "source": "volumes/N-293/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001919",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限格子への制限と最大不等式",
+      "statement": "非負連続時間マルチンゲール $X$ と $0=t_0<\\cdots<t_n=T$ について $\\lambda P(\\max_i X_{t_i}\\geq\\lambda)\\leq\\mathbb EX_T$ ($\\lambda>0$) である．",
+      "assumptions": [],
+      "position": [
+        293,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001917",
+        "K-001869"
+      ],
+      "status": "draft",
+      "source": "volumes/N-293/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001920",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "右連続経路の最大不等式",
+      "statement": "非負マルチンゲール $X$ の全経路が右連続なら $\\lambda P(\\sup_{0\\leq t\\leq T}X_t>\\lambda)\\leq\\mathbb EX_T$ である．",
+      "assumptions": [],
+      "position": [
+        293,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001919"
+      ],
+      "status": "draft",
+      "source": "volumes/N-293/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001921",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "上方格子近似",
+      "statement": "停止時刻 $\\tau$ に対し $\\tau_n=2^{-n}\\lceil2^n\\tau\\rceil$（$\\tau=\\infty$ では $\\infty$）は停止時刻であり $\\tau_n\\downarrow\\tau$ である．右連続経路を持つ過程について有限の $\\tau$ 上で $X_{\\tau_n}\\to X_\\tau$ となる．",
+      "assumptions": [],
+      "position": [
+        293,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001918"
+      ],
+      "status": "draft",
+      "source": "volumes/N-293/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001922",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "凸共役と劣微分",
+      "statement": "実ノルム空間 $E$ 上の真凸函数 $f:E\\to\\mathbb R\\cup\\{+\\infty\\}$（有限値を取る点が存在する）に対し $f^*(p)=\\sup_{x\\in E}(p(x)-f(x))$ ($p\\in E^*$) を凸共役という．$f(x)<\\infty$ の点で $\\partial f(x)=\\{p:f(y)\\geq f(x)+p(y-x)\\ \\forall y\\in E\\}$ と定める．",
+      "assumptions": [],
+      "position": [
+        299,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001870",
+        "K-001790"
+      ],
+      "status": "draft",
+      "source": "volumes/N-299/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001923",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Fenchelの不等式と等号条件",
+      "statement": "$f(x)+f^*(p)\\geq p(x)$ であり，$f(x)<\\infty$ なら等号は $p\\in\\partial f(x)$ と同値である．$f^*$ は凸かつ下半連続である．",
+      "assumptions": [],
+      "position": [
+        299,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001922"
+      ],
+      "status": "draft",
+      "source": "volumes/N-299/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001924",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "双共役定理（有限値連続凸函数）",
+      "statement": "有限値連続凸函数 $f:E\\to\\mathbb R$ について $f(x)=\\sup_{p\\in E^*}(p(x)-f^*(p))$ である．",
+      "assumptions": [],
+      "position": [
+        299,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001923",
+        "K-001872"
+      ],
+      "status": "draft",
+      "source": "volumes/N-299/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001925",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "二乗函数の共役",
+      "statement": "Euclid空間で $f(x)=\\|x\\|^2/2$ とすれば $f^*(p)=\\|p\\|^2/2$，$\\partial f(x)=\\{x\\}$ である（内積で双対を同一視する）．",
+      "assumptions": [],
+      "position": [
+        299,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001923"
+      ],
+      "status": "draft",
+      "source": "volumes/N-299/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001926",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "固定端点の積分汎函数",
+      "statement": "$a<b$ とし $L$ を $[a,b]\\times\\mathbb R^2$ の近傍上の $C^1$ 級函数とする．$J(u)=\\int_a^b L(x,u(x),u'(x))\\,dx$ を端点値を固定した $C^1$ 級函数上に定める．許容変分は $h(a)=h(b)=0$ となる $C^1$ 級函数 $h$ である．",
+      "assumptions": [],
+      "position": [
+        305,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001845"
+      ],
+      "status": "draft",
+      "source": "volumes/N-305/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001927",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "第一変分の積分表示",
+      "statement": "$\\delta J(u;h)=\\int_a^b (L_y(x,u,u')h+L_v(x,u,u')h')\\,dx$ である．",
+      "assumptions": [],
+      "position": [
+        305,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001926",
+        "K-000858",
+        "K-000896"
+      ],
+      "status": "draft",
+      "source": "volumes/N-305/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001928",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "変分学の基本補題",
+      "statement": "連続函数 $g:[a,b]\\to\\mathbb R$ が端点で零となる全ての $C^1$ 級函数 $h$ に対し $\\int_a^b gh=0$ を満たすなら $g=0$ である．",
+      "assumptions": [],
+      "position": [
+        305,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001926"
+      ],
+      "status": "draft",
+      "source": "volumes/N-305/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001929",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Euler–Lagrange方程式",
+      "statement": "$u$ が固定端点問題の局所極値で，$x\\mapsto L_v(x,u,u')$ が $C^1$ 級なら $L_y(x,u,u')-\\frac{d}{dx}L_v(x,u,u')=0$ である．",
+      "assumptions": [],
+      "position": [
+        305,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001927",
+        "K-001928",
+        "K-001847",
+        "K-001008"
+      ],
+      "status": "draft",
+      "source": "volumes/N-305/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
+    },
+    {
+      "id": "K-001930",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "二乗速度積分の最小曲線",
+      "statement": "$u(a)=A,u(b)=B$ のもとで $\\int_a^b(u')^2$ は $u(x)=A+(B-A)(x-a)/(b-a)$ において唯一の最小値 $(B-A)^2/(b-a)$ を取る．",
+      "assumptions": [],
+      "position": [
+        305,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001926",
+        "K-001006",
+        "K-000786"
+      ],
+      "status": "draft",
+      "source": "volumes/N-305/web.tex",
+      "review": "2026-11-30 初稿．独立査読未了．"
     }
   ],
   "notes": [
@@ -58445,7 +59972,7 @@
       "number": 33,
       "title": "微分多様体",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         31,
         155
@@ -58454,7 +59981,8 @@
         "微分構造・座標変換・滑らかな写像"
       ],
       "treatise": "T-33",
-      "display_index": 1
+      "display_index": 1,
+      "web_only": true
     },
     {
       "number": 34,
@@ -58660,7 +60188,7 @@
       "number": 46,
       "title": "離散時間金融市場",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         285,
         298
@@ -58669,7 +60197,8 @@
         "ポートフォリオ・無裁定"
       ],
       "treatise": "T-46",
-      "display_index": 1
+      "display_index": 1,
+      "web_only": true
     },
     {
       "number": 47,
@@ -60539,18 +62068,20 @@
       "number": 160,
       "title": "多変数積分の変数変換",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         170,
         164,
         157,
-        99
+        99,
+        150
       ],
       "goals": [
         "Euclid空間のLebesgue積分・Jacobian・変数変換定理"
       ],
       "treatise": "T-23",
-      "display_index": 9
+      "display_index": 9,
+      "web_only": true
     },
     {
       "number": 161,
@@ -61280,17 +62811,19 @@
       "number": 203,
       "title": "畳込みと群環",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         202,
         170,
-        25
+        25,
+        164
       ],
       "goals": [
         "畳込み・L^1群代数・近似単位"
       ],
       "treatise": "T-29",
-      "display_index": 3
+      "display_index": 3,
+      "web_only": true
     },
     {
       "number": 204,
@@ -61344,7 +62877,7 @@
       "number": 207,
       "title": "局所コンパクト可換群の双対",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         202,
         192,
@@ -61354,7 +62887,8 @@
         "連続指標・双対群・双対性入門"
       ],
       "treatise": "T-29",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true
     },
     {
       "number": 208,
@@ -61518,7 +63052,7 @@
       "number": 217,
       "title": "被覆空間",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         31,
         216
@@ -61527,7 +63061,8 @@
         "被覆写像・局所自明性・例"
       ],
       "treatise": "T-31",
-      "display_index": 4
+      "display_index": 4,
+      "web_only": true
     },
     {
       "number": 218,
@@ -61577,7 +63112,7 @@
       "number": 221,
       "title": "特異ホモロジー",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         32,
         208
@@ -61586,7 +63121,8 @@
         "ホモトピー不変性・鎖ホモトピー"
       ],
       "treatise": "T-32",
-      "display_index": 2
+      "display_index": 2,
+      "web_only": true
     },
     {
       "number": 222,
@@ -62208,17 +63744,19 @@
       "number": 261,
       "title": "Minkowskiの定理",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         260,
         164,
-        170
+        170,
+        43
       ],
       "goals": [
         "凸体定理・格子点"
       ],
       "treatise": "T-37",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true
     },
     {
       "number": 262,
@@ -62275,16 +63813,18 @@
       "number": 265,
       "title": "数体の局所化と完備化",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         264,
-        201
+        201,
+        260
       ],
       "goals": [
         "局所体・分解群・慣性群"
       ],
       "treatise": "T-37",
-      "display_index": 9
+      "display_index": 9,
+      "web_only": true
     },
     {
       "number": 266,
@@ -62722,7 +64262,7 @@
       "number": 293,
       "title": "連続時間マルチンゲール",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         290,
         42
@@ -62731,7 +64271,8 @@
         "適合性・停止時刻・収束"
       ],
       "treatise": "T-42",
-      "display_index": 3
+      "display_index": 3,
+      "web_only": true
     },
     {
       "number": 294,
@@ -62814,7 +64355,7 @@
       "number": 299,
       "title": "凸共役と劣微分",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         298
       ],
@@ -62822,7 +64363,8 @@
         "Fenchel共役・劣微分・双共役"
       ],
       "treatise": "T-43",
-      "display_index": 3
+      "display_index": 3,
+      "web_only": true
     },
     {
       "number": 300,
@@ -62903,7 +64445,7 @@
       "number": 305,
       "title": "Euler–Lagrange方程式",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         44,
         150
@@ -62912,7 +64454,8 @@
         "基本補題・変分による方程式"
       ],
       "treatise": "T-44",
-      "display_index": 2
+      "display_index": 2,
+      "web_only": true
     },
     {
       "number": 306,

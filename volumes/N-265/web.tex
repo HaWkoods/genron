@@ -1,0 +1,79 @@
+% Web専用草稿．独立査読未了．
+\section{数体の局所化と完備化}
+
+% genron:begin K-001913
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001631
+% genron:use K-001139
+% genron:use K-001731
+% genron:use K-001698
+\begin{defn}[素イデアルに付随する完備化]
+数体 $K$ の整数環 $A$ の非零素イデアル $\mathfrak p$ に対し局所環 $A_{\mathfrak p}$ の離散付値を $v_{\mathfrak p}$ とする．$0<r<1$ を固定して $|x|_{\mathfrak p}=r^{v_{\mathfrak p}(x)}$ ($x\ne0$)，$|0|_{\mathfrak p}=0$ と定め，完備化を $K_{\mathfrak p}$ と記す．
+\end{defn}
+% genron:end K-001913
+
+% genron:begin K-001914
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001913
+% genron:use K-001734
+% genron:use K-001820
+% genron:use K-001853
+\begin{prop}[数体の完備化の局所体性]
+$K_{\mathfrak p}$ は非Archimedes局所体であり，剰余体は $A/\mathfrak p$ と同型である．
+\end{prop}
+\begin{proof}
+完備化は値群を変えない．任意の完備化の整数環の元は距離1未満で $K$ の元に近似でき，その元は $A_{\mathfrak p}$ に属する．従って剰余体は $A_{\mathfrak p}/\mathfrak p A_{\mathfrak p}\cong A/\mathfrak p$ である．非零の $\mathfrak p$ は非零整数を含む（非零代数的整数の最小多項式の定数項を用いる）．$A$ は有限階数自由 $\mathbb Z$ 加群なので商は有限である．離散性・完備性・有限剰余体による局所体の判定を適用する．
+\end{proof}
+% genron:end K-001914
+
+% genron:begin K-001915
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001701
+% genron:use K-000282
+\begin{defn}[分解群と慣性群]
+有限Galois数体拡大 $L/K$ と $L$ の非零素イデアル $\mathfrak P$ に対し $D_{\mathfrak P}=\{\sigma:\sigma\mathfrak P=\mathfrak P\}$ を分解群という．その剰余体への作用の核を慣性群 $I_{\mathfrak P}$ という．
+\end{defn}
+% genron:end K-001915
+
+% genron:begin K-001916
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001913
+% genron:use K-001915
+% genron:use K-001702
+% genron:use K-001732
+\begin{prop}[分解群の位数と完備化への作用]
+$\mathfrak P$ の下の素イデアルを $\mathfrak p$ とし分岐指数を $e$，剰余次数を $f$ とすると $|D_{\mathfrak P}|=ef$ である．各分解群の元は $L_{\mathfrak P}$ の連続体自己同型に一意に延長される．
+\end{prop}
+\begin{proof}
+素因子への作用は推移的であり，軌道安定化群公式と基本等式 $[L:K]=efg$（$g$ は素因子数）により位数を得る．$\sigma$ は $\mathfrak P$ の各冪を保存するので付値を保存する．完備化の普遍性より等長写像として延長され，体演算の連続性と稠密性により体準同型である．逆元の延長が逆写像を与える．
+\end{proof}
+% genron:end K-001916
+

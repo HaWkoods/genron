@@ -1,0 +1,90 @@
+% Web専用草稿．独立査読未了．
+\section{連続時間マルチンゲール}
+
+% genron:begin K-001917
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001864
+% genron:use K-001865
+% genron:use K-001776
+\begin{defn}[連続時間の適合過程とマルチンゲール]
+確率空間上の増加する部分 $\sigma$-加法族族 $(\mathcal F_t)_{t\geq0}$ をフィルトレーションという．各 $X_t$ が $\mathcal F_t$ 可測なら適合という．実可積分な適合過程で $s\leq t$ に対し $\mathbb E[X_t\mid\mathcal F_s]=X_s$ となるものをマルチンゲールという．
+\end{defn}
+% genron:end K-001917
+
+% genron:begin K-001918
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001917
+\begin{defn}[連続時間の停止時刻]
+$\tau:\Omega\to[0,\infty]$ が各 $t\geq0$ について $\{\tau\leq t\}\in\mathcal F_t$ を満たすとき停止時刻という．
+\end{defn}
+% genron:end K-001918
+
+% genron:begin K-001919
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001917
+% genron:use K-001869
+\begin{prop}[有限格子への制限と最大不等式]
+非負連続時間マルチンゲール $X$ と $0=t_0<\cdots<t_n=T$ について $\lambda P(\max_i X_{t_i}\geq\lambda)\leq\mathbb EX_T$ ($\lambda>0$) である．
+\end{prop}
+\begin{proof}
+有限格子への制限は離散時間マルチンゲールである．離散時間の最大不等式を適用する．
+\end{proof}
+% genron:end K-001919
+
+% genron:begin K-001920
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001919
+\begin{prop}[右連続経路の最大不等式]
+非負マルチンゲール $X$ の全経路が右連続なら $\lambda P(\sup_{0\leq t\leq T}X_t>\lambda)\leq\mathbb EX_T$ である．
+\end{prop}
+\begin{proof}
+二進分割の全時刻と $T$ は稠密であり右連続性により上限はその可算集合上の上限に等しい．有限格子上の最大値が $\lambda$ を越える事象は増加して所要の事象となる．測度の下からの連続性と前命題を用いる．
+\end{proof}
+% genron:end K-001920
+
+% genron:begin K-001921
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001918
+\begin{prop}[上方格子近似]
+停止時刻 $\tau$ に対し $\tau_n=2^{-n}\lceil2^n\tau\rceil$（$\tau=\infty$ では $\infty$）は停止時刻であり $\tau_n\downarrow\tau$ である．右連続経路を持つ過程について有限の $\tau$ 上で $X_{\tau_n}\to X_\tau$ となる．
+\end{prop}
+\begin{proof}
+$\{\tau_n\leq t\}=\{\tau\leq2^{-n}\lfloor2^nt\rfloor\}$ は $\mathcal F_t$ に属する．二進格子は細分されるため単調減少と収束が従い，最後は右連続性による．
+\end{proof}
+% genron:end K-001921
+

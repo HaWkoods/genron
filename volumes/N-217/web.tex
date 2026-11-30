@@ -1,0 +1,76 @@
+% Web専用草稿．独立査読未了．
+\section{被覆空間}
+
+% genron:begin K-001902
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000947
+\begin{defn}[被覆写像]
+連続全射 $p:E\to B$ が各 $b\in B$ に開近傍 $U$ を持ち，$p^{-1}(U)$ が互いに素な開集合の和であり各開集合から $U$ への制限が同相であるとき被覆写像という．
+\end{defn}
+% genron:end K-001902
+
+% genron:begin K-001903
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001902
+% genron:use K-000801
+% genron:use K-000366
+% genron:use K-000262
+\begin{prop}[道の持上げ]
+道 $\alpha:[0,1]\to B$ と $e\in p^{-1}(\alpha(0))$ に対し，$\widetilde\alpha(0)=e$，$p\widetilde\alpha=\alpha$ を満たす道はただ一つ存在する．
+\end{prop}
+\begin{proof}
+均等被覆近傍の逆像による区間の開被覆を取り，Lebesgue数により有限分割の各小区間の像が一つの均等被覆近傍に入るようにする．初期点の属するシートの逆写像を適用し，右端点から次のシートを決める．貼り合わせにより連続である．任意の持上げは各小区間上で連結性により一つのシートに留まるので一意である．
+\end{proof}
+% genron:end K-001903
+
+% genron:begin K-001904
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001902
+% genron:use K-000366
+\begin{prop}[持上げの一意性]
+連結空間から $B$ への連続写像の二つの持上げが一点で一致すれば全点で一致する．
+\end{prop}
+\begin{proof}
+一致する点の近傍では同じシートに値を制限でき単射性から一致する．不一致点では異なるシートに値を制限できる．一致集合とその補集合が開なので連結性を適用する．
+\end{proof}
+% genron:end K-001904
+
+% genron:begin K-001905
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001902
+\begin{example}[円周の被覆]
+$p:\mathbb R\to S^1$，$p(t)=(\cos2\pi t,\sin2\pi t)$ は被覆写像である．
+\end{example}
+\begin{proof}
+各点の一周未満の開弧の逆像は整数平行移動された開区間の非交和であり，各区間上で弧への同相である．
+\end{proof}
+% genron:end K-001905
+
