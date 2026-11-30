@@ -66002,6 +66002,229 @@
       "status": "draft",
       "source": "volumes/N-220/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．Bredon 第III章 §§5–8 の該当箇所を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002145",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "開被覆に付随する鎖複体の短完全列",
+      "statement": "$X=U\\cup V$ を位相空間 $X$ の二つの開集合による被覆とし，$W=U\\cap V$，$\\mathcal U=\\{U,V\\}$ と置く．包含による鎖写像を用いると，\n\\[\n0\\longrightarrow C_\\bullet(W)\\xrightarrow{\\alpha}\n C_\\bullet(U)\\oplus C_\\bullet(V)\n \\xrightarrow{\\beta} C_\\bullet^{\\mathcal U}(X)\\longrightarrow0,\n\\quad\n\\alpha(w)=(w,-w),\\quad\\beta(u,v)=u+v\n\\]\nは鎖複体の短完全列である．",
+      "assumptions": [],
+      "position": [
+        224,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001997",
+        "K-001841",
+        "K-001843",
+        "K-001142",
+        "K-000461"
+      ],
+      "status": "draft",
+      "source": "volumes/N-224/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Topological Manifolds, 2nd ed., Ch. 13, pp. 355–365 のMayer–Vietoris系列と球面計算を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002146",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Mayer–Vietoris系列",
+      "statement": "$X=U\\cup V$ を開被覆，$W=U\\cap V$ とし，包含を $i:W\\to U$，$j:W\\to V$，$k:U\\to X$，$l:V\\to X$ とする．このとき長完全列\n\\[\n\\begin{aligned}\n\\cdots&\\longrightarrow H_n(W)\n \\xrightarrow{(i_*,-j_*)}H_n(U)\\oplus H_n(V)\\\\\n &\\xrightarrow{k_*+l_*}H_n(X)\n \\xrightarrow{\\delta}H_{n-1}(W)\\longrightarrow\\cdots\\\\\n &\\longrightarrow H_0(U)\\oplus H_0(V)\n \\longrightarrow H_0(X)\\longrightarrow0\n\\end{aligned}\n\\]\nが存在する．ここで $H_n$ は整数係数特異ホモロジーである．",
+      "assumptions": [],
+      "position": [
+        224,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002145",
+        "K-002004",
+        "K-001947",
+        "K-001144",
+        "K-001906",
+        "K-000461"
+      ],
+      "status": "draft",
+      "source": "volumes/N-224/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Topological Manifolds, 2nd ed., Ch. 13, pp. 355–365 のMayer–Vietoris系列と球面計算を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002147",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Mayer–Vietoris連結準同型の鎖による表示",
+      "statement": "$n\\geq1$ とする．$[z]\\in H_n(X)$ に対し，小さいサイクル $c=u+v$ が $[z]$ を表し，$u\\in C_n(U)$，$v\\in C_n(V)$ とすると，\n\\[\n \\delta[z]=[\\partial u]=[-\\partial v]\\in H_{n-1}(W)\n\\]\nである．右辺は小さい代表及び分解の選択に依存しない．",
+      "assumptions": [],
+      "position": [
+        224,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002145",
+        "K-002146",
+        "K-001143",
+        "K-002004",
+        "K-001947"
+      ],
+      "status": "draft",
+      "source": "volumes/N-224/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Topological Manifolds, 2nd ed., Ch. 13, pp. 355–365 のMayer–Vietoris系列と球面計算を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002148",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Mayer–Vietoris系列の自然性",
+      "statement": "二つの開被覆 $X=U\\cup V$，$X'=U'\\cup V'$ に対し，連続写像 $f:X\\to X'$ が $f(U)\\subset U'$，$f(V)\\subset V'$ を満たすならば，包含及び $f$ の制限によって誘導される各ホモロジー写像は両 Mayer–Vietoris 系列の対応する写像と可換である．特に\n\\[\n (f|_{U\\cap V})_*\\delta=\\delta' f_* .\n\\]",
+      "assumptions": [],
+      "position": [
+        224,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002145",
+        "K-002146",
+        "K-001145",
+        "K-001843",
+        "K-000277"
+      ],
+      "status": "draft",
+      "source": "volumes/N-224/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Topological Manifolds, 2nd ed., Ch. 13, pp. 355–365 のMayer–Vietoris系列と球面計算を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002149",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "零次特異ホモロジーと道連結成分",
+      "statement": "位相空間 $Y$ の道連結成分全体の集合を $P$ とすれば\n\\[\n H_0(Y)\\simeq\\bigoplus_{D\\in P}\\mathbb Z.\n\\]\nこの同型の下で点 $y$ のホモロジー類は，その属する道連結成分の標準基底元に対応する．",
+      "assumptions": [],
+      "position": [
+        224,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001841",
+        "K-001906",
+        "K-000940",
+        "K-000942",
+        "K-000347"
+      ],
+      "status": "draft",
+      "source": "volumes/N-224/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Topological Manifolds, 2nd ed., Ch. 13, pp. 355–365 のMayer–Vietoris系列と球面計算を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002150",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "球面の特異ホモロジー",
+      "statement": "$S^m=\\{x\\in\\mathbb R^{m+1}:\\|x\\|=1\\}$ とする．$m\\geq1$ に対し\n\\[\n H_n(S^m)\\simeq\n \\begin{cases}\n \\mathbb Z& n=0,\\ m,\\\\\n 0& n\\geq0,\\ n\\ne0,m .\n \\end{cases}\n\\]\nまた $H_0(S^0)\\simeq\\mathbb Z^2$ であり，$n>0$ ならば $H_n(S^0)=0$ である．",
+      "assumptions": [],
+      "position": [
+        224,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002146",
+        "K-002149",
+        "K-001908",
+        "K-001909",
+        "K-001844",
+        "K-001906"
+      ],
+      "status": "draft",
+      "source": "volumes/N-224/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Topological Manifolds, 2nd ed., Ch. 13, pp. 355–365 のMayer–Vietoris系列と球面計算を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002151",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "原点を除いたEuclid空間のホモロジー",
+      "statement": "整数 $m\\geq1$ に対して $H_n(\\mathbb R^m\\setminus\\{0\\})\\simeq H_n(S^{m-1})$ が全ての次数で成立する．特に $m\\geq2$ では零次及び $m-1$ 次の群が $\\mathbb Z$ であり，その他の非負次数では零である．$m=1$ の零次群は $\\mathbb Z^2$ である．",
+      "assumptions": [],
+      "position": [
+        224,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002150",
+        "K-001908"
+      ],
+      "status": "draft",
+      "source": "volumes/N-224/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Topological Manifolds, 2nd ed., Ch. 13, pp. 355–365 のMayer–Vietoris系列と球面計算を照合．独立査読・全原稿CLI検証未了．"
     }
   ],
   "notes": [
@@ -69653,7 +69876,7 @@
       "number": 224,
       "title": "Mayer–Vietoris系列",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         223,
         18
@@ -69662,7 +69885,9 @@
         "長完全列・球面のホモロジー"
       ],
       "treatise": "T-32",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 225,
