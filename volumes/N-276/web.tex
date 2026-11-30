@@ -169,6 +169,8 @@ $\omega(r)=\sup\{\|D_xF(t,x(t)+z)-A(t)\|:t\in I,\ |z|\leq r\}$ とおく．こ�
 % genron:end K-002226
 
 % genron:begin K-002227
+% genron:use K-001006
+% genron:use K-000896
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -190,7 +192,13 @@ $\omega(r)=\sup\{\|D_xF(t,x(t)+z)-A(t)\|:t\in I,\ |z|\leq r\}$ とおく．こ�
 である．
 \end{prop}
 \begin{proof}
-時刻の偏微分は微分方程式そのものにより $F(t,X(t;s,\xi))$ である．初期値の偏微分は \GenronRef{K-002225} により $U(t)$ である．いずれも \GenronRef{K-002226} と $F$ の連続性によって連続である．連続な偏微分から全微分を得る定理を適用すれば結論となる．
+時刻の偏微分は微分方程式そのものにより $F(t,X(t;s,\xi))$ である．初期値の偏微分は \GenronRef{K-002225} により $U(t)$ である．いずれも \GenronRef{K-002226} と $F$ の連続性によって連続である．全微分の存在も直接確認できる．$(t,\xi)$ の近傍の直積を $\mathcal D_s$ 内に取り，増分 $(\tau,h)$ に対し
+\[
+ X(t+\tau;s,\xi+h)-X(t;s,\xi)
+ =[X(t+\tau;s,\xi+h)-X(t+\tau;s,\xi)]
+ +[X(t+\tau;s,\xi)-X(t;s,\xi)]
+\]
+と分ける．第一括弧から $U_\xi(t)h$ を引いた剰余は，線分上の初期値微分の連続性と各成分の積分表示によって $o(|h|)$（$(\tau,h)\to0$ に関して一様）である．第二括弧は時刻の微分の定義によって $F(t,X(t;s,\xi))\tau+o(|\tau|)$ である．従って全体の剰余は $o(|\tau|+|h|)$ であり，表示の全微分が存在する．その連続性は既に示した偏微分の連続性から従う．
 \end{proof}
 % genron:end K-002227
 
