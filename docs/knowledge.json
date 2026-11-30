@@ -70147,6 +70147,499 @@
       "status": "draft",
       "source": "volumes/N-307/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002273",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "統計モデルと推定量",
+      "statement": "可測空間 $(Y,\\mathcal Y)$，空でないパラメータ集合 $\\Theta\\subset\\mathbb R^d$，確率測度の族 $(P_\\theta)_{\\theta\\in\\Theta}$ を取る．この族を統計モデルという．各 $\\theta$ に対し観測列 $(X_i)_{i\\ge1}$ は共通の分布 $P_\\theta$ を持つ独立な確率変数列であると仮定する（その確率空間を $\\theta$ ごとに指定してよい）．Borel可測写像 $T_n:Y^n\\to\\mathbb R^q$ を推定規則，確率変数 $\\widehat t_n=T_n(X_1,\\ldots,X_n)$ を推定量という（$Y^n$ には積加法族を入れる）．推定対象は予め指定した写像 $t:\\Theta\\to\\mathbb R^q$ の値 $t(\\theta)$ である．以下 $\\mathbb P_\\theta,\\mathbb E_\\theta$ は観測列の確率・期待値を表す．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001736",
+        "K-001738",
+        "K-001744",
+        "K-001824"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002274",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "統計的識別可能性と一致性",
+      "statement": "$P_\\theta=P_\\eta$ ならば $t(\\theta)=t(\\eta)$ となるとき，推定対象 $t$ は統計的に識別可能であるという．特に $t(\\theta)=\\theta$ の場合はモデルの識別可能性という．各 $\\theta$ について任意の $\\varepsilon>0$ に対して $\\mathbb P_\\theta(\\|\\widehat t_n-t(\\theta)\\|\\ge\\varepsilon)\\to0$ ならば推定量列は一致性を持つという．各 $\\theta$ のもとで $\\widehat t_n\\to t(\\theta)$ がほとんど確実に成立するならば強一致性を持つという．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002273",
+        "K-001825",
+        "K-001796"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002275",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一致推定の識別可能性",
+      "statement": "一致性を持つ推定量列が存在するならば，推定対象は統計的に識別可能である．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002274",
+        "K-001744",
+        "K-001738"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002276",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "偏りと平均二乗誤差",
+      "statement": "実数値の推定対象 $t(\\theta)$ と二次可積分な実推定量 $T$ について，\n\\[\nb_\\theta(T)=\\mathbb E_\\theta T-t(\\theta),\\qquad\n\\operatorname{MSE}_\\theta(T)=\\mathbb E_\\theta[(T-t(\\theta))^2]\n\\]\nをそれぞれ偏り，平均二乗誤差という．全ての $\\theta$ で $b_\\theta(T)=0$ ならば $T$ は不偏推定量であるという．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002273",
+        "K-001768",
+        "K-001828"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002277",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "平均二乗誤差の分解",
+      "statement": "二次可積分な実推定量 $T$ について\n\\[\n\\operatorname{MSE}_\\theta(T)=\\operatorname{Var}_\\theta(T)+b_\\theta(T)^2.\n\\]\nまた各 $\\theta$ で $\\operatorname{MSE}_\\theta(T_n)\\to0$ なら $T_n$ は一致性を持つ．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002276",
+        "K-002274",
+        "K-001830",
+        "K-001799"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002278",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "標本平均による平均値推定",
+      "statement": "実観測 $X_i$ が独立同分布で期待値 $\\mu_\\theta$，有限分散 $\\sigma_\\theta^2$ を持つとする．標本平均 $\\bar X_n=n^{-1}\\sum_{i=1}^n X_i$ は $\\mu_\\theta$ の不偏かつ強一致な推定量で，\n\\[\n\\operatorname{MSE}_\\theta(\\bar X_n)=\\sigma_\\theta^2/n,\\qquad\n\\mathbb P_\\theta(|\\bar X_n-\\mu_\\theta|\\ge\\varepsilon)\\le\n\\frac{\\sigma_\\theta^2}{n\\varepsilon^2}.\n\\]\n",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002277",
+        "K-001765",
+        "K-001769",
+        "K-001771",
+        "K-001773",
+        "K-001863"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002279",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "不偏性と平均二乗誤差の大小",
+      "statement": "$X_1,\\ldots,X_n$ は独立で値 $1,0$ をそれぞれ確率 $p,1-p$ で取るとする．$p$ の推定量 $T=(\\sum_i X_i+1)/(n+2)$ は一般には不偏でないが，$p=1/2$ において標本平均より平均二乗誤差が真に小さい．また $T$ は強一致である．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002277",
+        "K-002278",
+        "K-001774",
+        "K-001769"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002280",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "経験損失と期待損失",
+      "statement": "空でない決定集合 $A\\subset\\mathbb R^d$ と非負の損失函数 $\\ell:A\\times Y\\to[0,\\infty)$ を取り，各 $a$ に対し $\\ell(a,\\cdot)$ は可測で期待値が有限とする．同分布な観測 $X_i$ の共通分布を $P$ とし，\n\\[\nR(a)=\\int_Y\\ell(a,y)\\,dP(y),\\qquad R_n(a)=\\frac1n\\sum_{i=1}^n\\ell(a,X_i)\n\\]\nを期待損失，経験損失とする．$R_n$ を最小化する決定を経験損失最小化解という．解の存在及び選択の可測性は必要に応じ別に仮定する．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        2,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001828",
+        "K-001766"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002281",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限決定集合における一様な誤差評価",
+      "statement": "$A$ は有限集合，$X_i$ は独立同分布で，各 $a\\in A$ について $\\operatorname{Var}(\\ell(a,X_1))\\le C<\\infty$ とする．\n\\[\n\\mathbb P\\left(\\max_{a\\in A}|R_n(a)-R(a)|\\ge\\varepsilon\\right)\n\\le\\frac{|A|C}{n\\varepsilon^2}\\qquad(\\varepsilon>0).\n\\]\nさらに $\\max_{a\\in A}|R_n(a)-R(a)|\\to0$ がほとんど確実に成立する．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        2,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002280",
+        "K-001773",
+        "K-001771",
+        "K-001746",
+        "K-001863",
+        "K-000749"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002282",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクトな決定集合における一様大数法則",
+      "statement": "$A\\subset\\mathbb R^d$ は空でないコンパクト集合，$X_i$ は独立同分布とする．ある $K\\ge0$ について全ての $a,b\\in A$ と $y\\in Y$ に対し $|\\ell(a,y)-\\ell(b,y)|\\le K\\|a-b\\|$ とし，各 $a$ で $\\ell(a,X_1)$ は二次可積分とする．このとき\n\\[\nD_n=\\sup_{a\\in A}|R_n(a)-R(a)|\\longrightarrow0\n\\]\nがほとんど確実に成立する．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        2,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002280",
+        "K-002281",
+        "K-000744",
+        "K-001863",
+        "K-001765",
+        "K-001736"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002283",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "経験損失最小化の誤差分解",
+      "statement": "期待損失の下限 $R_*=\\inf_{a\\in A}R(a)$，$D_n=\\sup_{a\\in A}|R_n(a)-R(a)|<\\infty$ とする．$\\widehat a_n\\in A$ が $R_n(\\widehat a_n)\\le\\inf_{a\\in A}R_n(a)+e_n$ ($e_n\\ge0$) を満たすなら，\n\\[\n0\\le R(\\widehat a_n)-R_*\\le2D_n+e_n.\n\\]\nさらに $A$ がコンパクト，$R$ が連続で唯一の最小点 $a_*$ を持つ場合，$D_n\\to0$，$e_n\\to0$ なら $\\widehat a_n\\to a_*$ である．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        2,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002280",
+        "K-000800",
+        "K-000850"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002284",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "強凸な経験損失の感度と計算誤差",
+      "statement": "$R,R_n:\\mathbb R^d\\to\\mathbb R$ を $C^1$ 級の $\\mu$-強凸函数 ($\\mu>0$) とし，両者の最小点を $a_*,a_n$ とする．\n\\[\n\\|a_n-a_*\\|\\le\\frac{\\|\\nabla R_n(a_*)-\\nabla R(a_*)\\|}{\\mu}.\n\\]\nさらに $\\nabla R_n$ が $L$-Lipschitz連続なら，歩幅 $1/L$ の勾配法の第 $k$ 反復 $a_{n,k}$ について\n\\[\n\\|a_{n,k}-a_n\\|\\le\n\\sqrt{\\frac{2}{\\mu}(1-\\mu/L)^k(R_n(a_{n,0})-R_n(a_n))}\n\\]\nである（$d\\ge1$，$k\\ge1$）．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        2,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002094",
+        "K-002095",
+        "K-001966",
+        "K-000875"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002285",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "独立検証標本と交差検証",
+      "statement": "観測を推定・決定の選択に使う標本（訓練標本）と，その性能の評価に使う標本（検証標本）に分ける．後者が前者と独立で，訓練標本から決定 $\\widehat a$ を選んだ後，独立同分布な検証観測 $Z_1,\\ldots,Z_m$ に対して $m^{-1}\\sum_j\\ell(\\widehat a,Z_j)$ を計算する方法を独立検証という．標本の添字を $k\\ge2$ 個の空でない部分に分け，各部分を一度ずつ検証に，残りを訓練に使い，得た検証損失を平均する方法を $k$ 分割交差検証という．各部分の大きさが異なる場合は評価の重みを明示する．モデル選択に用いた検証標本とは別に最終評価用標本を設けることができる．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        3,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002280",
+        "K-001744"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002286",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "独立検証の不偏性と誤差",
+      "statement": "有限集合 $A$ に値を取る確率変数 $\\widehat a$ と独立同分布な検証標本 $(Z_j)_{j=1}^m$ が独立であるとする．各 $a\\in A$ について $R(a)=\\mathbb E\\ell(a,Z_1)$，$\\operatorname{Var}(\\ell(a,Z_1))\\le C$ とする．$V_m=m^{-1}\\sum_j\\ell(\\widehat a,Z_j)$ について\n\\[\n\\mathbb E V_m=\\mathbb E R(\\widehat a),\\qquad\n\\mathbb E[(V_m-R(\\widehat a))^2]\\le C/m.\n\\]\n従って $\\mathbb P(|V_m-R(\\widehat a)|\\ge\\varepsilon)\\le C/(m\\varepsilon^2)$ である．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        3,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002285",
+        "K-001765",
+        "K-001767",
+        "K-001771",
+        "K-001773",
+        "K-001772"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002287",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "モデル化誤差と予測誤差",
+      "statement": "真の観測分布を $P$ とし，決定集合 $A$ をより広い決定集合 $B$ の部分集合とする．$R(a)=\\int\\ell(a,y)dP(y)$ は $B$ 上で有限非負とする．$a\\in A$ に対して\n\\[\nR(a)-\\inf_B R\n=(R(a)-\\inf_A R)+(\\inf_A R-\\inf_B R)\n\\]\nである．後者を決定集合 $A$ の選択に伴う近似誤差という．経験損失の近似解に対して，前述の条件のもとで全超過損失は $2D_n+e_n+\\inf_A R-\\inf_B R$ 以下である．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        3,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002283",
+        "K-002280"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002288",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "観測分布の変化による検証の限界",
+      "statement": "観測値 $Y\\in\\{0,1\\}$ に対し $a\\in\\{0,1\\}$ の損失を $\\ell(a,y)=(a-y)^2$ とする．訓練・検証時の分布 $P$ が $Y=0$ に集中し，将来の分布 $Q$ が $Y=1$ に集中する場合，決定 $a=0$ の検証損失は標本数によらず零であるが，将来の期待損失は $1$ である．",
+      "assumptions": [],
+      "position": [
+        340,
+        1,
+        3,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002285",
+        "K-002287",
+        "K-001766"
+      ],
+      "status": "draft",
+      "source": "volumes/N-340/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．M. Taboga (2021), Mean squared error of an estimator（定義・偏りと分散の分解），scikit-learn documentation §3.1（独立検証・交差検証）を照合．所蔵文献は検索のみ．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -75690,7 +76183,7 @@
       "number": 340,
       "title": "推定とモデル検証",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         50,
         288,
@@ -75700,7 +76193,8 @@
         "推定量・誤差・感度・検証"
       ],
       "treatise": "T-50",
-      "display_index": 2
+      "display_index": 2,
+      "web_only": true
     },
     {
       "number": 341,
