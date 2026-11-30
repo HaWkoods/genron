@@ -1,0 +1,326 @@
+% Web専用草稿．2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．
+\section{多様体の向き}
+
+本節では接空間の最高次外冪による向きを扱う．局所ホモロジーによる向きとの同値性は扱わない．境界の符号は外向き先頭の規約による．
+
+% genron:begin K-002192
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001506
+% genron:use K-001508
+\begin{defn}[実線形空間の向き]
+有限次元実線形空間 $V$ の次元を $n$ とする．一次元空間 $\bigwedge^n V$ の非零元を正の実数倍によって同一視した二つの同値類の一方を $V$ の向きという．$n\geq1$ の場合，順序付き基底 $(v_1,\ldots,v_n)$ が正であるとは $v_1\wedge\cdots\wedge v_n$ が指定された類に属することをいう．$n=0$ でも $\bigwedge^0 V=\mathbb R$ の二つの半直線のいずれかを指定し，符号 $\pm1$ で表す．
+\end{defn}
+% genron:end K-002192
+
+% genron:begin K-002193
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002192
+% genron:use K-001508
+% genron:use K-001400
+% genron:use K-002180
+\begin{prop}[最高次共変形式と基底による向き]
+二つの順序付き基底が同じ向きを定めるための必要十分条件は基底変換の行列式が正であることである（$n\geq1$）．非零最高次共変形式 $\lambda\in\bigwedge^n V^*$ は，$\lambda$ が正の値を取る $\bigwedge^n V$ の半直線を指定することによって向きを定める．二つの非零最高次形式が同じ向きを定めることは，その一方が他方の正の実数倍であることと同値である．後二者は $n=0$ にも適用する．
+\end{prop}
+\begin{proof}
+基底外積の比は \GenronRef{K-001508} の展開により基底変換の行列式である．\GenronRef{K-001400} により最高次共変形式は $\bigwedge^n V$ 上の線形汎函数とみなせる．非零汎函数は一次元空間上で同型であるから，正値集合は二つの半直線の一方である．二つの汎函数の比が正であることと正値集合の一致とは同値である．
+\end{proof}
+% genron:end K-002193
+
+% genron:begin K-002194
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000951
+% genron:use K-002163
+% genron:use K-002164
+\begin{defn}[境界付き滑らかな多様体]
+$n\geq1$ とする．$\mathbb H^n=\{x\in\mathbb R^n:x^n\geq0\}$ の相対開集合上の写像が滑らかであるとは，各点の近傍で Euclid 空間の開集合上の滑らかな写像の制限であることをいう．境界付き位相多様体の半空間座標系で，座標変換とその逆がこの意味で滑らかなものの極大な族を境界付き滑らかな微分構造といい，これを備える空間を境界付き滑らかな多様体という．写像の滑らかさも局所座標で同じ延長条件により定める．境界のない正次元多様体もこの枠組みに含める．
+\end{defn}
+% genron:end K-002194
+
+% genron:begin K-002195
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002194
+% genron:use K-000896
+% genron:use K-002164
+% genron:use K-000951
+% genron:use K-000476
+% genron:use K-000947
+\begin{prop}[境界点の不変性と境界の微分構造]
+境界付き滑らかな多様体における座標像の条件 $x^n=0$ は座標によらない．その点全体を $\partial M$，補集合を $M^\circ$ と書く．$\partial M$ は閉集合であり，座標の最初の $n-1$ 成分への制限によって境界のない $(n-1)$ 次元滑らかな多様体となる．$M^\circ$ は境界のない開部分多様体である．
+\end{prop}
+\begin{proof}
+相対開集合上で一致する二つの滑らかな延長は内部で微分も一致し，内部の稠密性と微分の連続性によって境界でも一致する．高階微分も同様である．座標変換と逆変換の合成に連鎖律を適用すれば境界でも微分は可逆である．点 $a$ における半空間内の片側滑らかな曲線の右速度全体は $a^n>0$ の場合 $\mathbb R^n$，$a^n=0$ の場合 $\{v:v^n\geq0\}$ である．後者では最終成分が非負の函数で零から出発するため右微分は非負であり，その条件を満たす速度は直線によって実現できる．座標変換の可逆微分はこれらの速度集合を全単射で移す．全空間と真の半空間は線形同型によって移り合わないので，境界条件は不変である．各座標で境界は相対閉集合であり，境界上の座標変換は滑らかな延長を超平面に制限して最初の $n-1$ 成分を取れば得られる．逆も同様である．相対位相の Hausdorff 性と第二可算性から境界の微分構造を得る．内部は通常の開集合を座標像とする．極大座標系の一意性と滑らかな写像の合成も局所延長と \GenronRef{K-002164} の論証による．
+\end{proof}
+% genron:end K-002195
+
+% genron:begin K-002196
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002195
+% genron:use K-001954
+% genron:use K-001955
+% genron:use K-002028
+% genron:use K-002029
+% genron:use K-000896
+\begin{prop}[境界点の接空間と外向き方向]
+境界付き多様体の半空間座標の速度空間 $\mathbb R^n$ を座標変換の微分によって同一視して $n$ 次元接空間 $T_pM$ を定める．包含 $j:\partial M\hookrightarrow M$ の接写像は単射であり，その像 $T_p\partial M$ は境界座標における $v^n=0$ に対応する．$v^n<0$ のベクトルを外向き，$v^n>0$ を内向きという．この条件は境界座標によらない．
+\end{prop}
+\begin{proof}
+延長の微分の一意性と連鎖律により座標変換の微分は可逆で余サイクル条件を満たす．\GenronRef{K-002029} と同様の貼り合わせによって接束を得る（全空間の局所座標は半空間と線形空間の積を座標像とする）．内部では従来の接空間に一致する．境界では片側曲線の速度集合は接空間そのものではなく，その閉半空間である．包含の座標表示は $x'\mapsto(x',0)$ であり，その微分は単射である．境界座標変換の微分は \GenronRef{K-002195} の速度半空間を保存し，その負半空間との共通部分である超平面も保存する．従って微分の最終成分は $v^n$ の正の定数倍であり，外向き及び内向きの条件が保存される．滑らかな写像の接写像も局所延長の微分によって定まり，連鎖律が成立する．
+\end{proof}
+% genron:end K-002196
+
+% genron:begin K-002197
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002192
+% genron:use K-002193
+% genron:use K-002194
+% genron:use K-002196
+\begin{defn}[微分多様体の向き]
+正次元の滑らかな多様体 $M$（境界付きでもよい）の各点 $p$ に $T_pM$ の向きを指定する．各点のある座標近傍において指定と座標基底の向きの比の符号が一定となるとき，これを $M$ の向きという．向きが存在するとき向き付け可能といい，向きを指定したものを向き付き多様体という．零次元多様体では各点の符号 $\pm1$ の任意の指定を向きという．
+\end{defn}
+% genron:end K-002197
+
+% genron:begin K-002198
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002197
+% genron:use K-002193
+% genron:use K-002196
+% genron:use K-000365
+\begin{prop}[座標変換の符号による向き付け]
+正次元多様体が向き付け可能であるための必要十分条件は，座標近傍の被覆 $(U_i,\varphi_i)$ と符号 $\varepsilon_i=\pm1$ が存在し，重なりの全点で
+\[
+ \operatorname{sgn}\det D(\varphi_i\circ\varphi_j^{-1})=\varepsilon_i\varepsilon_j
+\]
+が成立することである．境界のない正次元の場合は全ての $\varepsilon_i$ を $1$ とできる．空でない連結な向き付け可能多様体の向きはちょうど二つである．
+\end{prop}
+\begin{proof}
+座標基底の向きの比は \GenronRef{K-002193} により座標変換の行列式の符号である．従って指定の局所符号の整合条件は上の等式に等しい．境界のない場合，負の座標を一座標の符号反転と合成すればよい．一次元境界座標では半空間の反転が許されないので符号を指定する方式を維持する．二つの向きの比は共通の十分小さい連結座標近傍において一定である（変換の行列式は連続かつ非零である）．よって連結空間では一定であり，逆向きも向きの定義を満たす．零次元の空でない連結多様体は一点なので結論は同様である．
+\end{proof}
+% genron:end K-002198
+
+% genron:begin K-002199
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002194
+% genron:use K-002196
+% genron:use K-002182
+% genron:use K-002183
+% genron:use K-002184
+% genron:use K-002185
+% genron:use K-002186
+% genron:use K-002187
+% genron:use K-002188
+\begin{prop}[境界付き多様体上の微分形式]
+境界付き多様体においても $\Omega^k(M)$ を外冪余接束の滑らかな切断として定義でき，局所表示は $\sum_I a_I\,dx^I$ である．係数の滑らかさは半空間からの局所延長の意味である．外積・引戻し・最高次形式の座標変換について境界のない場合と同じ公式が成立する．
+\end{prop}
+\begin{proof}
+座標変換の微分は滑らかな行列函数であり，双対と外冪の変換函数も滑らかである（逆行列は行列式による除法，外冪は小行列式による）．従って外冪余接束の局所自明化が得られる．\GenronRef{K-002184}，\GenronRef{K-002185}，\GenronRef{K-002187} の論証は局所係数の和・積・合成及び連鎖律のみを用いるから，局所延長の意味でも成立する．最高次の変換公式も同じ外積の展開による．
+\end{proof}
+% genron:end K-002199
+
+% genron:begin K-002200
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002194
+% genron:use K-002195
+% genron:use K-002167
+% genron:use K-000479
+% genron:use K-000374
+% genron:use K-000377
+% genron:use K-000850
+\begin{prop}[境界付き多様体の滑らかな分割の一]
+境界付き滑らかな多様体（境界のない場合も含む）の任意の開被覆に対し，非負滑らかな函数の局所有限な台を持つ族 $(\rho_j)$ で，$\sum_j\rho_j=1$ かつ各 $\rho_j$ の台が被覆の一元に含まれるものが存在する．
+\end{prop}
+\begin{proof}
+まず指定された開近傍内にコンパクトな台を持ち，点の近傍で $1$ となる非負滑らかな函数が存在する．境界座標では \GenronRef{K-002167} の Euclid 空間内の切断函数を半空間に制限すればよい．相対閉球が座標像に含まれるよう半径を選べば台はコンパクトであり，座標域外への零延長も滑らかである．
+
+各点がコンパクトな閉包を持つ開近傍を持ち，第二可算性からそのような近傍の可算被覆 $(V_j)_{j\geq1}$ が得られる．有限なら繰り返す．コンパクト集合 $K_j$ を $K_{j-1}\cup\overline{V_j}\subset\operatorname{Int}K_j$ となるように帰納的に選ぶ．実際，左辺のコンパクト集合を比較的コンパクトな開近傍の有限個で覆い，それらの閉包の和を取ればよい．$K_0=K_{-1}=\varnothing$ と置く．$A_j=K_j\setminus\operatorname{Int}K_{j-1}$ はコンパクトであり，開集合 $W_j=\operatorname{Int}K_{j+1}\setminus K_{j-2}$ に含まれる．$A_j$ の各点について元の被覆の一元と $W_j$ の共通部分内に台を持つ切断函数を取り，有限個の正値近傍で $A_j$ を覆う．対応する函数を $\chi_{j,a}$ とする．任意の点はある $\operatorname{Int}K_m$ に属し，$j\geq m+2$ の函数の台はそこに交わらない．各 $j$ で函数は有限個なので台は局所有限である．$A_j$ の和は $M$ だから $s=\sum_{j,a}\chi_{j,a}$ は至る所正で滑らかであり，$\rho_{j,a}=\chi_{j,a}/s$ とすればよい．零次元では各一点の指示函数を用いる．空多様体では空族を用いる．
+\end{proof}
+% genron:end K-002200
+
+% genron:begin K-002201
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002193
+% genron:use K-002197
+% genron:use K-002198
+% genron:use K-002199
+% genron:use K-002200
+% genron:use K-002184
+% genron:use K-002188
+\begin{prop}[最高次微分形式による向き付け]
+滑らかな $n$ 次元多様体 $M$（境界付きでもよい）が向き付け可能であるための必要十分条件は，至る所零でない最高次形式 $\omega\in\Omega^n(M)$ が存在することである．これを向き形式という．指定された向きを与える二つの向き形式の比は至る所正の滑らかな函数である．
+\end{prop}
+\begin{proof}
+向き形式が存在すれば \GenronRef{K-002193} により各点で向きを指定する．局所表示 $\omega=a\,dx^1\wedge\cdots\wedge dx^n$ の係数 $a$ は連続かつ非零なので符号が局所一定である．逆に向きが与えられたとする．各座標近傍 $U_i$ で指定された向きを与える局所形式 $\omega_i=\varepsilon_i dx^1\wedge\cdots\wedge dx^n$ を取る．\GenronRef{K-002200} による分割の一 $(\rho_j)$ の各台を含む座標域を $U_{i(j)}$ とし，函数倍を外側に零延長して
+\[
+ \omega=\sum_j\rho_j\omega_{i(j)}
+\]
+と置く．局所有限性から滑らかである．各点では同じ向きを与える正の半直線上の元の非負線形結合であり，係数の少なくとも一つが正なので非零である．零次元では点ごとの符号を函数値に取る．二つの向き形式の比は局所的には非零係数函数の商であり，同じ向きを与えるなら正である．
+\end{proof}
+% genron:end K-002201
+
+% genron:begin K-002202
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002196
+% genron:use K-002197
+% genron:use K-002193
+% genron:use K-002195
+\begin{prop}[境界の誘導された向き]
+向き付き境界付き $n$ 次元多様体 $M$（$n\geq1$）の境界には自然な向きが定まる．$p\in\partial M$ で外向きの $\nu\in T_pM$ を取り，$\xi\in\bigwedge^{n-1}T_p\partial M$ が正の向きに属することを $\nu\wedge\xi$ が $T_pM$ で正の向きに属することによって定める．この指定は $\nu$ に依存しない．境界座標 $x^n\geq0$ において $M$ の向きの符号が $\varepsilon$ なら，境界座標 $(x^1,\ldots,x^{n-1})$ に対する符号は $(-1)^n\varepsilon$ である．
+\end{prop}
+\begin{proof}
+二つの外向きベクトル $\nu,\nu'$ について，境界座標の最終成分の比を $c=\nu'^n/\nu^n>0$ と置けば $\nu'=c\nu+w$，$w\in T_p\partial M$ と書ける．最高次外冪の元 $\xi$ について $w\wedge\xi=0$ だから $\nu'\wedge\xi=c(\nu\wedge\xi)$ である．よって指定は外向きベクトルの選択によらない．$\nu=-\partial_n$ と取れば
+\[
+ (-\partial_n)\wedge\partial_1\wedge\cdots\wedge\partial_{n-1}
+ =(-1)^n\partial_1\wedge\cdots\wedge\partial_n
+\]
+であり，符号公式が従う．符号は局所一定なので境界の向きの条件を満たす．$n=1$ でも空の外積を $1$ として同じ公式を用いる．
+\end{proof}
+% genron:end K-002202
+
+% genron:begin K-002203
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002196
+% genron:use K-002199
+% genron:use K-002200
+% genron:use K-002201
+% genron:use K-002202
+% genron:use K-002189
+\begin{prop}[境界の向き形式と外向きベクトル場]
+境界に沿って滑らかな外向きベクトル場 $\nu$ が存在する．$M$ の向き形式 $\omega$ に対し
+\[
+ \beta_p(v_1,\ldots,v_{n-1})=\omega_p(\nu_p,v_1,\ldots,v_{n-1})
+\]
+と置けば，$\beta$ は誘導された向きを与える境界の向き形式である．ここで $v_i$ は包含の接写像によって $T_pM$ の元とみなす．
+\end{prop}
+\begin{proof}
+境界座標内で $-\partial_n$ は滑らかな外向き場である．境界自身の滑らかな分割の一を \GenronRef{K-002200} によって取り，局所場の函数倍を零延長して和を取れば，境界に沿う接束の滑らかな切断となる．各点において外向き半空間内のベクトルの非負結合で係数の和は $1$ なので外向きである．$\beta$ は局所係数の積和により滑らかであり，境界接空間の基底と $\nu_p$ は全接空間の基底をなすため非零である．\GenronRef{K-002202} の定義から誘導された向きと一致する．
+\end{proof}
+% genron:end K-002203
+
+% genron:begin K-002204
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002194
+% genron:use K-002202
+\begin{example}[閉区間の境界の符号]
+$a<b$ とし，閉区間 $[a,b]$ に増加方向の向きを入れる．境界 $\{a,b\}$ の誘導された向きは $a$ が $-1$，$b$ が $+1$ である．
+\end{example}
+\begin{proof}
+左端の境界座標は $x-a$，右端の境界座標は $b-x$ と取れる．外向きベクトルはそれぞれ負方向と正方向である．\GenronRef{K-002202} の外向き先頭の規約を零次元の符号に適用する．
+\end{proof}
+% genron:end K-002204
+
+% genron:begin K-002205
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002024
+% genron:use K-002180
+% genron:use K-002183
+% genron:use K-002201
+% genron:use K-002202
+\begin{example}[球面の向き形式]
+単位球面 $S^n\subset\mathbb R^{n+1}$（$n\geq1$）は向き付け可能である．
+\[
+ \omega_p(v_1,\ldots,v_n)=\det(p,v_1,\ldots,v_n)
+\]
+は $S^n$ 上の向き形式であり，単位閉球の標準向きから誘導される境界の向きと一致する．
+\end{example}
+\begin{proof}
+\GenronRef{K-002024} から $T_pS^n=p^\perp$ である．その基底と $p$ は全空間の基底となるので行列式は非零である．係数は座標函数及び接写像の成分の多項式であり滑らかである．単位閉球は境界付き滑らかな多様体である．境界点で非零な座標 $x^i$ を選び，残りの $n$ 座標と $1-\sum_j(x^j)^2$ を新座標に取れば，欠けた座標は符号を固定した平方根で滑らかに復元され，最後の座標は非負である．球面上のベクトル $p$ は外向きである（最後の座標函数の方向微分は $-2$ である）．よって境界の向きの定義から一致が従う．
+\end{proof}
+% genron:end K-002205
+

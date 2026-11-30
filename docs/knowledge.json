@@ -67527,6 +67527,453 @@
       "status": "draft",
       "source": "volumes/N-234/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002192",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "実線形空間の向き",
+      "statement": "有限次元実線形空間 $V$ の次元を $n$ とする．一次元空間 $\\bigwedge^n V$ の非零元を正の実数倍によって同一視した二つの同値類の一方を $V$ の向きという．$n\\geq1$ の場合，順序付き基底 $(v_1,\\ldots,v_n)$ が正であるとは $v_1\\wedge\\cdots\\wedge v_n$ が指定された類に属することをいう．$n=0$ でも $\\bigwedge^0 V=\\mathbb R$ の二つの半直線のいずれかを指定し，符号 $\\pm1$ で表す．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001506",
+        "K-001508"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002193",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "最高次共変形式と基底による向き",
+      "statement": "二つの順序付き基底が同じ向きを定めるための必要十分条件は基底変換の行列式が正であることである（$n\\geq1$）．非零最高次共変形式 $\\lambda\\in\\bigwedge^n V^*$ は，$\\lambda$ が正の値を取る $\\bigwedge^n V$ の半直線を指定することによって向きを定める．二つの非零最高次形式が同じ向きを定めることは，その一方が他方の正の実数倍であることと同値である．後二者は $n=0$ にも適用する．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002192",
+        "K-001508",
+        "K-001400",
+        "K-002180"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002194",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "境界付き滑らかな多様体",
+      "statement": "$n\\geq1$ とする．$\\mathbb H^n=\\{x\\in\\mathbb R^n:x^n\\geq0\\}$ の相対開集合上の写像が滑らかであるとは，各点の近傍で Euclid 空間の開集合上の滑らかな写像の制限であることをいう．境界付き位相多様体の半空間座標系で，座標変換とその逆がこの意味で滑らかなものの極大な族を境界付き滑らかな微分構造といい，これを備える空間を境界付き滑らかな多様体という．写像の滑らかさも局所座標で同じ延長条件により定める．境界のない正次元多様体もこの枠組みに含める．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000951",
+        "K-002163",
+        "K-002164"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002195",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "境界点の不変性と境界の微分構造",
+      "statement": "境界付き滑らかな多様体における座標像の条件 $x^n=0$ は座標によらない．その点全体を $\\partial M$，補集合を $M^\\circ$ と書く．$\\partial M$ は閉集合であり，座標の最初の $n-1$ 成分への制限によって境界のない $(n-1)$ 次元滑らかな多様体となる．$M^\\circ$ は境界のない開部分多様体である．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002194",
+        "K-000896",
+        "K-002164",
+        "K-000951",
+        "K-000476",
+        "K-000947"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002196",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "境界点の接空間と外向き方向",
+      "statement": "境界付き多様体の半空間座標の速度空間 $\\mathbb R^n$ を座標変換の微分によって同一視して $n$ 次元接空間 $T_pM$ を定める．包含 $j:\\partial M\\hookrightarrow M$ の接写像は単射であり，その像 $T_p\\partial M$ は境界座標における $v^n=0$ に対応する．$v^n<0$ のベクトルを外向き，$v^n>0$ を内向きという．この条件は境界座標によらない．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002195",
+        "K-001954",
+        "K-001955",
+        "K-002028",
+        "K-002029",
+        "K-000896"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002197",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "微分多様体の向き",
+      "statement": "正次元の滑らかな多様体 $M$（境界付きでもよい）の各点 $p$ に $T_pM$ の向きを指定する．各点のある座標近傍において指定と座標基底の向きの比の符号が一定となるとき，これを $M$ の向きという．向きが存在するとき向き付け可能といい，向きを指定したものを向き付き多様体という．零次元多様体では各点の符号 $\\pm1$ の任意の指定を向きという．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002192",
+        "K-002193",
+        "K-002194",
+        "K-002196"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002198",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "座標変換の符号による向き付け",
+      "statement": "正次元多様体が向き付け可能であるための必要十分条件は，座標近傍の被覆 $(U_i,\\varphi_i)$ と符号 $\\varepsilon_i=\\pm1$ が存在し，重なりの全点で\n\\[\n \\operatorname{sgn}\\det D(\\varphi_i\\circ\\varphi_j^{-1})=\\varepsilon_i\\varepsilon_j\n\\]\nが成立することである．境界のない正次元の場合は全ての $\\varepsilon_i$ を $1$ とできる．空でない連結な向き付け可能多様体の向きはちょうど二つである．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002197",
+        "K-002193",
+        "K-002196",
+        "K-000365"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002199",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "境界付き多様体上の微分形式",
+      "statement": "境界付き多様体においても $\\Omega^k(M)$ を外冪余接束の滑らかな切断として定義でき，局所表示は $\\sum_I a_I\\,dx^I$ である．係数の滑らかさは半空間からの局所延長の意味である．外積・引戻し・最高次形式の座標変換について境界のない場合と同じ公式が成立する．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002194",
+        "K-002196",
+        "K-002182",
+        "K-002183",
+        "K-002184",
+        "K-002185",
+        "K-002186",
+        "K-002187",
+        "K-002188"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002200",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "境界付き多様体の滑らかな分割の一",
+      "statement": "境界付き滑らかな多様体（境界のない場合も含む）の任意の開被覆に対し，非負滑らかな函数の局所有限な台を持つ族 $(\\rho_j)$ で，$\\sum_j\\rho_j=1$ かつ各 $\\rho_j$ の台が被覆の一元に含まれるものが存在する．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002194",
+        "K-002195",
+        "K-002167",
+        "K-000479",
+        "K-000374",
+        "K-000377",
+        "K-000850"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002201",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "最高次微分形式による向き付け",
+      "statement": "滑らかな $n$ 次元多様体 $M$（境界付きでもよい）が向き付け可能であるための必要十分条件は，至る所零でない最高次形式 $\\omega\\in\\Omega^n(M)$ が存在することである．これを向き形式という．指定された向きを与える二つの向き形式の比は至る所正の滑らかな函数である．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002193",
+        "K-002197",
+        "K-002198",
+        "K-002199",
+        "K-002200",
+        "K-002184",
+        "K-002188"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002202",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "境界の誘導された向き",
+      "statement": "向き付き境界付き $n$ 次元多様体 $M$（$n\\geq1$）の境界には自然な向きが定まる．$p\\in\\partial M$ で外向きの $\\nu\\in T_pM$ を取り，$\\xi\\in\\bigwedge^{n-1}T_p\\partial M$ が正の向きに属することを $\\nu\\wedge\\xi$ が $T_pM$ で正の向きに属することによって定める．この指定は $\\nu$ に依存しない．境界座標 $x^n\\geq0$ において $M$ の向きの符号が $\\varepsilon$ なら，境界座標 $(x^1,\\ldots,x^{n-1})$ に対する符号は $(-1)^n\\varepsilon$ である．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002196",
+        "K-002197",
+        "K-002193",
+        "K-002195"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002203",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "境界の向き形式と外向きベクトル場",
+      "statement": "境界に沿って滑らかな外向きベクトル場 $\\nu$ が存在する．$M$ の向き形式 $\\omega$ に対し\n\\[\n \\beta_p(v_1,\\ldots,v_{n-1})=\\omega_p(\\nu_p,v_1,\\ldots,v_{n-1})\n\\]\nと置けば，$\\beta$ は誘導された向きを与える境界の向き形式である．ここで $v_i$ は包含の接写像によって $T_pM$ の元とみなす．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002196",
+        "K-002199",
+        "K-002200",
+        "K-002201",
+        "K-002202",
+        "K-002189"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002204",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "閉区間の境界の符号",
+      "statement": "$a<b$ とし，閉区間 $[a,b]$ に増加方向の向きを入れる．境界 $\\{a,b\\}$ の誘導された向きは $a$ が $-1$，$b$ が $+1$ である．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        13
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002194",
+        "K-002202"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002205",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "球面の向き形式",
+      "statement": "単位球面 $S^n\\subset\\mathbb R^{n+1}$（$n\\geq1$）は向き付け可能である．\n\\[\n \\omega_p(v_1,\\ldots,v_n)=\\det(p,v_1,\\ldots,v_n)\n\\]\nは $S^n$ 上の向き形式であり，単位閉球の標準向きから誘導される境界の向きと一致する．",
+      "assumptions": [],
+      "position": [
+        236,
+        1,
+        1,
+        14
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002024",
+        "K-002180",
+        "K-002183",
+        "K-002201",
+        "K-002202"
+      ],
+      "status": "draft",
+      "source": "volumes/N-236/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 15, pp. 378–387 の向きと境界の向きを照合．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -71379,16 +71826,20 @@
       "number": 236,
       "title": "多様体の向き",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         230,
-        115
+        115,
+        234,
+        232
       ],
       "goals": [
         "向き・体積形式・境界の向き"
       ],
       "treatise": "T-33",
-      "display_index": 9
+      "display_index": 9,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 237,
