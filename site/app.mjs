@@ -663,21 +663,22 @@ function showTheoryProblems(restore){
  const params=new URL(location.href).searchParams;
  const article=node("section","web-article theory-problems");
  article.append(node("h1","web-part-title","理論の目的と応用"),node("p","muted","問題文は対象理論の前提知識のみで理解できるように記述する．解答の後に一般の理論への接続とその位置付けを述べる．"));
- const tools=node("div","path-tools"),search=node("input","search theory-search"),area=node("select","theory-area"),count=node("p","meta"),list=node("div","theory-list");
+ const tools=node("div","path-tools"),search=node("input","search theory-search"),area=node("select","theory-area"),treatise=node("select","theory-area"),count=node("p","meta"),list=node("div","theory-list");
  search.type="search";search.placeholder="問題文・理論名・知識名を検索";search.setAttribute("aria-label","理論の問題を検索");search.value=params.get("q")??"";
  area.setAttribute("aria-label","分野");const opt=(v,t)=>{const o=node("option","",t);o.value=v;return o};
  area.append(opt("","全分野"));for(const a of new Set((data.problems??[]).map(p=>p.area)))area.append(opt(a,a));area.value=params.get("area")??"";
- tools.append(search,area);article.append(tools,count,list);main.replaceChildren(article);
+ treatise.setAttribute("aria-label","篇");treatise.append(opt("","全篇"));for(const t of data.treatises??[])if((data.problems??[]).some(p=>p.treatise===t.id))treatise.append(opt(t.id,t.id+"　"+t.title));treatise.append(opt("unclassified","篇未分類"));treatise.value=params.get("treatise")??"";
+ tools.append(search,area,treatise);article.append(tools,count,list);main.replaceChildren(article);
  const norm=s=>String(s).normalize("NFKC").toLowerCase();
  function update(){
   hidePreview();list.replaceChildren();
-  const u=new URL(url("note","problems"));if(search.value)u.searchParams.set("q",search.value);if(area.value)u.searchParams.set("area",area.value);history.replaceState(history.state,"",u);
+  const u=new URL(url("note","problems"));if(search.value)u.searchParams.set("q",search.value);if(area.value)u.searchParams.set("area",area.value);if(treatise.value)u.searchParams.set("treatise",treatise.value);history.replaceState(history.state,"",u);
   const terms=norm(search.value).trim().split(/\s+/).filter(Boolean);
-  const matches=(data.problems??[]).filter(p=>(!area.value||p.area===area.value)&&terms.every(t=>norm([p.title,p.area,p.background,p.question,p.purpose,...p.refs.map(id=>entries.get(id)?.title)].join(" ")).includes(t)));
+  const matches=(data.problems??[]).filter(p=>(!area.value||p.area===area.value)&&(!treatise.value||(treatise.value==="unclassified"?!p.treatise:p.treatise===treatise.value))&&terms.every(t=>norm([p.title,p.area,p.treatise??"",p.background,p.question,p.purpose,...p.refs.map(id=>entries.get(id)?.title)].join(" ")).includes(t)));
   count.textContent=matches.length+"題";
   for(const p of matches){
    const card=node("section","theory-problem");card.id="problem-"+p.id;
-   card.append(node("p","meta","問題 "+((data.problems??[]).indexOf(p)+1)+"　｜　"+p.area+"（初稿）"));
+   card.append(node("p","meta","問題 "+((data.problems??[]).indexOf(p)+1)+"　｜　"+p.area+(p.treatise?"　"+p.treatise:"")+"（初稿）"));
    const question=node("div","theory-question");renderBookText(question,p.question,{});card.append(question);
    const hint=node("details","theory-hint");hint.append(node("summary","","参照する知識"));const refs=node("ul");
    for(const id of p.refs){const e=entries.get(id),li=node("li"),a=anchor(e.title,webUrl("id",id),"web-citation");bindPreview(a,e);li.append(a);if(notes.get(e.position[0])?.review_status==="draft")li.append(node("span","meta","（草稿）"));refs.append(li)}hint.append(refs);card.append(hint);
@@ -690,7 +691,7 @@ function showTheoryProblems(restore){
   }
   if(!matches.length)list.append(node("p","muted","一致する問題がありません．"));
  }
- search.oninput=area.onchange=update;update();if(restore!==null)requestAnimationFrame(()=>window.scrollTo(0,restore));
+ search.oninput=area.onchange=treatise.onchange=update;update();if(restore!==null)requestAnimationFrame(()=>window.scrollTo(0,restore));
 }
 
 function showFigureCatalogue(restore){
