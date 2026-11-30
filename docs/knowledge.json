@@ -64167,6 +64167,264 @@
       "status": "draft",
       "source": "volumes/N-301/web.tex",
       "review": "2026-11-30 初稿・自己点検．Nocedal–Wright 第12章第2節のLICQ・KKT条件を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002088",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "勾配のLipschitz連続性",
+      "statement": "$f:\\mathbb R^d\\to\\mathbb R$ を $C^1$ 級とする．$L>0$ に対して $\\|\\nabla f(x)-\\nabla f(y)\\|\\le L\\|x-y\\|$ が任意の $x,y$ について成立するとき，勾配は $L$-Lipschitz連続であるという．",
+      "assumptions": [],
+      "position": [
+        303,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001966"
+      ],
+      "status": "draft",
+      "source": "volumes/N-303/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証・文献照合未了．"
+    },
+    {
+      "id": "K-002089",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "降下補題",
+      "statement": "勾配が $L$-Lipschitz連続なら，任意の $x,y$ に対し\n\\[\n|f(y)-f(x)-\\langle\\nabla f(x),y-x\\rangle|\\le \\frac L2\\|y-x\\|^2.\n\\]",
+      "assumptions": [],
+      "position": [
+        303,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002088",
+        "K-001078"
+      ],
+      "status": "draft",
+      "source": "volumes/N-303/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証・文献照合未了．"
+    },
+    {
+      "id": "K-002090",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "勾配法",
+      "statement": "初期点 $x_0\\in\\mathbb R^d$ と正数列 $(\\alpha_k)_{k\\ge0}$ に対し，$x_{k+1}=x_k-\\alpha_k\\nabla f(x_k)$ と定める反復を勾配法という．$\\alpha_k$ を歩幅という．",
+      "assumptions": [],
+      "position": [
+        303,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002088"
+      ],
+      "status": "draft",
+      "source": "volumes/N-303/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証・文献照合未了．"
+    },
+    {
+      "id": "K-002091",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "勾配法の降下性",
+      "statement": "勾配が $L$-Lipschitz連続であるとする．一定歩幅 $0<\\alpha<2/L$ の勾配法について\n\\[\nf(x_{k+1})\\le f(x_k)-\\alpha(1-L\\alpha/2)\\|\\nabla f(x_k)\\|^2.\n\\]",
+      "assumptions": [],
+      "position": [
+        303,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002089",
+        "K-002090"
+      ],
+      "status": "draft",
+      "source": "volumes/N-303/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証・文献照合未了．"
+    },
+    {
+      "id": "K-002092",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "勾配ノルムの収束",
+      "statement": "前命題の仮定のもとで $f_*=\\inf f>-\\infty$ なら $\\nabla f(x_k)\\to0$ であり，$N\\ge1$ に対し\n\\[\n\\min_{0\\le k<N}\\|\\nabla f(x_k)\\|^2\\le\\frac{f(x_0)-f_*}{N\\alpha(1-L\\alpha/2)}.\n\\]",
+      "assumptions": [],
+      "position": [
+        303,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002091"
+      ],
+      "status": "draft",
+      "source": "volumes/N-303/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証・文献照合未了．"
+    },
+    {
+      "id": "K-002093",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "凸函数に対する勾配法の収束速度",
+      "statement": "さらに $f$ が凸で最小点 $a$ を持つとする．歩幅 $1/L$ の勾配法では $N\\ge1$ に対して\n\\[\n0\\le f(x_N)-f(a)\\le\\frac{L\\|x_0-a\\|^2}{2N}.\n\\]\nまた点列 $(x_k)$ はある最小点に収束する．",
+      "assumptions": [],
+      "position": [
+        303,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002091",
+        "K-001967"
+      ],
+      "status": "draft",
+      "source": "volumes/N-303/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証・文献照合未了．"
+    },
+    {
+      "id": "K-002094",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "強凸函数",
+      "statement": "$\\mu>0$ とする．微分可能函数 $f$ が任意の $x,y$ に対して\n\\[\nf(y)\\ge f(x)+\\langle\\nabla f(x),y-x\\rangle+\\frac\\mu2\\|y-x\\|^2\n\\]\nを満たすとき，$\\mu$-強凸であるという．",
+      "assumptions": [],
+      "position": [
+        303,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001967"
+      ],
+      "status": "draft",
+      "source": "volumes/N-303/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証・文献照合未了．"
+    },
+    {
+      "id": "K-002095",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "強凸函数に対する幾何級数的収束",
+      "statement": "$d\\ge1$ とし，$f$ は $\\mu$-強凸で勾配が $L$-Lipschitz連続であるとする．唯一の最小点 $a$ が存在し，歩幅 $1/L$ の勾配法は\n\\[\nf(x_k)-f(a)\\le(1-\\mu/L)^k(f(x_0)-f(a))\n\\]\nを満たす．また $\\|x_k-a\\|^2\\le 2(f(x_k)-f(a))/\\mu$ である．",
+      "assumptions": [],
+      "position": [
+        303,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002094",
+        "K-002091",
+        "K-001966"
+      ],
+      "status": "draft",
+      "source": "volumes/N-303/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証・文献照合未了．"
+    },
+    {
+      "id": "K-002096",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "歩幅の上限の鋭さ",
+      "statement": "$f(x)=Lx^2/2$ ($L>0$) に対し，一定歩幅の勾配法は $x_k=(1-\\alpha L)^kx_0$ となる．$x_0\\ne0$ のとき $0<\\alpha<2/L$ なら零に収束し，$\\alpha=2/L$ なら振動し，$\\alpha>2/L$ なら絶対値が発散する．",
+      "assumptions": [],
+      "position": [
+        303,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002090",
+        "K-002091"
+      ],
+      "status": "draft",
+      "source": "volumes/N-303/web.tex",
+      "review": "2026-11-30 初稿．独立査読・正式CLI検証・文献照合未了．"
     }
   ],
   "notes": [
@@ -69205,7 +69463,7 @@
       "number": 303,
       "title": "勾配法",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         300,
         156
@@ -69214,7 +69472,8 @@
         "Lipschitz勾配・降下補題・収束"
       ],
       "treatise": "T-43",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true
     },
     {
       "number": 304,
