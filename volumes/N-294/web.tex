@@ -1,0 +1,192 @@
+% 2026-12-01 Web専用初稿．所蔵文献の検索は実施したが本文照合・独立査読は未了．
+\section{確率積分}
+
+% genron:begin K-002598
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002528
+% genron:use K-001917
+\begin{defn}[フィルトレーションに関するBrown運動]
+確率空間のフィルトレーション $(\mathcal F_t)$ に対して適合する標準 Brown 運動 $B$ が，任意の $s<t$ について $B_t-B_s$ と $\mathcal F_s$ が独立であるとき，このフィルトレーションに関する Brown 運動という．以下 $T>0$ を固定し，必要なら確率空間とフィルトレーションは零集合について完備化してあるものとする．
+\end{defn}
+% genron:end K-002598
+
+% genron:begin K-002599
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002598
+\begin{defn}[単純適合過程とその確率積分]
+分割 $0=t_0<\cdots<t_m=T$ と実二次可積分な $\mathcal F_{t_i}$-可測確率変数 $\xi_i$ により
+\[
+H_s=\sum_{i=0}^{m-1}\xi_i\mathbf1_{(t_i,t_{i+1}]}(s)
+\]
+と表される過程を単純適合過程という．その確率積分を
+\[
+I_t(H)=\sum_i\xi_i(B_{t\wedge t_{i+1}}-B_{t\wedge t_i}),\qquad 0\le t\le T
+\]
+と定める．
+\end{defn}
+% genron:end K-002599
+
+% genron:begin K-002600
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002598
+% genron:use K-002599
+% genron:use K-002530
+\begin{prop}[単純適合過程のItô等距離]
+単純適合過程 $H$ に対して $I_T(H)$ は二次可積分で，平均が零であり，
+\[
+\mathbb E|I_T(H)|^2=\mathbb E\int_0^T|H_s|^2\,ds
+\]
+が成立する．分割の細分によって積分の値は変化しない．
+\end{prop}
+\begin{proof}
+増分を $\Delta_iB$ と書く．$\xi_i$ と $\Delta_iB$ は独立なので $\mathbb E[\xi_i\Delta_iB]=0$，$\mathbb E[(\xi_i\Delta_iB)^2]=\mathbb E[\xi_i^2](t_{i+1}-t_i)$ である．$i<j$ のとき $\xi_i\Delta_iB\,\xi_j$ は $\mathcal F_{t_j}$-可測かつ可積分であり，$\Delta_j B$ と独立なので交差項の期待値は零となる．和を展開して等式を得る．細分の場合は各区間内で同じ係数を用い，増分の和が元の増分に一致することによる．
+\end{proof}
+% genron:end K-002600
+
+% genron:begin K-002601
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002600
+% genron:use K-001832
+% genron:use K-001837
+% genron:use K-001917
+\begin{prop}[単純適合過程の積分のマルチンゲール性]
+$I_t(H)$ は連続な修正を持つ二次可積分マルチンゲールであり，$s\le t$ について
+\[
+\mathbb E|I_t(H)-I_s(H)|^2=\mathbb E\int_s^t|H_r|^2\,dr
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+分割に $s,t$ を追加すると，差は $[s,t]$ 内の増分の和である．各項の条件付き期待値はその左端の情報に関して零となる．実際，その左端までの任意の事象の指示函数を係数に掛け，独立性と増分の平均零を用いれば条件付き期待値の定義を満たす．塔の性質により $\mathcal F_s$ に関しても零である．適合性は各項の表示から従い，経路の連続性は Brown 運動の連続性による．差の等距離は区間を制限して \GenronRef{K-002600} を適用すればよい．
+\end{proof}
+% genron:end K-002601
+
+% genron:begin K-002602
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002599
+\begin{defn}[二乗可積分な積分可能過程]
+直積測度 $ds\,dP$ に関する $L^2([0,T]\times\Omega)$ の中で単純適合過程の線形空間の閉包を $\mathcal H_T$ と書く．この空間の元を二乗可積分な確率積分可能過程という．等価な過程は直積測度のほとんど至る所の一致によって同一視する．
+\end{defn}
+% genron:end K-002602
+
+% genron:begin K-002603
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002600
+% genron:use K-002602
+\begin{prop}[Itô積分の延長]
+単純適合過程上の写像 $H\mapsto I_T(H)$ は $\mathcal H_T$ から $L^2(P)$ への一意な線形等長写像に延長される．この延長の値を $\int_0^T H_s\,dB_s$ と書く．各 $t$ に対し $\int_0^t H_s\,dB_s=I_T(\mathbf1_{(0,t]}H)$ と定められる．
+\end{prop}
+\begin{proof}
+共通細分を取れば単純過程の和について線形性が従う．\GenronRef{K-002600} により近似列の積分は $L^2(P)$ Cauchy 列となり，その極限は近似列に依存しない．線形性・等距離は極限に移り，稠密性によって延長は一意である．時刻 $t$ での切断は単純適合過程を単純適合過程へ移し，$L^2(ds\,dP)$ ノルムを増加させないため閉包を保つ．
+\end{proof}
+% genron:end K-002603
+
+% genron:begin K-002604
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002601
+% genron:use K-002603
+% genron:use K-001839
+% genron:use K-001869
+\begin{prop}[Itô積分の連続マルチンゲール性]
+$H\in\mathcal H_T$ に対し $M_t=\int_0^tH_s\,dB_s$ は連続修正を持つ二次可積分マルチンゲールである．
+\end{prop}
+\begin{proof}
+単純過程近似によって各時刻で $L^2(P)$ 収束する．条件付き期待値は $L^2$ 収縮であり，適合性及びマルチンゲール等式はこの極限で保たれる．連続修正を得るため，単純近似 $H_j$ を $\|H_j-H\|_{L^2(ds\,dP)}\le 2^{-2j}$ となるように取る．差の積分 $N_t=I_t(H_{j+1}-H_j)$ は連続マルチンゲールで，$N_t^2$ は条件付き期待値の最良近似性から非負劣マルチンゲールである．有限格子での最大不等式を適用し，稠密格子と連続性を用いると
+\[
+P\bigl(\sup_{t\le T}|N_t|>2^{-j}\bigr)
+\le 2^{2j}\mathbb E|N_T|^2\le4\,2^{-2j}.
+\]
+右辺は総和可能である．従ってほとんど確実に積分列は全時刻について一様 Cauchy となり，連続な極限を持つ．各固定時刻では $L^2$ 極限と一致するので修正となる．零集合上の値を零に取り，完備化されたフィルトレーションを用いれば適合性も保たれる．
+\end{proof}
+% genron:end K-002604
+
+% genron:begin K-002605
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002602
+% genron:use K-000901
+\begin{prop}[二乗平均連続な適合過程の積分可能性]
+直積可測な適合過程 $H_t$ が $[0,T]$ 上で $L^2(P)$ 値函数として連続なら $H\in\mathcal H_T$ である．
+\end{prop}
+\begin{proof}
+等間隔分割に対する左端近似 $H^{(m)}_t=H_{t_i}$ ($t_i<t\le t_{i+1}$) は単純適合過程である．コンパクト区間上の $L^2(P)$ 連続性は一様連続性を与えるため，
+\[
+\mathbb E\int_0^T |H_t-H^{(m)}_t|^2\,dt
+\le T\sup_{|s-t|\le T/m}\|H_s-H_t\|_2^2\to0 .
+\]
+従って閉包に属する．
+\end{proof}
+% genron:end K-002605
+
+% genron:begin K-002606
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002600
+% genron:use K-002603
+% genron:use K-002604
+% genron:use K-002605
+% genron:use K-002530
+\begin{example}[Brown運動自身の確率積分]
+$0\le t\le T$ に対して
+\[
+\int_0^t B_s\,dB_s=\tfrac12(B_t^2-t)
+\]
+がほとんど確実に成立する．連続修正を用いれば一つの確率 $1$ の事象上で全ての $t$ について成立する．
+\end{example}
+\begin{proof}
+Brown 運動は二乗平均連続であるから \GenronRef{K-002605} により積分可能である．$[0,t]$ の等間隔分割で $B_{t_{i+1}}^2-B_{t_i}^2=2B_{t_i}\Delta_iB+(\Delta_iB)^2$ を足す．独立増分と四次モーメントから $\sum_i(\Delta_i B)^2$ の平均は $t$，分散は $2\sum_i(t_{i+1}-t_i)^2$ であり，分割幅を零にすると $L^2$ で $t$ に収束する．左端近似の積分は等距離により Itô 積分へ収束する．従って固定時刻で等式が成立し，稠密な可算時刻集合と両辺の連続性から同時に成立する．
+\end{proof}
+% genron:end K-002606
+

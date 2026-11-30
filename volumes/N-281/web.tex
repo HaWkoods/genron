@@ -1,0 +1,166 @@
+% 2026-12-01 Web専用初稿．所蔵文献の検索は実施したが本文照合・独立査読は未了．
+\section{弱解と変分形式}
+
+% genron:begin K-002590
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000877
+% genron:use K-000904
+\begin{defn}[連続双線形形式と強制性]
+実 Hilbert 空間 $H$ 上の双線形形式 $a:H\times H\to\mathbb R$ がある $C>0$ に対し $|a(u,v)|\le C\|u\|\|v\|$ を満たすとき連続という．ある $\alpha>0$ に対して $a(u,u)\ge\alpha\|u\|^2$ が全ての $u$ で成立するとき強制的という．
+\end{defn}
+% genron:end K-002590
+
+% genron:begin K-002591
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002590
+% genron:use K-000905
+% genron:use K-000879
+% genron:use K-000875
+\begin{prop}[Lax–Milgramの定理]
+実 Hilbert 空間 $H$ 上の連続かつ強制的な双線形形式 $a$ と連続線形汎函数 $\ell$ に対し
+\[
+a(u,v)=\ell(v)\qquad(v\in H)
+\]
+を満たす $u\in H$ がただ一つ存在する．また $\|u\|\le \alpha^{-1}\|\ell\|$ である．
+\end{prop}
+\begin{proof}
+Riesz の表現定理により各 $u$ に対し $a(u,v)=(Au,v)$ となる一意な $Au\in H$ が存在する．一意性から $A$ は線形で，連続性から $\|Au\|\le C\|u\|$ である．強制性と Cauchy--Schwarz の不等式より $\|Au\|\ge\alpha\|u\|$ であるから単射であり，像は閉じている（$Au_j$ が収束するなら $u_j$ は Cauchy 列となる）．
+$z\perp\operatorname{im} A$ なら $0=(Az,z)=a(z,z)\ge\alpha\|z\|^2$ であるから $z=0$ である．閉部分空間の直交分解により像は $H$ 全体である．$\ell(v)=(f,v)$ を満たす $f$ を Riesz 表現により取り，$u=A^{-1}f$ とすればよい．評価は $\alpha\|u\|\le\|f\|=\|\ell\|$ から従う．
+\end{proof}
+% genron:end K-002591
+
+% genron:begin K-002592
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002591
+\begin{prop}[対称な変分形式と極小問題]
+$a$ がさらに対称ならば Lax--Milgram の解 $u$ は
+\[
+J(w)=\tfrac12a(w,w)-\ell(w)
+\]
+の唯一の最小点である．逆に $J$ の最小点は変分方程式の解である．
+\end{prop}
+\begin{proof}
+$w=u+h$ と置いて双線形性と対称性を用いると $J(w)-J(u)=a(u,h)-\ell(h)+a(h,h)/2=a(h,h)/2$ となる．強制性により $h\ne0$ なら正である．逆に最小点 $u$ では各 $v$ に対して実函数 $t\mapsto J(u+tv)$ の $t=0$ での微分は零である．これが $a(u,v)-\ell(v)=0$ である．
+\end{proof}
+% genron:end K-002592
+
+% genron:begin K-002593
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002512
+% genron:use K-000901
+% genron:use K-001006
+% genron:use K-000875
+\begin{prop}[零境界値空間のPoincaré不等式]
+$\Omega\subset\mathbb R^n$ が有界開集合であるとする．ある定数 $C_\Omega$ が存在し，全ての $u\in H_0^1(\Omega)=W_0^{1,2}(\Omega)$ について $\|u\|_2\le C_\Omega\|\nabla u\|_2$ が成立する．
+\end{prop}
+\begin{proof}
+$\Omega$ を含む立方体 $(-R,R)^n$ を取る．$u\in C_c^\infty(\Omega)$ を零延長すると，各直線上で $u(x)=\int_{-R}^{x^1}\partial_1u(s,x')\,ds$ である．Cauchy--Schwarz の不等式から $|u(x)|^2\le2R\int_{-R}^R|\partial_1u(s,x')|^2\,ds$ である．立方体上で積分すると $\|u\|_2\le2R\|\partial_1u\|_2$ となる．定義による近似列から一般の場合へ移す．
+\end{proof}
+% genron:end K-002593
+
+% genron:begin K-002594
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002507
+% genron:use K-002508
+% genron:use K-002512
+\begin{defn}[Poisson方程式の弱解]
+有界開集合 $\Omega\subset\mathbb R^n$ と実函数 $f\in L^2(\Omega)$ に対して $u\in H_0^1(\Omega)$ が
+\[
+\int_\Omega\nabla u\cdot\nabla v\,dx=\int_\Omega fv\,dx
+\quad(v\in H_0^1(\Omega))
+\]
+を満たすとき，零境界値問題 $-\Delta u=f$ の弱解という．
+\end{defn}
+% genron:end K-002594
+
+% genron:begin K-002595
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002591
+% genron:use K-002592
+% genron:use K-002593
+% genron:use K-002594
+% genron:use K-002509
+% genron:use K-002512
+% genron:use K-000875
+\begin{prop}[Poisson方程式の弱解の存在一意性]
+前定義の条件の下で弱解はただ一つ存在し，$\|u\|_{H^1}\le C\|f\|_2$ を満たす．またこの解は Dirichlet 汎函数 $\frac12\int_\Omega|\nabla w|^2-\int_\Omega fw$ を $H_0^1(\Omega)$ 上で一意に最小にする．
+\end{prop}
+\begin{proof}
+$H_0^1(\Omega)$ は Hilbert 空間である．$a(u,v)=\int\nabla u\cdot\nabla v$ は Cauchy--Schwarz の不等式により連続であり，\GenronRef{K-002593} によって $a(u,u)\ge(1+C_\Omega^2)^{-1}\|u\|_{H^1}^2$ である．$\ell(v)=\int fv$ も連続で $\|\ell\|\le\|f\|_2$ である．\GenronRef{K-002591} を適用し，対称性によって \GenronRef{K-002592} を適用すればよい．
+\end{proof}
+% genron:end K-002595
+
+% genron:begin K-002596
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002594
+% genron:use K-002507
+% genron:use K-002512
+\begin{prop}[分布方程式と弱形式の同値性]
+$u\in H_0^1(\Omega)$，$f\in L^2(\Omega)$ に対し，弱解であることと $-\Delta u=f$ が分布の意味で成立することは同値である．
+\end{prop}
+\begin{proof}
+試験函数 $\varphi\in C_c^\infty(\Omega)$ について弱微分の定義から $-\sum_i\int u\,\partial_i^2\varphi=\sum_i\int D_i u\,\partial_i\varphi$ である．従って弱形式は分布方程式を与える．逆にこの等式が試験函数について成立すれば，両辺は $H_0^1$ ノルムについて連続な汎函数であり，試験函数の稠密性から全ての試験ベクトル $v\in H_0^1$ へ延長できる．
+\end{proof}
+% genron:end K-002596
+
+% genron:begin K-002597
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002595
+% genron:use K-002596
+% genron:use K-002512
+\begin{example}[区間上のPoisson方程式]
+$\Omega=(0,1)$，$f=1$ の場合の唯一の弱解は $u(x)=x(1-x)/2$ である．
+\end{example}
+\begin{proof}
+この函数は端点で零となり滑らかである．端点から距離 $\varepsilon$ 以内で零となり距離 $2\varepsilon$ 以上で $1$ となる滑らかな切断函数 $\chi_\varepsilon$ を，$|\chi_\varepsilon'|\le C/\varepsilon$ として選ぶ．$u=O(\varepsilon)$ が端点近傍で成立するので $\chi_\varepsilon u\to u$ が $H^1$ で成り立ち，$u\in H_0^1$ である．$-u''=1$ なので \GenronRef{K-002596} と \GenronRef{K-002595} により結論を得る．
+\end{proof}
+% genron:end K-002597
+

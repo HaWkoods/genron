@@ -1,0 +1,201 @@
+% 2026-12-01 Web専用初稿．所蔵文献の検索は実施したが本文照合・独立査読は未了．
+\section{Sobolev埋込みとコンパクト性}
+
+% genron:begin K-002582
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002508
+% genron:use K-002509
+% genron:use K-002512
+\begin{prop}[零境界値函数の零延長]
+開集合 $\Omega\subseteq\mathbb R^n$，$1\le p<\infty$ に対して，零延長は $W_0^{1,p}(\Omega)$ から $W^{1,p}(\mathbb R^n)$ への等長線形写像を定める．弱偏微分は元の弱偏微分の零延長に等しい．
+\end{prop}
+\begin{proof}
+$u_j\in C_c^\infty(\Omega)$ を $u$ に収束する列とする．その零延長は $\mathbb R^n$ 上滑らかであり，函数と各偏微分の $L^p$ ノルムは延長によって変化しない．従って延長列は $W^{1,p}(\mathbb R^n)$ の Cauchy 列であり，完備性により収束する．函数成分と各弱偏微分の $L^p$ 極限はそれぞれの零延長である．
+\end{proof}
+% genron:end K-002582
+
+% genron:begin K-002583
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000933
+% genron:use K-000901
+% genron:use K-000784
+\begin{prop}[座標を除いた函数の積分不等式]
+$n\ge2$ とする．各 $i$ について非負可積分函数 $F_i$ を $\mathbb R^{n-1}$ 上に取り，$\widehat x_i$ を $x\in\mathbb R^n$ の第 $i$ 成分を除いた列とする．
+\[
+\int_{\mathbb R^n}\prod_{i=1}^nF_i(\widehat x_i)^{1/(n-1)}\,dx
+\le\prod_{i=1}^n\left(\int_{\mathbb R^{n-1}}F_i\right)^{1/(n-1)}
+\]
+が成り立つ．
+\end{prop}
+\begin{proof}
+$n=2$ では積分の分離により等号である．$n>2$ では先に $x_n$ について積分する．$F_n$ はこの変数に依存しない．他の $n-1$ 因子に指数 $n-1$ の Hölder の不等式を適用し，$G_i=\int_{\mathbb R}F_i\,dx_n$ と置く．残りの積分は $F_n^{1/(n-1)}\prod_{i<n}G_i^{1/(n-1)}$ の積分以下である．これに指数 $n-1$ と $(n-1)/(n-2)$ の Hölder の不等式を適用すれば，
+\[
+(\int F_n)^{1/(n-1)}
+\left(\int_{\mathbb R^{n-1}}\prod_{i<n}G_i^{1/(n-2)}\right)^{(n-2)/(n-1)}
+\]
+を得る．帰納法と非負函数の反復積分により結論となる．
+\end{proof}
+% genron:end K-002583
+
+% genron:begin K-002584
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002582
+% genron:use K-002583
+% genron:use K-001006
+% genron:use K-000933
+% genron:use K-002512
+\begin{prop}[一次のSobolev不等式]
+$n\ge2$，$1\le p<n$，$p^*=np/(n-p)$ とする．ある定数 $C(n,p)$ が存在し，任意の $u\in W_0^{1,p}(\Omega)$ について
+\[
+\|u\|_{L^{p^*}(\Omega)}\le C(n,p)\|\nabla u\|_{L^p(\Omega)}
+\]
+が成立する．右辺の勾配のノルムは各点で Euclid ノルムを用いる．
+\end{prop}
+\begin{proof}
+まず $u\in C_c^1(\mathbb R^n)$ とする．各 $i$ に対し微積分の基本定理から $|u(x)|\le F_i(\widehat x_i)$，$F_i=\int_{\mathbb R}|\partial_i u|\,dx_i$ である．これらを掛け合わせて \GenronRef{K-002583} を用いると
+\[
+\|u\|_{n/(n-1)}\le\prod_i\|\partial_i u\|_1^{1/n}\le\|\nabla u\|_1
+\]
+を得る．$1<p<n$ の場合は $a=p(n-1)/(n-p)>1$ として $|u|^a$ にこの不等式を適用する（実函数についてこれは $C^1$ 級である）．$a n/(n-1)=p^*$，$(a-1)p/(p-1)=p^*$ なので Hölder の不等式から
+\[
+\|u\|_{p^*}^{a}\le a\|u\|_{p^*}^{a-1}\|\nabla u\|_p.
+\]
+零函数の場合を除き除算して結論を得る．複素函数の場合は実部と虚部に適用して定数を調整すればよい．
+一般の $u$ は $C_c^\infty(\Omega)$ の近似列を零延長し，上の不等式を差に適用する．$L^{p^*}$ の完備性により極限が存在する．$L^p$ 収束と $L^{p^*}$ 収束の極限は局所測度収束の一意性により一致するので不等式が従う．
+\end{proof}
+% genron:end K-002584
+
+% genron:begin K-002585
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002512
+% genron:use K-001006
+% genron:use K-000933
+\begin{prop}[一次元のSobolev埋込み]
+$I=(a,b)$ を有界開区間とする．$1\le p<\infty$ に対し $W_0^{1,p}(I)$ の各元は $[a,b]$ 上の連続代表をただ一つ持ち，端点で零である．特に
+\[
+\|u\|_\infty\le (b-a)^{1-1/p}\|u'\|_p .
+\]
+$p>1$ なら $|u(x)-u(y)|\le |x-y|^{1-1/p}\|u'\|_p$ である．
+\end{prop}
+\begin{proof}
+滑らかなコンパクト台の函数については積分公式と Hölder の不等式（$p=1$ では積分の絶対値評価）で従う．近似列の差に最初の不等式を適用すると一様 Cauchy 列となり，連続な一様極限が存在する．それは $L^p$ 極限と一致し，端点条件及び差の評価を継承する．連続函数同士がほとんど至る所一致すれば全点で一致する．
+\end{proof}
+% genron:end K-002585
+
+% genron:begin K-002586
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002582
+% genron:use K-000901
+% genron:use K-001020
+% genron:use K-001006
+% genron:use K-000933
+\begin{prop}[平行移動に対するSobolev評価]
+$u\in W_0^{1,p}(\Omega)$ の零延長を $\widetilde u$ とする．$1\le p<\infty$ なら
+\[
+\|\widetilde u(\cdot+h)-\widetilde u\|_p
+\le |h|\|\nabla\widetilde u\|_p
+\quad(h\in\mathbb R^n).
+\]
+\end{prop}
+\begin{proof}
+滑らかなコンパクト台の函数では $u(x+h)-u(x)=\int_0^1\nabla u(x+th)\cdot h\,dt$ である．Hölder の不等式により絶対値の $p$ 乗を $|h|^p\int_0^1|\nabla u(x+th)|^p\,dt$ で抑えられる．積分の順序交換と平行移動不変性から評価を得る．近似列の函数及び勾配の $L^p$ 収束を用いて一般の場合へ移す．
+\end{proof}
+% genron:end K-002586
+
+% genron:begin K-002587
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002582
+% genron:use K-002586
+% genron:use K-000933
+% genron:use K-000901
+% genron:use K-000850
+% genron:use K-000799
+\begin{prop}[有界領域におけるRellich型コンパクト性]
+$\Omega\subset\mathbb R^n$ が有界開集合で $1\le p<\infty$ ならば，包含 $W_0^{1,p}(\Omega)\to L^p(\Omega)$ はコンパクトである．すなわち Sobolev ノルム有界な列は $L^p$ 収束部分列を持つ．
+\end{prop}
+\begin{proof}
+零延長した函数を考える．一辺 $\delta$ の格子立方体 $Q$ ごとに平均値 $u_Q=|Q|^{-1}\int_Q u$ を取り，区分定数函数 $P_\delta u$ とする．Hölder の不等式から
+\[
+\|u-P_\delta u\|_p^p\le
+\delta^{-n}\sum_Q\int_Q\int_Q|u(x)-u(y)|^p\,dy\,dx
+\le \delta^{-n}\int_{[-\delta,\delta]^n}
+\|u(\cdot+h)-u\|_p^p\,dh.
+\]
+従って \GenronRef{K-002586} により誤差は $C_n\delta\|\nabla u\|_p$ 以下である．すべての函数の台は固定有界集合内にあり，固定 $\delta$ について平均函数は有限次元空間内の有界集合をなす（平均作用素は $L^p$ ノルムを増加させない）．有限次元の有界集合は全有界であり，誤差を一様に小さく取れるので元の集合も $L^p$ で全有界となる．$L^p$ の完備性により任意の列は収束部分列を持つ．
+\end{proof}
+% genron:end K-002587
+
+% genron:begin K-002588
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002584
+% genron:use K-002587
+% genron:use K-000933
+\begin{prop}[臨界指数未満のコンパクト埋込み]
+$\Omega$ が有界，$1\le p<n$，$1\le q<p^*$ ならば $W_0^{1,p}(\Omega)\to L^q(\Omega)$ はコンパクトである．
+\end{prop}
+\begin{proof}
+有界列から \GenronRef{K-002587} により $L^p$ Cauchy 部分列を取る．$q\le p$ なら有限測度上の Hölder の不等式による．$p<q<p^*$ なら $1/q=\theta/p+(1-\theta)/p^*$ となる $0<\theta<1$ を選び，Hölder の不等式により $\|v\|_q\le\|v\|_p^\theta\|v\|_{p^*}^{1-\theta}$ を得る．差函数の $L^{p^*}$ ノルムは \GenronRef{K-002584} により一様有界である．従って部分列は $L^q$ Cauchy であり収束する．
+\end{proof}
+% genron:end K-002588
+
+% genron:begin K-002589
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002584
+% genron:use K-002587
+% genron:use K-002508
+\begin{example}[臨界指数でのコンパクト性の破れ]
+$1\le p<n$ とし，$\Omega$ が開球を含むとする．包含 $W_0^{1,p}(\Omega)\to L^{p^*}(\Omega)$ は一般にはコンパクトでない．
+\end{example}
+\begin{proof}
+$\Omega$ の内部点 $a$ と零でない $\varphi\in C_c^\infty(\mathbb R^n)$ を取る．$u_j(x)=j^{(n-p)/p}\varphi(j(x-a))$ は十分大きい $j$ でコンパクト台を持つ．変数変換により $\|u_j\|_p=j^{-1}\|\varphi\|_p$，$\|\nabla u_j\|_p=\|\nabla\varphi\|_p$，$\|u_j\|_{p^*}=\|\varphi\|_{p^*}>0$ である．$a$ 以外では点ごとに零に収束するので $L^{p^*}$ 収束部分列が存在するならその極限は零でなければならない．これはノルム一定に反する．
+\end{proof}
+% genron:end K-002589
+

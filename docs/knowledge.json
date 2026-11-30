@@ -79234,6 +79234,738 @@
       "status": "draft",
       "source": "volumes/N-250/web.tex",
       "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002582",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "零境界値函数の零延長",
+      "statement": "開集合 $\\Omega\\subseteq\\mathbb R^n$，$1\\le p<\\infty$ に対して，零延長は $W_0^{1,p}(\\Omega)$ から $W^{1,p}(\\mathbb R^n)$ への等長線形写像を定める．弱偏微分は元の弱偏微分の零延長に等しい．",
+      "assumptions": [],
+      "position": [
+        280,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002508",
+        "K-002509",
+        "K-002512"
+      ],
+      "status": "draft",
+      "source": "volumes/N-280/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002583",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "座標を除いた函数の積分不等式",
+      "statement": "$n\\ge2$ とする．各 $i$ について非負可積分函数 $F_i$ を $\\mathbb R^{n-1}$ 上に取り，$\\widehat x_i$ を $x\\in\\mathbb R^n$ の第 $i$ 成分を除いた列とする．\n\\[\n\\int_{\\mathbb R^n}\\prod_{i=1}^nF_i(\\widehat x_i)^{1/(n-1)}\\,dx\n\\le\\prod_{i=1}^n\\left(\\int_{\\mathbb R^{n-1}}F_i\\right)^{1/(n-1)}\n\\]\nが成り立つ．",
+      "assumptions": [],
+      "position": [
+        280,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000933",
+        "K-000901",
+        "K-000784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-280/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002584",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一次のSobolev不等式",
+      "statement": "$n\\ge2$，$1\\le p<n$，$p^*=np/(n-p)$ とする．ある定数 $C(n,p)$ が存在し，任意の $u\\in W_0^{1,p}(\\Omega)$ について\n\\[\n\\|u\\|_{L^{p^*}(\\Omega)}\\le C(n,p)\\|\\nabla u\\|_{L^p(\\Omega)}\n\\]\nが成立する．右辺の勾配のノルムは各点で Euclid ノルムを用いる．",
+      "assumptions": [],
+      "position": [
+        280,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002582",
+        "K-002583",
+        "K-001006",
+        "K-000933",
+        "K-002512"
+      ],
+      "status": "draft",
+      "source": "volumes/N-280/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002585",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一次元のSobolev埋込み",
+      "statement": "$I=(a,b)$ を有界開区間とする．$1\\le p<\\infty$ に対し $W_0^{1,p}(I)$ の各元は $[a,b]$ 上の連続代表をただ一つ持ち，端点で零である．特に\n\\[\n\\|u\\|_\\infty\\le (b-a)^{1-1/p}\\|u'\\|_p .\n\\]\n$p>1$ なら $|u(x)-u(y)|\\le |x-y|^{1-1/p}\\|u'\\|_p$ である．",
+      "assumptions": [],
+      "position": [
+        280,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002512",
+        "K-001006",
+        "K-000933"
+      ],
+      "status": "draft",
+      "source": "volumes/N-280/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002586",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "平行移動に対するSobolev評価",
+      "statement": "$u\\in W_0^{1,p}(\\Omega)$ の零延長を $\\widetilde u$ とする．$1\\le p<\\infty$ なら\n\\[\n\\|\\widetilde u(\\cdot+h)-\\widetilde u\\|_p\n\\le |h|\\|\\nabla\\widetilde u\\|_p\n\\quad(h\\in\\mathbb R^n).\n\\]",
+      "assumptions": [],
+      "position": [
+        280,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002582",
+        "K-000901",
+        "K-001020",
+        "K-001006",
+        "K-000933"
+      ],
+      "status": "draft",
+      "source": "volumes/N-280/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002587",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有界領域におけるRellich型コンパクト性",
+      "statement": "$\\Omega\\subset\\mathbb R^n$ が有界開集合で $1\\le p<\\infty$ ならば，包含 $W_0^{1,p}(\\Omega)\\to L^p(\\Omega)$ はコンパクトである．すなわち Sobolev ノルム有界な列は $L^p$ 収束部分列を持つ．",
+      "assumptions": [],
+      "position": [
+        280,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002582",
+        "K-002586",
+        "K-000933",
+        "K-000901",
+        "K-000850",
+        "K-000799"
+      ],
+      "status": "draft",
+      "source": "volumes/N-280/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002588",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "臨界指数未満のコンパクト埋込み",
+      "statement": "$\\Omega$ が有界，$1\\le p<n$，$1\\le q<p^*$ ならば $W_0^{1,p}(\\Omega)\\to L^q(\\Omega)$ はコンパクトである．",
+      "assumptions": [],
+      "position": [
+        280,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002584",
+        "K-002587",
+        "K-000933"
+      ],
+      "status": "draft",
+      "source": "volumes/N-280/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002589",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "臨界指数でのコンパクト性の破れ",
+      "statement": "$1\\le p<n$ とし，$\\Omega$ が開球を含むとする．包含 $W_0^{1,p}(\\Omega)\\to L^{p^*}(\\Omega)$ は一般にはコンパクトでない．",
+      "assumptions": [],
+      "position": [
+        280,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002584",
+        "K-002587",
+        "K-002508"
+      ],
+      "status": "draft",
+      "source": "volumes/N-280/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002590",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "連続双線形形式と強制性",
+      "statement": "実 Hilbert 空間 $H$ 上の双線形形式 $a:H\\times H\\to\\mathbb R$ がある $C>0$ に対し $|a(u,v)|\\le C\\|u\\|\\|v\\|$ を満たすとき連続という．ある $\\alpha>0$ に対して $a(u,u)\\ge\\alpha\\|u\\|^2$ が全ての $u$ で成立するとき強制的という．",
+      "assumptions": [],
+      "position": [
+        281,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000877",
+        "K-000904"
+      ],
+      "status": "draft",
+      "source": "volumes/N-281/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002591",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lax–Milgramの定理",
+      "statement": "実 Hilbert 空間 $H$ 上の連続かつ強制的な双線形形式 $a$ と連続線形汎函数 $\\ell$ に対し\n\\[\na(u,v)=\\ell(v)\\qquad(v\\in H)\n\\]\nを満たす $u\\in H$ がただ一つ存在する．また $\\|u\\|\\le \\alpha^{-1}\\|\\ell\\|$ である．",
+      "assumptions": [],
+      "position": [
+        281,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002590",
+        "K-000905",
+        "K-000879",
+        "K-000875"
+      ],
+      "status": "draft",
+      "source": "volumes/N-281/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002592",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "対称な変分形式と極小問題",
+      "statement": "$a$ がさらに対称ならば Lax--Milgram の解 $u$ は\n\\[\nJ(w)=\\tfrac12a(w,w)-\\ell(w)\n\\]\nの唯一の最小点である．逆に $J$ の最小点は変分方程式の解である．",
+      "assumptions": [],
+      "position": [
+        281,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002591"
+      ],
+      "status": "draft",
+      "source": "volumes/N-281/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002593",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "零境界値空間のPoincaré不等式",
+      "statement": "$\\Omega\\subset\\mathbb R^n$ が有界開集合であるとする．ある定数 $C_\\Omega$ が存在し，全ての $u\\in H_0^1(\\Omega)=W_0^{1,2}(\\Omega)$ について $\\|u\\|_2\\le C_\\Omega\\|\\nabla u\\|_2$ が成立する．",
+      "assumptions": [],
+      "position": [
+        281,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002512",
+        "K-000901",
+        "K-001006",
+        "K-000875"
+      ],
+      "status": "draft",
+      "source": "volumes/N-281/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002594",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Poisson方程式の弱解",
+      "statement": "有界開集合 $\\Omega\\subset\\mathbb R^n$ と実函数 $f\\in L^2(\\Omega)$ に対して $u\\in H_0^1(\\Omega)$ が\n\\[\n\\int_\\Omega\\nabla u\\cdot\\nabla v\\,dx=\\int_\\Omega fv\\,dx\n\\quad(v\\in H_0^1(\\Omega))\n\\]\nを満たすとき，零境界値問題 $-\\Delta u=f$ の弱解という．",
+      "assumptions": [],
+      "position": [
+        281,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002507",
+        "K-002508",
+        "K-002512"
+      ],
+      "status": "draft",
+      "source": "volumes/N-281/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002595",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Poisson方程式の弱解の存在一意性",
+      "statement": "前定義の条件の下で弱解はただ一つ存在し，$\\|u\\|_{H^1}\\le C\\|f\\|_2$ を満たす．またこの解は Dirichlet 汎函数 $\\frac12\\int_\\Omega|\\nabla w|^2-\\int_\\Omega fw$ を $H_0^1(\\Omega)$ 上で一意に最小にする．",
+      "assumptions": [],
+      "position": [
+        281,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002591",
+        "K-002592",
+        "K-002593",
+        "K-002594",
+        "K-002509",
+        "K-002512",
+        "K-000875"
+      ],
+      "status": "draft",
+      "source": "volumes/N-281/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002596",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "分布方程式と弱形式の同値性",
+      "statement": "$u\\in H_0^1(\\Omega)$，$f\\in L^2(\\Omega)$ に対し，弱解であることと $-\\Delta u=f$ が分布の意味で成立することは同値である．",
+      "assumptions": [],
+      "position": [
+        281,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002594",
+        "K-002507",
+        "K-002512"
+      ],
+      "status": "draft",
+      "source": "volumes/N-281/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002597",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "区間上のPoisson方程式",
+      "statement": "$\\Omega=(0,1)$，$f=1$ の場合の唯一の弱解は $u(x)=x(1-x)/2$ である．",
+      "assumptions": [],
+      "position": [
+        281,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002595",
+        "K-002596",
+        "K-002512"
+      ],
+      "status": "draft",
+      "source": "volumes/N-281/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002598",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "フィルトレーションに関するBrown運動",
+      "statement": "確率空間のフィルトレーション $(\\mathcal F_t)$ に対して適合する標準 Brown 運動 $B$ が，任意の $s<t$ について $B_t-B_s$ と $\\mathcal F_s$ が独立であるとき，このフィルトレーションに関する Brown 運動という．以下 $T>0$ を固定し，必要なら確率空間とフィルトレーションは零集合について完備化してあるものとする．",
+      "assumptions": [],
+      "position": [
+        294,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002528",
+        "K-001917"
+      ],
+      "status": "draft",
+      "source": "volumes/N-294/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002599",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "単純適合過程とその確率積分",
+      "statement": "分割 $0=t_0<\\cdots<t_m=T$ と実二次可積分な $\\mathcal F_{t_i}$-可測確率変数 $\\xi_i$ により\n\\[\nH_s=\\sum_{i=0}^{m-1}\\xi_i\\mathbf1_{(t_i,t_{i+1}]}(s)\n\\]\nと表される過程を単純適合過程という．その確率積分を\n\\[\nI_t(H)=\\sum_i\\xi_i(B_{t\\wedge t_{i+1}}-B_{t\\wedge t_i}),\\qquad 0\\le t\\le T\n\\]\nと定める．",
+      "assumptions": [],
+      "position": [
+        294,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002598"
+      ],
+      "status": "draft",
+      "source": "volumes/N-294/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002600",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "単純適合過程のItô等距離",
+      "statement": "単純適合過程 $H$ に対して $I_T(H)$ は二次可積分で，平均が零であり，\n\\[\n\\mathbb E|I_T(H)|^2=\\mathbb E\\int_0^T|H_s|^2\\,ds\n\\]\nが成立する．分割の細分によって積分の値は変化しない．",
+      "assumptions": [],
+      "position": [
+        294,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002598",
+        "K-002599",
+        "K-002530"
+      ],
+      "status": "draft",
+      "source": "volumes/N-294/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002601",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "単純適合過程の積分のマルチンゲール性",
+      "statement": "$I_t(H)$ は連続な修正を持つ二次可積分マルチンゲールであり，$s\\le t$ について\n\\[\n\\mathbb E|I_t(H)-I_s(H)|^2=\\mathbb E\\int_s^t|H_r|^2\\,dr\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        294,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002600",
+        "K-001832",
+        "K-001837",
+        "K-001917"
+      ],
+      "status": "draft",
+      "source": "volumes/N-294/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002602",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "二乗可積分な積分可能過程",
+      "statement": "直積測度 $ds\\,dP$ に関する $L^2([0,T]\\times\\Omega)$ の中で単純適合過程の線形空間の閉包を $\\mathcal H_T$ と書く．この空間の元を二乗可積分な確率積分可能過程という．等価な過程は直積測度のほとんど至る所の一致によって同一視する．",
+      "assumptions": [],
+      "position": [
+        294,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002599"
+      ],
+      "status": "draft",
+      "source": "volumes/N-294/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002603",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Itô積分の延長",
+      "statement": "単純適合過程上の写像 $H\\mapsto I_T(H)$ は $\\mathcal H_T$ から $L^2(P)$ への一意な線形等長写像に延長される．この延長の値を $\\int_0^T H_s\\,dB_s$ と書く．各 $t$ に対し $\\int_0^t H_s\\,dB_s=I_T(\\mathbf1_{(0,t]}H)$ と定められる．",
+      "assumptions": [],
+      "position": [
+        294,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002600",
+        "K-002602"
+      ],
+      "status": "draft",
+      "source": "volumes/N-294/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002604",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Itô積分の連続マルチンゲール性",
+      "statement": "$H\\in\\mathcal H_T$ に対し $M_t=\\int_0^tH_s\\,dB_s$ は連続修正を持つ二次可積分マルチンゲールである．",
+      "assumptions": [],
+      "position": [
+        294,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002601",
+        "K-002603",
+        "K-001839",
+        "K-001869"
+      ],
+      "status": "draft",
+      "source": "volumes/N-294/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002605",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二乗平均連続な適合過程の積分可能性",
+      "statement": "直積可測な適合過程 $H_t$ が $[0,T]$ 上で $L^2(P)$ 値函数として連続なら $H\\in\\mathcal H_T$ である．",
+      "assumptions": [],
+      "position": [
+        294,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002602",
+        "K-000901"
+      ],
+      "status": "draft",
+      "source": "volumes/N-294/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002606",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "Brown運動自身の確率積分",
+      "statement": "$0\\le t\\le T$ に対して\n\\[\n\\int_0^t B_s\\,dB_s=\\tfrac12(B_t^2-t)\n\\]\nがほとんど確実に成立する．連続修正を用いれば一つの確率 $1$ の事象上で全ての $t$ について成立する．",
+      "assumptions": [],
+      "position": [
+        294,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002600",
+        "K-002603",
+        "K-002604",
+        "K-002605",
+        "K-002530"
+      ],
+      "status": "draft",
+      "source": "volumes/N-294/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
     }
   ],
   "notes": [
@@ -83900,7 +84632,7 @@
       "number": 280,
       "title": "Sobolev埋込みとコンパクト性",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         279
       ],
@@ -83908,13 +84640,15 @@
         "埋込み・Rellich型コンパクト性"
       ],
       "treatise": "T-40",
-      "display_index": 4
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 281,
       "title": "弱解と変分形式",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         279,
         174
@@ -83923,7 +84657,9 @@
         "弱形式・Lax–Milgramの定理"
       ],
       "treatise": "T-40",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 282,
@@ -84136,7 +84872,7 @@
       "number": 294,
       "title": "確率積分",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         292,
         293
@@ -84145,7 +84881,9 @@
         "単純過程・Itô等距離・積分構成"
       ],
       "treatise": "T-42",
-      "display_index": 4
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 295,
