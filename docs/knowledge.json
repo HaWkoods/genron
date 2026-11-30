@@ -61656,6 +61656,338 @@
       "status": "draft",
       "source": "volumes/N-223/web.tex",
       "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002006",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "余鎖のCup積",
+      "statement": "単位元を持つ可換環 $R$ と位相空間 $X$ を取る．$u\\in C^p(X;R)$，$v\\in C^q(X;R)$（$p,q\\geq0$）に対し，$u\\smile v\\in C^{p+q}(X;R)$ を\n\\[\n(u\\smile v)(\\sigma)=u(\\sigma[0,\\ldots,p])v(\\sigma[p,\\ldots,p+q])\n\\]\nによって定める．ここで $\\sigma[i_0,\\ldots,i_k]$ は $\\Delta^k$ の頂点を $\\Delta^{p+q}$ の指定された頂点へ順に送るアフィン写像と $\\sigma$ との合成である．右辺を自由加群 $C_{p+q}(X)$ の基底から線形に延長する．この積をCup積という．",
+      "assumptions": [],
+      "position": [
+        226,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000249",
+        "K-001840",
+        "K-001841",
+        "K-001950"
+      ],
+      "status": "draft",
+      "source": "volumes/N-226/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002007",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cup積の双線形性・結合性・単位元",
+      "statement": "余鎖のCup積は $R$ 双線形かつ結合的である．全ての特異0単体に値 $1_R$ を与える0余鎖 $1$ は両側単位元であり，$\\delta1=0$ である．",
+      "assumptions": [],
+      "position": [
+        226,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002006",
+        "K-001225"
+      ],
+      "status": "draft",
+      "source": "volumes/N-226/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002008",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cup積のLeibniz公式",
+      "statement": "$u\\in C^p(X;R)$，$v\\in C^q(X;R)$ に対して\n\\[\n \\delta(u\\smile v)=\\delta u\\smile v+(-1)^p u\\smile\\delta v\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        226,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002006",
+        "K-001841",
+        "K-001950"
+      ],
+      "status": "draft",
+      "source": "volumes/N-226/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002009",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コホモロジー環",
+      "statement": "Cup積はコホモロジー類の積 $[u]\\smile[v]=[u\\smile v]$ を定め，\n\\[\n H^*(X;R)=\\bigoplus_{n\\geq0}H^n(X;R)\n\\]\nは単位的非負整数次数付き $R$ 代数となる．",
+      "assumptions": [],
+      "position": [
+        226,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002007",
+        "K-002008",
+        "K-001288",
+        "K-001950"
+      ],
+      "status": "draft",
+      "source": "volumes/N-226/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002010",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cup積の自然性",
+      "statement": "連続写像 $f:X\\to Y$ による引戻しは $f^*(u\\smile v)=f^*u\\smile f^*v$ を満たす．従って $H^*(f;R):H^*(Y;R)\\to H^*(X;R)$ は次数を保つ単位的代数準同型である．",
+      "assumptions": [],
+      "position": [
+        226,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002006",
+        "K-002009",
+        "K-001843",
+        "K-001951"
+      ],
+      "status": "draft",
+      "source": "volumes/N-226/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002011",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "特異鎖複体のテンソル積と対角鎖写像",
+      "statement": "$C=C_\\bullet(X)$ と置き，$D_n(X)=\\bigoplus_{i+j=n}C_i\\otimes_{\\mathbb Z}C_j$ とする．微分は $d(a\\otimes b)=\\partial a\\otimes b+(-1)^i a\\otimes\\partial b$（$a\\in C_i$）で定める．また\n\\[\n A_X(\\sigma)=\\sum_{i=0}^n \\sigma[0,\\ldots,i]\\otimes\\sigma[i,\\ldots,n],\\qquad\n \\tau(a\\otimes b)=(-1)^{ij}b\\otimes a\n\\]\nと定める（$b\\in C_j$）．$A_X$ をAlexander--Whitney対角写像という．",
+      "assumptions": [],
+      "position": [
+        226,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001226",
+        "K-001229",
+        "K-001231",
+        "K-001841"
+      ],
+      "status": "draft",
+      "source": "volumes/N-226/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002012",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "対角写像と交換写像の鎖写像性",
+      "statement": "$d^2=0$ であり，$A_X$ と $\\tau$ は鎖写像である．両者は連続写像に関して自然である．",
+      "assumptions": [],
+      "position": [
+        226,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002011",
+        "K-001842",
+        "K-001843"
+      ],
+      "status": "draft",
+      "source": "volumes/N-226/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002013",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "標準単体上のテンソル鎖複体の縮約",
+      "statement": "$D_\\bullet(\\Delta^n)$ は正次数でホモロジーが零である．さらに次数0のサイクルのうち係数の総和が零であるものは境界である．",
+      "assumptions": [],
+      "position": [
+        226,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002011",
+        "K-001841",
+        "K-001840"
+      ],
+      "status": "draft",
+      "source": "volumes/N-226/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002014",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "対角鎖写像とその交換の鎖ホモトピー",
+      "statement": "自然な準同型 $B_X:C_n(X)\\to D_{n+1}(X)$ が存在して\n\\[\n dB_X+B_X\\partial=A_X-\\tau A_X\n\\]\nを満たす．",
+      "assumptions": [],
+      "position": [
+        226,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002012",
+        "K-002013",
+        "K-001843"
+      ],
+      "status": "draft",
+      "source": "volumes/N-226/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002015",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cup積の次数付き可換性",
+      "statement": "$\\alpha\\in H^p(X;R)$，$\\beta\\in H^q(X;R)$ に対して\n\\[\n \\alpha\\smile\\beta=(-1)^{pq}\\beta\\smile\\alpha\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        226,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002006",
+        "K-002009",
+        "K-002014",
+        "K-001226"
+      ],
+      "status": "draft",
+      "source": "volumes/N-226/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002016",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "奇次数の元の平方",
+      "statement": "奇数 $p$ と $\\alpha\\in H^p(X;R)$ に対し $2(\\alpha\\smile\\alpha)=0$ である．特に $2$ が $R$ の単元なら $\\alpha\\smile\\alpha=0$ である．",
+      "assumptions": [],
+      "position": [
+        226,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002015"
+      ],
+      "status": "draft",
+      "source": "volumes/N-226/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -65438,16 +65770,19 @@
       "number": 226,
       "title": "Cup積",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         225,
-        111
+        111,
+        112
       ],
       "goals": [
         "コホモロジー環・次数付き可換性"
       ],
       "treatise": "T-32",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 227,
