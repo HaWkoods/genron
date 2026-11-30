@@ -69781,6 +69781,358 @@
       "status": "draft",
       "source": "volumes/N-304/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002262",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "積分制約付き変分問題",
+      "statement": "$a<b$，$A,B\\in\\mathbb R$ とし，\n\\[\n\\mathcal A=\\{u\\in C^1([a,b]):u(a)=A,\\ u(b)=B\\},\\qquad\nV=\\{h\\in C^1([a,b]):h(a)=h(b)=0\\}\n\\]\nとおく．$\\mathcal A$ には $\\|h\\|_{C^1}=\\sup|h|+\\sup|h'|$ による距離を入れる．$L,M_1,\\ldots,M_m$ は $[a,b]\\times\\mathbb R^2$ の開近傍上の $C^1$ 級函数，$m\\ge1$ とし，\n\\[\nJ(u)=\\int_a^b L(x,u,u')\\,dx,\\qquad\nI_j(u)=\\int_a^b M_j(x,u,u')\\,dx\n\\]\nとおく．$I_j(u)=c_j$ ($1\\le j\\le m$) を満たす $u\\in\\mathcal A$ の中で $J$ の極値を求める問題を積分制約付き変分問題（等周問題）という．局所極値はこの制約集合の相対位相について考える．",
+      "assumptions": [],
+      "position": [
+        307,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001845",
+        "K-001926"
+      ],
+      "status": "draft",
+      "source": "volumes/N-307/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002263",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "積分制約の正則性",
+      "statement": "実行可能な $u$ において線形写像\n\\[\nT_u:V\\longrightarrow\\mathbb R^m,\\quad\nT_uh=(\\delta I_1(u;h),\\ldots,\\delta I_m(u;h))\n\\]\nが全射であるとき，積分制約は $u$ において正則であるという．この条件は $m$ 個の線形汎函数 $\\delta I_j(u;\\cdot)$ が一次独立であることと同値である．$m=1$ の場合は $\\delta I_1(u;\\cdot)\\ne0$ に帰着する．",
+      "assumptions": [],
+      "position": [
+        307,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002262",
+        "K-001927",
+        "K-000565",
+        "K-000636"
+      ],
+      "status": "draft",
+      "source": "volumes/N-307/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002264",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "制約に沿う変分の速度",
+      "statement": "実行可能な $u$ で積分制約が正則とする．任意の $h\\in\\ker T_u$ に対し，ある $\\varepsilon>0$ と $C^1$ 級曲線 $(-\\varepsilon,\\varepsilon)\\ni t\\mapsto u_t\\in\\mathcal A$ が存在し，\n\\[\nu_0=u,\\qquad (d/dt)u_t|_{t=0}=h,\\qquad I_j(u_t)=c_j\n\\]\nを満たす．逆に $u$ を通る制約集合内の任意の $C^1$ 級曲線の速度は $\\ker T_u$ に属する．",
+      "assumptions": [],
+      "position": [
+        307,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002262",
+        "K-002263",
+        "K-001927",
+        "K-001013",
+        "K-000896",
+        "K-000893",
+        "K-000850",
+        "K-000894"
+      ],
+      "status": "draft",
+      "source": "volumes/N-307/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002265",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "積分制約に対するLagrange乗数",
+      "statement": "$u$ が積分制約付き変分問題の局所極値で，制約が $u$ において正則ならば，一意の定数 $\\lambda_1,\\ldots,\\lambda_m$ が存在して，任意の $h\\in V$ に対し\n\\[\n\\delta J(u;h)+\\sum_{j=1}^m\\lambda_j\\delta I_j(u;h)=0\n\\]\nが成り立つ．",
+      "assumptions": [],
+      "position": [
+        307,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002263",
+        "K-002264",
+        "K-001927",
+        "K-002080",
+        "K-000896",
+        "K-000850",
+        "K-000894"
+      ],
+      "status": "draft",
+      "source": "volumes/N-307/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002266",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "異常乗数を許した必要条件",
+      "statement": "積分制約付き変分問題の任意の局所極値 $u$ において，$(\\lambda_0,\\lambda_1,\\ldots,\\lambda_m)\\ne0$ となる実定数で，任意の $h\\in V$ に対し\n\\[\n\\lambda_0\\delta J(u;h)+\\sum_{j=1}^m\\lambda_j\\delta I_j(u;h)=0\n\\]\nを満たすものが存在する．正則なら $\\lambda_0=1$ とできる．正則でないときは $\\lambda_0=0$ の乗数を異常乗数という．",
+      "assumptions": [],
+      "position": [
+        307,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002263",
+        "K-002265",
+        "K-000565"
+      ],
+      "status": "draft",
+      "source": "volumes/N-307/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002267",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "積分制約付きEuler–Lagrange方程式",
+      "statement": "積分制約付き変分問題の局所極値 $u$ に対し，前命題の乗数を取り，\n\\[\nH=\\lambda_0 L+\\sum_{j=1}^m\\lambda_j M_j\n\\]\nとおく．このとき\n\\[\n\\int_a^b(H_y(x,u,u')h+H_v(x,u,u')h')\\,dx=0\\qquad(h\\in V).\n\\]\nさらに $x\\mapsto H_v(x,u,u')$ は $C^1$ 級であり，\n\\[\n\\frac{d}{dx}H_v(x,u,u')=H_y(x,u,u')\n\\]\nが成立する．正則な場合は $\\lambda_0=1$ とできる．",
+      "assumptions": [],
+      "position": [
+        307,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002266",
+        "K-001927",
+        "K-001928",
+        "K-001005",
+        "K-001008",
+        "K-000969",
+        "K-001006"
+      ],
+      "status": "draft",
+      "source": "volumes/N-307/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002268",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則性のEuler式による判定",
+      "statement": "各 $x\\mapsto (M_j)_v(x,u,u')$ が $C^1$ 級であるとし，\n\\[\nE_j(x)=(M_j)_y(x,u,u')-\\frac{d}{dx}(M_j)_v(x,u,u')\n\\]\nとおく．積分制約が $u$ において正則であることと，連続函数 $E_1,\\ldots,E_m$ が一次独立であることとは同値である．",
+      "assumptions": [],
+      "position": [
+        307,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002263",
+        "K-001927",
+        "K-001928",
+        "K-001008"
+      ],
+      "status": "draft",
+      "source": "volumes/N-307/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002269",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "凸な拡大汎函数による十分条件",
+      "statement": "実行可能な $u\\in\\mathcal A$ と実定数 $\\lambda_j$ に対し $H=L+\\sum_j\\lambda_jM_j$ とおく．各 $x$ について $(y,v)\\mapsto H(x,y,v)$ が凸であり，$\\int_a^b(H_yh+H_vh')\\,dx=0$ が全ての $h\\in V$ について成立するなら，$u$ は $J$ の制約下の大域的最小点である．さらに全ての $x$ においてこの函数が狭義凸なら，最小点は一意である．",
+      "assumptions": [],
+      "position": [
+        307,
+        1,
+        2,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002262",
+        "K-001967",
+        "K-001790",
+        "K-000969"
+      ],
+      "status": "draft",
+      "source": "volumes/N-307/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002270",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "平均値制約下のDirichlet積分",
+      "statement": "$s\\in\\mathbb R$ とする．$u\\in C^1([0,1])$，$u(0)=u(1)=0$，$\\int_0^1u=s$ のもとで $\\int_0^1(u')^2\\,dx$ の最小値は $12s^2$ であり，唯一の最小函数は $u(x)=6sx(1-x)$ である．",
+      "assumptions": [],
+      "position": [
+        307,
+        1,
+        2,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002265",
+        "K-002267",
+        "K-001006",
+        "K-001008",
+        "K-000969"
+      ],
+      "status": "draft",
+      "source": "volumes/N-307/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002271",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "長さを固定したグラフの面積最大化",
+      "statement": "$0<r<R$ とし，$u\\in C^1([-r,r])$，$u(-r)=u(r)=0$ を考える．\n\\[\n\\int_{-r}^r\\sqrt{1+(u')^2}\\,dx=\\int_{-r}^r\\frac{R}{\\sqrt{R^2-x^2}}\\,dx\n\\]\nのもとで $\\int_{-r}^r u\\,dx$ を最大化する唯一の函数は\n\\[\nu_*(x)=\\sqrt{R^2-x^2}-\\sqrt{R^2-r^2}\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        307,
+        1,
+        2,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002262",
+        "K-002267",
+        "K-001967",
+        "K-001008",
+        "K-000969",
+        "K-001006"
+      ],
+      "status": "draft",
+      "source": "volumes/N-307/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002272",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "正則性を欠く積分制約の例",
+      "statement": "$u\\in C^1([0,1])$，$u(0)=u(1)=0$ とし，$I(u)=\\int_0^1u^2\\,dx=0$ のもとで $J(u)=\\int_0^1u\\,dx$ を最小化する．唯一の実行可能函数 $u=0$ は最小点であるが，$\\delta J(0;h)+\\lambda\\delta I(0;h)=0$ を全ての $h\\in V$ について満たす実定数 $\\lambda$ は存在しない．",
+      "assumptions": [],
+      "position": [
+        307,
+        1,
+        2,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002262",
+        "K-002266",
+        "K-001927",
+        "K-000969",
+        "K-001006"
+      ],
+      "status": "draft",
+      "source": "volumes/N-307/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．UCL MATH0043 §2, Isoperimetric Problems, Theorem 3 と Exercise 6–7 の設定・二方向変分による論法を照合．正則性と異常乗数，弱形式からの正則性，十分条件は本稿で論証．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -74789,7 +75141,7 @@
       "number": 307,
       "title": "制約付き変分",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         305,
         301
@@ -74798,7 +75150,8 @@
         "等周問題・乗数"
       ],
       "treatise": "T-44",
-      "display_index": 4
+      "display_index": 4,
+      "web_only": true
     },
     {
       "number": 308,
