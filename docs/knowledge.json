@@ -62529,6 +62529,320 @@
       "status": "draft",
       "source": "volumes/N-231/web.tex",
       "review": "2026-11-30 初稿・自己点検．Lee 第10章の局所自明化・接束・変換函数を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002035",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "単数のノルムによる判定",
+      "statement": "数体 $K$ の整数環を $A=\\mathcal O_K$ とする．$a\\in A$ が単数であるための必要十分条件は $|N_{K/\\mathbb Q}(a)|=1$ である．",
+      "assumptions": [],
+      "position": [
+        263,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001598",
+        "K-001599",
+        "K-001600",
+        "K-001601"
+      ],
+      "status": "draft",
+      "source": "volumes/N-263/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Neukirch 第I章第7節39–43頁を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002036",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "対数写像と単数超平面",
+      "statement": "実埋込み $\\sigma_i$ と非実埋込みの共役対の代表 $\\tau_j$ を固定し，$s=r_1+r_2$ と置く．$K^\\times$ から $\\mathbb R^s$ への写像\n\\[\n\\ell(a)=(\\log|\\sigma_i(a)|,\\ 2\\log|\\tau_j(a)|)\n\\]\nを対数写像という．また $H=\\{x\\in\\mathbb R^s:\\sum_{i=1}^s x_i=0\\}$ と置く．",
+      "assumptions": [],
+      "position": [
+        263,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001814",
+        "K-001816",
+        "K-001937"
+      ],
+      "status": "draft",
+      "source": "volumes/N-263/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Neukirch 第I章第7節39–43頁を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002037",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "対数写像の核と離散性",
+      "statement": "$\\ell$ は乗法群から加法群への準同型であり，$\\Gamma=\\ell(A^\\times)$ は $H$ の部分群である．$\\Gamma$ と任意の有界集合との共通部分は有限である．$\\ell|_{A^\\times}$ の核は $K$ に含まれる一の冪根全体 $\\mu(K)$ であり，これは有限巡回群である．",
+      "assumptions": [],
+      "position": [
+        263,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002035",
+        "K-002036",
+        "K-001819",
+        "K-001820",
+        "K-001822",
+        "K-001936",
+        "K-001937",
+        "K-000313"
+      ],
+      "status": "draft",
+      "source": "volumes/N-263/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Neukirch 第I章第7節39–43頁を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002038",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有界ノルムを持つ主イデアルの有限性",
+      "statement": "任意の実数 $B\\geq1$ に対し，$0<|N(a)|\\leq B$ を満たす $a\\in A$ の生成する主イデアル $aA$ は有限個である．",
+      "assumptions": [],
+      "position": [
+        263,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002035",
+        "K-001603"
+      ],
+      "status": "draft",
+      "source": "volumes/N-263/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Neukirch 第I章第7節39–43頁を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002039",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "単数の対数像の相対稠密性",
+      "statement": "ある定数 $D\\geq0$ が存在し，任意の $x\\in H$ に対し $\\gamma\\in\\Gamma$ を $\\|x-\\gamma\\|_\\infty\\leq D$ となるように取れる．",
+      "assumptions": [],
+      "position": [
+        263,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002036",
+        "K-002037",
+        "K-002038",
+        "K-001911",
+        "K-001820",
+        "K-001818",
+        "K-001822",
+        "K-001936",
+        "K-001937"
+      ],
+      "status": "draft",
+      "source": "volumes/N-263/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Neukirch 第I章第7節39–43頁を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002040",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "離散部分群の格子判定",
+      "statement": "有限次元実線形空間 $V$ の加法部分群 $G$ が任意の有界集合と有限個の点でしか交わらないとする．$G$ はその実線形包 $W$ の格子である．さらに $V=G+B$ となる有界集合 $B$ が存在すれば $W=V$ である．",
+      "assumptions": [],
+      "position": [
+        263,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001818",
+        "K-001819",
+        "K-001387",
+        "K-000633",
+        "K-000313"
+      ],
+      "status": "draft",
+      "source": "volumes/N-263/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Neukirch 第I章第7節39–43頁を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002041",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Dirichletの単数定理",
+      "statement": "数体 $K$ の整数環 $A$ の単数群について\n\\[\n A^\\times\\simeq \\mu(K)\\times\\mathbb Z^{r_1+r_2-1}\n\\]\nが成立する．より詳しくは，$d=r_1+r_2-1$ とすると単数 $\\varepsilon_1,\\ldots,\\varepsilon_d$ が存在し，任意の単数 $u$ は一意に\n\\[\nu=\\zeta\\varepsilon_1^{m_1}\\cdots\\varepsilon_d^{m_d},\n\\quad \\zeta\\in\\mu(K),\\quad m_i\\in\\mathbb Z\n\\]\nと表される．",
+      "assumptions": [],
+      "position": [
+        263,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002037",
+        "K-002039",
+        "K-002040"
+      ],
+      "status": "draft",
+      "source": "volumes/N-263/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Neukirch 第I章第7節39–43頁を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002042",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "単数のRegulator",
+      "statement": "基本単数 $\\varepsilon_1,\\ldots,\\varepsilon_d$ の対数ベクトルを列とする $s\\times d$ 行列から任意の一行を除いた正方行列の行列式の絶対値を $R_K$ とする．$d=0$ の場合は空行列式を $1$ とする．これを $K$ の Regulator という．",
+      "assumptions": [],
+      "position": [
+        263,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002041",
+        "K-002036"
+      ],
+      "status": "draft",
+      "source": "volumes/N-263/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Neukirch 第I章第7節39–43頁を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002043",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Regulatorの独立性",
+      "statement": "$R_K>0$ であり，基本単数の選択及び除く行の選択によらない．$H$ に $\\mathbb R^s$ の標準内積を制限したとき $\\Gamma$ の基本平行体の $d$ 次元体積は $\\sqrt{s}\\,R_K$ である．",
+      "assumptions": [],
+      "position": [
+        263,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002042",
+        "K-001818",
+        "K-000687",
+        "K-000689"
+      ],
+      "status": "draft",
+      "source": "volumes/N-263/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Neukirch 第I章第7節39–43頁を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002044",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "有理数体と虚二次体の単数",
+      "statement": "$\\mathbb Q$ と虚二次体の単数群は有限であり，実二次体の単数群は $\\{\\pm1\\}\\times\\mathbb Z$ に同型である．特に $\\mathbb Z[i]^\\times=\\{1,-1,i,-i\\}$ である．",
+      "assumptions": [],
+      "position": [
+        263,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002041",
+        "K-002035",
+        "K-001823",
+        "K-001815"
+      ],
+      "status": "draft",
+      "source": "volumes/N-263/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Neukirch 第I章第7節39–43頁を照合．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -66914,7 +67228,7 @@
       "number": 263,
       "title": "単数定理",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         261,
         37,
@@ -66925,7 +67239,8 @@
         "対数埋込み・Dirichletの単数定理"
       ],
       "treatise": "T-37",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true
     },
     {
       "number": 264,

@@ -1,0 +1,239 @@
+% Web専用草稿．独立査読・正式CLI検証未了．
+% 参考：J. Neukirch, Algebraic Number Theory, Chapter I, §7, pp.39–43（対数写像・単数格子の証明と構造定理を照合）．
+\section{単数定理}
+
+% genron:begin K-002035
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001598
+% genron:use K-001599
+% genron:use K-001600
+% genron:use K-001601
+\begin{prop}[単数のノルムによる判定]
+数体 $K$ の整数環を $A=\mathcal O_K$ とする．$a\in A$ が単数であるための必要十分条件は $|N_{K/\mathbb Q}(a)|=1$ である．
+\end{prop}
+\begin{proof}
+単数なら $N(a)N(a^{-1})=1$ で両因子は整数である．逆に $|N(a)|=1$ とする．$a$ の共役の積から $N(a)/a$ は代数的整数であり，しかも $K$ に属する．従って $a^{-1}\in A$ である．一般に非零 $a\in A$ についても同じ議論により $N(a)A\subset aA$ となる．
+\end{proof}
+% genron:end K-002035
+
+% genron:begin K-002036
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001814
+% genron:use K-001816
+% genron:use K-001937
+\begin{defn}[対数写像と単数超平面]
+実埋込み $\sigma_i$ と非実埋込みの共役対の代表 $\tau_j$ を固定し，$s=r_1+r_2$ と置く．$K^\times$ から $\mathbb R^s$ への写像
+\[
+\ell(a)=(\log|\sigma_i(a)|,\ 2\log|\tau_j(a)|)
+\]
+を対数写像という．また $H=\{x\in\mathbb R^s:\sum_{i=1}^s x_i=0\}$ と置く．
+\end{defn}
+% genron:end K-002036
+
+% genron:begin K-002037
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002035
+% genron:use K-002036
+% genron:use K-001819
+% genron:use K-001820
+% genron:use K-001822
+% genron:use K-001936
+% genron:use K-001937
+% genron:use K-000313
+\begin{prop}[対数写像の核と離散性]
+$\ell$ は乗法群から加法群への準同型であり，$\Gamma=\ell(A^\times)$ は $H$ の部分群である．$\Gamma$ と任意の有界集合との共通部分は有限である．$\ell|_{A^\times}$ の核は $K$ に含まれる一の冪根全体 $\mu(K)$ であり，これは有限巡回群である．
+\end{prop}
+\begin{proof}
+対数の加法公式とノルムの座標表示から $\sum_i\ell(a)_i=\log|N(a)|$ を得る．従って単数の像は $H$ に属する．対数座標が有界なら各埋込みの絶対値も上から有界であり，$\iota(A)$ の格子性により該当する代数的整数は有限個である．特に核は有限群であり，各元は有限位数を持つ．逆に一の冪根は整数環の単数であり，全ての埋込みで絶対値が $1$ なので核に属する．核の位数を $m$ とすると，一つの複素埋込みによる像は $X^m-1$ の根全体に含まれる．この根全体は $e^{2\pi i/m}$ の冪からなる位数 $m$ の巡回群であるため，包含は等号となる．
+\end{proof}
+% genron:end K-002037
+
+% genron:begin K-002038
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002035
+% genron:use K-001603
+\begin{prop}[有界ノルムを持つ主イデアルの有限性]
+任意の実数 $B\geq1$ に対し，$0<|N(a)|\leq B$ を満たす $a\in A$ の生成する主イデアル $aA$ は有限個である．
+\end{prop}
+\begin{proof}
+$m=|N(a)|$ は $1$ 以上 $B$ 以下の整数であり，\GenronRef{K-002035} の証明より $mA\subset aA\subset A$ である．整基底によって $A/mA$ は有限集合となる．従って $mA$ を含むイデアルはその商集合の部分集合に対応し，有限個しかない．$m$ の候補も有限個である．なお $aA=bA$ で $a,b\ne0$ なら $a=bu,\ b=av$ となる $u,v\in A$ が存在し，整域性から $uv=1$ である．従って同じ主イデアルの生成元は単数倍だけ異なる．
+\end{proof}
+% genron:end K-002038
+
+% genron:begin K-002039
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002036
+% genron:use K-002037
+% genron:use K-002038
+% genron:use K-001911
+% genron:use K-001820
+% genron:use K-001818
+% genron:use K-001822
+% genron:use K-001936
+% genron:use K-001937
+\begin{prop}[単数の対数像の相対稠密性]
+ある定数 $D\geq0$ が存在し，任意の $x\in H$ に対し $\gamma\in\Gamma$ を $\|x-\gamma\|_\infty\leq D$ となるように取れる．
+\end{prop}
+\begin{proof}
+$n=r_1+2r_2$，$v=\operatorname{covol}(\iota(A))$ とし，$2^n R^n>2^n v$ かつ $R>1$ となる実数 $R$ を固定する．$x\in H$ に対して Minkowski 空間の実座標で
+\[
+|\sigma_i|\leq R e^{x_i},\qquad
+|\operatorname{Re}\tau_j|,\ |\operatorname{Im}\tau_j|
+ \leq R e^{x_{r_1+j}/2}
+\]
+を満たす直方体を考える．体積は $(2R)^n e^{\sum x_i}=(2R)^n$ であり，原点対称かつ凸である．\GenronRef{K-001911} により非零 $a\in A$ がこの直方体に入る．$C=\log(2R^2)>0$ とすれば，各 $d_i=\ell(a)_i-x_i$ は $C$ 以下である．また
+\[
+0\leq\sum_i d_i=\log|N(a)|\leq sC.
+\]
+従って各 $d_i\geq-(s-1)C$ でもある．特に $1\leq |N(a)|\leq e^{sC}$ である．\GenronRef{K-002038} によってこの範囲にある非零主イデアルの生成元 $b_1,\ldots,b_t$ を固定できる．ある $j$ と単数 $u$ について $a=b_ju$ と書けるので，
+\[
+x-\ell(u)=x-\ell(a)+\ell(b_j).
+\]
+右辺の各成分は $x$ によらず有界である．有限個の $b_j$ に対する上界を取れば主張を得る．
+\end{proof}
+% genron:end K-002039
+
+% genron:begin K-002040
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001818
+% genron:use K-001819
+% genron:use K-001387
+% genron:use K-000633
+% genron:use K-000313
+\begin{prop}[離散部分群の格子判定]
+有限次元実線形空間 $V$ の加法部分群 $G$ が任意の有界集合と有限個の点でしか交わらないとする．$G$ はその実線形包 $W$ の格子である．さらに $V=G+B$ となる有界集合 $B$ が存在すれば $W=V$ である．
+\end{prop}
+\begin{proof}
+$W$ の次元を $d$ とし，$G$ から実基底 $w_1,\ldots,w_d$ を選ぶ．$L=\sum_i\mathbb Z w_i$ とすると，各 $G/L$ の剰余類は $L$ の有界な基本半開平行体内に代表を持つため，$G/L$ は有限である．その位数を $m$ とすれば $mG\subset L$，従って $L\subset G\subset m^{-1}L$ である．$m^{-1}L$ は階数 $d$ の自由 $\mathbb Z$ 加群であり，\GenronRef{K-001387} により $G$ も自由で階数は $d$ 以下である．$G$ は $W$ を実線形生成するからその $\mathbb Z$ 基底は少なくとも $d$ 個必要であり，結局 $d$ 個の実基底となる．$d=0$ の場合は $G=\{0\}$ である．もし $W\ne V$ なら $W$ 上で零となる非零線形汎函数 $f:V\to\mathbb R$ を基底の延長によって取れる．$f(G+B)=f(B)$ は有界だが $f(V)=\mathbb R$ なので矛盾する．
+\end{proof}
+% genron:end K-002040
+
+% genron:begin K-002041
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002037
+% genron:use K-002039
+% genron:use K-002040
+\begin{prop}[Dirichletの単数定理]
+数体 $K$ の整数環 $A$ の単数群について
+\[
+ A^\times\simeq \mu(K)\times\mathbb Z^{r_1+r_2-1}
+\]
+が成立する．より詳しくは，$d=r_1+r_2-1$ とすると単数 $\varepsilon_1,\ldots,\varepsilon_d$ が存在し，任意の単数 $u$ は一意に
+\[
+u=\zeta\varepsilon_1^{m_1}\cdots\varepsilon_d^{m_d},
+\quad \zeta\in\mu(K),\quad m_i\in\mathbb Z
+\]
+と表される．
+\end{prop}
+\begin{proof}
+\GenronRef{K-002037}，\GenronRef{K-002039} および \GenronRef{K-002040} により $\Gamma$ は $H$ の格子である．$H$ の次元は $s-1$ なので $\Gamma$ の $\mathbb Z$ 基底 $v_1,\ldots,v_d$ を取る．$\ell(\varepsilon_i)=v_i$ となる単数を選ぶ．任意の $u$ に対し $\ell(u)=\sum_i m_i v_i$ と一意に書けるから，$u\prod_i\varepsilon_i^{-m_i}$ は核 $\mu(K)$ に属する．一意性は再び対数写像を作用させ，基底の一次独立性を用いれば従う．このような $\varepsilon_i$ を基本単数という．
+\end{proof}
+% genron:end K-002041
+
+% genron:begin K-002042
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002041
+% genron:use K-002036
+\begin{defn}[単数のRegulator]
+基本単数 $\varepsilon_1,\ldots,\varepsilon_d$ の対数ベクトルを列とする $s\times d$ 行列から任意の一行を除いた正方行列の行列式の絶対値を $R_K$ とする．$d=0$ の場合は空行列式を $1$ とする．これを $K$ の Regulator という．
+\end{defn}
+% genron:end K-002042
+
+% genron:begin K-002043
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002042
+% genron:use K-001818
+% genron:use K-000687
+% genron:use K-000689
+\begin{prop}[Regulatorの独立性]
+$R_K>0$ であり，基本単数の選択及び除く行の選択によらない．$H$ に $\mathbb R^s$ の標準内積を制限したとき $\Gamma$ の基本平行体の $d$ 次元体積は $\sqrt{s}\,R_K$ である．
+\end{prop}
+\begin{proof}
+各列の成分和が零なので任意の一行は残りの行の和の負である．従って行列式の多重線形性により，各行を除いた小行列式は符号を除いて等しい．また任意の一座標を除く写像 $H\to\mathbb R^d$ は線形同型なのでこれらは非零である．基底を変更すると右から $GL_d(\mathbb Z)$ の行列を掛けることになり，その行列式は $\pm1$ である．最後の行を除いた座標系で $H$ の基底は $e_i-e_s$ であり，その Gram 行列は $I_d+\mathbf1\mathbf1^{\mathsf T}$ である．これは $\mathbf1$ の方向で固有値 $s$，直交方向で固有値 $1$ を持つため，体積倍率は $\sqrt{s}$ である．従って主張が従う．$s=1$ の場合は零次元体積を $1$ とする．
+\end{proof}
+% genron:end K-002043
+
+% genron:begin K-002044
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002041
+% genron:use K-002035
+% genron:use K-001823
+% genron:use K-001815
+\begin{example}[有理数体と虚二次体の単数]
+$\mathbb Q$ と虚二次体の単数群は有限であり，実二次体の単数群は $\{\pm1\}\times\mathbb Z$ に同型である．特に $\mathbb Z[i]^\times=\{1,-1,i,-i\}$ である．
+\end{example}
+\begin{proof}
+有理数体では $(r_1,r_2)=(1,0)$，虚二次体では $(0,1)$，実二次体では $(2,0)$ である．実埋込みを持つ体の一の冪根は実数に埋め込むと $\pm1$ のみなので $\mu(K)=\{\pm1\}$ である．\GenronRef{K-002041} を適用する．Gaussian 整数 $a+bi$ のノルムは $a^2+b^2$ であるから \GenronRef{K-002035} により単数の四元を得る．
+\end{proof}
+% genron:end K-002044
+
