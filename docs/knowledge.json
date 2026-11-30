@@ -81772,6 +81772,236 @@
       "status": "draft",
       "source": "volumes/N-295/web.tex",
       "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002669",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "弱下半連続性と強制性",
+      "statement": "実 Hilbert 空間 $H$ の部分集合 $A$ 上の拡張実数値汎函数 $J:A\\to\\mathbb R\\cup\\{+\\infty\\}$ を考える．$u_j,u\\in A$ で $u_j\\rightharpoonup u$ なら $J(u)\\le\\liminf_j J(u_j)$ となるとき，$J$ は弱点列下半連続であるという．任意の実数 $r$ に対し $\\{u\\in A:J(u)\\le r\\}$ が有界であるとき，$J$ は強制的であるという．",
+      "assumptions": [],
+      "position": [
+        308,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001023",
+        "K-001845"
+      ],
+      "status": "draft",
+      "source": "volumes/N-308/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002670",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hilbert空間の有界列の弱収束部分列",
+      "statement": "任意の Hilbert 空間の有界列は弱収束する部分列を持つ．",
+      "assumptions": [],
+      "position": [
+        308,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001023",
+        "K-000877",
+        "K-000905"
+      ],
+      "status": "draft",
+      "source": "volumes/N-308/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002671",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "凸汎函数の弱下半連続性",
+      "statement": "実ノルム空間上の凸汎函数 $J:E\\to\\mathbb R\\cup\\{+\\infty\\}$ の各劣位集合がノルム閉ならば弱閉でもあり，従って $J$ は弱点列下半連続である．特にノルム及び有限値連続凸汎函数は弱点列下半連続である．",
+      "assumptions": [],
+      "position": [
+        308,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001024",
+        "K-001023",
+        "K-001922"
+      ],
+      "status": "draft",
+      "source": "volumes/N-308/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002672",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "変分問題の直接法",
+      "statement": "実 Hilbert 空間 $H$ の空でない弱点列閉集合 $A$ 上で，$J:A\\to\\mathbb R\\cup\\{+\\infty\\}$ が下に有界で有限値を取る点を持ち，強制的かつ弱点列下半連続であるとする．このとき $J$ は $A$ 上で最小値を取る．さらに $A$ が凸で $J$ が有限値領域上狭義凸なら最小元は一意である．",
+      "assumptions": [],
+      "position": [
+        308,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002669",
+        "K-002670"
+      ],
+      "status": "draft",
+      "source": "volumes/N-308/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002673",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Sobolev空間の弱収束と強収束",
+      "statement": "有界開集合 $\\Omega\\subset\\mathbb R^n$ 上で $u_j\\rightharpoonup u$ が $H_0^1(\\Omega)$ において成立し，列が有界ならば $u_j\\to u$ が $L^2(\\Omega)$ で成立する．",
+      "assumptions": [],
+      "position": [
+        308,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002587",
+        "K-002512",
+        "K-001023"
+      ],
+      "status": "draft",
+      "source": "volumes/N-308/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002674",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "非凸なポテンシャルを含む汎函数の最小元",
+      "statement": "有界開集合 $\\Omega\\subset\\mathbb R^n$，$f\\in L^2(\\Omega)$，下に有界な大域的 Lipschitz 函数 $V:\\mathbb R\\to\\mathbb R$ を取る．$H_0^1(\\Omega)$ 上の汎函数\n\\[\nJ(u)=\\int_\\Omega\\left(\\tfrac12|\\nabla u|^2+\\tfrac12u^2+V(u)-fu\\right)\\,dx\n\\]\nは最小元を持つ．",
+      "assumptions": [],
+      "position": [
+        308,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002670",
+        "K-002671",
+        "K-002673",
+        "K-002512"
+      ],
+      "status": "draft",
+      "source": "volumes/N-308/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002675",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "直接法で得た最小元の弱Euler方程式",
+      "statement": "前命題でさらに $V\\in C^1(\\mathbb R)$ とする．任意の最小元 $u$ は\n\\[\n\\int_\\Omega(\\nabla u\\cdot\\nabla h+uh+V'(u)h-fh)\\,dx=0\n\\quad(h\\in H_0^1(\\Omega))\n\\]\nを満たす．",
+      "assumptions": [],
+      "position": [
+        308,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002674",
+        "K-001847",
+        "K-002507"
+      ],
+      "status": "draft",
+      "source": "volumes/N-308/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002676",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "非凸性と複数の最小元",
+      "statement": "$H=\\mathbb R$，$J(x)=(x^2-1)^2$ とする．直接法の仮定は満たされるが最小元は $x=1,-1$ の二つである．また $J(x)=e^{-x}$ は連続かつ下に有界であるが強制的でなく，最小元を持たない．",
+      "assumptions": [],
+      "position": [
+        308,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002672",
+        "K-002669"
+      ],
+      "status": "draft",
+      "source": "volumes/N-308/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
     }
   ],
   "notes": [
@@ -86919,7 +87149,7 @@
       "number": 308,
       "title": "直接法",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         44,
         280,
@@ -86930,7 +87160,9 @@
         "弱下半連続性・強制性・極小元"
       ],
       "treatise": "T-44",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 309,

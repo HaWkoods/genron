@@ -1,0 +1,163 @@
+% 2026-12-01 Web専用初稿．所蔵文献検索実施，本文照合・独立査読未了．
+\section{弱収束と変分問題の直接法}
+
+% genron:begin K-002669
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001023
+% genron:use K-001845
+\begin{defn}[弱下半連続性と強制性]
+実 Hilbert 空間 $H$ の部分集合 $A$ 上の拡張実数値汎函数 $J:A\to\mathbb R\cup\{+\infty\}$ を考える．$u_j,u\in A$ で $u_j\rightharpoonup u$ なら $J(u)\le\liminf_j J(u_j)$ となるとき，$J$ は弱点列下半連続であるという．任意の実数 $r$ に対し $\{u\in A:J(u)\le r\}$ が有界であるとき，$J$ は強制的であるという．
+\end{defn}
+% genron:end K-002669
+
+% genron:begin K-002670
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001023
+% genron:use K-000877
+% genron:use K-000905
+\begin{prop}[Hilbert空間の有界列の弱収束部分列]
+任意の Hilbert 空間の有界列は弱収束する部分列を持つ．
+\end{prop}
+\begin{proof}
+有界列 $(u_j)$ の閉線形包 $H_0$ は可分な閉部分空間である．実際，有限個の $u_j$ の有理係数線形結合は可算かつ稠密である．その可算稠密集合を $(v_k)$ とする．$M=\sup_j\|u_j\|$ と置く．各 $k$ について $(u_j,v_k)$ は有界な実数列であるから，逐次部分列を取り対角列 $(u_{j_l})$ を選ぶことにより全ての $k$ について内積を収束させる．任意の $v\in H_0$ について $v_k$ による近似と $|(u_{j_l},v-v_k)|\le M\|v-v_k\|$ により内積の列は Cauchy 列となる．その極限を $\ell(v)$ とすれば線形かつ $|\ell(v)|\le M\|v\|$ である．Riesz の表現定理から $u\in H_0$ が存在し $\ell(v)=(u,v)$ となる．任意の $w\in H$ について $H_0$ への直交射影を $v$ とすれば $(u_{j_l}-u,w)=(u_{j_l}-u,v)\to0$ である．再び Riesz の表現定理を用いると弱収束を得る．
+\end{proof}
+% genron:end K-002670
+
+% genron:begin K-002671
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001024
+% genron:use K-001023
+% genron:use K-001922
+\begin{prop}[凸汎函数の弱下半連続性]
+実ノルム空間上の凸汎函数 $J:E\to\mathbb R\cup\{+\infty\}$ の各劣位集合がノルム閉ならば弱閉でもあり，従って $J$ は弱点列下半連続である．特にノルム及び有限値連続凸汎函数は弱点列下半連続である．
+\end{prop}
+\begin{proof}
+劣位集合は凸であり，\GenronRef{K-001024} によって弱閉である．$u_j\rightharpoonup u$ とし $L=\liminf J(u_j)<+\infty$ とする．任意の実数 $r>L$ に対し $J(u_{j_l})\le r$ となる部分列が存在する．弱閉性により $J(u)\le r$ である．$L=-\infty$ なら全ての $r\in\mathbb R$ でこれが成立して矛盾する．有限の $L$ なら $r\downarrow L$ として結論を得る．$L=+\infty$ の場合は自明である．
+\end{proof}
+% genron:end K-002671
+
+% genron:begin K-002672
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002669
+% genron:use K-002670
+\begin{prop}[変分問題の直接法]
+実 Hilbert 空間 $H$ の空でない弱点列閉集合 $A$ 上で，$J:A\to\mathbb R\cup\{+\infty\}$ が下に有界で有限値を取る点を持ち，強制的かつ弱点列下半連続であるとする．このとき $J$ は $A$ 上で最小値を取る．さらに $A$ が凸で $J$ が有限値領域上狭義凸なら最小元は一意である．
+\end{prop}
+\begin{proof}
+$m=\inf_AJ$ は有限である．各 $j$ について $J(u_j)<m+1/j$ となる $u_j\in A$ を取る．強制性により列は有界であるから \GenronRef{K-002670} により弱収束部分列を取れる．弱点列閉性によってその極限 $u$ は $A$ に属する．弱点列下半連続性から $m\le J(u)\le\liminf_l J(u_{j_l})=m$ である．二つの異なる最小元が存在すればその中点は狭義凸性により $m$ より小さい値を取るので矛盾する．
+\end{proof}
+% genron:end K-002672
+
+% genron:begin K-002673
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002587
+% genron:use K-002512
+% genron:use K-001023
+\begin{prop}[Sobolev空間の弱収束と強収束]
+有界開集合 $\Omega\subset\mathbb R^n$ 上で $u_j\rightharpoonup u$ が $H_0^1(\Omega)$ において成立し，列が有界ならば $u_j\to u$ が $L^2(\Omega)$ で成立する．
+\end{prop}
+\begin{proof}
+包含写像は連続線形なので $L^2$ においても弱収束する．もし $L^2$ 収束しないならばある $\varepsilon>0$ に対し $\|u_{j_l}-u\|_2\ge\varepsilon$ となる部分列を取れる．\GenronRef{K-002587} によりその部分列は $L^2$ で収束する更なる部分列を持つ．その強極限は弱極限の一意性によって $u$ に等しく，矛盾する．
+\end{proof}
+% genron:end K-002673
+
+% genron:begin K-002674
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002670
+% genron:use K-002671
+% genron:use K-002673
+% genron:use K-002512
+\begin{prop}[非凸なポテンシャルを含む汎函数の最小元]
+有界開集合 $\Omega\subset\mathbb R^n$，$f\in L^2(\Omega)$，下に有界な大域的 Lipschitz 函数 $V:\mathbb R\to\mathbb R$ を取る．$H_0^1(\Omega)$ 上の汎函数
+\[
+J(u)=\int_\Omega\left(\tfrac12|\nabla u|^2+\tfrac12u^2+V(u)-fu\right)\,dx
+\]
+は最小元を持つ．
+\end{prop}
+\begin{proof}
+$V$ の Lipschitz 性と $\Omega$ の有限測度により積分は有限である．$V\ge -C$ とすれば Cauchy--Schwarz と $ab\le a^2/4+b^2$ により
+\[
+J(u)\ge\tfrac12\|\nabla u\|_2^2+\tfrac14\|u\|_2^2-\|f\|_2^2-C|\Omega|.
+\]
+従って下に有界かつ強制的である．最小化列から \GenronRef{K-002670} により弱収束部分列を取り，\GenronRef{K-002673} により $L^2$ 強収束を得る．二乗 Sobolev ノルムは \GenronRef{K-002671} により弱点列下半連続である．一方 $V$ の Lipschitz 定数を $L$ とすれば $\left|\int(V(u_j)-V(u))\right|\le L|\Omega|^{1/2}\|u_j-u\|_2\to0$ であり，線形項も収束する．よって極限における値は最小化列の下極限以下となり最小元を得る．凸性を仮定しないので一意性は一般には主張できない．
+\end{proof}
+% genron:end K-002674
+
+% genron:begin K-002675
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002674
+% genron:use K-001847
+% genron:use K-002507
+\begin{prop}[直接法で得た最小元の弱Euler方程式]
+前命題でさらに $V\in C^1(\mathbb R)$ とする．任意の最小元 $u$ は
+\[
+\int_\Omega(\nabla u\cdot\nabla h+uh+V'(u)h-fh)\,dx=0
+\quad(h\in H_0^1(\Omega))
+\]
+を満たす．
+\end{prop}
+\begin{proof}
+任意の $h\in H_0^1$ に対して $t\mapsto J(u+th)$ は $t=0$ で最小値を取る．二乗項及び線形項は直接微分できる．$V$ の Lipschitz 性から差商の絶対値は $L|h|$ 以下であり有限測度上可積分である．従って優収束によりポテンシャル項の微分を積分下で行える．一変数函数の極小条件から表示式を得る．これは分布の意味で $-\Delta u+u+V'(u)=f$ を表す．
+\end{proof}
+% genron:end K-002675
+
+% genron:begin K-002676
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002672
+% genron:use K-002669
+\begin{example}[非凸性と複数の最小元]
+$H=\mathbb R$，$J(x)=(x^2-1)^2$ とする．直接法の仮定は満たされるが最小元は $x=1,-1$ の二つである．また $J(x)=e^{-x}$ は連続かつ下に有界であるが強制的でなく，最小元を持たない．
+\end{example}
+\begin{proof}
+有限次元では弱収束と通常の収束が一致する．第一の汎函数は連続で $|x|\to\infty$ のとき $J(x)\to+\infty$ であり，零を取るのは二点に限る．第二の汎函数の下限は $0$ であるが全ての実数で正である．従って狭義凸性と強制性の役割は異なる．
+\end{proof}
+% genron:end K-002676
+
