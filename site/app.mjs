@@ -539,17 +539,22 @@ function showWeb(info,restore){
  const part=data.parts.find(p=>p.id===treatise?.part);
  const group=part?data.treatises.filter(t=>t.part===part.id):[];
  const plan=data.plan??data.notes;
- const members=group.length?group.flatMap(t=>plan.filter(n=>n.treatise===t.id)): [selected];
+ const members=(group.length?group.flatMap(t=>plan.filter(n=>n.treatise===t.id)):[selected]).filter(n=>notes.has(n.number));
+ const current=members.findIndex(n=>n.number===selected.number);
+ const navigation=()=>{const nav=node("nav","web-page-nav");nav.setAttribute("aria-label","ノート間の移動");if(current>0)nav.append(anchor("← 前のノート",webUrl("note",members[current-1].number)));nav.append(node("span","meta",(current+1)+" / "+members.length));if(current+1<members.length)nav.append(anchor("次のノート →",webUrl("note",members[current+1].number)));return nav};
  const layout=node("div","reader web-reader"),side=node("aside","sidebar web-toc"),article=node("article","web-article");
  side.append(node("h2","","部内目次"),anchor("← 検索・総目次",root.href));
- article.append(node("p","web-running","数学原論　｜　"+(part?.id??"")),node("h1","web-part-title",part?.title??selected.title),node("p","muted","Web版試作・旧原稿から移行中"));
+ article.append(node("p","web-running","数学原論　｜　"+(part?.id??"")),node("h1","web-part-title",part?.title??selected.title),node("p","muted","ノートごとに分割表示"),navigation());
  const order=compareEntryPosition;
  let previous=null;
  for(const n of members){
   const t=data.treatises.find(t=>t.id===n.treatise);
-  if(t?.id!==previous){previous=t?.id;article.append(node("h2","web-treatise",t?t.id+"　"+t.title:""));side.append(node("h3","web-toc-group",t?t.id+"　"+t.title:""))}
+  if(t?.id!==previous){previous=t?.id;side.append(node("h3","web-toc-group",t?t.id+"　"+t.title:""))}
+  const noteLink=anchor(noteNumber(n)+"　"+n.title,webUrl("note",n.number),"web-toc-note");side.append(noteLink);
+  if(n.number!==selected.number)continue;
+  noteLink.setAttribute("aria-current","page");article.append(node("h2","web-treatise",t?t.id+"　"+t.title:""));
   const chapter=node("section","web-chapter");chapter.id="N-"+n.number;
-  side.append(anchor(noteNumber(n)+"　"+n.title,"#"+chapter.id,"web-toc-note"));
+
   chapter.append(node("h3","web-note-title",noteNumber(n)+"　"+n.title));
   if(notes.get(n.number)?.review_status==="draft")chapter.append(node("p","web-draft-status","草稿公開・査読未了"));
   if(!notes.has(n.number)){chapter.append(node("p","muted","制作予定 — "+(n.goals??[]).join("；")));article.append(chapter);continue}
@@ -570,6 +575,7 @@ function showWeb(info,restore){
   }
   article.append(chapter);
  }
+ article.append(navigation());
  layout.append(side,article);main.replaceChildren(layout);
  const destination=info.figure?document.getElementById("figure-"+info.figure):null;if(destination)destination.open=true;
  requestAnimationFrame(()=>{fitMath(article);if(restore!==null)window.scrollTo(0,restore);else (destination??document.getElementById(info.id??"N-"+info.n))?.scrollIntoView()});

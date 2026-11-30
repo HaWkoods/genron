@@ -278,14 +278,11 @@ try{
  const firstNote=planData.plan.find(n=>n.number===1);
  const firstPart=planData.treatises.find(t=>t.id===firstNote.treatise).part;
  const partNotes=planData.plan.filter(n=>planData.treatises.some(t=>t.id===n.treatise&&t.part===firstPart));
- assert.equal(await page.locator(".web-chapter").count(),partNotes.length);
- assert.equal(await page.locator(".web-entry").count(),planData.entries.filter(e=>partNotes.some(n=>n.number===e.position[0])).length);
+ assert.equal(await page.locator(".web-chapter").count(),1);
+ assert.equal(await page.locator(".web-entry").count(),planData.entries.filter(e=>e.position[0]===1).length);
  assert.equal(await page.locator(".pdf-shell").count(),0);
  const logic=page.locator("#K-000001");
- for(const id of ["K-000047","K-000131"]){
-  const e=planData.entries.find(e=>e.id===id);
-  assert.equal(await page.locator("#"+id+" .web-statement-title").textContent(),"命題 "+e.display_number+"（"+e.title+"）");
- }
+
 
  assert.match(await page.locator("#N-1 .web-note-title").innerText(),/^01\.01\.01/);
  assert.match(await logic.locator(".web-statement-title").innerText(),/^定義 01\.01\.01\.1\.1\.1/);
@@ -303,7 +300,7 @@ try{
  assert.match(await logic.innerText(),/最後の記号は/);
  assert.doesNotMatch(await logic.innerText(),/[、。]/);
  assert.ok(await page.locator("#K-000004 .katex-display").count()>0);
- assert.ok(await page.locator("#K-000030 .katex-display").count()>0);
+
 
  await page.goto(origin+"?id=K-000002&view=web");
  await page.locator(".web-entry[id='K-000002']").waitFor();
@@ -330,11 +327,14 @@ try{
  await citation.waitFor();
  assert.equal(await citation.innerText(),"写像の集合と直積族");
  assert.doesNotMatch(await page.locator("#K-000057 .web-paragraph").allTextContents().then(xs=>xs.join(" ")),/N-2\s*の\s*定義|K-000047/);
+ await page.goto(origin+"?id=K-000060&view=web");
  const localRef=page.locator("#K-000060 a.web-citation[href*='id=K-000057']");
  assert.equal(await localRef.innerText(),"選択函数");
  assert.doesNotMatch(await page.locator("#K-000060 .web-paragraph").allTextContents().then(xs=>xs.join(" ")),/定義選択函数/);
+ await page.goto(origin+"?id=K-000016&view=web");
  const numericRef=page.locator("#K-000016 a.web-citation[href*='id=K-000015']");
  assert.equal(await numericRef.innerText(),"量化と論理結合子");
+ await page.goto(origin+"?id=K-000057&view=web");
  await citation.hover();
  await page.locator("#preview:not([hidden])").waitFor();
  assert.match(await page.locator("#preview").innerText(),/写像の集合と直積族/);
@@ -345,16 +345,15 @@ try{
  assert.equal(await page.locator(".pdf-shell").count(),0);
  assert.deepEqual(errors,[],"Web citation navigation errors");
 
- // Each reader page contains a complete part, not just the requested note.
- // Render each part once and check EVERY published note and entry in its DOM.
+ // Each reader page contains one note; check every published note and its entries.
  const partFor=n=>planData.treatises.find(t=>t.id===n.treatise)?.part;
  const fullBrowser=process.env.GENRON_BROWSER_FULL==="1";
  const coveredNotes=new Set();
  const coveredFigures=new Set();
  for(const part of planData.parts){
-  const members=planData.notes.filter(n=>partFor(n)===part.id);
-  if(!members.length)continue;
-  const representative=members.filter(n=>n.web_only).at(-1)??members[0];
+  const partMembers=planData.notes.filter(n=>partFor(n)===part.id);
+  for(const representative of partMembers){
+  const members=[representative];
   await page.goto(origin+"?note="+representative.number);
   await page.locator("#N-"+representative.number+" .web-entry").first().waitFor();
   const expected=planData.entries.filter(e=>members.some(n=>n.number===e.position[0]));
@@ -395,6 +394,7 @@ try{
   await page.goto(origin+"?note="+representative.number+"&view=pdf&page=1");
   await page.locator("#N-"+representative.number+" .web-entry").first().waitFor();
   assert.equal(await page.locator(".pdf-shell,.web-legacy").count(),0);
+ }
  }
  assert.equal(coveredNotes.size,planData.notes.length,"Every public note covered");
  // Verify actual open/close behavior at a narrow viewport and in the related-note reader.
