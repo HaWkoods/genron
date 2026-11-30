@@ -82457,6 +82457,184 @@
       "status": "draft",
       "source": "volumes/N-344/web.tex",
       "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002693",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "確率微分方程式の強解",
+      "statement": "$B$ を完備化されたフィルトレーションに関する実 Brown 運動，$\\xi$ を二次可積分な $\\mathcal F_0$ 可測確率変数とする．連続函数 $b,\\sigma:[0,T]\\times\\mathbb R\\to\\mathbb R$ に対し\n\\[\nX_t=\\xi+\\int_0^t b(s,X_s)\\,ds+\\int_0^t\\sigma(s,X_s)\\,dB_s\n\\]\nを一つの確率 $1$ の事象上で全時刻について満たす連続適合過程 $X$ を強解という（両積分が定義されることを要求する）．以下では $\\mathbb E\\sup_{t\\le T}|X_t|^2<\\infty$ の解を扱う．強解の一意性は同じ $B,\\xi$ に対する二解の識別不能性をいう．",
+      "assumptions": [],
+      "position": [
+        296,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002598",
+        "K-002603",
+        "K-002604",
+        "K-001963"
+      ],
+      "status": "draft",
+      "source": "volumes/N-296/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002694",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "連続二乗可積分マルチンゲールの最大評価",
+      "statement": "連続な二乗可積分マルチンゲール $M$ について\n\\[\n\\mathbb E\\sup_{0\\le t\\le T}|M_t|^2\\le4\\mathbb E|M_T|^2\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        296,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001869",
+        "K-001919",
+        "K-000784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-296/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002695",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "連続適合過程の空間の完備性",
+      "statement": "連続適合過程で $\\|X\\|=(\\mathbb E\\sup_{t\\le T}|X_t|^2)^{1/2}<\\infty$ を満たすものを識別不能性で同一視した空間 $S^2_T$ はこのノルムに関して完備である．",
+      "assumptions": [],
+      "position": [
+        296,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000936",
+        "K-002693"
+      ],
+      "status": "draft",
+      "source": "volumes/N-296/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002696",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "大域的Lipschitz条件による強解の存在と一意性",
+      "statement": "$b,\\sigma$ は連続で，ある $L\\ge0$ により全ての $t,x,y$ について $|b(t,x)-b(t,y)|\\le L|x-y|$ および $|\\sigma(t,x)-\\sigma(t,y)|\\le L|x-y|$ が成立するとする．任意の二次可積分な初期値 $\\xi$ に対して $S^2_T$ に属する強解が一意に存在する．",
+      "assumptions": [],
+      "position": [
+        296,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002693",
+        "K-002694",
+        "K-002695",
+        "K-002605",
+        "K-002603",
+        "K-000805"
+      ],
+      "status": "draft",
+      "source": "volumes/N-296/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002697",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "初期値に関する安定性",
+      "statement": "前命題の係数を固定し，同じ Brown 運動に対する初期値 $\\xi,\\eta$ の解を $X,Y$ とする．\n\\[\n\\mathbb E\\sup_{s\\le t}|X_s-Y_s|^2\\le3\\mathbb E|\\xi-\\eta|^2\\exp(3L^2(T+4)t)\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        296,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002696",
+        "K-002694",
+        "K-002048"
+      ],
+      "status": "draft",
+      "source": "volumes/N-296/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002698",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "幾何Brown運動",
+      "statement": "定数 $\\mu,\\nu,x\\in\\mathbb R$ に対して $dX_t=\\mu X_tdt+\\nu X_tdB_t$，$X_0=x$ の強解は\n\\[\nX_t=x\\exp((\\mu-\\nu^2/2)t+\\nu B_t)\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        296,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002668",
+        "K-002694",
+        "K-002696",
+        "K-002605"
+      ],
+      "status": "draft",
+      "source": "volumes/N-296/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
     }
   ],
   "notes": [
@@ -87403,7 +87581,7 @@
       "number": 296,
       "title": "確率微分方程式",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         295,
         272
@@ -87412,7 +87590,9 @@
         "強解・存在と一意性"
       ],
       "treatise": "T-42",
-      "display_index": 6
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 297,
