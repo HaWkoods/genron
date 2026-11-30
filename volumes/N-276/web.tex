@@ -1,0 +1,375 @@
+% Web専用草稿．2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Appendix D, Theorems D.5–D.6（初期値の滑らかな依存性）を照合．独立査読・正式CLI検証未了．
+\section{変分方程式}
+
+常微分方程式の初期値を微小に変えたときの解の変化を調べる．非線形方程式に対しても一次の変化は線形微分方程式に従う．ここでの変分は函数空間上の汎函数の変分とは区別する．
+
+% genron:begin K-002222
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002045
+% genron:use K-002050
+% genron:use K-001964
+% genron:use K-000893
+\begin{defn}[解写像と初期値の変分]
+開集合 $\Omega\subset\mathbb R\times\mathbb R^m$ 上の連続写像 $F:\Omega\to\mathbb R^m$ について，空間変数の微分 $D_xF$ が存在し連続であると仮定する．初期時刻 $s$ と初期値 $\xi$ に対する最大解を $X(t;s,\xi)$ と書く．$X(s;s,\xi)=\xi$ である．初期値の増分 $h$ に対応する解の差
+\[
+ \Delta_h(t)=X(t;s,\xi+h)-X(t;s,\xi)
+\]
+を考える．$\xi\mapsto X(t;s,\xi)$ の Fréchet 微分が存在するとき，その作用素 $D_\xi X(t;s,\xi)$ を初期値に関する変分と呼ぶ．
+\end{defn}
+% genron:end K-002222
+
+% genron:begin K-002223
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002222
+% genron:use K-000850
+% genron:use K-000376
+% genron:use K-000377
+% genron:use K-000852
+% genron:use K-000896
+% genron:use K-001006
+% genron:use K-002050
+% genron:use K-000380
+% genron:use K-000374
+% genron:use K-000888
+% genron:use K-000800
+% genron:use K-000969
+\begin{prop}[解のグラフの一様近傍と一次剰余]
+基準解 $x(t)=X(t;s,\xi)$ の定義域に含まれる閉区間 $I=[a,b]\ni s$ に対し，ある $\rho>0$ が存在して
+\[
+ K=\{(t,x(t)+z):t\in I,\ |z|\leq\rho\}\subset\Omega
+\]
+はコンパクトである．$A(t)=D_xF(t,x(t))$ とおく．ある非負函数 $\omega:[0,\rho]\to[0,\infty)$ が存在し，$\lim_{r\downarrow0}\omega(r)=0$ かつ
+\[
+ |F(t,x(t)+z)-F(t,x(t))-A(t)z|\leq\omega(|z|)|z|
+\]
+が $t\in I,\ |z|\leq\rho$ について成り立つ．
+\end{prop}
+\begin{proof}
+解のグラフはコンパクトであり，$\Omega$ は開集合である．各グラフ上の点を中心とする閉球が $\Omega$ に含まれるように取り，半径を半分にした開球から有限部分被覆を選ぶ．それらの半径の最小値を十分小さく取った $\rho$ により $K\subset\Omega$ となる．$K$ は $I\times\overline B(0,\rho)$ の連続像であるからコンパクトである．
+
+$\omega(r)=\sup\{\|D_xF(t,x(t)+z)-A(t)\|:t\in I,\ |z|\leq r\}$ とおく．これは有限である．もし $\omega(r)\to0$ でなければ，$r_j\downarrow0$，$t_j\in I$，$|z_j|\leq r_j$ で差のノルムが正定数以上となる列を取れる．$t_j$ の収束部分列を取ると $z_j\to0$ であるから $D_xF$ の連続性に矛盾する．線分に沿う連鎖律と各成分の微積分の基本定理から
+\[
+ F(t,x+z)-F(t,x)-A(t)z
+ =\int_0^1 (D_xF(t,x+uz)-A(t))z\,du
+\]
+である．作用素ノルムと積分の評価によって所要の不等式を得る．
+\end{proof}
+% genron:end K-002223
+
+% genron:begin K-002224
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002222
+% genron:use K-002054
+% genron:use K-002055
+% genron:use K-002057
+% genron:use K-002058
+\begin{defn}[一次変分方程式]
+基準解 $x(t)=X(t;s,\xi)$ の最大定義区間を $J$ とする．その解に沿う連続な行列函数 $A(t)=D_xF(t,x(t))$ に対し
+\[
+ v'=A(t)v,\qquad v(s)=h
+\]
+を一次変分方程式という．その基本解行列 $U(t)$ を $U'=AU,\ U(s)=I_m$ により定める．この行列は $J$ 全体で一意に存在し，$v(t)=U(t)h$ である．
+\end{defn}
+% genron:end K-002224
+
+% genron:begin K-002225
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002222
+% genron:use K-002223
+% genron:use K-002224
+% genron:use K-002050
+% genron:use K-002048
+% genron:use K-001006
+% genron:use K-000893
+% genron:use K-000852
+% genron:use K-000853
+% genron:use K-000969
+% genron:use K-001935
+\begin{prop}[初期値に関する解の微分可能性]
+基準解の定義域に含まれる任意の閉区間 $I=[a,b]\ni s$ について，$\xi$ のある近傍の初期値の解は $I$ 全体で定義される．さらに
+\[
+ \sup_{t\in I}|X(t;s,\xi+h)-X(t;s,\xi)-U(t)h|=o(|h|)
+ \quad(h\to0)
+\]
+が成り立つ．従って初期値に関する微分は $D_\xi X(t;s,\xi)=U(t)$ である．
+\end{prop}
+\begin{proof}
+\GenronRef{K-002050} により $h$ が十分小さければ両解が $I$ 上で存在し，$\sup_I|\Delta_h|\leq C|h|$ となる定数 $C$ がある．$C|h|\leq\rho$ とする．\GenronRef{K-002223} によって
+\[
+ \Delta_h'=A\Delta_h+r_h,\quad
+ |r_h(t)|\leq C|h|\omega(C|h|)
+\]
+である．$e_h(t)=\Delta_h(t)-U(t)h$ とおくと $e_h'=Ae_h+r_h,\ e_h(s)=0$ となる．$M=\sup_I\|A(t)\|$，$T=\max(b-s,s-a)$ とすれば，$t\geq s$ に対し
+\[
+ |e_h(t)|\leq TC|h|\omega(C|h|)+M\int_s^t|e_h(u)|\,du.
+\]
+\GenronRef{K-002048} から $|e_h(t)|\leq TC e^{MT}|h|\omega(C|h|)$ である．$t\leq s$ の場合も変数 $\tau=s-t$ を用いて同じ評価を得る．右辺は $o(|h|)$ であり，評価は $I$ 上一様である．
+\end{proof}
+% genron:end K-002225
+
+% genron:begin K-002226
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002225
+% genron:use K-002050
+% genron:use K-002051
+% genron:use K-002048
+% genron:use K-002223
+% genron:use K-000852
+% genron:use K-000853
+% genron:use K-000888
+% genron:use K-000800
+\begin{prop}[初期値微分の連続性]
+初期時刻 $s$ を固定し，$\mathcal D_s=\{(t,\eta): (s,\eta)\in\Omega,\ t\text{ は初期値 }\eta\text{ の最大解の定義域に属する}\}$ とする．$\mathcal D_s$ は開集合であり，$X$ と $D_\eta X$ は $(t,\eta)\in\mathcal D_s$ に関して連続である．
+\end{prop}
+\begin{proof}
+任意の $(t_*,\xi)\in\mathcal D_s$ を取る．$s,t_*$ を内部に含む閉区間 $I$ を基準解の定義域内に取れば \GenronRef{K-002050} によりある初期値近傍と $I$ の内部との直積は $\mathcal D_s$ に含まれる．従って開性が従う．同命題の一様評価と基準解の連続性を合わせれば $X$ の連続性を得る．
+
+初期値 $\eta$ に対する係数を $A_\eta(t)=D_xF(t,X(t;s,\eta))$ とする．コンパクトな一様近傍における $D_xF$ の連続性と解の一様収束によって $\sup_I\|A_\eta-A_\xi\|\to0$ となる（そうでなければ時刻の収束部分列を取って連続性に矛盾する）．$\|A_\eta\|$ は $I$ 上で一様有界である．対応する基本解行列を $U_\eta,U_\xi$ とすれば
+\[
+ (U_\eta-U_\xi)'=A_\eta(U_\eta-U_\xi)+(A_\eta-A_\xi)U_\xi,
+ \qquad (U_\eta-U_\xi)(s)=0.
+\]
+前命題と同じ Gronwall の評価により $\sup_I\|U_\eta-U_\xi\|\to0$ となる．各 $U_\xi$ は時刻について連続であるから，$(t,\eta)$ に関する $U_\eta(t)$ の連続性が従う．
+\end{proof}
+% genron:end K-002226
+
+% genron:begin K-002227
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002226
+% genron:use K-002225
+% genron:use K-001012
+% genron:use K-000893
+% genron:use K-000897
+\begin{prop}[解写像の連続微分可能性]
+固定初期時刻 $s$ に対し解写像 $(t,\xi)\mapsto X(t;s,\xi)$ は $\mathcal D_s$ 上 $C^1$ 級であり，その全微分は
+\[
+ D_{(t,\xi)}X(t;s,\xi)(\tau,h)=F(t,X(t;s,\xi))\tau+U(t)h
+\]
+である．
+\end{prop}
+\begin{proof}
+時刻の偏微分は微分方程式そのものにより $F(t,X(t;s,\xi))$ である．初期値の偏微分は \GenronRef{K-002225} により $U(t)$ である．いずれも \GenronRef{K-002226} と $F$ の連続性によって連続である．連続な偏微分から全微分を得る定理を適用すれば結論となる．
+\end{proof}
+% genron:end K-002227
+
+% genron:begin K-002228
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002225
+% genron:use K-002058
+% genron:use K-002059
+% genron:use K-002224
+\begin{prop}[初期値微分の可逆性と行列式]
+解写像の初期値微分 $U(t)=D_\xi X(t;s,\xi)$ は最大解の定義域上で可逆であり，
+\[
+ \det U(t)=\exp\left(\int_s^t\operatorname{tr}D_xF(u,x(u))\,du\right)>0
+\]
+である．
+\end{prop}
+\begin{proof}
+$U$ は変分方程式の基本解行列であるから \GenronRef{K-002058} により可逆である．\GenronRef{K-002059} と $U(s)=I_m$ から行列式の公式を得る．
+\end{proof}
+% genron:end K-002228
+
+% genron:begin K-002229
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002225
+% genron:use K-002227
+% genron:use K-002060
+% genron:use K-000896
+% genron:use K-000897
+\begin{prop}[パラメータに関する変分方程式]
+開集合 $\widetilde\Omega\subset\mathbb R\times\mathbb R^m\times\mathbb R^k$ 上で $F(t,x,\lambda)$ は連続であり，$(x,\lambda)$ に関する微分が存在し連続であるとする．初期値 $\xi$ を固定した解 $x(t;\lambda)$ のパラメータ微分 $Z(t)=D_\lambda x(t;\lambda)$ は存在し，
+\[
+ Z'=A(t)Z+B(t),\quad Z(s)=0,\quad
+ A(t)=D_xF(t,x(t;\lambda),\lambda),\quad
+ B(t)=D_\lambda F(t,x(t;\lambda),\lambda)
+\]
+を満たす．$A$ に対する発展作用素を $\Phi_A(t,u)$ とすると
+\[
+ Z(t)=\int_s^t\Phi_A(t,u)B(u)\,du.
+\]
+初期値が $C^1$ 級函数 $\xi(\lambda)$ で与えられる場合は $Z(s)=D\xi(\lambda)$ とし，右辺に $\Phi_A(t,s)D\xi(\lambda)$ を加える．
+\end{prop}
+\begin{proof}
+拡大した未知変数 $(x,\lambda)$ に対して $(x',\lambda')=(F(t,x,\lambda),0)$ を考える．この右辺は拡大空間の変数について連続微分可能である．\GenronRef{K-002225} を適用すると拡大系の初期値微分が存在し，その変分方程式の係数は
+\[
+ \begin{pmatrix}A&B\\0&0\end{pmatrix}
+\]
+である．パラメータ変分方向の下段は恒等作用素であるから，上段について所要の非斉次方程式が従う．初期値が $\xi(\lambda)$ の場合は合成写像の連鎖律により初期変分が $D\xi(\lambda)$ となる．各列に \GenronRef{K-002060} を適用すれば積分表示を得る．
+\end{proof}
+% genron:end K-002229
+
+% genron:begin K-002230
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002227
+% genron:use K-002225
+% genron:use K-001077
+% genron:use K-000898
+% genron:use K-001012
+% genron:use K-000896
+% genron:use K-000897
+% genron:use K-002055
+% genron:use K-002224
+\begin{prop}[高階微分可能性と滑らかな依存]
+$F$ が $(t,x)$ に関して $C^r$ 級（$r\geq1$）であるならば，固定初期時刻 $s$ の解写像 $X$ は $\mathcal D_s$ 上 $C^r$ 級である．特に $F$ が滑らかなら $X$ も滑らかである．
+\end{prop}
+\begin{proof}
+すべての有限次元系について $r$ に関する帰納法を用いる．$r=1$ は \GenronRef{K-002227} である．$r\geq2$ とし，右辺が $C^r$ 級の系を考える．拡大系
+\[
+ x'=F(t,x),\qquad Y'=D_xF(t,x)Y
+\]
+の右辺は $C^{r-1}$ 級である．任意の基準解の定義域上で $Y$ の線形方程式は存在するので，拡大系の初期値 $(\xi,I_m)$ に対する解は $(X,U)$ である．帰納法をこの系に適用し，初期値の行列成分を $I_m$ に固定すれば $U=D_\xi X$ は $C^{r-1}$ 級である．また $X$ は帰納法により $C^{r-1}$ 級であるから $D_tX=F(t,X)$ も $C^{r-1}$ 級である．全微分の各成分が $C^{r-1}$ 級であることから $X$ は $C^r$ 級である．すべての $r$ に適用すると滑らかさが従う．
+\end{proof}
+% genron:end K-002230
+
+% genron:begin K-002231
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002230
+% genron:use K-002224
+% genron:use K-001077
+% genron:use K-001079
+% genron:use K-000896
+% genron:use K-000898
+% genron:use K-002060
+% genron:use K-002225
+\begin{prop}[二次変分方程式]
+$F$ が $C^2$ 級であるとする．$h,k\in\mathbb R^m$ に対し $W(t)=D_\xi^2 X(t;s,\xi)(h,k)$ とおくと
+\[
+ W'=A(t)W+D_x^2F(t,x(t))(U(t)h,U(t)k),\qquad W(s)=0
+\]
+である．従って
+\[
+ W(t)=\int_s^t\Phi_A(t,u)D_x^2F(u,x(u))(U(u)h,U(u)k)\,du.
+\]
+\end{prop}
+\begin{proof}
+前命題により $X$ は $C^2$ 級である．$v(t)=U(t)h$ は $v'=D_xF(t,x)v,\ v(s)=h$ を満たす．拡大系 $(x,v)$ の右辺は $C^1$ 級であるから，その初期値を方向 $(k,0)$ に変化させて一次変分方程式を適用できる．その第一成分は $U(t)k$，第二成分は $D_\xi(U(t)h)k=W(t)$ である（高階微分の対称性を用いた）．右辺の積の微分は $A(t)W+D_x^2F(t,x(t))(U(t)k,U(t)h)$ となる．初期条件から $W(s)=0$ である．最後に定数変化法を適用する．
+\end{proof}
+% genron:end K-002231
+
+% genron:begin K-002232
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002225
+% genron:use K-002231
+% genron:use K-002053
+% genron:use K-000896
+% genron:use K-001965
+% genron:use K-001963
+\begin{prop}[非線形方程式の初期値感度]
+初期値問題 $x'=x^2,\ x(0)=\xi$ に対し，$1-t\xi>0$ の最大解の区間で
+\[
+ X(t;0,\xi)=\frac{\xi}{1-t\xi},\quad
+ D_\xi X=(1-t\xi)^{-2},\quad
+ D_\xi^2 X=2t(1-t\xi)^{-3}
+\]
+となる．特に $\xi=1$ の場合は $t\uparrow1$ で一次変分が発散する．
+\end{prop}
+\begin{proof}
+表示の函数は初期条件と方程式を満たし，一意性によって解である．$\xi=0$ では全実数上の零解であり，$\xi\ne0$ では $t=1/\xi$ における発散により零を含む表示の区間が最大である．初期値による微分を直接計算すれば表示を得る．実際，一次変分は $U'=2XU,\ U(0)=1$，二次変分は $W'=2XW+2U^2,\ W(0)=0$ を満たすことも直接確かめられる．
+\end{proof}
+% genron:end K-002232
+
+% genron:begin K-002233
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002229
+% genron:use K-002063
+% genron:use K-001006
+% genron:use K-001935
+% genron:use K-001936
+% genron:use K-002060
+\begin{prop}[外力のパラメータ感度]
+実定数 $a$ に対し $x'=ax+\lambda,\ x(0)=\xi$ とする．パラメータ感度は
+\[
+ D_\lambda x(t;\lambda)=
+ \begin{cases}(e^{at}-1)/a & a\ne0,\\t & a=0.\end{cases}
+\]
+となる．
+\end{prop}
+\begin{proof}
+この場合 $A(t)=a,\ B(t)=1$ である．従って変分方程式は $Z'=aZ+1,\ Z(0)=0$ である．定数変化法から $Z(t)=\int_0^t e^{a(t-u)}\,du$ を得て，積分を計算すれば主張が従う．
+\end{proof}
+% genron:end K-002233
