@@ -64804,6 +64804,371 @@
       "status": "draft",
       "source": "volumes/N-319/web.tex",
       "review": "2026-11-30 初稿・自己点検．参考文献の公開概要と主要公式を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002108",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "複素冪級数と収束半径",
+      "statement": "$a\\in\\mathbb C$ と複素数列 $(c_n)_{n\\geq0}$ に対し，$\\sum_{n=0}^\\infty c_n(z-a)^n$ を中心 $a$ の複素冪級数と呼ぶ．\n\\[\n R=\\sup\\{r\\geq0:\\sum_{n=0}^\\infty |c_n|r^n<\\infty\\}\n\\]\nを収束半径とする．上に有界でない場合は $R=+\\infty$ とし，$r=0$ では定数項のみを残す．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001048",
+        "K-001049",
+        "K-000719"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002109",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "複素冪級数の収束と正則性",
+      "statement": "収束半径 $R>0$ の複素冪級数の和を $S$ とする．$|z-a|<R$ では絶対収束し，任意の $0<\\rho<R$ に対して $|z-a|\\leq\\rho$ 上一様に絶対収束する．$S$ は $|z-a|<R$ で正則であり，各 $k\\geq1$ について\n\\[\n S^{(k)}(z)=\\sum_{n=k}^\\infty\n \\frac{n!}{(n-k)!}c_n(z-a)^{n-k}.\n\\]\nまた $|z-a|>R$ では元の級数は発散する．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002108",
+        "K-000957",
+        "K-001049",
+        "K-000971",
+        "K-001981"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002110",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Taylor展開と係数の一意性",
+      "statement": "開集合 $U\\subseteq\\mathbb C$ 上の正則函数 $f$ と $a\\in U$ を取る．$D(a,R)=\\{z:|z-a|<R\\}\\subseteq U$ ならば\n\\[\n f(z)=\\sum_{n=0}^\\infty \\frac{f^{(n)}(a)}{n!}(z-a)^n\n \\qquad (|z-a|<R)\n\\]\nである．この級数の収束半径は少なくとも $R$ である．中心 $a$ において $f$ を局所的に表す正の収束半径を持つ冪級数の係数は一意である．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002109",
+        "K-001980",
+        "K-001981"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002111",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "複素解析函数",
+      "statement": "開集合 $U\\subseteq\\mathbb C$ 上の函数 $f$ が，各 $a\\in U$ のある開円板近傍において正の収束半径を持つ中心 $a$ の冪級数の和として表されるとき，$f$ を解析函数という．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002108",
+        "K-000971"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002112",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則性と解析性の同値",
+      "statement": "複素平面の開集合上の函数が正則であるための必要十分条件は，解析函数であることである．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002109",
+        "K-002110",
+        "K-002111",
+        "K-000971"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002113",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則函数の局所的因数分解",
+      "statement": "開集合 $U\\subseteq\\mathbb C$ 上の正則函数 $f$ と $a\\in U$ を取る．$f$ が $a$ のどの近傍においても恒等的には零でないと仮定する．このとき一意な非負整数 $m$ と $a$ の開円板近傍 $V$ 上の正則函数 $g$ が存在し，\n\\[\n f(z)=(z-a)^m g(z)\\quad(z\\in V),\\qquad g(a)\\ne0\n\\]\nとなる．さらに $V$ を小さくして $g$ が $V$ のどこでも零にならないようにできる．$m=\\min\\{n\\geq0:f^{(n)}(a)\\ne0\\}$ である．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002109",
+        "K-002110",
+        "K-000971",
+        "K-000719"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002114",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一致の定理",
+      "statement": "非空連結開集合 $U\\subseteq\\mathbb C$ 上の正則函数 $f,g$ に対し，集合 $\\{z\\in U:f(z)=g(z)\\}$ が $U$ 内に集積点を持つならば $f=g$ である．特に，非空開部分集合上で一致する二つの正則函数は $U$ 全体で一致する．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002113",
+        "K-000365",
+        "K-000205",
+        "K-000974"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002115",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "零点の位数",
+      "statement": "非空連結開集合 $U\\subseteq\\mathbb C$ 上の恒等的には零でない正則函数 $f$ と $a\\in U$ に対し，\n\\[\n \\operatorname{ord}_a f=\\min\\{n\\geq0:f^{(n)}(a)\\ne0\\}\n\\]\nと定める．$f(a)=0$ の場合にこの正整数を零点 $a$ の位数（重複度）という．$f(a)\\ne0$ なら $\\operatorname{ord}_a f=0$ である．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002113",
+        "K-002114"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002116",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "零点の孤立性とコンパクト集合上の有限性",
+      "statement": "非空連結開集合 $U\\subseteq\\mathbb C$ 上の恒等的には零でない正則函数 $f$ の零点集合は $U$ 内で閉かつ離散であり，$U$ 内に集積点を持たない．特に任意のコンパクト部分集合 $K\\subseteq U$ に含まれる零点は有限個である．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002114",
+        "K-000219",
+        "K-000205",
+        "K-000372"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002117",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "位数の積と和に関する法則",
+      "statement": "非空連結開集合 $U$ 上の恒等的には零でない正則函数 $f,g$ と $a\\in U$ に対し\n\\[\n \\operatorname{ord}_a(fg)=\\operatorname{ord}_a f+\\operatorname{ord}_a g.\n\\]\n$f+g$ が恒等的には零でないなら\n\\[\n \\operatorname{ord}_a(f+g)\\geq\n \\min(\\operatorname{ord}_a f,\\operatorname{ord}_a g)\n\\]\nであり，二つの位数が異なる場合は等号が成立する．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002113",
+        "K-002115",
+        "K-002110",
+        "K-000974"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002118",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "一致の定理における連結性の必要性",
+      "statement": "$U=D(-2,1)\\cup D(2,1)$ とし，左の円板上で $f=0$，右の円板上で $f=1$ とする．$f$ は $U$ 上正則であり，零点集合は $U$ 内に集積点を持つが，$f$ は $U$ 上恒等的には零でない．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002114",
+        "K-000971",
+        "K-000205"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002119",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "実軸上の値による正則函数の決定",
+      "statement": "複素平面全体で正則な函数 $f$ が全ての実数 $x$ について $f(x)=1/(1+x^2)$ を満たすことはない．",
+      "assumptions": [],
+      "position": [
+        186,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002114",
+        "K-000974",
+        "K-000719"
+      ],
+      "status": "draft",
+      "source": "volumes/N-186/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Conway 第IV章 §§2–3 の本文を照合．独立査読・全原稿CLI検証未了．"
     }
   ],
   "notes": [
@@ -67820,7 +68185,7 @@
       "number": 186,
       "title": "正則函数の冪級数",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         185
       ],
@@ -67828,7 +68193,9 @@
         "Taylor展開・一致の定理・零点"
       ],
       "treatise": "T-26",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 187,

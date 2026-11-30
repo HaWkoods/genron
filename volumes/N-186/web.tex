@@ -1,0 +1,290 @@
+% Web専用初稿．独立査読・全原稿CLI検証未了．
+% 参考：J. B. Conway, Functions of One Complex Variable I, 2nd ed., GTM 11, Springer, Chapter IV §§2–3（特に定理2.8，零点の重複度と一致の定理の節）．所蔵版の本文を照合し，原論の先行項目に基づいて論証を再構成した．
+\section{正則函数の冪級数}
+
+% genron:begin K-002108
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001048
+% genron:use K-001049
+% genron:use K-000719
+\begin{defn}[複素冪級数と収束半径]
+$a\in\mathbb C$ と複素数列 $(c_n)_{n\geq0}$ に対し，$\sum_{n=0}^\infty c_n(z-a)^n$ を中心 $a$ の複素冪級数と呼ぶ．
+\[
+ R=\sup\{r\geq0:\sum_{n=0}^\infty |c_n|r^n<\infty\}
+\]
+を収束半径とする．上に有界でない場合は $R=+\infty$ とし，$r=0$ では定数項のみを残す．
+\end{defn}
+収束半径の定義は係数の絶対値からなる実級数による．従って \GenronRef{K-001049} の半径の公式もこの場合に適用される．
+% genron:end K-002108
+
+% genron:begin K-002109
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002108
+% genron:use K-000957
+% genron:use K-001049
+% genron:use K-000971
+% genron:use K-001981
+\begin{prop}[複素冪級数の収束と正則性]
+収束半径 $R>0$ の複素冪級数の和を $S$ とする．$|z-a|<R$ では絶対収束し，任意の $0<\rho<R$ に対して $|z-a|\leq\rho$ 上一様に絶対収束する．$S$ は $|z-a|<R$ で正則であり，各 $k\geq1$ について
+\[
+ S^{(k)}(z)=\sum_{n=k}^\infty
+ \frac{n!}{(n-k)!}c_n(z-a)^{n-k}.
+\]
+また $|z-a|>R$ では元の級数は発散する．
+\end{prop}
+\begin{proof}
+$0<\rho<s<R$ と取る．収束半径の定義により $\sum_n|c_n|s^n<\infty$ であるから，ある $M>0$ によって $|c_n|s^n\leq M$ と評価できる．従って $|z-a|\leq\rho$ では各項の絶対値は $M(\rho/s)^n$ 以下である．優級数判定により一様収束が従う．任意の $k$ に対して $n^k(\rho/s)^n$ の級数が収束することは，隣接項の比が $\rho/s<1$ に収束することによる．従って形式的に $k$ 回微分した級数も閉円板上で一様絶対収束する．
+$u=z-a,\ v=w-a$ と置くと，$u\ne v$ に対し
+\[
+ \frac{u^n-v^n}{u-v}=\sum_{j=0}^{n-1}u^{n-1-j}v^j.
+\]
+$|u|,|v|\leq\rho$ では右辺は絶対値において $n\rho^{n-1}$ 以下である．差商の級数の尾部は従って $u,v$ に依らず任意に小さくできる．有限和について $w\to z$ とした後に尾部を評価すれば項別微分を得る．同じ議論を各微分級数に適用して所要の公式を得る．
+他方 $|z-a|>R$ で級数が収束すると仮定すれば，ある $M$ によって $|c_n||z-a|^n\leq M$ となる．$R<t<|z-a|$ を取ると $|c_n|t^n\leq M(t/|z-a|)^n$ となり $t\leq R$ でなければならない．矛盾である．境界円周上での収束については一般的な断定はしない．
+\end{proof}
+% genron:end K-002109
+
+% genron:begin K-002110
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002109
+% genron:use K-001980
+% genron:use K-001981
+\begin{prop}[Taylor展開と係数の一意性]
+開集合 $U\subseteq\mathbb C$ 上の正則函数 $f$ と $a\in U$ を取る．$D(a,R)=\{z:|z-a|<R\}\subseteq U$ ならば
+\[
+ f(z)=\sum_{n=0}^\infty \frac{f^{(n)}(a)}{n!}(z-a)^n
+ \qquad (|z-a|<R)
+\]
+である．この級数の収束半径は少なくとも $R$ である．中心 $a$ において $f$ を局所的に表す正の収束半径を持つ冪級数の係数は一意である．
+\end{prop}
+\begin{proof}
+任意の $0<r<R$ に対し，$D(a,R)$ に含まれる半径 $r$ の閉円板を取る．\GenronRef{K-001980} と \GenronRef{K-001981} によってその内部では所要の等式が成立する．係数は $f^{(n)}(a)/n!$ であって $r$ に依らない．任意の $|z-a|<R$ について $|z-a|<r<R$ を取れば等式を得る．このとき絶対収束も従う．
+一意性は \GenronRef{K-002109} により任意の表示を $n$ 回微分して $z=a$ を代入することから従う．$R=+\infty$ の場合も任意の有限の $r$ に対して同じ議論が成立する．
+\end{proof}
+% genron:end K-002110
+
+% genron:begin K-002111
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002108
+% genron:use K-000971
+\begin{defn}[複素解析函数]
+開集合 $U\subseteq\mathbb C$ 上の函数 $f$ が，各 $a\in U$ のある開円板近傍において正の収束半径を持つ中心 $a$ の冪級数の和として表されるとき，$f$ を解析函数という．
+\end{defn}
+この定義は函数の局所的な表示を要求するものであり，開集合 $U$ 全体が一つの円板であることを要求しない．
+% genron:end K-002111
+
+% genron:begin K-002112
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002109
+% genron:use K-002110
+% genron:use K-002111
+% genron:use K-000971
+\begin{prop}[正則性と解析性の同値]
+複素平面の開集合上の函数が正則であるための必要十分条件は，解析函数であることである．
+\end{prop}
+\begin{proof}
+正則函数は \GenronRef{K-002110} によって解析函数である．逆に解析函数は各点の近傍で \GenronRef{K-002109} によって正則であるから，開集合全体で正則である．
+\end{proof}
+% genron:end K-002112
+
+% genron:begin K-002113
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002109
+% genron:use K-002110
+% genron:use K-000971
+% genron:use K-000719
+\begin{prop}[正則函数の局所的因数分解]
+開集合 $U\subseteq\mathbb C$ 上の正則函数 $f$ と $a\in U$ を取る．$f$ が $a$ のどの近傍においても恒等的には零でないと仮定する．このとき一意な非負整数 $m$ と $a$ の開円板近傍 $V$ 上の正則函数 $g$ が存在し，
+\[
+ f(z)=(z-a)^m g(z)\quad(z\in V),\qquad g(a)\ne0
+\]
+となる．さらに $V$ を小さくして $g$ が $V$ のどこでも零にならないようにできる．$m=\min\{n\geq0:f^{(n)}(a)\ne0\}$ である．
+\end{prop}
+\begin{proof}
+\GenronRef{K-002110} によって $a$ の近傍で $f(z)=\sum_{n\geq0}c_n(z-a)^n$ と書く．係数が全て零なら $f$ は近傍で恒等的に零となる．従って零でない最初の係数 $c_m$ が存在する．
+\[
+ g(z)=\sum_{j=0}^\infty c_{m+j}(z-a)^j
+\]
+と置けば，元の級数が絶対収束する任意の正の半径 $r$ に対して $\sum_j|c_{m+j}|r^j=r^{-m}\sum_{n\geq m}|c_n|r^n<\infty$ であり，$g$ は \GenronRef{K-002109} によって正則である．また $g(a)=c_m\ne0$ である．連続性によって $|g(z)-g(a)|<|g(a)|/2$ となる近傍を選べば，そこで $g$ は零にならない．逆に別の分解があるなら $g$ を Taylor 展開することで最初の非零係数の添字はその分解の指数に一致する．従って $m$ は一意である．
+\end{proof}
+% genron:end K-002113
+
+% genron:begin K-002114
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002113
+% genron:use K-000365
+% genron:use K-000205
+% genron:use K-000974
+\begin{prop}[一致の定理]
+非空連結開集合 $U\subseteq\mathbb C$ 上の正則函数 $f,g$ に対し，集合 $\{z\in U:f(z)=g(z)\}$ が $U$ 内に集積点を持つならば $f=g$ である．特に，非空開部分集合上で一致する二つの正則函数は $U$ 全体で一致する．
+\end{prop}
+\begin{proof}
+$h=f-g$ と置く．零点集合が $a\in U$ を集積点として持つとする．$h$ が $a$ のどの近傍でも恒等的に零でないなら，\GenronRef{K-002113} によってある円板内の零点は高々 $a$ 一点となり，集積点であることに反する．従って $h$ は $a$ の近傍で恒等的に零である．
+そこで $A=\{b\in U:h\text{ は }b\text{ のある近傍で恒等的に零である}\}$ と置く．$A$ は非空開集合である．$b\in U\setminus A$ なら，局所的因数分解によりある円板内では $b$ を除いて $h$ は零にならない．円板内には $A$ の点が存在しないから $U\setminus A$ も開集合である．\GenronRef{K-000365} により $A=U$ であり，所要の等式を得る．非空開部分集合はその任意の点を集積点として持つから最後の主張も従う．
+\end{proof}
+% genron:end K-002114
+
+% genron:begin K-002115
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002113
+% genron:use K-002114
+\begin{defn}[零点の位数]
+非空連結開集合 $U\subseteq\mathbb C$ 上の恒等的には零でない正則函数 $f$ と $a\in U$ に対し，
+\[
+ \operatorname{ord}_a f=\min\{n\geq0:f^{(n)}(a)\ne0\}
+\]
+と定める．$f(a)=0$ の場合にこの正整数を零点 $a$ の位数（重複度）という．$f(a)\ne0$ なら $\operatorname{ord}_a f=0$ である．
+\end{defn}
+\GenronRef{K-002114} によって $f$ はどの点の近傍においても恒等的に零ではない．従って \GenronRef{K-002113} によって上の最小値は存在する．恒等的に零である函数にはここでは位数を定義しない．
+% genron:end K-002115
+
+% genron:begin K-002116
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002114
+% genron:use K-000219
+% genron:use K-000205
+% genron:use K-000372
+\begin{prop}[零点の孤立性とコンパクト集合上の有限性]
+非空連結開集合 $U\subseteq\mathbb C$ 上の恒等的には零でない正則函数 $f$ の零点集合は $U$ 内で閉かつ離散であり，$U$ 内に集積点を持たない．特に任意のコンパクト部分集合 $K\subseteq U$ に含まれる零点は有限個である．
+\end{prop}
+\begin{proof}
+連続性によって零点集合は $U$ 内で閉である．\GenronRef{K-002114} によって $U$ 内に集積点を持たず，各零点は孤立している．各 $b\in K$ の近傍として零点を高々一つしか含まない開円板を取ることができる．これらは $K$ の開被覆をなし，コンパクト性によって有限部分被覆を取れば，各円板が零点を高々一つしか含まないことから主張が従う．境界に集積する場合は排除されない．
+\end{proof}
+% genron:end K-002116
+
+% genron:begin K-002117
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002113
+% genron:use K-002115
+% genron:use K-002110
+% genron:use K-000974
+\begin{prop}[位数の積と和に関する法則]
+非空連結開集合 $U$ 上の恒等的には零でない正則函数 $f,g$ と $a\in U$ に対し
+\[
+ \operatorname{ord}_a(fg)=\operatorname{ord}_a f+\operatorname{ord}_a g.
+\]
+$f+g$ が恒等的には零でないなら
+\[
+ \operatorname{ord}_a(f+g)\geq
+ \min(\operatorname{ord}_a f,\operatorname{ord}_a g)
+\]
+であり，二つの位数が異なる場合は等号が成立する．
+\end{prop}
+\begin{proof}
+$m=\operatorname{ord}_a f,\ n=\operatorname{ord}_a g$ と置く．共通の円板近傍で $f(z)=(z-a)^m F(z)$，$g(z)=(z-a)^n G(z)$ と書け，$F(a)G(a)\ne0$ である．積の局所表示から $fg$ が恒等的に零でないことと位数の等式が従う．$m\leq n$ としてよい．和は
+\[
+ f(z)+g(z)=(z-a)^m\{F(z)+(z-a)^{n-m}G(z)\}
+\]
+と書ける．括弧内は正則であるから，和の Taylor 係数の $m$ 未満のものは全て零である．$m<n$ なら括弧内の中心での値は $F(a)\ne0$ であるから等号を得る．
+\end{proof}
+% genron:end K-002117
+
+% genron:begin K-002118
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002114
+% genron:use K-000971
+% genron:use K-000205
+\begin{example}[一致の定理における連結性の必要性]
+$U=D(-2,1)\cup D(2,1)$ とし，左の円板上で $f=0$，右の円板上で $f=1$ とする．$f$ は $U$ 上正則であり，零点集合は $U$ 内に集積点を持つが，$f$ は $U$ 上恒等的には零でない．
+\end{example}
+\begin{proof}
+二つの円板は互いに素であり，各点の円板近傍で $f$ は定数であるから正則である．左の円板の各点は零点集合の集積点である．右の円板での値は $1$ である．従って \GenronRef{K-002114} の連結性は省けない．
+\end{proof}
+% genron:end K-002118
+
+% genron:begin K-002119
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002114
+% genron:use K-000974
+% genron:use K-000719
+\begin{example}[実軸上の値による正則函数の決定]
+複素平面全体で正則な函数 $f$ が全ての実数 $x$ について $f(x)=1/(1+x^2)$ を満たすことはない．
+\end{example}
+\begin{proof}
+そのような函数が存在するとすれば，$h(z)=(1+z^2)f(z)-1$ は複素平面全体で正則であり，実軸上で恒等的に零となる．実軸は複素平面内に集積点を持ち，複素平面は連結であるから \GenronRef{K-002114} により $h=0$ である．ところが $h(i)=-1$ であり矛盾する．実軸上では滑らかな函数でも，指定された領域への正則拡張が存在するとは限らない．
+\end{proof}
+% genron:end K-002119
+
