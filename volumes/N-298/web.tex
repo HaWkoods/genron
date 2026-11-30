@@ -1,0 +1,75 @@
+% Web専用草稿．独立査読・文献照合未了．
+\section{凸集合の分離}
+
+% genron:begin K-001870
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001784
+% genron:use K-000985
+\begin{defn}[凸集合の分離と支持超平面]
+実ノルム空間 $E$ において非零連続線形汎函数 $f$ と実数 $c$ が $f(x)\leq c\leq f(y)$ ($x\in A,y\in B$) を満たすとき，超平面 $\{z:f(z)=c\}$ は集合 $A,B$ を分離するという．凸集合 $C$ が半空間 $f\leq c$ に含まれ，$C\cap\{f=c\}\ne\varnothing$ ならこの超平面を支持超平面という．
+\end{defn}
+% genron:end K-001870
+
+% genron:begin K-001871
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001870
+% genron:use K-000985
+\begin{prop}[開凸集合と凸集合の分離]
+実ノルム空間の互いに素な空でない凸集合 $A,B$ のうち $A$ が開なら，ある非零連続線形汎函数 $f$ と実数 $c$ が存在して $f(a)<c\leq f(b)$ ($a\in A,b\in B$) となる．
+\end{prop}
+\begin{proof}
+$A-B$ は開凸集合で零を含まない．開凸集合と外部の一点の分離を適用して $f(a-b)<0$ となる非零連続線形汎函数 $f$ を取る．$c=\sup f(A)$ は任意の $f(b)$ 以下で有限である．$A$ の開性及び $f\ne0$ から $f(a)$ は上限を達成しない．
+\end{proof}
+% genron:end K-001871
+
+% genron:begin K-001872
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001871
+% genron:use K-000984
+\begin{prop}[閉凸集合と外部点の強分離]
+実ノルム空間の空でない閉凸集合 $C$ と $x\notin C$ に対してある非零連続線形汎函数 $f$ が存在し $\sup_{y\in C}f(y)<f(x)$ となる．
+\end{prop}
+\begin{proof}
+ある $r>0$ について $B(x,r)\cap C=\varnothing$ である．開凸集合 $B(x,r)$ と $C$ を分離し，符号を反転すれば $f(y)\leq\inf_{z\in B(x,r)}f(z)=f(x)-r\|f\|<f(x)$ となる．最後の等式は作用素ノルムの定義による．
+\end{proof}
+% genron:end K-001872
+
+% genron:begin K-001873
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001871
+\begin{prop}[境界点における支持超平面]
+内部が空でない閉凸集合 $C$ の境界点 $x$ において支持超平面が存在する．
+\end{prop}
+\begin{proof}
+$\operatorname{int}C$ と $\{x\}$ を分離して $f(y)<f(x)$ ($y\in\operatorname{int}C$) を得る．$a\in\operatorname{int}C$，$z\in C$ に対し $(1-t)z+ta$ ($0<t\leq1$) は内部点である．実際 $a$ の小球を凸結合すればこの点の小球が $C$ に含まれる．$t\downarrow0$ と連続性により $f(z)\leq f(x)$ となる．
+\end{proof}
+% genron:end K-001873
+

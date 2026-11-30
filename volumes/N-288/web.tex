@@ -1,0 +1,96 @@
+% Web専用草稿．独立査読・文献照合未了．
+\section{大数法則}
+
+% genron:begin K-001859
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001796
+\begin{defn}[大数法則]
+実確率変数列 $(X_n)$ と実数 $m$ に対して標本平均 $S_n=n^{-1}\sum_{k=1}^nX_k$ が $m$ に確率収束するとき弱大数法則が，ほとんど確実に収束するとき強大数法則が成立するという．
+\end{defn}
+% genron:end K-001859
+
+% genron:begin K-001860
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001859
+% genron:use K-001771
+% genron:use K-001773
+\begin{prop}[二次可積分な独立変数の弱大数法則]
+対ごとに独立な実確率変数 $X_n$ が共通の期待値 $m$ を持ち，分散が一様に有界なら $S_n$ は $m$ に確率収束する．
+\end{prop}
+\begin{proof}
+$\operatorname{Var}(S_n)=n^{-2}\sum_{k=1}^n\operatorname{Var}(X_k)\leq C/n$ である．Chebyshevの不等式により $P(|S_n-m|\geq\epsilon)\leq C/(n\epsilon^2)\to0$ となる．
+\end{proof}
+% genron:end K-001860
+
+% genron:begin K-001861
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001860
+% genron:use K-001800
+\begin{prop}[有限分散の場合の二乗添字部分列の概収束]
+前命題の仮定のもとで $S_{k^2}\to m$ がほとんど確実に成立する．
+\end{prop}
+\begin{proof}
+任意の正整数 $r$ について $\sum_kP(|S_{k^2}-m|\geq1/r)\leq Cr^2\sum_k k^{-2}<\infty$ である．Borel–Cantelliの補題により各 $r$ について逸脱は有限回であり，可算個の確率1の事象の共通部分を取る．
+\end{proof}
+% genron:end K-001861
+
+% genron:begin K-001862
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001861
+% genron:use K-001800
+\begin{prop}[非負変数の強大数法則（有限分散）]
+前命題の仮定に加え $X_n\geq0$ とする．このとき $S_n\to m$ がほとんど確実に成立する．
+\end{prop}
+\begin{proof}
+$T_n=\sum_{i=1}^nX_i$ は増加する．$k^2\leq n<(k+1)^2$ なら $T_{k^2}/(k+1)^2\leq S_n\leq T_{(k+1)^2}/k^2$ である．二乗添字部分列の概収束と $(k+1)^2/k^2\to1$ により両端が $m$ に収束する．
+\end{proof}
+% genron:end K-001862
+
+% genron:begin K-001863
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001862
+% genron:use K-001746
+% genron:use K-001764
+\begin{prop}[独立同分布列の強大数法則（有限分散）]
+対ごとに独立かつ同分布な実二次可積分確率変数列に対して $S_n\to\mathbb EX_1$ がほとんど確実に成立する．
+\end{prop}
+\begin{proof}
+正部分列及び負部分列はそれぞれ対ごとに独立かつ同分布であり，非負で二次可積分である．各列に非負変数の強大数法則を適用し，二つの確率1の事象の共通部分上で差を取る．
+\end{proof}
+% genron:end K-001863
+

@@ -1,0 +1,64 @@
+% Web専用草稿．独立査読・文献照合未了．
+\section{存在と一意性}
+
+% genron:begin K-001963
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001069
+% genron:use K-000805
+% genron:use K-000849
+% genron:use K-001005
+% genron:use K-000953
+\begin{prop}[Picard–Lindelöfの局所存在一意性]
+$F:U\to\mathbb R^d$ が開集合 $U\subset\mathbb R\times\mathbb R^d$ 上連続で，初期点 $(t_0,x_0)$ の近傍で空間変数について一様なLipschitz条件を満たすなら，$x'=F(t,x),x(t_0)=x_0$ は初期点近傍で一意の解を持つ．
+\end{prop}
+\begin{proof}
+初期点を中心とする閉矩形 $[t_0-a,t_0+a]\times\overline B(x_0,b)\subset U$ を取り，そこでの上界を $M$，Lipschitz定数を $L$ とする．$h\leq a,hM\leq b,hL<1$ を満たす正の $h$ を選ぶ．区間 $I=[t_0-h,t_0+h]$ 上の連続函数で閉球に値を取るものの空間は一様ノルムで完備である．積分作用素 $Tx(t)=x_0+\int_{t_0}^tF(s,x(s))ds$ はその空間を保ち，縮小率 $hL$ を持つ．Banachの不動点定理から一意の不動点があり，微積分の基本定理から解となる．任意の局所解も十分小区間上で閉球に入るため同じ議論で一致する．
+\end{proof}
+% genron:end K-001963
+
+% genron:begin K-001964
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001963
+% genron:use K-000976
+\begin{prop}[空間変数の連続微分による判定]
+$F$ が連続で空間変数に関する偏微分が連続なら前命題の局所Lipschitz条件が成立する．
+\end{prop}
+\begin{proof}
+閉矩形上の空間微分は有界であり，空間変数の二点を結ぶ線分に沿った平均値評価を用いる．
+\end{proof}
+% genron:end K-001964
+
+% genron:begin K-001965
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001963
+% genron:use K-001070
+% genron:use K-000364
+\begin{prop}[最大解]
+各点で前命題の局所存在一意性の条件を満たす方程式の各初期値には，開区間上の一意の最大解が存在する．
+\end{prop}
+\begin{proof}
+同じ初期値を持つ二解は定義域の共通区間上で一致する．実際，一致集合は連続性から閉であり局所一意性から開である．全ての解区間の合併は開区間であり，一致性により各解を貼り合わせれば解となる．
+\end{proof}
+% genron:end K-001965
+

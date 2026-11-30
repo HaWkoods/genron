@@ -1,0 +1,58 @@
+% Web専用草稿．独立査読・文献照合未了．
+\section{分割の一}
+
+% genron:begin K-001957
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001881
+% genron:use K-000475
+\begin{defn}[局所有限族と分割の一]
+各点が有限個の族の元とのみ交わる近傍を持つときその族を局所有限という．開被覆 $(U_i)$ に従属する $C^1$ 級分割の一とは非負 $C^1$ 級函数族 $(\rho_i)$ で，台が $U_i$ に含まれ，台の族が局所有限で $\sum_i\rho_i=1$ となるものをいう．
+\end{defn}
+% genron:end K-001957
+
+% genron:begin K-001958
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001957
+% genron:use K-000947
+% genron:use K-000374
+\begin{prop}[座標内の切断函数]
+座標近傍 $U$ の点 $p$ に対し $U$ 内にコンパクトな台を持ち，$p$ の近傍で正となる非負 $C^1$ 級函数が存在する．
+\end{prop}
+\begin{proof}
+座標 $\varphi(p)$ の閉球が座標像内に入るよう半径 $r$ を取る．$\max(0,r^2-\|\varphi(x)-\varphi(p)\|^2)^2$ を座標内で定め外で零とする．実函数 $\max(0,t)^2$ は $C^1$ 級であり，台は座標内のコンパクト集合なので零延長も $C^1$ 級である．
+\end{proof}
+% genron:end K-001958
+
+% genron:begin K-001959
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001958
+% genron:use K-000372
+\begin{prop}[コンパクト多様体の分割の一]
+コンパクトな $C^1$ 級多様体の任意の開被覆に従属する有限個の非零函数からなる $C^1$ 級分割の一が存在する．
+\end{prop}
+\begin{proof}
+各点で被覆の一元に含まれる座標近傍を選び前命題の函数を取る．正値集合による開被覆から有限部分被覆を取る．選ばれた函数の和は各点で正なので各函数をその和で除す．同じ被覆元に属する函数を加えれば所要の分割を得る．
+\end{proof}
+% genron:end K-001959
+

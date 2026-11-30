@@ -1,0 +1,77 @@
+% Web専用草稿．独立査読・文献照合未了．
+\section{価格付けとリスク中立測度}
+
+% genron:begin K-001974
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001884
+% genron:use K-001886
+\begin{defn}[リスク中立測度と複製]
+有限状態一期間の割引市場において全状態に正の確率を与え $\mathbb E_Q S=s$ を満たす確率測度 $Q$ をリスク中立測度という．請求権 $H:\Omega\to\mathbb R$ が $H=b+h\cdot S$ と書けるとき複製可能という．
+\end{defn}
+% genron:end K-001974
+
+% genron:begin K-001975
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001974
+% genron:use K-001885
+\begin{prop}[複製可能請求権の一意価格]
+無裁定市場で複製可能請求権 $H=b+h\cdot S$ の無裁定価格は $b+h\cdot s=\mathbb E_QH$ に限られ，どのリスク中立測度を用いても同じである．
+\end{prop}
+\begin{proof}
+期待値を取れば等式が従う．請求権が異なる価格で売買できるなら高い方を売り安い方を買い，差額を安全資産に置けば確実な正の終端利得を得る．等しい価格では追加資産の利得は既存の複製利得に等しく新たな裁定は生じない．
+\end{proof}
+% genron:end K-001975
+
+% genron:begin K-001976
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001974
+% genron:use K-000652
+% genron:use K-001886
+\begin{prop}[市場の完備性とリスク中立測度の一意性]
+無裁定な有限状態市場で全請求権が複製可能であることとリスク中立測度が一意であることは同値である．
+\end{prop}
+\begin{proof}
+複製可能請求権の空間を $V=\operatorname{span}(1,S_1,\ldots,S_d)$ とする．二つのリスク中立測度の差は $V$ を零化するので $V=\mathbb R^\Omega$ なら一致する．逆に $V$ が真部分空間なら非零の零化ベクトル $v$ が存在する．既存の正のリスク中立重み $q$ に対して十分小さな $\epsilon>0$ で $q\pm\epsilon v$ はともに正であり，定数と資産価格の期待値を保存する．従って一意でない．
+\end{proof}
+% genron:end K-001976
+
+% genron:begin K-001977
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001975
+% genron:use K-001887
+\begin{example}[二状態の買い取り権]
+割引終端価格が $80,120$，初期価格が100の一資産市場で $H=\max(S-100,0)$ の無裁定価格は10である．
+\end{example}
+\begin{proof}
+二状態のリスク中立重みは各 $1/2$．請求権は $H=-40+S/2$ と複製できるので価格は $-40+100/2=10$ となる．
+\end{proof}
+% genron:end K-001977
+

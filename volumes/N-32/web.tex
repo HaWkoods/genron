@@ -1,0 +1,92 @@
+% Web専用草稿．独立査読・文献照合未了．
+\section{特異鎖と単体}
+
+% genron:begin K-001840
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000940
+\begin{defn}[標準単体と特異単体]
+$n\geq0$ に対して $\Delta^n=\{(t_0,\ldots,t_n)\in\mathbb R^{n+1}:t_i\geq0,\ \sum_i t_i=1\}$ に部分空間位相を入れる．位相空間 $X$ への連続写像 $\sigma:\Delta^n\to X$ を特異 $n$ 単体という．
+\end{defn}
+% genron:end K-001840
+
+% genron:begin K-001841
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001840
+% genron:use K-000581
+% genron:use K-000582
+\begin{defn}[特異鎖群と面写像]
+特異 $n$ 単体の集合を基底とする自由 $\mathbb Z$ 加群を $C_n(X)$ とする．$n<0$ では $C_n(X)=0$ とする．$n\geq1$ について $\delta_i^n:\Delta^{n-1}\to\Delta^n$ は第 $i$ 座標に零を挿入する写像とし，$\partial_n(\sigma)=\sum_{i=0}^n(-1)^i\sigma\circ\delta_i^n$ を線形に延長する．$\partial_0=0$ とする．
+\end{defn}
+% genron:end K-001841
+
+% genron:begin K-001842
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001841
+% genron:use K-000533
+\begin{prop}[境界の境界は零]
+任意の $n$ について $\partial_{n-1}\partial_n=0$ である．
+\end{prop}
+\begin{proof}
+$n\leq1$ は定義による．$n\geq2$ では $i<j$ に対して $\delta_j^n\delta_i^{n-1}=\delta_i^n\delta_{j-1}^{n-1}$ である．双方は第 $i,j$ 座標に零を挿入する．二重和におけるこれらの項の符号はそれぞれ $(-1)^{i+j}$ と $(-1)^{i+j-1}$ であり相殺する．従って特異単体上で合成は零であり，線形性により一般の鎖でも零である．
+\end{proof}
+% genron:end K-001842
+
+% genron:begin K-001843
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001842
+% genron:use K-000534
+\begin{prop}[連続写像の誘導する鎖写像]
+連続写像 $f:X\to Y$ に対し $f_\#(\sigma)=f\circ\sigma$ の線形延長は鎖写像である．$(g\circ f)_\#=g_\# f_\#$，$(\operatorname{id}_X)_\#=\operatorname{id}$ が成立する．
+\end{prop}
+\begin{proof}
+面写像との合成の結合性から $\partial f_\#(\sigma)=f_\#\partial(\sigma)$ である．残りの等式も基底上で明らかであり線形延長により成立する．
+\end{proof}
+% genron:end K-001843
+
+% genron:begin K-001844
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001842
+% genron:use K-000538
+\begin{example}[一点空間の特異鎖複体]
+一点空間では $C_n=\mathbb Z$ ($n\geq0$) であり，$\partial_n$ は正の偶数 $n$ で恒等写像，奇数 $n$ で零写像となる．従って $H_0=\mathbb Z$，$H_n=0$ ($n>0$) である．
+\end{example}
+\begin{proof}
+各次元の特異単体は一個であり，境界係数は $\sum_{i=0}^n(-1)^i$ である．核と像からホモロジーを計算する．
+\end{proof}
+% genron:end K-001844
+

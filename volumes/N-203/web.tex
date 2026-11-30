@@ -1,0 +1,80 @@
+% Web専用草稿．独立査読未了．
+\section{畳込みと群環}
+
+% genron:begin K-001894
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001034
+% genron:use K-000932
+% genron:use K-000900
+\begin{defn}[可換群上の畳込み]
+第二可算局所コンパクトHausdorff可換群 $G$ のHaar測度 $\mu$ に関し $f,g\in L^1(G)$ に対し $(f*g)(x)=\int_G f(y)g(x-y)\,d\mu(y)$ と定める（積分不能な零集合上では零とする）．
+\end{defn}
+% genron:end K-001894
+
+% genron:begin K-001895
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001894
+% genron:use K-000900
+% genron:use K-000901
+\begin{prop}[畳込みのノルム評価]
+畳込みは $L^1$ の同値類上で定まり $\|f*g\|_1\leq\|f\|_1\|g\|_1$ である．
+\end{prop}
+\begin{proof}
+Borel代表を用い，Tonelliと平行移動不変性から $\int\int |f(y)g(x-y)|\,d\mu(y)d\mu(x)=\|f\|_1\|g\|_1$ を得る．代表の差が零なら同じ評価により畳込みの差も零である．第二可算局所コンパクト性により群は可算個のコンパクト集合で覆われるためHaar測度は $\sigma$ 有限である．
+\end{proof}
+% genron:end K-001895
+
+% genron:begin K-001896
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001895
+% genron:use K-000936
+% genron:use K-001041
+% genron:use K-000901
+\begin{prop}[可換Banach群代数]
+$L^1(G)$ は畳込みを積とする可換Banach代数である．
+\end{prop}
+\begin{proof}
+双線形性は積分の線形性による．三重積の絶対積分は三つの $L^1$ ノルムの積に等しく，Fubiniと平行移動によって $(f*g)*h=f*(g*h)$ を得る．反転によるHaar測度の像はHaar測度であり，一意性と反転を二回施すことから倍率は1である．変数 $y\mapsto x-y$ を用いれば可換性が従う．完備性とノルム評価は既出である．
+\end{proof}
+% genron:end K-001896
+
+% genron:begin K-001897
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001895
+% genron:use K-001021
+\begin{prop}[Euclid群の近似単位]
+$G=\mathbb R^n$ とし $u_\epsilon=\mathbf1_{B(0,\epsilon)}/m(B(0,\epsilon))$ とする．連続コンパクト台函数 $f$ に対し $u_\epsilon*f\to f$ が $L^1$ で成立する．
+\end{prop}
+\begin{proof}
+一様連続性から $|u_\epsilon*f(x)-f(x)|\leq\sup_{|y|\leq\epsilon}|f(x-y)-f(x)|\to0$ が一様に成立する．$\epsilon\leq1$ では差の台は固定されたコンパクト集合内にあるので $L^1$ 収束も従う．
+\end{proof}
+% genron:end K-001897
+

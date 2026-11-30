@@ -1,0 +1,81 @@
+% Web専用草稿．独立査読・文献照合未了．
+\section{Cauchyの積分定理}
+
+% genron:begin K-001940
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000971
+% genron:use K-001064
+% genron:use K-001065
+\begin{prop}[三角形に対するGoursatの定理]
+開集合 $U\subset\mathbb C$ 上の正則函数 $f$ と $U$ に含まれる閉三角形 $T$ に対し $\int_{\partial T}f(z)\,dz=0$ である．
+\end{prop}
+\begin{proof}
+中点を結んで四分割すると内部辺は相殺する．積分の絶対値が元の四分の一以上である小三角形を反復して選ぶ．入れ子の三角形 $T_n$ の直径と周長は $2^{-n}$ 倍となり，共通点 $z_0$ を持つ．複素微分可能性から $f(z)=f(z_0)+f'(z_0)(z-z_0)+o(|z-z_0|)$．最初の二項の周積分は原始函数により零であり，残差の積分は任意の $\epsilon>0$ に対し十分大きな $n$ で $\epsilon 4^{-n}\operatorname{diam}(T)\operatorname{length}(\partial T)$ 以下である．選択時の下界と比較し $\epsilon\downarrow0$ とする．
+\end{proof}
+% genron:end K-001940
+
+% genron:begin K-001941
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001940
+% genron:use K-001061
+\begin{prop}[円板上の原始函数]
+開円板上の正則函数は原始函数を持つ．
+\end{prop}
+\begin{proof}
+中心 $a$ から $z$ への線分積分を $F(z)$ と置く．三角形の周積分が零なので $F(z+h)-F(z)$ は $z$ から $z+h$ への線分積分に等しい．$h$ で除すと $\int_0^1 f(z+th)\,dt$ となり，連続性より $f(z)$ に収束する．
+\end{proof}
+% genron:end K-001941
+
+% genron:begin K-001942
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001941
+% genron:use K-000943
+% genron:use K-000801
+\begin{prop}[閉曲線のホモトピー不変性]
+開集合上の正則函数の線積分は，区分的 $C^1$ 級閉曲線の連続な閉曲線ホモトピーによって不変である．
+\end{prop}
+\begin{proof}
+ホモトピーの正方形を，像が原始函数を持つ一つの円板に入る小長方形へ有限分割する．これは逆像開被覆のLebesgue数により可能である．各格子辺の両端の像を線分で結ぶ．隣接する二長方形の円板は両端を含む凸集合なのでその線分は双方に含まれる．各長方形の周積分は零となり，内部辺は相殺する．外側の元の区分的滑らかな曲線片と線分の積分は円板の原始函数により等しい．閉曲線ホモトピーの両側辺は同一で相殺する．
+\end{proof}
+% genron:end K-001942
+
+% genron:begin K-001943
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001942
+% genron:use K-001066
+\begin{prop}[単連結領域におけるCauchyの積分定理]
+全ての閉道が定値道にホモトピックである道連結開集合上で，正則函数の任意の区分的 $C^1$ 級閉曲線に沿う積分は零であり，原始函数が存在する．
+\end{prop}
+\begin{proof}
+前命題で定値道の積分と比較する．開連結集合の任意の二点は折線で結べる（固定点から折線で到達できる集合とその補集合が開である）．閉曲線積分が零なので折線積分は経路によらず，局所的な線分差商により原始函数を得る．
+\end{proof}
+% genron:end K-001943
+
