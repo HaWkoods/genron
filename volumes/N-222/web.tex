@@ -1,0 +1,60 @@
+% Web専用草稿．独立査読・文献照合未了．
+\section{相対ホモロジー}
+
+% genron:begin K-001947
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001841
+% genron:use K-001906
+% genron:use K-000533
+\begin{defn}[相対特異鎖複体]
+部分空間 $A\subset X$ に対し $C_n(X,A)=C_n(X)/C_n(A)$ とし，商に誘導される境界を用いる．そのホモロジーを $H_n(X,A)$ とする．
+\end{defn}
+% genron:end K-001947
+
+% genron:begin K-001948
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001947
+% genron:use K-001142
+% genron:use K-001144
+\begin{prop}[対の長完全列]
+$\cdots\to H_n(A)\to H_n(X)\to H_n(X,A)\to H_{n-1}(A)\to\cdots$ は完全である．
+\end{prop}
+\begin{proof}
+包含は特異単体の基底の包含を誘導する．従って $0\to C_\bullet(A)\to C_\bullet(X)\to C_\bullet(X,A)\to0$ は短完全列であり，鎖複体の長完全列を適用する．連結準同型は相対サイクルの代表 $c$ を $[\partial c]$ に送る．
+\end{proof}
+% genron:end K-001948
+
+% genron:begin K-001949
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001948
+% genron:use K-001909
+% genron:use K-001844
+\begin{example}[区間と両端点の相対ホモロジー]
+$X=[0,1],A=\{0,1\}$ とすれば $H_1(X,A)\cong\mathbb Z$，他の非負次数の相対ホモロジーは零である．
+\end{example}
+\begin{proof}
+区間は可縮であり $A$ の特異鎖複体は二つの一点空間の直和である（単体は連結）．長完全列の次数1と0の部分で $\mathbb Z^2\to\mathbb Z$ は和を取る写像なので核は $\mathbb Z$，余核は零である．高次も完全性から零である．
+\end{proof}
+% genron:end K-001949
+

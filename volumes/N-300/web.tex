@@ -1,0 +1,77 @@
+% Web専用草稿．独立査読・文献照合未了．
+\section{最適性条件}
+
+% genron:begin K-001966
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000893
+% genron:use K-000961
+\begin{prop}[微分可能函数の停留条件]
+実ノルム空間の開集合上のFréchet微分可能函数が点 $x$ で局所極値を持てば $Df(x)=0$ である．
+\end{prop}
+\begin{proof}
+任意の方向 $h$ に沿う一変数函数の微分は局所極値で零なので $Df(x)h=0$ である．
+\end{proof}
+% genron:end K-001966
+
+% genron:begin K-001967
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001966
+% genron:use K-001790
+\begin{prop}[凸微分可能函数の接平面不等式]
+開凸集合 $U$ 上の微分可能凸函数は $f(y)\geq f(x)+Df(x)(y-x)$ を満たす．
+\end{prop}
+\begin{proof}
+$0<t<1$ に対して $(f(x+t(y-x))-f(x))/t\leq f(y)-f(x)$ であり $t\downarrow0$ とする．
+\end{proof}
+% genron:end K-001967
+
+% genron:begin K-001968
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001967
+\begin{prop}[凸最小化の一階条件]
+凸部分集合 $C\subset U$ の点 $x$ が $f$ の $C$ 上の最小点であることと $Df(x)(y-x)\geq0$ が全ての $y\in C$ について成立することは同値である．
+\end{prop}
+\begin{proof}
+必要性は線分上の右微分が非負であることから従う．十分性は接平面不等式による．
+\end{proof}
+% genron:end K-001968
+
+% genron:begin K-001969
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001922
+\begin{prop}[劣微分による最適性]
+真凸函数 $f$ の有限値点 $x$ が大域的最小点であることと $0\in\partial f(x)$ は同値である．
+\end{prop}
+\begin{proof}
+劣微分の定義に零汎函数を代入する．
+\end{proof}
+% genron:end K-001969
+
