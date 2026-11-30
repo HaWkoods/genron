@@ -83336,6 +83336,257 @@
       "status": "draft",
       "source": "volumes/N-316/web.tex",
       "review": "2026-12-01 初稿・ID照合．所蔵文献検索済み，本文照合・独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002723",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Black–Scholes市場",
+      "statement": "有限時間 $T>0$，初期価格 $s_0>0$，定数 $r,\\mu\\in\\mathbb R$，$\\sigma>0$ を取る．フィルトレーションに関する $P$-Brown 運動 $B$ を用い，\n\\[\n A_t=e^{rt},\\qquad dS_t=\\mu S_tdt+\\sigma S_tdB_t,\\qquad S_0=s_0\n\\]\nと定める市場を Black--Scholes 市場という．$r$ は無リスク利率，$\\mu$ は漂移率，$\\sigma$ はボラティリティである．配当・取引費用を考えず，借入れと空売りを許す．フィルトレーションは完備化してあるものとし，取引は \\GenronRef{K-002716} と \\GenronRef{K-002719} の範囲に限る．",
+      "assumptions": [],
+      "position": [
+        317,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002598",
+        "K-002698",
+        "K-002714",
+        "K-002716",
+        "K-002719"
+      ],
+      "status": "draft",
+      "source": "volumes/N-317/web.tex",
+      "review": "2026-12-01 初稿・直接依存照合．Øksendal 第6版 §12.3 系12.3.8（298–299頁）本文照合．独立査読・正式CLI検査・生成目次同期未了．"
+    },
+    {
+      "id": "K-002724",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Black–Scholes市場のリスク中立測度",
+      "statement": "前定義の市場において $\\theta=(\\mu-r)/\\sigma$ とし，\n\\[\n \\frac{dQ}{dP}=\\exp(-\\theta B_T-\\tfrac12\\theta^2T)\n\\]\nと置くと，$Q$ はリスク中立測度である．特に指定した取引のクラスで無裁定であり，\n\\[\n S_t=s_0 e^{(\\mu-\\sigma^2/2)t+\\sigma B_t}\n     =s_0 e^{(r-\\sigma^2/2)t+\\sigma W_t},\n \\quad W_t=B_t+\\theta t\n\\]\nである．$W$ は $Q$-Brown 運動である．",
+      "assumptions": [],
+      "position": [
+        317,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002723",
+        "K-002698",
+        "K-002703",
+        "K-002668",
+        "K-002076",
+        "K-002694",
+        "K-002603",
+        "K-002719",
+        "K-002720"
+      ],
+      "status": "draft",
+      "source": "volumes/N-317/web.tex",
+      "review": "2026-12-01 初稿・直接依存照合．Øksendal 第6版 §12.3 系12.3.8（298–299頁）本文照合．独立査読・正式CLI検査・生成目次同期未了．"
+    },
+    {
+      "id": "K-002725",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "欧州型コールとプット",
+      "statement": "満期 $T$ と行使価格 $K>0$ に対し，終端請求権\n\\[\n H_C=(S_T-K)^+,\\qquad H_P=(K-S_T)^+,\\qquad x^+=\\max(x,0)\n\\]\nをそれぞれ欧州型コール，欧州型プットという．満期以前に行使する権利は含まない．",
+      "assumptions": [],
+      "position": [
+        317,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002723",
+        "K-002721"
+      ],
+      "status": "draft",
+      "source": "volumes/N-317/web.tex",
+      "review": "2026-12-01 初稿・直接依存照合．Øksendal 第6版 §12.3 系12.3.8（298–299頁）本文照合．独立査読・正式CLI検査・生成目次同期未了．"
+    },
+    {
+      "id": "K-002726",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コールの割引期待値の計算",
+      "statement": "$\\tau=T-t>0$，$s>0$ とし，標準正規分布の密度と分布函数を $\\varphi,\\Phi$ とする．\n\\[\n d_1=\\frac{\\log(s/K)+(r+\\sigma^2/2)\\tau}{\\sigma\\sqrt{\\tau}},\n \\qquad d_2=d_1-\\sigma\\sqrt{\\tau}.\n\\]\nこのとき\n\\[\n C(t,s)=s\\Phi(d_1)-Ke^{-r\\tau}\\Phi(d_2)\n\\]\nと置けば\n\\[\n C(t,S_t)=e^{-r\\tau}\\mathbb E_Q[H_C\\mid\\mathcal F_t].\n\\]\nここではまだ複製可能性を主張しない．",
+      "assumptions": [],
+      "position": [
+        317,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002724",
+        "K-002725",
+        "K-002075",
+        "K-002598",
+        "K-002721"
+      ],
+      "status": "draft",
+      "source": "volumes/N-317/web.tex",
+      "review": "2026-12-01 初稿・直接依存照合．Øksendal 第6版 §12.3 系12.3.8（298–299頁）本文照合．独立査読・正式CLI検査・生成目次同期未了．"
+    },
+    {
+      "id": "K-002727",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Black–Scholes方程式とデルタ",
+      "statement": "前命題の $C$ は $[0,T)\\times(0,\\infty)$ で滑らかであり，\n\\[\n C_s=\\Phi(d_1),\\qquad C_{ss}=\\frac{\\varphi(d_1)}{s\\sigma\\sqrt{\\tau}},\n \\qquad C_t+\\tfrac12\\sigma^2s^2C_{ss}+rsC_s-rC=0\n\\]\nが成立する．最後の偏微分方程式を Black--Scholes 方程式という．終端条件は $C(T,s)=(s-K)^+$ であり，この値を定めると $C$ は終端まで連続となる．",
+      "assumptions": [],
+      "position": [
+        317,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002726",
+        "K-002076"
+      ],
+      "status": "draft",
+      "source": "volumes/N-317/web.tex",
+      "review": "2026-12-01 初稿・直接依存照合．Øksendal 第6版 §12.3 系12.3.8（298–299頁）本文照合．独立査読・正式CLI検査・生成目次同期未了．"
+    },
+    {
+      "id": "K-002728",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "時間変数を含むItô公式（一定係数の場合）",
+      "statement": "$X_t=x+at+bB_t$ とする．$u\\in C^{1,2}([0,L]\\times\\mathbb R)$ について局所積分の意味で\n\\[\n du(t,X_t)=(u_t+au_x+\\tfrac12 b^2u_{xx})(t,X_t)\\,dt\n              +bu_x(t,X_t)\\,dB_t\n\\]\nである．空間微分の有界性を仮定しない．",
+      "assumptions": [],
+      "position": [
+        317,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002600",
+        "K-002603",
+        "K-002604",
+        "K-002665",
+        "K-002667"
+      ],
+      "status": "draft",
+      "source": "volumes/N-317/web.tex",
+      "review": "2026-12-01 初稿・直接依存照合．Øksendal 第6版 §12.3 系12.3.8（298–299頁）本文照合．独立査読・正式CLI検査・生成目次同期未了．"
+    },
+    {
+      "id": "K-002729",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Black–Scholes公式とデルタ複製",
+      "statement": "欧州型コールは許容自己金融戦略で複製可能であり，その価値は $V_t=C(t,S_t)$ である．$t<T$ において保有量は\n\\[\n h_t=\\Phi(d_1(t,S_t)),\\qquad\n \\beta_t=e^{-rt}(C(t,S_t)-h_tS_t)=-Ke^{-rT}\\Phi(d_2(t,S_t))\n\\]\nと取れる．従って無裁定価格は\n\\[\n V_t=S_t\\Phi(d_1(t,S_t))-Ke^{-r(T-t)}\\Phi(d_2(t,S_t))\n\\]\nである．この価格及び複製保有量は物理測度の漂移率 $\\mu$ に依存しない．",
+      "assumptions": [],
+      "position": [
+        317,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002723",
+        "K-002724",
+        "K-002725",
+        "K-002726",
+        "K-002727",
+        "K-002728",
+        "K-002716",
+        "K-002719",
+        "K-002721",
+        "K-002604"
+      ],
+      "status": "draft",
+      "source": "volumes/N-317/web.tex",
+      "review": "2026-12-01 初稿・直接依存照合．Øksendal 第6版 §12.3 系12.3.8（298–299頁）本文照合．独立査読・正式CLI検査・生成目次同期未了．"
+    },
+    {
+      "id": "K-002730",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "プット・コール・パリティ",
+      "statement": "同じ満期と行使価格を持つ欧州型プットの複製価格を $P(t,s)$ と書けば\n\\[\n P(t,s)=C(t,s)-s+Ke^{-r(T-t)}\n       =Ke^{-r(T-t)}\\Phi(-d_2)-s\\Phi(-d_1).\n\\]\nその危険資産保有量は $\\Phi(d_1)-1$ である．さらに\n\\[\n (s-Ke^{-r(T-t)})^+\\le C(t,s)\\le s .\n\\]",
+      "assumptions": [],
+      "position": [
+        317,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002724",
+        "K-002725",
+        "K-002729",
+        "K-002721",
+        "K-002722"
+      ],
+      "status": "draft",
+      "source": "volumes/N-317/web.tex",
+      "review": "2026-12-01 初稿・直接依存照合．Øksendal 第6版 §12.3 系12.3.8（298–299頁）本文照合．独立査読・正式CLI検査・生成目次同期未了．"
     }
   ],
   "notes": [
@@ -88646,7 +88897,7 @@
       "number": 317,
       "title": "Black–Scholesモデル",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         316,
         297
@@ -88655,7 +88906,9 @@
         "価格公式・ヘッジ"
       ],
       "treatise": "T-46",
-      "display_index": 4
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 318,
