@@ -1,0 +1,126 @@
+% Web専用草稿．独立査読・所蔵文献本文照合未了．
+\section{Cauchyの積分公式}
+
+% genron:begin K-001978
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001940
+% genron:use K-001064
+% genron:use K-001062
+% genron:use K-001061
+% genron:use K-000971
+\begin{prop}[一点を除く正則性と原始函数]
+開円板 $D$ 上の連続函数 $g$ が一点 $a\in D$ を除いて正則ならば，$g$ は $D$ 上で原始函数を持つ．
+\end{prop}
+\begin{proof}
+$D$ 内の閉三角形を取る．$a$ を含まない場合，境界積分は \GenronRef{K-001940} により零である．$a$ を含む場合は $a$ と頂点を結んで分割し，退化三角形を除く．各小三角形の頂点 $a$ を相似比 $\varepsilon$ の三角形で切り落とす．残る四辺形は二三角形に分割でき，その境界積分は零である．切り落とした部分の周長は $\varepsilon$ 倍となるから，$g$ の有界性と \GenronRef{K-001064} によりその積分は零に収束する．内部辺を相殺して元の境界積分も零となる．$b\in D$ を固定し $G(z)=\int_{[b,z]}g(\zeta)\,d\zeta$ と置けば，三角形の積分の消滅から $G(z+h)-G(z)=h\int_0^1g(z+th)\,dt$ である．連続性から $G'=g$ を得る．
+\end{proof}
+% genron:end K-001978
+
+% genron:begin K-001979
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001978
+% genron:use K-001065
+% genron:use K-000974
+% genron:use K-001939
+% genron:use K-001059
+% genron:use K-001060
+\begin{prop}[Cauchyの積分公式]
+開円板 $D$ 上の正則函数 $f$ を取る．$D$ に含まれる中心 $c$，半径 $r>0$ の閉円板の正向き円周を $\gamma$ とすると，$|a-c|<r$ なる $a$ に対し
+\[
+f(a)=\frac1{2\pi i}\int_\gamma\frac{f(z)}{z-a}\,dz
+\]
+である．
+\end{prop}
+\begin{proof}
+$z\ne a$ で $g(z)=(f(z)-f(a))/(z-a)$，$g(a)=f'(a)$ と置く．$g$ は連続で $a$ 以外で正則である．\GenronRef{K-001978} と \GenronRef{K-001065} により $\int_\gamma g\,dz=0$ である．円周を $z=c+re^{it}$（$0\leq t\leq2\pi$）と表示すると
+\[
+\frac{dz}{z-a}=\frac{i\,dt}{1-(a-c)e^{-it}/r}.
+\]
+ここで $e^{it}=\cos t+i\sin t$ とする．幾何級数に展開すれば公比の絶対値は $|a-c|/r<1$ であり，一様収束する．定数項以外の各項の積分は零であるから $\int_\gamma dz/(z-a)=2\pi i$ となる．これを $\int_\gamma g\,dz=0$ に代入すればよい．
+\end{proof}
+% genron:end K-001979
+
+% genron:begin K-001980
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001979
+% genron:use K-001064
+\begin{prop}[正則函数の冪級数表示]
+前命題の円周 $\gamma$ に対して $|w-c|<r$ なら
+\[
+ f(w)=\sum_{n=0}^{\infty}a_n(w-c)^n,\qquad
+ a_n=\frac1{2\pi i}\int_\gamma\frac{f(z)}{(z-c)^{n+1}}\,dz .
+\]
+任意の $0<\rho<r$ について $|w-c|\leq\rho$ 上絶対かつ一様に収束する．
+\end{prop}
+\begin{proof}
+積分公式の核 $1/(z-w)$ を $1/(z-c)$ と公比 $(w-c)/(z-c)$ の幾何級数との積に展開する．円周上で公比の絶対値は $\rho/r$ 以下であるから，余項は一様に零に収束し，\GenronRef{K-001064} により積分と級数を交換できる．$M=\max_\gamma |f|$ と置くと $|a_n|\leq M/r^n$ であり，主張の収束も従う．
+\end{proof}
+% genron:end K-001980
+
+% genron:begin K-001981
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001980
+% genron:use K-001064
+\begin{prop}[高階導函数の積分公式とCauchyの評価]
+正則函数は任意階の複素導函数を持つ．上の円周について
+\[
+ f^{(n)}(c)=\frac{n!}{2\pi i}\int_\gamma\frac{f(z)}{(z-c)^{n+1}}\,dz,\qquad
+ |f^{(n)}(c)|\leq n!M/r^n
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+前命題による冪級数の係数は $|a_k|\leq M/r^k$ を満たす．任意の $0<\rho<r$ 上で形式微分級数の各階は一様絶対収束する．単項式の差商について
+\[
+\frac{u^k-v^k}{u-v}=\sum_{j=0}^{k-1}u^{k-1-j}v^j
+\]
+であり，$|u|,|v|\leq\rho$ なら右辺の絶対値は $k\rho^{k-1}$ 以下である．従って差商の級数の尾部は $u,v$ によらず小さくでき，有限部分の差商の極限を取ることで項別微分が従う．各階で同じ議論を反復し，中心で $f^{(n)}(c)=n!a_n$ を得る．
+\end{proof}
+% genron:end K-001981
+
+% genron:begin K-001982
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001981
+% genron:use K-001065
+\begin{prop}[Liouvilleの定理]
+複素平面全体で正則かつ有界な函数は定数である．
+\end{prop}
+\begin{proof}
+函数の絶対値の上界を $M$ とする．任意の $c\in\mathbb C$ と任意の $r>0$ について \GenronRef{K-001981} により $|f'(c)|\leq M/r$ である．$r\to\infty$ とすれば $f'(c)=0$ となる．任意の二点を結ぶ線分上で実変数の微分を取れば零であるから函数値は等しい．
+\end{proof}
+% genron:end K-001982
