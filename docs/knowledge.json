@@ -77234,6 +77234,695 @@
       "status": "draft",
       "source": "volumes/N-279/web.tex",
       "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002514",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "相対特異コホモロジー",
+      "statement": "対 $(X,A)$ について $C^q(X,A)=\\operatorname{Hom}_{\\mathbb Z}(C_q(X,A),\\mathbb Z)$ と定め，$\\delta u=u\\circ\\partial$ を余微分とする．そのコホモロジーを $H^q(X,A)$ と記す．同値に $C^q(X,A)$ は $A$ 内の特異単体に零を与える余鎖の部分複体である．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001947",
+        "K-001950"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002515",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "小さい鎖への鎖ホモトピー縮約",
+      "statement": "任意の開被覆 $\\mathcal U$ に対し，小さい鎖の包含 $i:C_\\bullet^{\\mathcal U}(X)\\to C_\\bullet(X)$ は鎖ホモトピー同値である．縮約とホモトピーは各部分空間 $A$ 内の鎖を $A$ 内の鎖へ移すように取れる．従って相対余鎖についても小さい鎖による計算が可能である．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002514",
+        "K-002001",
+        "K-002003",
+        "K-001314"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002516",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト集合に関する余鎖の切除",
+      "statement": "Hausdorff 空間 $X$ のコンパクト集合 $K$ が開集合 $U$ に含まれるなら，包含による制限\n\\[\nH^q(X,X\\setminus K)\\longrightarrow H^q(U,U\\setminus K)\n\\]\nは同型である．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002514",
+        "K-002515",
+        "K-001947"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002517",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "コンパクト台コホモロジー",
+      "statement": "局所コンパクト Hausdorff 空間 $X$ について\n\\[\nH_c^q(X)=\\varinjlim_{K\\subset X\\ {\\rm compact}} H^q(X,X\\setminus K)\n\\]\nと定める．$K\\subset L$ に対する遷移写像は対の包含による余鎖の写像である．具体的には二つの代表 $(K,\\alpha),(L,\\beta)$ は両者を含むあるコンパクト集合の群において像が等しいとき同値である．開包含 $U\\hookrightarrow X$ に対し，切除同型の逆を用いて $H_c^q(U)\\to H_c^q(X)$ を定め，零延長による写像と呼ぶ．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002514",
+        "K-002516",
+        "K-000511"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002518",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト台コホモロジーのMayer–Vietoris系列",
+      "statement": "$X=U\\cup V$ を開被覆とし $W=U\\cap V$ と置く．零延長を用いて完全列\n\\[\n\\cdots\\to H_c^q(W)\\to H_c^q(U)\\oplus H_c^q(V)\n\\to H_c^q(X)\\xrightarrow{\\delta}H_c^{q+1}(W)\\to\\cdots\n\\]\nが得られる．最初の写像は符号 $(+,-)$，第二は和である．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002514",
+        "K-002515",
+        "K-002516",
+        "K-002517",
+        "K-000535",
+        "K-001142"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002519",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Cap積",
+      "statement": "整数余鎖 $u\\in C^q(X)$ と特異 $m$ 単体 $\\sigma$ に対し $m\\ge q$ のとき\n\\[\nu\\frown\\sigma=u(\\sigma[0,\\ldots,q])\\sigma[q,\\ldots,m]\n\\]\nと定め，鎖について線形に延長する．$m<q$ では零とする．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002006",
+        "K-002011"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002520",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cap積の境界公式と相対Cap積",
+      "statement": "鎖 $c$ と $q$ 次余鎖 $u$ について\n\\[\n\\partial(u\\frown c)=(-1)^q(u\\frown\\partial c-\\delta u\\frown c)\n\\]\nである．従って\n\\[\nH^q(X,A)\\times H_m(X,A)\\to H_{m-q}(X)\n\\]\nなる双線形写像が定まり，$([u],[c])\\mapsto[u\\frown c]$ で与えられる．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002514",
+        "K-002519",
+        "K-002012"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002521",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "局所基本類による双対写像",
+      "statement": "境界のない向き付き $n$ 次元位相多様体 $M$ に対し，\n\\[\nD_M:H_c^q(M)\\to H_{n-q}(M),\\qquad\n[\\alpha]_K\\mapsto \\alpha\\frown[M]_K\n\\]\nはよく定義された準同型である．開包含 $U\\hookrightarrow M$ について，コンパクト台の零延長とホモロジーの包含写像に関し自然である．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002516",
+        "K-002517",
+        "K-002520",
+        "K-002005",
+        "K-002159"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002522",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "双対写像とMayer–Vietoris連結準同型",
+      "statement": "$M=U\\cup V$ を開被覆とする．コンパクト台コホモロジーの連結写像 $\\delta_c$ とホモロジーの連結写像 $\\delta_h$ について\n\\[\n\\delta_h D_M=(-1)^{q+1}D_{U\\cap V}\\delta_c\n\\]\nが $H_c^q(M)$ 上で成立する．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002515",
+        "K-002518",
+        "K-002520",
+        "K-002521",
+        "K-002147",
+        "K-002159"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002523",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "凸開集合における局所双対性",
+      "statement": "$\\mathbb R^n$ の空でない凸開集合 $U$ に対し $D_U$ は全ての次数で同型である．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002516",
+        "K-002517",
+        "K-002521",
+        "K-002154",
+        "K-001387",
+        "K-000537",
+        "K-001909",
+        "K-002149"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002524",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "局所双対性の貼り合わせ",
+      "statement": "開集合 $U,V$ と $U\\cap V$ 上で双対写像が全次数において同型なら $U\\cup V$ 上でも同型である．また同型性は開集合の有向合併に継承される．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002518",
+        "K-002521",
+        "K-002522",
+        "K-002146",
+        "K-000535"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002525",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Poincaré双対性",
+      "statement": "境界のない向き付き $n$ 次元 Hausdorff 位相多様体 $M$ に対し\n\\[\nD_M:H_c^q(M;\\mathbb Z)\\xrightarrow{\\ \\sim\\ } H_{n-q}(M;\\mathbb Z)\n\\]\nは全ての次数で同型である．特に $M$ がコンパクトなら\n\\[\nH^q(M;\\mathbb Z)\\xrightarrow{\\alpha\\mapsto\\alpha\\frown[M]}H_{n-q}(M;\\mathbb Z)\n\\]\nは同型である．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002521",
+        "K-002523",
+        "K-002524",
+        "K-002160"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002526",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cup積と双対性の評価公式",
+      "statement": "コンパクト向き付き $n$ 次元多様体に対し $\\alpha\\in H^p(M;\\mathbb Z)$，$\\beta\\in H^{n-p}(M;\\mathbb Z)$ とすれば\n\\[\n\\langle\\beta,D_M(\\alpha)\\rangle=\\langle\\alpha\\smile\\beta,[M]\\rangle\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        13
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002519",
+        "K-002520",
+        "K-002525",
+        "K-002006"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002527",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "向き付き多様体のBetti数の対称性",
+      "statement": "コンパクト向き付き $n$ 次元多様体 $M$ の整数ホモロジーが有限生成であると仮定する．$b_q=\\operatorname{rank}H_q(M;\\mathbb Z)$ と置けば $b_q=b_{n-q}$ である．特に $n$ が奇数なら $\\sum_q(-1)^q b_q=0$ である．",
+      "assumptions": [],
+      "position": [
+        228,
+        1,
+        1,
+        14
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002525",
+        "K-001952"
+      ],
+      "status": "draft",
+      "source": "volumes/N-228/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002528",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Gaussian過程とBrown運動",
+      "statement": "実確率過程 $(X_t)$ が Gaussian 過程であるとは任意の有限個の時刻 $t_1,\\ldots,t_k$ と実係数 $a_1,\\ldots,a_k$ に対し $\\sum_i a_iX_{t_i}$ が（分散零を許す）正規分布に従うことをいう．標準 Brown 運動とは $t\\ge0$ に対して定義され，$B_0=0$ がほとんど確実に成り立ち，任意の $0\\le t_0<t_1<\\cdots<t_k$ に対して増分 $B_{t_i}-B_{t_{i-1}}$ が独立で $N(0,t_i-t_{i-1})$ に従い，見本路 $t\\mapsto B_t$ がほとんど確実に連続である過程をいう．",
+      "assumptions": [],
+      "position": [
+        292,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001776",
+        "K-002075",
+        "K-001744"
+      ],
+      "status": "draft",
+      "source": "volumes/N-292/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002529",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Brown運動の有限次元分布の構成",
+      "statement": "$0<t_1<\\cdots<t_k$ に対し，独立な $Z_i\\sim N(0,t_i-t_{i-1})$（$t_0=0$）を取って $(Z_1,Z_1+Z_2,\\ldots,\\sum_{i=1}^kZ_i)$ の分布を指定する．時刻 $0$ の値は零とする．これらの有限次元分布は整合的であり，独立正規増分を持つ確率過程が存在する．",
+      "assumptions": [],
+      "position": [
+        292,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002528",
+        "K-001777",
+        "K-001782",
+        "K-001746",
+        "K-002393",
+        "K-002395"
+      ],
+      "status": "draft",
+      "source": "volumes/N-292/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002530",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "増分の二次・四次モーメント",
+      "statement": "前命題の過程について任意の $s,t\\ge0$ で\n\\[\n\\mathbb E|B_t-B_s|^2=|t-s|,\\qquad\n\\mathbb E|B_t-B_s|^4=3|t-s|^2.\n\\]",
+      "assumptions": [],
+      "position": [
+        292,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002529",
+        "K-002075"
+      ],
+      "status": "draft",
+      "source": "volumes/N-292/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002531",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二進格子上の増分の一様評価",
+      "statement": "$0<\\alpha<1/4$ とする．整数 $N\\ge1$ に対し，ほとんど全ての標本についてある整数 $m_0$ が存在し，全ての $m\\ge m_0$ で\n\\[\n\\max_{0\\le k<N2^m}|B_{(k+1)2^{-m}}-B_{k2^{-m}}|\\le 2^{-\\alpha m}\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        292,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002530",
+        "K-001772",
+        "K-001800"
+      ],
+      "status": "draft",
+      "source": "volumes/N-292/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002532",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Brown運動の連続修正の存在",
+      "statement": "独立正規増分を持つ前述の過程は連続修正を持つ．従って標準 Brown 運動が存在する．",
+      "assumptions": [],
+      "position": [
+        292,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002528",
+        "K-002529",
+        "K-002530",
+        "K-002531",
+        "K-001773"
+      ],
+      "status": "draft",
+      "source": "volumes/N-292/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002533",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Brown運動のGaussian性と共分散",
+      "statement": "標準 Brown 運動は中心 Gaussian 過程であり，\n\\[\n\\mathbb E(B_s B_t)=\\min(s,t)\n\\]\nが成立する．逆に中心 Gaussian 過程で共分散が $\\min(s,t)$ であるものは標準 Brown 運動と同じ有限次元分布を持つ．",
+      "assumptions": [],
+      "position": [
+        292,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002528",
+        "K-002529",
+        "K-001768",
+        "K-001769",
+        "K-001767",
+        "K-002393",
+        "K-002395"
+      ],
+      "status": "draft",
+      "source": "volumes/N-292/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002534",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "連続修正の一意性",
+      "statement": "同じ確率空間上の二つの連続修正が各固定時刻でほとんど確実に一致するなら，確率 $1$ の一つの事象上で全時刻について一致する．",
+      "assumptions": [],
+      "position": [
+        292,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002532"
+      ],
+      "status": "draft",
+      "source": "volumes/N-292/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002535",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Brown運動の平行移動と尺度変換",
+      "statement": "$a\\ge0$，$c>0$ に対して $(B_{a+t}-B_a)_{t\\ge0}$ および $(c^{-1/2}B_{ct})_{t\\ge0}$ はそれぞれ標準 Brown 運動である．",
+      "assumptions": [],
+      "position": [
+        292,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002528",
+        "K-002529",
+        "K-002532"
+      ],
+      "status": "draft",
+      "source": "volumes/N-292/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002536",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "Brown運動の時刻ごとの分布",
+      "statement": "$B$ が標準 Brown 運動なら $B_t\\sim N(0,t)$ であり，$0<s<t$ に対し $B_t-B_s$ は $B_s$ と独立であるが，$B_t$ と $B_s$ は独立ではない．",
+      "assumptions": [],
+      "position": [
+        292,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002528",
+        "K-002533",
+        "K-001767",
+        "K-001768"
+      ],
+      "status": "draft",
+      "source": "volumes/N-292/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
     }
   ],
   "notes": [
@@ -80993,7 +81682,7 @@
       "number": 228,
       "title": "Poincaré双対性",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         226,
         227
@@ -81002,7 +81691,9 @@
         "コンパクト向き付き多様体の双対性"
       ],
       "treatise": "T-32",
-      "display_index": 9
+      "display_index": 9,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 229,
@@ -82086,7 +82777,7 @@
       "number": 292,
       "title": "Brown運動",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         42,
         289
@@ -82095,7 +82786,9 @@
         "Gaussian過程・連続修正版"
       ],
       "treatise": "T-42",
-      "display_index": 2
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 293,
