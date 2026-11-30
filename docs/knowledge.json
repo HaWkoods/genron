@@ -62843,6 +62843,277 @@
       "status": "draft",
       "source": "volumes/N-263/web.tex",
       "review": "2026-11-30 初稿・自己点検．Neukirch 第I章第7節39–43頁を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002045",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "最大解の定義域と延長",
+      "statement": "以下，$\\Omega\\subset\\mathbb R\\times\\mathbb R^m$ は開集合，$F:\\Omega\\to\\mathbb R^m$ は連続で，各点の近傍において空間変数について一様に Lipschitz であるとする．初期条件 $(t_0,\\xi)\\in\\Omega$ に対する \\GenronRef{K-001965} の最大解を $x:(\\alpha,\\beta)\\to\\mathbb R^m$ と書く．ここで $-\\infty\\leq\\alpha<t_0<\\beta\\leq+\\infty$ である．解の延長とは，元の解を制限として持つ，より大きな開区間上の解をいう．",
+      "assumptions": [],
+      "position": [
+        273,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001068",
+        "K-001965"
+      ],
+      "status": "draft",
+      "source": "volumes/N-273/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Øksendal 第5章演習5.17のGronwall不等式を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002046",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限端点での集積点による延長",
+      "statement": "最大解 $x:(\\alpha,\\beta)\\to\\mathbb R^m$ について $\\beta<+\\infty$ とする．$t_j\\uparrow\\beta$ かつ $x(t_j)\\to y$ を満たす点 $(\\beta,y)\\in\\Omega$ は存在しない．左端点についても同様である．",
+      "assumptions": [],
+      "position": [
+        273,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002045",
+        "K-001963",
+        "K-001965",
+        "K-001070"
+      ],
+      "status": "draft",
+      "source": "volumes/N-273/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Øksendal 第5章演習5.17のGronwall不等式を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002047",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト集合からの離脱",
+      "statement": "最大解の右端点 $\\beta$ が有限なら，任意のコンパクト集合 $C\\subset\\Omega$ に対し，ある $T\\in(t_0,\\beta)$ が存在して $T<t<\\beta$ ならば $(t,x(t))\\notin C$ となる．左端点でも同様である．特に $\\Omega=\\mathbb R\\times\\mathbb R^m$ なら有限右端点において $\\|x(t)\\|\\to+\\infty$ となる．",
+      "assumptions": [],
+      "position": [
+        273,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002046",
+        "K-000802",
+        "K-000850"
+      ],
+      "status": "draft",
+      "source": "volumes/N-273/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Øksendal 第5章演習5.17のGronwall不等式を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002048",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Gronwallの不等式",
+      "statement": "$u,b:[a,c]\\to[0,\\infty)$ を連続函数とし，$A\\geq0$ とする．各 $t\\in[a,c]$ について\n\\[\nu(t)\\leq A+\\int_a^t b(s)u(s)\\,ds\n\\]\nならば $u(t)\\leq A\\exp(\\int_a^t b(s)\\,ds)$ である．",
+      "assumptions": [],
+      "position": [
+        273,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001005",
+        "K-001936",
+        "K-000963"
+      ],
+      "status": "draft",
+      "source": "volumes/N-273/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Øksendal 第5章演習5.17のGronwall不等式を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002049",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二つの解の差の評価",
+      "statement": "$x,y$ を共通の閉区間 $[a,c]$ を含む区間上の解とする．各 $t\\in[a,c]$ で $\\|F(t,x(t))-F(t,y(t))\\|\\leq L\\|x(t)-y(t)\\|$ が成り立つなら，\n\\[\n\\|x(t)-y(t)\\|\\leq e^{L|t-t_*|}\\|x(t_*)-y(t_*)\\|\n\\quad(t,t_*\\in[a,c])\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        273,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002048",
+        "K-001069"
+      ],
+      "status": "draft",
+      "source": "volumes/N-273/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Øksendal 第5章演習5.17のGronwall不等式を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002050",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "初期値に関する連続依存性",
+      "statement": "最大解 $x$ の定義域に含まれる任意の閉区間 $[a,c]\\ni t_0$ に対し，ある $\\delta>0,\\ L\\geq0$ が存在する．$\\|\\eta-\\xi\\|<\\delta$ なら初期値 $(t_0,\\eta)$ の最大解 $y$ は $[a,c]$ を含む開区間上で定義され，\n\\[\n\\sup_{t\\in[a,c]}\\|y(t)-x(t)\\|\n\\leq e^{L\\max(c-t_0,t_0-a)}\\|\\eta-\\xi\\|\n\\]\nを満たす．",
+      "assumptions": [],
+      "position": [
+        273,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002049",
+        "K-002047",
+        "K-001963",
+        "K-000850",
+        "K-000802"
+      ],
+      "status": "draft",
+      "source": "volumes/N-273/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Øksendal 第5章演習5.17のGronwall不等式を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002051",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "右辺の変動に関する安定性",
+      "statement": "共通の初期時刻 $a$ を持つ二つの解 $x'=F(t,x),\\ y'=G(t,y)$ が $[a,c]$ 上に存在するとする．各時刻で $\\|F(t,x(t))-F(t,y(t))\\|\\leq L\\|x(t)-y(t)\\|$ かつ $\\|F(t,y(t))-G(t,y(t))\\|\\leq\\epsilon$ と仮定する．このとき\n\\[\n\\|x(t)-y(t)\\|\\leq e^{L(t-a)}\\bigl(\\|x(a)-y(a)\\|+\\epsilon(t-a)\\bigr)\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        273,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002048",
+        "K-001069"
+      ],
+      "status": "draft",
+      "source": "volumes/N-273/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Øksendal 第5章演習5.17のGronwall不等式を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002052",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "線形成長条件と大域存在",
+      "statement": "$\\Omega=J\\times\\mathbb R^m$（$J$ は開区間）とする．連続函数 $A,B:J\\to[0,\\infty)$ が存在して\n\\[\n\\|F(t,z)\\|\\leq A(t)+B(t)\\|z\\|\n\\quad((t,z)\\in\\Omega)\n\\]\nとなるなら，各初期値の最大解の定義域は $J$ 全体である．",
+      "assumptions": [],
+      "position": [
+        273,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002047",
+        "K-002048",
+        "K-001069",
+        "K-000889"
+      ],
+      "status": "draft",
+      "source": "volumes/N-273/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Øksendal 第5章演習5.17のGronwall不等式を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002053",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "有限時間発散と定義域の境界",
+      "statement": "初期値問題 $x'=x^2,\\ x(0)=1$ の最大解は $x(t)=(1-t)^{-1}$，$-\\infty<t<1$ である．一方 $\\Omega=\\mathbb R\\times(0,\\infty)$ 上の $x'=-1,\\ x(0)=1$ の最大解は $x(t)=1-t$，$-\\infty<t<1$ であり，右端点で有界である．",
+      "assumptions": [],
+      "position": [
+        273,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002047",
+        "K-001965",
+        "K-001964"
+      ],
+      "status": "draft",
+      "source": "volumes/N-273/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Øksendal 第5章演習5.17のGronwall不等式を照合．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -67400,15 +67671,17 @@
       "number": 273,
       "title": "解の延長と連続依存性",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
-        272
+        272,
+        152
       ],
       "goals": [
         "最大解・Gronwall不等式・依存性"
       ],
       "treatise": "T-39",
-      "display_index": 3
+      "display_index": 3,
+      "web_only": true
     },
     {
       "number": 274,
