@@ -1,0 +1,201 @@
+% 2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．
+% 所蔵 Brownian Motion and Stochastic Calculus，Probability: Theory and Examples 等を検索．Kolmogorov 拡張と dyadic 補間により連続修正を構成する．
+\section{Brown運動}
+
+% genron:begin K-002528
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001776
+% genron:use K-002075
+% genron:use K-001744
+\begin{defn}[Gaussian過程とBrown運動]
+実確率過程 $(X_t)$ が Gaussian 過程であるとは任意の有限個の時刻 $t_1,\ldots,t_k$ と実係数 $a_1,\ldots,a_k$ に対し $\sum_i a_iX_{t_i}$ が（分散零を許す）正規分布に従うことをいう．標準 Brown 運動とは $t\ge0$ に対して定義され，$B_0=0$ がほとんど確実に成り立ち，任意の $0\le t_0<t_1<\cdots<t_k$ に対して増分 $B_{t_i}-B_{t_{i-1}}$ が独立で $N(0,t_i-t_{i-1})$ に従い，見本路 $t\mapsto B_t$ がほとんど確実に連続である過程をいう．
+\end{defn}
+% genron:end K-002528
+
+% genron:begin K-002529
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002528
+% genron:use K-001777
+% genron:use K-001782
+% genron:use K-001746
+% genron:use K-002393
+% genron:use K-002395
+\begin{prop}[Brown運動の有限次元分布の構成]
+$0<t_1<\cdots<t_k$ に対し，独立な $Z_i\sim N(0,t_i-t_{i-1})$（$t_0=0$）を取って $(Z_1,Z_1+Z_2,\ldots,\sum_{i=1}^kZ_i)$ の分布を指定する．時刻 $0$ の値は零とする．これらの有限次元分布は整合的であり，独立正規増分を持つ確率過程が存在する．
+\end{prop}
+\begin{proof}
+独立な中心正規変数の和の特性函数は個々の特性函数の積である．\GenronRef{K-002393} と特性函数の一意性から，その和は分散の和を分散とする中心正規分布である．時刻を一つ取り除けば対応する隣接増分を加えることになり，互いに素な増分群の可測函数は独立である．従って取り除いた時刻の前後の差は所要の分布を持ち，他の増分と独立である．末尾を取り除く場合も明らかである．任意の有限部分集合の射影はこれらの操作の合成なので整合的である．\GenronRef{K-001782} を適用すれば所要の過程が存在する．この段階では見本路の連続性は保証されない．
+\end{proof}
+% genron:end K-002529
+
+% genron:begin K-002530
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002529
+% genron:use K-002075
+\begin{prop}[増分の二次・四次モーメント]
+前命題の過程について任意の $s,t\ge0$ で
+\[
+\mathbb E|B_t-B_s|^2=|t-s|,\qquad
+\mathbb E|B_t-B_s|^4=3|t-s|^2.
+\]
+\end{prop}
+\begin{proof}
+$s=t$ は明らかである．$s<t$ では $B_t-B_s$ は $\sqrt{t-s}\,Z$（$Z\sim N(0,1)$）と同分布である．$\mathbb EZ^2=1$ であり，正規密度を部分積分すると
+\[
+\int_{\mathbb R}x^4e^{-x^2/2}\,dx=3\int_{\mathbb R}x^2e^{-x^2/2}\,dx
+\]
+となる（境界項 $x^3e^{-x^2/2}$ は無限遠で零）．従って $\mathbb EZ^4=3$ である．$s>t$ は絶対値により同じである．
+\end{proof}
+% genron:end K-002530
+
+% genron:begin K-002531
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002530
+% genron:use K-001772
+% genron:use K-001800
+\begin{prop}[二進格子上の増分の一様評価]
+$0<\alpha<1/4$ とする．整数 $N\ge1$ に対し，ほとんど全ての標本についてある整数 $m_0$ が存在し，全ての $m\ge m_0$ で
+\[
+\max_{0\le k<N2^m}|B_{(k+1)2^{-m}}-B_{k2^{-m}}|\le 2^{-\alpha m}
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+増分の四次モーメントと Markov の不等式によって個々の増分が閾値を超える確率は $3\,2^{-2m}2^{4\alpha m}$ 以下である．有限個の増分について和の評価を取ると，最大値が閾値を超える確率は $3N2^{-(1-4\alpha)m}$ 以下である．この上界は $m$ について総和可能であるから \GenronRef{K-001800} により主張を得る．
+\end{proof}
+% genron:end K-002531
+
+% genron:begin K-002532
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002528
+% genron:use K-002529
+% genron:use K-002530
+% genron:use K-002531
+% genron:use K-001773
+\begin{prop}[Brown運動の連続修正の存在]
+独立正規増分を持つ前述の過程は連続修正を持つ．従って標準 Brown 運動が存在する．
+\end{prop}
+\begin{proof}
+二進格子 $k2^{-m}$ 上の値を結ぶ区分的線形補間を $X_m(t)$ とする．各整数 $N$ に対して前命題の確率 $1$ の事象を取り，可算交叉を $E$ とする．$\omega\in E$ について $[0,N]$ 上の隣接する二段階の補間の差は細かい方の格子の中点で最大となり，そこでの差は隣接二増分の絶対値の最大値以下である．従って十分大きな $m$ では
+\[
+\sup_{0\le t\le N}|X_{m+1}(t)-X_m(t)|\le 2^{-\alpha(m+1)}.
+\]
+右辺の総和は有限なので補間は各 $[0,N]$ で一様収束し，連続な極限 $\widetilde B_t$ を定める．$E$ の外では全時刻で零と定めれば各 $\widetilde B_t$ は確率変数である．固定した $t\ge0$ に対し，$X_m(t)$ は $t$ を挟む二格子点の値の凸結合である．二次モーメントの評価から $\mathbb E|X_m(t)-B_t|^2\le2^{-m}$ となる．従って $X_m(t)\to B_t$ が確率収束し，他方 $X_m(t)\to\widetilde B_t$ はほとんど確実な収束である．極限の一意性により $P(\widetilde B_t=B_t)=1$ である．有限個の時刻ではこの等式が同時に成立するので全ての有限次元分布は変わらない．よって独立正規増分および初期条件を保つ連続過程を得る．
+\end{proof}
+% genron:end K-002532
+
+% genron:begin K-002533
+% genron:use K-002394
+% genron:use K-000858
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002528
+% genron:use K-002529
+% genron:use K-001768
+% genron:use K-001769
+% genron:use K-001767
+% genron:use K-002393
+% genron:use K-002395
+\begin{prop}[Brown運動のGaussian性と共分散]
+標準 Brown 運動は中心 Gaussian 過程であり，
+\[
+\mathbb E(B_s B_t)=\min(s,t)
+\]
+が成立する．逆に中心 Gaussian 過程で共分散が $\min(s,t)$ であるものは標準 Brown 運動と同じ有限次元分布を持つ．
+\end{prop}
+\begin{proof}
+有限個の時刻の線形結合は独立正規増分の線形結合である．その特性函数を積として計算すれば正規分布に従う．$s\le t$ とすると $B_t=B_s+(B_t-B_s)$ であり，増分は $B_s$ と独立かつ中心化されているので $\mathbb E B_sB_t=\mathbb E B_s^2=s$ である．逆に任意の実線形結合の分散は共分散行列によって定まる．従って同じ共分散を持つ二つの中心 Gaussian ベクトルの特性函数は $\mathbb E e^{i\sum a_jX_j}=\exp(-\frac12\sum a_i a_j\min(t_i,t_j))$ と一致する．多変量の特性函数も分布を一意に定める．実際，二つの有限次元 Borel 確率測度 $\mu,\nu$ の特性函数が一致するとする．各座標に独立な分散 $\varepsilon>0$ の中心正規変数を加えた分布は連続密度 $x\mapsto\int g_\varepsilon(x-y)\,d\mu(y)$ を持つ（$g_\varepsilon$ は各座標の正規密度の積）．一次元の Gauss 函数の反転公式を積にして $g_\varepsilon$ を表示し，絶対収束によって積分を交換すれば，この密度は $\nu$ についても同一となる．任意の有界連続函数に対する平滑化後の積分は $\varepsilon\downarrow0$ で元の積分へ収束する．これは固定した標準正規ベクトル $Z$ を用い，$x+\sqrt\varepsilon Z\to x$ と優収束定理を適用すればよい．従って二測度は有界連続函数の積分に関して一致する．開集合 $O$ の指示函数を $\min(1,k\operatorname{dist}(x,O^c))$ で増加近似し（$O=\mathbb R^k$ なら定数 $1$），Borel 加法族の生成性から二測度は一致する．これを有限次元分布に適用する．
+\end{proof}
+% genron:end K-002533
+
+% genron:begin K-002534
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002532
+\begin{prop}[連続修正の一意性]
+同じ確率空間上の二つの連続修正が各固定時刻でほとんど確実に一致するなら，確率 $1$ の一つの事象上で全時刻について一致する．
+\end{prop}
+\begin{proof}
+非負有理時刻における一致事象の可算交叉と両過程の見本路の連続性の事象との交叉を取る．これは確率 $1$ を持つ．その上で任意の実時刻を有理時刻列で近似し，連続性を用いて等式を全時刻に延長する．
+\end{proof}
+% genron:end K-002534
+
+% genron:begin K-002535
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002528
+% genron:use K-002529
+% genron:use K-002532
+\begin{prop}[Brown運動の平行移動と尺度変換]
+$a\ge0$，$c>0$ に対して $(B_{a+t}-B_a)_{t\ge0}$ および $(c^{-1/2}B_{ct})_{t\ge0}$ はそれぞれ標準 Brown 運動である．
+\end{prop}
+\begin{proof}
+初期値は零であり，見本路の連続性は保存される．前者の増分は元の過程の時間を $a$ だけ移した増分であるから独立で分散が時刻差に等しい．後者では時間差が $c$ 倍される一方，増分の分散は係数 $c^{-1/2}$ の二乗によって $c^{-1}$ 倍される．従って所要の分布と独立性が保存される．
+\end{proof}
+% genron:end K-002535
+
+% genron:begin K-002536
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002528
+% genron:use K-002533
+% genron:use K-001767
+% genron:use K-001768
+\begin{example}[Brown運動の時刻ごとの分布]
+$B$ が標準 Brown 運動なら $B_t\sim N(0,t)$ であり，$0<s<t$ に対し $B_t-B_s$ は $B_s$ と独立であるが，$B_t$ と $B_s$ は独立ではない．
+\end{example}
+\begin{proof}
+初期値零と独立増分から最初の二つの主張が従う．一方 $\operatorname{Cov}(B_s,B_t)=s>0$ であり，独立な二次可積分変数の共分散は零となるので独立ではない．
+\end{proof}
+% genron:end K-002536
+

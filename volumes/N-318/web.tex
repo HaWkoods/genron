@@ -1,0 +1,224 @@
+% Web専用初稿．2026-12-01 初稿・数学的自己点検．Methods of Mathematical Finance，Numerical Optimization の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．
+\section{ポートフォリオ最適化}
+
+% genron:begin K-002404
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001884
+% genron:use K-001768
+% genron:use K-001769
+\begin{defn}[収益率ベクトルと投資比率]
+確率空間上の実二次可積分な資産収益率を $R=(R_1,\ldots,R_d)^{\mathsf T}$ とする．初期資産額を $1$ とし，全資産をこれらの資産へ配分する比率 $w\in\mathbb R^d$ は $\mathbf1^{\mathsf T}w=1$ を満たすとする．ここで $\mathbf1=(1,\ldots,1)^{\mathsf T}$ である．$w_i<0$ は空売りを許したモデルを表す．ポートフォリオの収益率を $R_w=w^{\mathsf T}R$，平均ベクトルを $m=\mathbb ER$，共分散行列を $\Sigma=(\operatorname{Cov}(R_i,R_j))_{i,j}$ とする．
+\end{defn}
+% genron:end K-002404
+
+% genron:begin K-002405
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002404
+% genron:use K-001765
+% genron:use K-001770
+\begin{prop}[ポートフォリオの平均と分散]
+任意の $w\in\mathbb R^d$ に対して
+\[
+\mathbb E R_w=m^{\mathsf T}w,\qquad
+\operatorname{Var}(R_w)=w^{\mathsf T}\Sigma w
+\]
+である．$\Sigma$ は実対称半正定値行列であり，$w^{\mathsf T}\Sigma w=0$ であることは $w^{\mathsf T}(R-m)=0$ がほとんど至る所成立することと同値である．
+\end{prop}
+\begin{proof}
+期待値の線形性と分散の定義から
+\[
+\mathbb E\bigl[(w^{\mathsf T}(R-m))^2\bigr]
+=\sum_{i,j}w_iw_j\mathbb E[(R_i-m_i)(R_j-m_j)]
+\]
+となる．共分散の対称性と二乗の非負性から半正定値性が従う．非負可積分函数の積分が零であることは函数がほとんど至る所零であることと同値であるから最後の主張も従う．
+\end{proof}
+% genron:end K-002405
+
+% genron:begin K-002406
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002405
+\begin{defn}[平均分散問題と効率性]
+許容投資比率の集合 $C\subseteq\{w:\mathbf1^{\mathsf T}w=1\}$ を取る．目標平均収益率 $r$ に対する平均分散問題を
+\[
+\inf\{w^{\mathsf T}\Sigma w:w\in C,\ m^{\mathsf T}w\ge r\}
+\]
+とする．また $w\in C$ が効率的であるとは，$v\in C$ で $m^{\mathsf T}v\ge m^{\mathsf T}w$，$v^{\mathsf T}\Sigma v\le w^{\mathsf T}\Sigma w$ を満たし少なくとも一方で狭義不等号となるものが存在しないことをいう．
+\end{defn}
+% genron:end K-002406
+
+% genron:begin K-002407
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002405
+% genron:use K-002406
+% genron:use K-001790
+% genron:use K-000889
+\begin{prop}[制約付き平均分散問題の存在と一意性]
+$C$ が非空コンパクトであり，目標平均収益率 $r$ の制約が実行可能なら最小点は存在する．$C$ がさらに凸で $\Sigma$ が正定値なら最小点は一意である．空売りを禁止する単体 $C=\{w:w_i\ge0,\ \mathbf1^{\mathsf T}w=1\}$ はコンパクト凸集合であり，実行可能性は $r\le\max_i m_i$ と同値である．
+\end{prop}
+\begin{proof}
+平均収益率の制約は閉条件であるから実行可能集合は非空コンパクトであり，連続函数である分散は最小値を取る．$\Sigma$ が正定値なら $q(w)=w^{\mathsf T}\Sigma w$ に対して
+\[
+(1-t)q(u)+tq(v)-q((1-t)u+tv)=t(1-t)q(u-v)>0
+\]
+が $u\ne v$，$0<t<1$ で成立する．従って凸実行可能集合上で最小点は高々一つである．単体は閉有界であり，平均収益率は $m_i$ の凸結合である．最大の $m_i$ に対応する標準基底を選べば上界が達成される．
+\end{proof}
+% genron:end K-002407
+
+% genron:begin K-002408
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002405
+% genron:use K-002406
+% genron:use K-002240
+% genron:use K-002083
+\begin{prop}[平均分散問題のKKT条件]
+空売りを禁止する単体において実行可能点 $w$ を取る．$\lambda\ge0$，$\eta_i\ge0$，$\nu\in\mathbb R$ が存在して
+\[
+2\Sigma w-\lambda m+\nu\mathbf1-\eta=0,\qquad
+\lambda(r-m^{\mathsf T}w)=0,\qquad \eta_iw_i=0
+\]
+となれば $w$ は最小点である．全成分が正で $m^{\mathsf T}\bar w>r$，$\mathbf1^{\mathsf T}\bar w=1$ を満たす $\bar w$ が存在するなら，最小点であることはこれらの条件と同値である．
+\end{prop}
+\begin{proof}
+Lagrange函数は $w^{\mathsf T}\Sigma w+\lambda(r-m^{\mathsf T}w)+\nu(\mathbf1^{\mathsf T}w-1)-\eta^{\mathsf T}w$ である．その $w$ に関する微分は表示された式であり，目的函数は凸，制約函数はアフィンである．凸問題における KKT 条件の十分性を適用する．後半の仮定は全ての不等式制約に対する Slater 条件であり，凸微分可能問題の KKT 必要性が成立する．
+\end{proof}
+% genron:end K-002408
+
+% genron:begin K-002409
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002405
+% genron:use K-002406
+% genron:use K-000875
+\begin{prop}[空売りを許す場合の最小分散曲線]
+$\Sigma$ を正定値とし，$\mathbf1,m$ は線形独立とする．
+\[
+A=\mathbf1^{\mathsf T}\Sigma^{-1}\mathbf1,\quad
+B=\mathbf1^{\mathsf T}\Sigma^{-1}m,\quad C_0=m^{\mathsf T}\Sigma^{-1}m,\quad
+\Delta=AC_0-B^2
+\]
+と置く．$\Delta>0$ であり，$\mathbf1^{\mathsf T}w=1,\ m^{\mathsf T}w=r$ の下で唯一の最小分散ポートフォリオは
+\[
+w(r)=\Sigma^{-1}\left(\frac{C_0-Br}{\Delta}\mathbf1+
+\frac{Ar-B}{\Delta}m\right)
+\]
+である．その分散は $(Ar^2-2Br+C_0)/\Delta$ である．
+\end{prop}
+\begin{proof}
+$\Sigma^{-1}$ は正定値であり，$u^{\mathsf T}\Sigma^{-1}v$ は内積を定める．Cauchy–Schwarz の不等式の狭義性により $\Delta>0$ である．表示の $w(r)$ は二つの等式制約を満たす（代入して確認できる）．任意の他の実行可能点は $w(r)+h$ と書け，$\mathbf1^{\mathsf T}h=m^{\mathsf T}h=0$ である．$\Sigma w(r)$ は $\mathbf1,m$ の線形結合なので $h^{\mathsf T}\Sigma w(r)=0$ となる．従って分散の差は $h^{\mathsf T}\Sigma h$ であり，$h\ne0$ のとき正である．最小値は $w(r)^{\mathsf T}\Sigma w(r)$ に等式制約を代入すれば得られる．
+\end{proof}
+% genron:end K-002409
+
+% genron:begin K-002410
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002406
+% genron:use K-002409
+\begin{prop}[大域最小分散と効率的フロンティア]
+前命題の仮定のもとで予算制約のみの最小点は $w_0=\Sigma^{-1}\mathbf1/A$ であり，平均 $B/A$，分散 $1/A$ を持つ．平均が $r$ 以上という制約の下での最小分散点は $r\le B/A$ なら $w_0$，$r>B/A$ なら $w(r)$ である．効率的なポートフォリオ全体は $w(r)$ ($r\ge B/A$) である．
+\end{prop}
+\begin{proof}
+予算制約を満たす任意の点は $w_0+h$ と書け，$\mathbf1^{\mathsf T}h=0$ だから分散は $1/A+h^{\mathsf T}\Sigma h$ となる．また最小分散曲線の値は
+\[
+v(r)=\frac1A+\frac A\Delta(r-B/A)^2
+\]
+であり，$r\ge B/A$ で狭義増加する．平均が $s$ である点の分散は $v(s)$ 以上であり，等号は $w(s)$ の場合に限る．従って平均制約の結論を得る．$s<B/A$ の点は $w_0$ によって支配され，$s\ge B/A$ で最小分散でない点は $w(s)$ によって支配される．逆に $s\ge B/A$ の $w(s)$ はより大きな平均を持つ点の最小分散さえ大きいので効率的である．
+\end{proof}
+% genron:end K-002410
+
+% genron:begin K-002411
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002404
+% genron:use K-001764
+% genron:use K-001790
+\begin{defn}[期待効用最大化問題]
+初期資産額を $W_0>0$ とし，終端資産額 $W(w)=W_0(1+R_w)$ に対して増加函数 $U$ を効用函数とする．全許容点で終端資産額が $U$ の定義域に入り，期待値が定義されると仮定する．
+\[
+\sup_{w\in C}\mathbb E[U(W(w))]
+\]
+を期待効用最大化問題という．効用函数が凹である場合をリスク回避的な効用と呼ぶ．
+\end{defn}
+% genron:end K-002411
+
+% genron:begin K-002412
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002411
+% genron:use K-001884
+% genron:use K-001790
+% genron:use K-000889
+\begin{prop}[有限状態市場の期待効用と凹最適化]
+有限状態市場の各状態の確率は正とする．$C$ は非空コンパクト凸集合，$U$ は終端資産額を含む区間上の連続凹函数とする．このとき期待効用は $C$ 上で連続凹であり，最大点が存在する．さらに $U$ が狭義凹であり，任意の異なる $u,v\in C$ について $W(u)$ と $W(v)$ が少なくとも一状態で異なるなら最大点は一意である．
+\end{prop}
+\begin{proof}
+各状態で $W(w)$ は $w$ のアフィン函数であり，凹函数とアフィン函数の合成は凹函数である．期待効用はそれらの有限正係数和であり，連続凹となる．コンパクト性から最大値を取る．狭義凹性の仮定の下では少なくとも一状態で凹性の不等号が狭義となり，その状態の確率は正なので和についても狭義となる．従って最大点は一意である．
+\end{proof}
+% genron:end K-002412
+
+% genron:begin K-002413
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002405
+% genron:use K-002407
+\begin{example}[二資産の分散最小化]
+二資産の分散をそれぞれ $4,9$，共分散を $0$ とする模型において，投資比率を $(w,1-w)$ とすれば分散は $4w^2+9(1-w)^2$ である．空売りを禁止しても最小点は $w=9/13$ であり，最小分散は $36/13$ である．
+\end{example}
+\begin{proof}
+平方完成すると $4w^2+9(1-w)^2=13(w-9/13)^2+36/13$ となる．$9/13\in[0,1]$ なので制約を満たす．これは分散のみを評価する抽象模型の結果であり，平均収益率や取引費用等は評価に含めていない．
+\end{proof}
+% genron:end K-002413

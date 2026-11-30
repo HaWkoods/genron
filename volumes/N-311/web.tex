@@ -1,0 +1,201 @@
+% 2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．
+% 正則 Lagrange 函数の局所 Legendre 変換と凸共役を区別する．Hamilton 方程式は座標で導出し，後続のシンプレクティック構造を使用しない．
+\section{Legendre変換とHamilton力学}
+
+% genron:begin K-002479
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002312
+% genron:use K-002317
+% genron:use K-002318
+\begin{defn}[Lagrange函数のLegendre写像]
+滑らかな Lagrange 函数 $L:I\times TQ\to\mathbb R$ に対し，速度方向の微分 $p=L_v(t,q,v)\in T_q^*Q$ を用いて
+\[
+\mathcal F L(t,q,v)=(t,q,L_v(t,q,v))
+\]
+と定める．速度 Hess 行列 $L_{vv}$ が各点で可逆なら正則，$\mathcal F L:I\times TQ\to I\times T^*Q$ が微分同相なら超正則という．
+\end{defn}
+% genron:end K-002479
+
+% genron:begin K-002480
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002479
+% genron:use K-000978
+\begin{prop}[正則性と局所Legendre変換]
+速度 Hess 行列が可逆な点の近傍では $\mathcal F L$ は局所微分同相である．逆写像を $(t,q,p)\mapsto(t,q,v(t,q,p))$ と書ける．
+\end{prop}
+\begin{proof}
+局所座標で $\mathcal F L$ の微分は $(t,q)$ に関する恒等ブロックと速度方向のブロック $L_{vv}$ を対角に持つブロック三角行列である．従って微分は可逆であり，\GenronRef{K-000978} により局所逆写像を得る．$(t,q)$ を保存するので逆写像は所要の形を持つ．滑らかさは逆微分の公式を繰り返し微分して従う．
+\end{proof}
+% genron:end K-002480
+
+% genron:begin K-002481
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002479
+% genron:use K-002480
+\begin{defn}[Hamilton函数]
+局所 Legendre 逆写像が定義された開集合において
+\[
+H(t,q,p)=p(v(t,q,p))-L(t,q,v(t,q,p))
+\]
+と定める．超正則の場合は $I\times T^*Q$ 全体の函数である．
+\end{defn}
+% genron:end K-002481
+
+% genron:begin K-002482
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002480
+% genron:use K-002481
+\begin{prop}[Hamilton函数の偏微分]
+局所座標において
+\[
+H_{p_i}=v^i,\qquad H_{q^i}=-L_{q^i},\qquad H_t=-L_t
+\]
+が成り立つ．右辺の $L$ の偏微分は $(t,q,v(t,q,p))$ において評価する．
+\end{prop}
+\begin{proof}
+$H=\sum_i p_i v^i-L$ を微分する．$L_{v^i}=p_i$ により $dv^i$ の係数が相殺するので
+\[
+dH=\sum_i v^i\,dp_i-\sum_i L_{q^i}\,dq^i-L_t\,dt
+\]
+となる．係数を比較すればよい．
+\end{proof}
+% genron:end K-002482
+
+% genron:begin K-002483
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002479
+% genron:use K-002480
+% genron:use K-002482
+% genron:use K-002315
+\begin{prop}[Hamiltonの正準方程式]
+局所 Legendre 変換の範囲で，曲線 $q(t)$ が Euler–Lagrange 方程式を満たすことと，$(q(t),p(t))$（$p=L_v(t,q,\dot q)$）が
+\[
+\dot q^i=H_{p_i},\qquad\dot p_i=-H_{q^i}
+\]
+を満たすことは同値である．逆にこの正準方程式の $C^1$ 級解は対応する $C^2$ 級の Euler–Lagrange 解を定める．
+\end{prop}
+\begin{proof}
+Euler–Lagrange 方程式では $\dot p_i=L_{q^i}$，また定義から $\dot q=v(t,q,p)$ である．\GenronRef{K-002482} を用いれば正準方程式を得る．逆に第一式から $\dot q=v(t,q,p)$ となり，$v$ は滑らかで $(q,p)$ は $C^1$ 級なので $q$ は $C^2$ 級である．局所逆写像の定義により $p=L_v(t,q,\dot q)$ であり，第二式が $\dot p=L_q$ を与える．
+\end{proof}
+% genron:end K-002483
+
+% genron:begin K-002484
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002481
+% genron:use K-002483
+% genron:use K-002318
+\begin{prop}[Hamilton函数の時間変化]
+Hamiltonの正準方程式の解に沿って $\frac d{dt}H=H_t$ が成立する．特に時間に陽に依存しない $H$ は保存される．
+\end{prop}
+\begin{proof}
+連鎖律により
+\[
+\frac d{dt}H=H_t+\sum_i(H_{q^i}H_{p_i}-H_{p_i}H_{q^i})=H_t
+\]
+である．また Legendre 変換の定義によりこの値は Lagrange 側のエネルギー函数と一致する．
+\end{proof}
+% genron:end K-002484
+
+% genron:begin K-002485
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002479
+% genron:use K-002481
+% genron:use K-001922
+% genron:use K-001923
+\begin{prop}[凸共役との一致条件]
+固定した $(t,q)$ について $v\mapsto L(t,q,v)$ が微分可能な凸函数であり，$p=L_v(t,q,v)$ であるなら
+\[
+H(t,q,p)=\sup_{w\in T_qQ}\{p(w)-L(t,q,w)\}.
+\]
+さらに狭義凸なら最大点は一意である．
+\end{prop}
+\begin{proof}
+凸函数の支持不等式 $L(w)\ge L(v)+p(w-v)$ により $p(w)-L(w)\le p(v)-L(v)$ である．$w=v$ で等号となる．狭義凸なら異なる二つの最大点の中点でさらに大きな値を取ることになり矛盾する．正則性だけでは凸性を保証しないため，局所 Hamilton 函数は一般に凸共役と同一視できない．
+\end{proof}
+% genron:end K-002485
+
+% genron:begin K-002486
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002479
+% genron:use K-002481
+% genron:use K-002320
+% genron:use K-002206
+\begin{example}[自然なLagrange函数のHamilton函数]
+Riemann 計量 $g$ とポテンシャル $V$ に対し $L(q,v)=g_q(v,v)/2-V(q)$ とおく．この函数は超正則であり，
+\[
+H(q,p)=\frac12\sum_{i,j}g^{ij}(q)p_ip_j+V(q)
+\]
+である．
+\end{example}
+\begin{proof}
+$p_i=\sum_jg_{ij}v^j$ であり，正定値性から逆写像は $v^i=\sum_jg^{ij}p_j$ となる．これは各点で滑らかな束同型を定める．$p(v)=g(v,v)$ を代入して所要の式を得る．
+\end{proof}
+% genron:end K-002486
+
+% genron:begin K-002487
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002483
+% genron:use K-002484
+% genron:use K-002486
+\begin{example}[調和振動子のHamilton方程式]
+$L(q,v)=mv^2/2-kq^2/2$ ($m,k>0$) に対して $H(q,p)=p^2/(2m)+kq^2/2$ であり，$\dot q=p/m$，$\dot p=-kq$ となる．
+\end{example}
+\begin{proof}
+前例で定数計量 $m$ を用いるか $p=mv$ を直接代入する．正準方程式から $m\ddot q=-kq$ が得られ，エネルギー曲線は $p^2/m+kq^2=2H$ で表される．
+\end{proof}
+% genron:end K-002487
+

@@ -1,0 +1,343 @@
+% 2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．
+% 整数係数の特異理論を用いる．相対余鎖・コンパクト台コホモロジー・cap 積の連結写像を構成し，局所から大域への論証を行う．
+\section{Poincaré双対性}
+
+% genron:begin K-002514
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001947
+% genron:use K-001950
+\begin{defn}[相対特異コホモロジー]
+対 $(X,A)$ について $C^q(X,A)=\operatorname{Hom}_{\mathbb Z}(C_q(X,A),\mathbb Z)$ と定め，$\delta u=u\circ\partial$ を余微分とする．そのコホモロジーを $H^q(X,A)$ と記す．同値に $C^q(X,A)$ は $A$ 内の特異単体に零を与える余鎖の部分複体である．
+\end{defn}
+% genron:end K-002514
+
+% genron:begin K-002515
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002514
+% genron:use K-002001
+% genron:use K-002003
+% genron:use K-001314
+\begin{prop}[小さい鎖への鎖ホモトピー縮約]
+任意の開被覆 $\mathcal U$ に対し，小さい鎖の包含 $i:C_\bullet^{\mathcal U}(X)\to C_\bullet(X)$ は鎖ホモトピー同値である．縮約とホモトピーは各部分空間 $A$ 内の鎖を $A$ 内の鎖へ移すように取れる．従って相対余鎖についても小さい鎖による計算が可能である．
+\end{prop}
+\begin{proof}
+$r:C_\bullet(X)\to C_\bullet^{\mathcal U}(X)$ と $h:C_\bullet(X)\to C_{\bullet+1}(X)$ を特異単体ごとに次元の帰納法で定め，$ri=\operatorname{id}$，$\operatorname{id}-ir=\partial h+h\partial$ とする．小さい単体には $r\sigma=\sigma,h\sigma=0$ とする（全ての面も小さい）．他の $n$ 単体について $z=\sigma-h\partial\sigma$ と置くと帰納法によって $\partial z=ir\partial\sigma$ である．重心細分を十分反復して $S^kz$ を小さくする．$T_k=\sum_{j=0}^{k-1}TS^j$ と置くと $\partial T_k+T_k\partial=1-S^k$ であり，$T_k$ は小さい鎖を小さい鎖に移す．
+\[
+r\sigma=S^kz+T_k r\partial\sigma,\qquad h\sigma=T_k z
+\]
+と定める（包含の記号を省略する）．$\partial r\sigma=r\partial\sigma$ が従い，$\sigma-r\sigma=\partial T_kz+h\partial\sigma$ である．全ての操作は単体の像内で行われるので部分空間を保存する．線形に延長すれば所要の鎖ホモトピー同値である．商複体を取り，さらに $\operatorname{Hom}(-,\mathbb Z)$ を施せば相対余鎖についてもホモトピー同値が従う．
+\end{proof}
+% genron:end K-002515
+
+% genron:begin K-002516
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002514
+% genron:use K-002515
+% genron:use K-001947
+\begin{prop}[コンパクト集合に関する余鎖の切除]
+Hausdorff 空間 $X$ のコンパクト集合 $K$ が開集合 $U$ に含まれるなら，包含による制限
+\[
+H^q(X,X\setminus K)\longrightarrow H^q(U,U\setminus K)
+\]
+は同型である．
+\end{prop}
+\begin{proof}
+開被覆 $\{U,X\setminus K\}$ に従属する小さい鎖を取る．$X\setminus K$ 内の鎖で割ると，小さい鎖の残りの基底は $U$ 内であって $K$ と交わる単体にちょうど対応する．従って小さい相対鎖複体は $C_\bullet(U,U\setminus K)$ と同型である．\GenronRef{K-002515} によって包含は相対鎖ホモトピー同値を誘導するから，双対余鎖のコホモロジーも同型となる．
+\end{proof}
+% genron:end K-002516
+
+% genron:begin K-002517
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002514
+% genron:use K-002516
+% genron:use K-000511
+\begin{defn}[コンパクト台コホモロジー]
+局所コンパクト Hausdorff 空間 $X$ について
+\[
+H_c^q(X)=\varinjlim_{K\subset X\ {\rm compact}} H^q(X,X\setminus K)
+\]
+と定める．$K\subset L$ に対する遷移写像は対の包含による余鎖の写像である．具体的には二つの代表 $(K,\alpha),(L,\beta)$ は両者を含むあるコンパクト集合の群において像が等しいとき同値である．開包含 $U\hookrightarrow X$ に対し，切除同型の逆を用いて $H_c^q(U)\to H_c^q(X)$ を定め，零延長による写像と呼ぶ．
+\end{defn}
+% genron:end K-002517
+
+% genron:begin K-002518
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002514
+% genron:use K-002515
+% genron:use K-002516
+% genron:use K-002517
+% genron:use K-000535
+% genron:use K-001142
+\begin{prop}[コンパクト台コホモロジーのMayer–Vietoris系列]
+$X=U\cup V$ を開被覆とし $W=U\cap V$ と置く．零延長を用いて完全列
+\[
+\cdots\to H_c^q(W)\to H_c^q(U)\oplus H_c^q(V)
+\to H_c^q(X)\xrightarrow{\delta}H_c^{q+1}(W)\to\cdots
+\]
+が得られる．最初の写像は符号 $(+,-)$，第二は和である．
+\end{prop}
+\begin{proof}
+コンパクト集合 $K\subset U,L\subset V$ を選び $A=X\setminus K,B=X\setminus L$ とする．$I_A=C^*(X,A)$，$I_B=C^*(X,B)$ と置く．単体ごとに余鎖を分けられるので $I_A+I_B=C^*(X,A\cap B)$ であり，$I_A\cap I_B$ は $C_*(A)+C_*(B)$ を消す余鎖である．従って
+\[
+0\to I_A\cap I_B\xrightarrow{a\mapsto(a,-a)}
+ I_A\oplus I_B\xrightarrow{(a,b)\mapsto a+b}
+ C^*(X,A\cap B)\to0
+\]
+は余鎖複体の短完全列である．$I_A\cap I_B$ のコホモロジーは $H^*(X,A\cup B)$ に等しい．実際，$A\cup B$ 内では開被覆 $\{A,B\}$ の小さい鎖が $C_*(A)+C_*(B)$ に一致する．その包含は \GenronRef{K-002515} により鎖ホモトピー同値である．商鎖複体については包含 $C_*(A)+C_*(B)\subset C_*(A\cup B)$ の余分な基底単体に先の帰納的ホモトピーを定め，それを $X$ の残りの基底単体上では零として延長することで，同じ縮約を商へ誘導できる．従って双対コホモロジーも等しい．
+短完全列の連結準同型は余サイクル $a+b$ を持ち上げて $\delta a=-\delta b$ を取るものである．核と像の一致は持上げと余境界の定義から従う．こうして支持集合 $K\cap L,K,L,K\cup L$ に関する長完全列が得られる．切除同型を用いてそれぞれ $W,U,V,X$ の群とみなす．$K,L$ に関する帰納極限を取る．任意の $X$ 内のコンパクト集合は $U,V$ 内の二つのコンパクト集合の和に含まれる（局所コンパクト性と有限被覆による）．また $W$ 内の任意のコンパクト集合は $K=L$ として含められる．従って極限は表示された群となる．有向極限における完全性は，有限段階で表した元の像が零ならある後の段階で零となり，その段階の完全性から原像を取れることによって従う．
+\end{proof}
+% genron:end K-002518
+
+% genron:begin K-002519
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002006
+% genron:use K-002011
+\begin{defn}[Cap積]
+整数余鎖 $u\in C^q(X)$ と特異 $m$ 単体 $\sigma$ に対し $m\ge q$ のとき
+\[
+u\frown\sigma=u(\sigma[0,\ldots,q])\sigma[q,\ldots,m]
+\]
+と定め，鎖について線形に延長する．$m<q$ では零とする．
+\end{defn}
+% genron:end K-002519
+
+% genron:begin K-002520
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002514
+% genron:use K-002519
+% genron:use K-002012
+\begin{prop}[Cap積の境界公式と相対Cap積]
+鎖 $c$ と $q$ 次余鎖 $u$ について
+\[
+\partial(u\frown c)=(-1)^q(u\frown\partial c-\delta u\frown c)
+\]
+である．従って
+\[
+H^q(X,A)\times H_m(X,A)\to H_{m-q}(X)
+\]
+なる双線形写像が定まり，$([u],[c])\mapsto[u\frown c]$ で与えられる．
+\end{prop}
+\begin{proof}
+Alexander--Whitney 対角写像の鎖写像性 \GenronRef{K-002012} の $(q,m-q-1)$ 成分に $u$ を作用させると境界公式を得る（$m=q$ 以下では負次数の鎖を零とする）．$u$ が相対余サイクル，$c$ が相対サイクルなら $\delta u=0$ かつ $\partial c\in C_{m-1}(A)$ である．$u$ は $A$ 内の単体に零を与えるから $u\frown c$ は絶対サイクルである．$c$ を $A$ 内の鎖で変更しても cap 積は変わらず，境界で変更した差は公式から境界となる．$u$ を相対余境界 $\delta v$ で変更した場合も $v\frown\partial c=0$ と同公式から境界となる．
+\end{proof}
+% genron:end K-002520
+
+% genron:begin K-002521
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002516
+% genron:use K-002517
+% genron:use K-002520
+% genron:use K-002005
+% genron:use K-002159
+\begin{prop}[局所基本類による双対写像]
+境界のない向き付き $n$ 次元位相多様体 $M$ に対し，
+\[
+D_M:H_c^q(M)\to H_{n-q}(M),\qquad
+[\alpha]_K\mapsto \alpha\frown[M]_K
+\]
+はよく定義された準同型である．開包含 $U\hookrightarrow M$ について，コンパクト台の零延長とホモロジーの包含写像に関し自然である．
+\end{prop}
+\begin{proof}
+$K\subset L$ なら $[M]_L$ の相対像は $[M]_K$ である．$\alpha$ の遷移像は同じ余鎖を $M\setminus L$ に零を与えるものとみなしたものであり，$L$ に関する cap 積は $K$ に関する cap 積と同じ絶対類となる．これにより極限上で定まる．開集合 $U$ 内のコンパクト集合 $K$ について，切除同型による $[U]_K$ の像は局所生成元を一致させるので基本類の一意性から $[M]_K$ である．余鎖の切除同型の逆を取り，代表を $U$ へ制限して cap 積を計算すれば包含写像と可換になる．
+\end{proof}
+% genron:end K-002521
+
+% genron:begin K-002522
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002515
+% genron:use K-002518
+% genron:use K-002520
+% genron:use K-002521
+% genron:use K-002147
+% genron:use K-002159
+\begin{prop}[双対写像とMayer–Vietoris連結準同型]
+$M=U\cup V$ を開被覆とする．コンパクト台コホモロジーの連結写像 $\delta_c$ とホモロジーの連結写像 $\delta_h$ について
+\[
+\delta_h D_M=(-1)^{q+1}D_{U\cap V}\delta_c
+\]
+が $H_c^q(M)$ 上で成立する．
+\end{prop}
+\begin{proof}
+コンパクトな支持を $K\subset U,L\subset V$ の和に拡大する．相対余サイクル $a+b$ を前述の短完全列で持ち上げ，$a$ は $M\setminus K$ 上で零，$b$ は $M\setminus L$ 上で零とする．$\delta a=-\delta b$ は両方の補集合上で零である．$[M]_{K\cup L}$ の相対代表 $c$ を開被覆
+\[
+\{U\cap V,\ U\setminus L,\ V\setminus K,\ M\setminus(K\cup L)\}
+\]
+に従属する小さい鎖に取る．従って $K$ と交わる単体は $U$ 内，$L$ と交わる単体は $V$ 内，双方と交わる単体は $U\cap V$ 内にある．$a\frown c$ と $b\frown c$ はそれぞれ $U,V$ の鎖であり，和は $D_M([a+b])$ のサイクル代表である．$\partial c$ は $K\cup L$ を避けるので
+\[
+\partial(a\frown c)=(-1)^{q+1}(\delta a)\frown c.
+\]
+右辺は $U\cap V$ 内の鎖である．$\delta a$ の類は支持 $K\cap L$ の連結準同型の像であり，その cap 積は切除と局所基本類の自然性から $D_{U\cap V}(\delta_c[a+b])$ を表す．ここで $\delta a$ は $C_*(M\setminus K)+C_*(M\setminus L)$ を消す余鎖であり，支持 $K\cap L$ の相対余鎖と直ちに同一視してはならない．短完全列の証明で得たコホモロジー同型から，相対余サイクル $\beta\in C^{q+1}(M,M\setminus(K\cap L))$ と $C_*(M\setminus K)+C_*(M\setminus L)$ を消す $q$ 次余鎖 $w$ が存在して $\delta a-\beta=\delta w$ となる．$w\frown c$ は $U\cap V$ 内の鎖であり，$w\frown\partial c=0$ である．従って境界公式により $(\delta a)\frown c-\beta\frown c$ は $U\cap V$ 内の境界である．後者の cap 積には支持 $K\cap L$ に関する基本類を使用できるから，所要の双対写像の像を表す．Mayer–Vietoris の鎖表示 \GenronRef{K-002147} を適用して結論を得る．
+\end{proof}
+% genron:end K-002522
+
+% genron:begin K-002523
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002516
+% genron:use K-002517
+% genron:use K-002521
+% genron:use K-002154
+% genron:use K-000060
+% genron:use K-000129
+% genron:use K-000537
+% genron:use K-001909
+% genron:use K-002149
+\begin{prop}[凸開集合における局所双対性]
+$\mathbb R^n$ の空でない凸開集合 $U$ に対し $D_U$ は全ての次数で同型である．
+\end{prop}
+\begin{proof}
+$U$ 内の空でないコンパクト凸集合 $K$ は全コンパクト集合族において余終である．実際，任意のコンパクト集合を有限個の小さな閉立方体の内部で覆い，それらの頂点の凸包を取れば $U$ 内のコンパクト凸集合を得る．切除と \GenronRef{K-002154} により $H_j(U,U\setminus K)$ は $j=n$ のとき $\mathbb Z$，それ以外は零である．相対特異鎖複体は自由 Abel 群からなる．その境界群は自由 Abel 群の部分群なので自由である．無限階数の場合を含めてこれを確認する．自由群の基底 $(e_i)_{i\in I}$ を整列定理により整列し，部分群 $L$ に対し $L_i=L\cap\bigoplus_{j\le i}\mathbb Ze_j$ と置く．第 $i$ 成分の $L_i$ における像は $\mathbb Z$ の部分群であるから，非零なら正の生成元 $d_i$ を持つ．その場合に $i$ 成分が $d_i$ の元 $f_i\in L_i$ を一つずつ選ぶ．$L$ の非零元の台は有限なので最大の添字 $i$ が存在する．その成分を $f_i$ の整数倍で消去すると最大添字が真に小さくなる．整列集合に無限の狭義減少列は存在しないので有限回で零となる．よって $(f_i)$ は $L$ を生成し，有限線形関係の最大添字の係数を比較すれば一次独立でもある．従って $L$ は自由である．また全てのホモロジー群も自由である．従って短完全列 $0\to Z_j\to C_j\to B_{j-1}\to0$ および $0\to B_j\to Z_j\to H_j\to0$ は分裂する．この分解のもとで余鎖複体のコホモロジーは自然な評価写像によって $\operatorname{Hom}(H_j,\mathbb Z)$ に同型である（境界群から次の次数への同型部分は双対でも可縮である）．よって $H^q(U,U\setminus K)$ は $q=n$ のとき $\mathbb Z$，それ以外は零である．遷移写像は基本類を保つ相対ホモロジー写像の双対なので $q=n$ で同型である．従って $H_c^q(U)$ も同じ計算となる．$U$ は可縮であり，$H_{n-q}(U)$ は $q=n$ のとき $\mathbb Z$，それ以外は零である．$q=n$ の余鎖を基本類と cap 積にすれば，得られる零鎖の係数の和は基本類に対する余鎖の評価値に等しい．評価値 $1$ の生成元は $H_0(U)$ の生成元に移るので双対写像は同型である．
+\end{proof}
+% genron:end K-002523
+
+% genron:begin K-002524
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002518
+% genron:use K-002521
+% genron:use K-002522
+% genron:use K-002146
+% genron:use K-000535
+\begin{prop}[局所双対性の貼り合わせ]
+開集合 $U,V$ と $U\cap V$ 上で双対写像が全次数において同型なら $U\cup V$ 上でも同型である．また同型性は開集合の有向合併に継承される．
+\end{prop}
+\begin{proof}
+コンパクト台コホモロジーとホモロジーの Mayer–Vietoris 系列を並べ，双対写像を縦に置く．通常の写像は自然性から可換であり，連結写像を含む四角は \GenronRef{K-002522} により符号を除き可換である．符号を下側の対応する写像に吸収しても完全性は変わらない．五つの連続した群を取れば中央以外の縦写像は同型である．中央の単射性は，零へ移る元の次の像が零であることから前の群の元へ持ち上げ，その像を更に前の群の元で補正して従う．全射性は，下側の中央の元の次の像を上側へ引き戻し，完全性を用いて中央へ持ち上げ，残差を前の群から補正して従う．
+有向合併 $X=\bigcup_i U_i$ については有限個の特異単体の像の合併がコンパクトなので，任意の鎖および境界を与える鎖はある段階に含まれる．従って $H_j(X)=\varinjlim H_j(U_i)$ である．同様に任意のコンパクト支持はある段階に含まれ，切除同型により $H_c^q(X)=\varinjlim H_c^q(U_i)$ となる．自然性によって双対写像もこれらの極限であり，同型の極限は同型である．
+\end{proof}
+% genron:end K-002524
+
+% genron:begin K-002525
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002521
+% genron:use K-002523
+% genron:use K-002524
+% genron:use K-002160
+\begin{prop}[Poincaré双対性]
+境界のない向き付き $n$ 次元 Hausdorff 位相多様体 $M$ に対し
+\[
+D_M:H_c^q(M;\mathbb Z)\xrightarrow{\ \sim\ } H_{n-q}(M;\mathbb Z)
+\]
+は全ての次数で同型である．特に $M$ がコンパクトなら
+\[
+H^q(M;\mathbb Z)\xrightarrow{\alpha\mapsto\alpha\frown[M]}H_{n-q}(M;\mathbb Z)
+\]
+は同型である．
+\end{prop}
+\begin{proof}
+まず $\mathbb R^n$ の任意の開集合は開球の有限合併の有向合併である．有限個の凸開集合の合併については個数の帰納法を用いる．最後の凸開集合とそれ以前の合併との共通部分は，個数が一つ少ない凸開集合の合併となる（空集合を許す）．\GenronRef{K-002523} と \GenronRef{K-002524} から有限合併上で同型性が従い，有向合併によって任意の開集合上で従う．次に $M$ を座標近傍で覆う．有限個の座標近傍の合併について同じ帰納法を行う．新たな座標近傍と以前の合併との共通部分はその座標内の開集合であるから既に証明した場合に帰着する．有限合併の有向合併が $M$ であるため，同型性は $M$ 上で成り立つ．零次元の場合も同じ議論が一点の開集合から始まる．コンパクトな場合には $K=M$ が最大の支持集合であるので $H_c^q(M)=H^q(M)$ となり，局所基本類は基本類となる．
+\end{proof}
+% genron:end K-002525
+
+% genron:begin K-002526
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002519
+% genron:use K-002520
+% genron:use K-002525
+% genron:use K-002006
+\begin{prop}[Cup積と双対性の評価公式]
+コンパクト向き付き $n$ 次元多様体に対し $\alpha\in H^p(M;\mathbb Z)$，$\beta\in H^{n-p}(M;\mathbb Z)$ とすれば
+\[
+\langle\beta,D_M(\alpha)\rangle=\langle\alpha\smile\beta,[M]\rangle
+\]
+である．
+\end{prop}
+\begin{proof}
+特異 $n$ 単体 $\sigma$ 上で左辺の代表は $\alpha(\sigma[0,\ldots,p])\beta(\sigma[p,\ldots,n])$ である．これは Cup 積の定義による右辺の代表と一致する．線形に延長して基本類の代表サイクルへ適用する．
+\end{proof}
+% genron:end K-002526
+
+% genron:begin K-002527
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002525
+% genron:use K-001952
+\begin{example}[向き付き多様体のBetti数の対称性]
+コンパクト向き付き $n$ 次元多様体 $M$ の整数ホモロジーが有限生成であると仮定する．$b_q=\operatorname{rank}H_q(M;\mathbb Z)$ と置けば $b_q=b_{n-q}$ である．特に $n$ が奇数なら $\sum_q(-1)^q b_q=0$ である．
+\end{example}
+\begin{proof}
+普遍係数短完全列より有限生成の場合 $\operatorname{rank}H^q=\operatorname{rank}H_q$ である（Ext 項は有限ねじれ群であり，零次は直接評価でよい）．Poincaré 双対性によって $\operatorname{rank}H^q=b_{n-q}$ である．奇数次元では $q$ と $n-q$ の符号が反対なので交代和の項が相殺する．
+\end{proof}
+% genron:end K-002527
+

@@ -1,0 +1,243 @@
+% 2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．
+% 所蔵 Functional Analysis, Sobolev Spaces and Partial Differential Equations 等を検索．Fourier変換は既存の $2\pi$ 規約を維持する．
+\section{分布の畳込みとFourier変換}
+
+% genron:begin K-002495
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002299
+% genron:use K-002300
+\begin{defn}[分布と試験函数の畳込み]
+$T\in\mathcal D'(\mathbb R^n)$，$\varphi\in\mathcal D(\mathbb R^n)$ に対して
+\[
+(T*\varphi)(x)=\langle T,\varphi(x-\cdot)\rangle
+\]
+と定める．
+\end{defn}
+% genron:end K-002495
+
+% genron:begin K-002496
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002495
+% genron:use K-002305
+% genron:use K-002301
+\begin{prop}[畳込みによる正則化]
+$T*\varphi$ は滑らかな函数であり，
+\[
+\partial^\alpha(T*\varphi)=T*(\partial^\alpha\varphi)=(\partial^\alpha T)*\varphi
+\]
+が任意の多重指数 $\alpha$ について成立する．
+\end{prop}
+\begin{proof}
+$x$ をコンパクト集合 $K$ 内に制限すれば $\varphi(x-\cdot)$ の台は $K-\operatorname{supp}\varphi$ に含まれる．任意の $y$ 微分を施した差商が一様に対応する $x$ 微分へ収束することは，$\varphi$ の各導函数の一様連続性と平均値の積分公式から従う．従って差商は試験函数列の意味で収束するので分布の連続性により微分と作用を交換できる．これを反復すれば第一式を得る．第二式は分布微分の符号と $\partial_y^\alpha\varphi(x-y)=(-1)^{|\alpha|}\partial^\alpha\varphi(x-y)$ から従う．
+\end{proof}
+% genron:end K-002496
+
+% genron:begin K-002497
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002495
+% genron:use K-002303
+\begin{example}[Dirac分布の畳込み]
+$\delta_a*\varphi=\varphi(\cdot-a)$，特に $\delta_0*\varphi=\varphi$ である．
+\end{example}
+\begin{proof}
+Dirac分布の作用を畳込みの定義に代入すればよい．
+\end{proof}
+% genron:end K-002497
+
+% genron:begin K-002498
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002495
+% genron:use K-002496
+% genron:use K-002299
+% genron:use K-002300
+% genron:use K-002302
+% genron:use K-002310
+\begin{prop}[近似単位による分布の正則化]
+非負の $\rho\in\mathcal D(\mathbb R^n)$ で $\int\rho=1$ とし，$\rho_\varepsilon(x)=\varepsilon^{-n}\rho(x/\varepsilon)$ と置く．滑らかな函数 $T*\rho_\varepsilon$ の定める分布は $\varepsilon\downarrow0$ で $T$ に弱収束する．
+\end{prop}
+\begin{proof}
+任意の $\psi\in\mathcal D$ に対して
+\[
+\int(T*\rho_\varepsilon)(x)\psi(x)\,dx
+=\langle T,\check\rho_\varepsilon*\psi\rangle,\qquad
+\check\rho(x)=\rho(-x)
+\]
+である．ここで積分と $T$ の交換は，$x$ を $\operatorname{supp}\psi$ を含む有界直方体に制限し，$y\mapsto\rho_\varepsilon(x-y)\psi(x)$ の Riemann 和を取って行う．全ての和の台は一つのコンパクト集合に含まれ，各 $y$ 微分の連続性から全ての $p_{K,m}$ について積分へ収束する．分布の連続性によって交換が正当化される．$\check\rho_\varepsilon*\psi\to\psi$ は全導函数について一様収束し，$0<\varepsilon\le1$ では共通のコンパクト台を持つ（平行移動の差の一様連続性を用いる）．ゆえに右辺は $\langle T,\psi\rangle$ に収束する．
+\end{proof}
+% genron:end K-002498
+
+% genron:begin K-002499
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002299
+% genron:use K-002300
+\begin{defn}[Schwartz空間と緩増加分布]
+$\mathcal S(\mathbb R^n)$ を，任意の多重指数 $\alpha,\beta$ に対し
+\[
+p_{\alpha,\beta}(\varphi)=\sup_x|x^\alpha\partial^\beta\varphi(x)|<\infty
+\]
+を満たす滑らかな複素函数全体とする．全てのこれらの半ノルムに関する収束について連続な複素線形汎函数全体を $\mathcal S'(\mathbb R^n)$ と記し，緩増加分布という．
+\end{defn}
+% genron:end K-002499
+
+% genron:begin K-002500
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002499
+\begin{prop}[緩増加分布の有限半ノルム評価]
+$\mathcal S$ 上の線形汎函数 $T$ が緩増加分布であるための必要十分条件は，ある有限個の半ノルムと $C>0$ によって
+\[
+|\langle T,\varphi\rangle|\le C\max_{|\alpha|,|\beta|\le m}p_{\alpha,\beta}(\varphi)
+\]
+と評価できることである．
+\end{prop}
+\begin{proof}
+十分性は半ノルムの定義から従う．必要性について，どの $m$ にもこの評価がなければ $m$ ごとに $|\langle T,\varphi_m\rangle|=1$ かつ $\max_{|\alpha|,|\beta|\le m}p_{\alpha,\beta}(\varphi_m)<1/m$ と正規化できる．すると全半ノルムについて $\varphi_m\to0$ だが作用は零に収束せず矛盾する．
+\end{proof}
+% genron:end K-002500
+
+% genron:begin K-002501
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002499
+% genron:use K-002500
+% genron:use K-002167
+\begin{prop}[Schwartz空間の試験函数による近似]
+$\mathcal D(\mathbb R^n)$ は $\mathcal S(\mathbb R^n)$ において全半ノルムに関し稠密である．従って緩増加分布の試験函数への制限は分布であり，この制限写像は単射である．
+\end{prop}
+\begin{proof}
+$\chi\in\mathcal D$ を原点の近傍で $1$ とし，$\chi_R(x)=\chi(x/R)$ とおく．$\chi_R\varphi\in\mathcal D$ である．積の微分公式を用いれば $\partial^\beta((1-\chi_R)\varphi)$ の各項は $|x|\ge cR$ の領域に限られ，$\chi_R$ の導函数は定数倍の $R^{-|\gamma|}$ で評価される．$\varphi$ の導函数は任意の冪より速く減衰するので全ての $p_{\alpha,\beta}$ が零に収束する．共通コンパクト台を持つ試験函数列の収束は半ノルム収束を含意するから制限は分布となる．稠密性と連続性から制限の単射性が従う．
+\end{proof}
+% genron:end K-002501
+
+% genron:begin K-002502
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002499
+% genron:use K-002120
+% genron:use K-002126
+% genron:use K-002129
+\begin{prop}[Schwartz空間上のFourier変換]
+$\mathcal F\varphi(\xi)=\int\varphi(x)e^{-2\pi i x\cdot\xi}\,dx$ は $\mathcal S$ の連続線形自己同型であり，逆は逆向きの Fourier 変換である．
+\[
+\mathcal F(\partial_j\varphi)=2\pi i\xi_j\mathcal F\varphi,\qquad
+\partial_{\xi_j}\mathcal F\varphi=\mathcal F(-2\pi i x_j\varphi).
+\]
+\end{prop}
+\begin{proof}
+急減少性から全ての $x^\alpha\partial^\beta\varphi$ は可積分である．積分の微分公式と部分積分（無限遠で境界項が消える）から二つの等式を得る．任意の $p_{\alpha,\beta}(\mathcal F\varphi)$ は定数倍の $\|\partial^\alpha(x^\beta\varphi)\|_1$ で評価される．これは積の微分を展開した後，$(1+|x|)^{-n-1}$ の可積分性を用いて有限個の半ノルムで評価できる．従って $\mathcal F$ は $\mathcal S$ に値を取り連続である．逆向きについても同様であり，\GenronRef{K-002129} によって互いに逆となる．
+\end{proof}
+% genron:end K-002502
+
+% genron:begin K-002503
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002499
+% genron:use K-002502
+% genron:use K-002300
+\begin{defn}[緩増加分布のFourier変換]
+$T\in\mathcal S'$ に対し
+\[
+\langle\widehat T,\varphi\rangle=\langle T,\mathcal F\varphi\rangle
+\quad(\varphi\in\mathcal S)
+\]
+と定める．対は複素双線形であって共役を取らない．
+\end{defn}
+% genron:end K-002503
+
+% genron:begin K-002504
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002500
+% genron:use K-002502
+% genron:use K-002503
+% genron:use K-002305
+% genron:use K-002308
+% genron:use K-000901
+\begin{prop}[分布微分とFourier変換]
+Fourier 変換は $\mathcal S'$ の線形自己同型であり，
+\[
+\widehat{\partial_jT}=2\pi i\xi_j\widehat T,\qquad
+\widehat{x_jT}=-\frac1{2\pi i}\partial_{\xi_j}\widehat T
+\]
+が成立する．$f\in L^1$ の定める緩増加分布では通常の Fourier 変換と一致する．
+\end{prop}
+\begin{proof}
+連続性と可逆性は \GenronRef{K-002502} による．$\langle\widehat{\partial_jT},\varphi\rangle=-\langle T,\partial_j\mathcal F\varphi\rangle=\langle T,\mathcal F(2\pi i\xi_j\varphi)\rangle$ である．他方 $\langle\partial_{\xi_j}\widehat T,\varphi\rangle=-\langle T,\mathcal F(\partial_j\varphi)\rangle=-2\pi i\langle T,x_j\mathcal F\varphi\rangle$ である．これらから公式を得る．$f\in L^1$ に対し $|T_f(\varphi)|\le\|f\|_1p_{0,0}(\varphi)$ であり，Fubini の定理から $\int f(x)\widehat\varphi(x)\,dx=\int\widehat f(\xi)\varphi(\xi)\,d\xi$ である．
+\end{proof}
+% genron:end K-002504
+
+% genron:begin K-002505
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002502
+% genron:use K-002503
+% genron:use K-002303
+% genron:use K-002129
+\begin{example}[定数分布とDirac分布のFourier変換]
+$\widehat{\delta_0}=1$，$\widehat 1=\delta_0$ である．一般に $\widehat{\delta_a}$ は函数 $\xi\mapsto e^{-2\pi i a\cdot\xi}$ の定める分布である．
+\end{example}
+\begin{proof}
+$\langle\widehat{\delta_a},\varphi\rangle=\widehat\varphi(a)=\int e^{-2\pi i a\cdot\xi}\varphi(\xi)\,d\xi$ である．$a=0$ が第一式である．反転公式を原点で評価すれば $\int\widehat\varphi=\varphi(0)$ となり第二式を得る．
+\end{proof}
+% genron:end K-002505
+

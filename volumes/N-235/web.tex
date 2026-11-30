@@ -1,0 +1,194 @@
+% Web専用初稿．2026-12-01 初稿・数学的自己点検．Introduction to Smooth Manifolds を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．
+\section{外微分}
+
+% genron:begin K-002360
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002184
+% genron:use K-002185
+% genron:use K-001079
+% genron:use K-001012
+\begin{prop}[座標開集合における外微分]
+$\Omega\subseteq\mathbb R^n$ を開集合とする．$\omega=\sum_I a_I dx^{i_1}\wedge\cdots\wedge dx^{i_k}$ に対し
+\[
+d\omega=\sum_I\sum_{j=1}^n \partial_j a_I\,dx^j\wedge dx^{i_1}\wedge\cdots\wedge dx^{i_k}
+\]
+と定める．ここで $I=(i_1<\cdots<i_k)$ である．この写像は実線形で，零次では通常の微分と一致し，$d^2=0$ 及び
+\[
+d(\omega\wedge\eta)=d\omega\wedge\eta+(-1)^k\omega\wedge d\eta
+\]
+を満たす．
+\end{prop}
+\begin{proof}
+局所座標表示の一意性により良定義である．積の公式は係数函数の積の微分法則と $dx^j$ を $k$ 個の一形式の後へ移すときの符号から従う．二回作用させると各係数に $\sum_{j,l}\partial_l\partial_j a_I\,dx^l\wedge dx^j$ が現れる．$j=l$ の項は零であり，$j\ne l$ の二項は混合偏導函数の対称性及び外積の反対称性により相殺される．
+\end{proof}
+% genron:end K-002360
+
+% genron:begin K-002361
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002360
+% genron:use K-002186
+% genron:use K-002187
+% genron:use K-001955
+\begin{prop}[座標開集合における外微分の自然性]
+Euclid空間の開集合の間の滑らかな写像 $F$ と微分形式 $\omega$ に対し，
+\[
+d(F^*\omega)=F^*(d\omega)
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+局所座標で $\omega=a\,dy^{i_1}\wedge\cdots\wedge dy^{i_k}$ と書かれた一項について考えればよい．引戻しの公式から
+\[
+F^*\omega=(a\circ F)dF^{i_1}\wedge\cdots\wedge dF^{i_k}.
+\]
+外微分の積の法則と $d^2 F^{i_j}=0$ により左辺は $d(a\circ F)\wedge dF^{i_1}\wedge\cdots\wedge dF^{i_k}$ である．連鎖律により $d(a\circ F)=F^*(da)$ であり，外積の保存性から右辺と一致する．
+\end{proof}
+% genron:end K-002361
+
+% genron:begin K-002362
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002360
+% genron:use K-002361
+% genron:use K-002183
+% genron:use K-002184
+\begin{prop}[外微分の存在と一意性]
+滑らかな多様体 $M$ には，各次数の実線形写像 $d:\Omega^k(M)\to\Omega^{k+1}(M)$ であって，零次では通常の微分と一致し，$d^2=0$，次数付き積の法則を満たし，開部分集合への制限と可換であるものがただ一つ存在する．滑らかな写像 $F:M\to N$ に対して $dF^*=F^*d$ である．
+\end{prop}
+\begin{proof}
+局所座標で第一命題の公式を適用する．座標変換は滑らかな微分同相なので自然性によって重なりで結果が一致する．従って局所形式を貼り合わせて全体の微分形式を得る．諸性質は局所的に確認できる．
+逆に所定の性質を持つ写像を考えると，局所形式は $\sum_I a_I dx^{i_1}\wedge\cdots\wedge dx^{i_k}$ と書ける．零次で通常の微分と一致し $d(dx^i)=d^2x^i=0$ なので，積の法則により第一命題の式に一致せざるを得ない．自然性も局所座標での自然性から従う．
+\end{proof}
+% genron:end K-002362
+
+% genron:begin K-002363
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002362
+% genron:use K-002172
+% genron:use K-002166
+\begin{prop}[一形式の外微分とLie括弧]
+$\alpha\in\Omega^1(M)$ と $X,Y\in\mathfrak X(M)$ に対して
+\[
+(d\alpha)(X,Y)=X(\alpha(Y))-Y(\alpha(X))-\alpha([X,Y]).
+\]
+\end{prop}
+\begin{proof}
+$\alpha=\sum_j a_jdx^j$，$X=\sum_iX^i\partial_i$，$Y=\sum_iY^i\partial_i$ と書く．右辺を展開すれば，$a_j$ と $X^i\partial_iY^j-Y^i\partial_iX^j$ の積は Lie 括弧の座標公式により相殺される．残る $\sum_{i,j}\partial_i a_j(X^iY^j-Y^iX^j)$ は外微分の座標公式に一致する．
+\end{proof}
+% genron:end K-002363
+
+% genron:begin K-002364
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002362
+\begin{defn}[閉形式と完全形式]
+$\omega\in\Omega^k(M)$ が $d\omega=0$ を満たすとき閉形式という．$k\ge1$ に対してある $\eta\in\Omega^{k-1}(M)$ が存在して $\omega=d\eta$ となるとき完全形式という．$d^2=0$ により完全形式は閉形式である．零次では完全形式を零函数に限る．
+\end{defn}
+% genron:end K-002364
+
+% genron:begin K-002365
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002362
+% genron:use K-002184
+% genron:use K-002187
+% genron:use K-000858
+% genron:use K-001005
+\begin{prop}[区間に沿うホモトピー作用素]
+$U\subseteq\mathbb R^n$ を開集合とし，$H:[0,1]\times U\to M$ を滑らかなホモトピー（端点で局所的な滑らかな延長を持つもの）とする．$H_t(x)=H(t,x)$ と記す．任意の $k\ge1$ と $\omega\in\Omega^k(M)$ に対し
+\[
+H^*\omega=dt\wedge\alpha_t+\beta_t,\qquad
+K\omega=\int_0^1\alpha_t\,dt
+\]
+と置く．$\alpha_t,\beta_t$ はそれぞれ $U$ 上の $k-1$ 次，$k$ 次形式の滑らかな族であり，積分は係数ごとに取る．零次形式には $K=0$ とする．このとき
+\[
+H_1^*\omega-H_0^*\omega=dK\omega+K(d\omega)
+\]
+が各次数で成立する．
+\end{prop}
+\begin{proof}
+局所座標で $dt$ を含む項を最前部に移し，それ以外の項と分離すれば表示は一意である．係数の滑らかさとコンパクトな積分区間により $K\omega$ は滑らかであり，$x$ の偏微分を積分の下に移せる．実際，各点の十分小さい閉球近傍と $[0,1]$ の積上で必要な偏導函数は連続かつ有界であり，差商と平均値の定理を用いて優収束を適用できる．任意階について同じ議論を行う．
+自然性及び積の法則より
+\[
+H^*(d\omega)=dt\wedge(\partial_t\beta_t-d_U\alpha_t)+d_U\beta_t.
+\]
+従って $K(d\omega)=\beta_1-\beta_0-d_UK\omega$ である．$\beta_t=H_t^*\omega$ だから主張を得る．零次でも同様に $K(df)=\int_0^1\partial_t(H_t^*f)\,dt$ であり微積分の基本定理を適用できる．
+\end{proof}
+% genron:end K-002365
+
+% genron:begin K-002366
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002364
+% genron:use K-002365
+% genron:use K-002186
+% genron:use K-002191
+\begin{prop}[Poincaréの補題]
+$U\subseteq\mathbb R^n$ を点 $a$ に関して星形な開集合とする．任意の正次数閉形式は完全形式である．また滑らかな多様体上では任意の正次数閉形式は各点の近傍で完全形式である．
+\end{prop}
+\begin{proof}
+$H(t,x)=a+t(x-a)$ と置く．星形性により $H$ の像は $U$ に含まれ，$H_1$ は恒等写像，$H_0$ は定値写像である．正次数形式の定値写像による引戻しは零である．前命題から閉形式 $\omega$ に対して $\omega=dK\omega$ を得る．局所的な主張は座標近傍を開球に縮め，外微分の自然性によりこの結果を適用することで従う．
+\end{proof}
+% genron:end K-002366
+
+% genron:begin K-002367
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002362
+% genron:use K-002364
+% genron:use K-002187
+% genron:use K-001005
+\begin{example}[穿孔平面上の閉一形式]
+$\mathbb R^2\setminus\{0\}$ 上の一形式
+\[
+\omega=\frac{-y\,dx+x\,dy}{x^2+y^2}
+\]
+は閉形式であるが完全形式ではない．
+\end{example}
+\begin{proof}
+$a=-y/(x^2+y^2)$，$b=x/(x^2+y^2)$ と置くと $\partial_xb=\partial_ya=(y^2-x^2)/(x^2+y^2)^2$ であるから $d\omega=0$ である．$\gamma(t)=(\cos t,\sin t)$ ($0\le t\le2\pi$) による引戻しは $dt$ である．もし $\omega=df$ ならば自然性から $\gamma^*\omega=d(f\circ\gamma)$ であり，基本定理によりその係数の積分は $f(\gamma(2\pi))-f(\gamma(0))=0$ となる．しかし実際には $2\pi$ であるから矛盾する．
+\end{proof}
+% genron:end K-002367

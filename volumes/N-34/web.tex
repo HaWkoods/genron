@@ -1,0 +1,229 @@
+% Web専用初稿．2026-12-01 初稿・数学的自己点検．公開講義資料（接続形式の変換則）の検索結果を参考とし，証明を直接再構成．所蔵文献の検索は実施したが本文照合なし．独立査読・正式CLI検証未了．
+\section{接続と共変微分}
+
+% genron:begin K-002289
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002026
+% genron:use K-002029
+% genron:use K-002031
+% genron:use K-002033
+% genron:use K-002165
+\begin{defn}[ベクトル束の接続]
+$M$ を滑らかな多様体，$E\to M$ を階数 $r$ の実滑らかなベクトル束とする．$\Gamma(E)$ を滑らかな切断の空間，$\mathfrak X(M)$ を滑らかなベクトル場の空間とする．実双線形写像
+\[
+\nabla:\mathfrak X(M)\times\Gamma(E)\to\Gamma(E)
+\]
+が，任意の $X\in\mathfrak X(M)$，$s\in\Gamma(E)$，$f\in C^\infty(M)$ について
+\[
+\nabla_{fX}s=f\nabla_Xs,\qquad
+\nabla_X(fs)=X(f)s+f\nabla_Xs
+\]
+を満たすとき，$E$ の接続という．特に $E=TM$ の場合を線形接続と呼ぶ．
+\end{defn}
+% genron:end K-002289
+
+% genron:begin K-002290
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002289
+% genron:use K-002167
+% genron:use K-002166
+% genron:use K-002031
+\begin{prop}[共変微分の局所性]
+$\nabla_Xs$ の点 $p$ での値は，$X(p)$ と $s$ の $p$ における芽だけに依存する．従って接続は各開部分集合に一意に制限される．
+\end{prop}
+\begin{proof}
+切断 $s$ が $p$ の近傍で零であるとする．その近傍内に台を持ち $p$ の近傍で $1$ に等しい滑らかな函数 $\chi$ を取る．$\chi s=0$ であり，$\nabla_X(\chi s)(p)=\nabla_Xs(p)$ である．ベクトル場についても $\chi X=0$ なら $\nabla_Xs(p)=0$ となる．従って局所切断を切断函数で大域へ延長して計算しても値は延長に依らない．局所枠で $X=\sum_i X^i\partial_i$ と書けば，$C^\infty$ 線形性により $\nabla_Xs(p)=\sum_i X^i(p)\nabla_{\partial_i}s(p)$ である．局所定義の滑らかさは近傍上の延長によって従う．
+\end{proof}
+% genron:end K-002290
+
+% genron:begin K-002291
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002289
+% genron:use K-002290
+% genron:use K-002031
+% genron:use K-002030
+\begin{defn}[接続形式]
+局所枠 $e=(e_1,\ldots,e_r)$ に対し，
+\[
+\nabla_X e_j=\sum_i e_i A_{ij}(X)
+\]
+を満たす行列 $A=(A_{ij})$ を接続形式という．各 $A_{ij}$ は滑らかな $1$-形式である．実際，前命題により $X(p)$ に線形に依存し，座標ベクトル場に対する係数が滑らかである．
+\end{defn}
+% genron:end K-002291
+
+% genron:begin K-002292
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002289
+% genron:use K-002291
+\begin{prop}[接続形式による共変微分の表示]
+局所枠 $e$ において $s=eu$（$u$ は係数列）ならば
+\[
+\nabla_Xs=e\{X(u)+A(X)u\}.
+\]
+逆に任意の滑らかな行列値 $1$-形式 $A$ はこの式によって自明化上の接続を定める．
+\end{prop}
+\begin{proof}
+$s=\sum_j u_j e_j$ に Leibniz 則を適用して総和を取れば第一式を得る．逆に右辺は実双線形であり，$X$ に函数を掛ければ全体に同じ函数が掛かる．$u$ を $fu$ で置換すれば $X(f)u+fX(u)$ が現れるから Leibniz 則を満たす．
+\end{proof}
+% genron:end K-002292
+
+% genron:begin K-002293
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002291
+% genron:use K-002292
+% genron:use K-002031
+\begin{prop}[接続形式の変換則]
+局所枠を $e'=eg$ に変える．ただし $g$ は滑らかな $GL_r(\mathbb R)$ 値函数である．接続形式は
+\[
+A'=g^{-1}Ag+g^{-1}dg
+\]
+と変換する．ここで $dg(X)=X(g)$ とする．逆に重なりにおいてこの変換則を満たす局所接続形式族は唯一の接続を定める．
+\end{prop}
+\begin{proof}
+$\nabla_X(eg)=e(A(X)g+X(g))$ であるから変換則を得る．逆に $s=eu=e'u'$ なら $u=gu'$ である．従って
+\[
+X(u)+A(X)u=g\{X(u')+A'(X)u'\}.
+\]
+局所定義が重なりで一致し，滑らかな切断として貼り合わさる．一意性は局所枠での表示から従う．
+\end{proof}
+% genron:end K-002293
+
+% genron:begin K-002294
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002289
+% genron:use K-002290
+% genron:use K-002292
+\begin{prop}[二つの接続の差]
+同じ束の二つの接続 $\nabla,\widetilde\nabla$ の差 $B(X,s)=\widetilde\nabla_Xs-\nabla_Xs$ は両変数に関して $C^\infty(M)$ 線形である．従って各点で $T_pM\times E_p\to E_p$ の双線形写像を定める．逆にこのような滑らかな双線形写像族を接続に加えれば接続となる．
+\end{prop}
+\begin{proof}
+Leibniz 則の $X(f)s$ の項が相殺される．局所座標及び局所枠で $B$ を展開すれば各変数の点での値だけに依存し，その係数が滑らかである．逆に双線形写像族を加えても接続の二条件は保存される．
+\end{proof}
+% genron:end K-002294
+
+% genron:begin K-002295
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002289
+% genron:use K-002292
+% genron:use K-002026
+% genron:use K-002167
+\begin{prop}[コンパクトな底空間上の接続の存在]
+$M$ がコンパクトであるとき，任意の実滑らかなベクトル束 $E\to M$ は接続を持つ．
+\end{prop}
+\begin{proof}
+各点で自明化開集合内に台を持ち，その点の近傍で $1$ となる非負滑らかな切断函数を取る．コンパクト性によってこのような函数 $\chi_1,\ldots,\chi_l$ を有限個選び，その和 $h$ が至る所正となるようにする．$\rho_i=\chi_i/h$ とすれば，対応する自明化開集合 $U_i$ に従属する滑らかな分割の一である．各 $U_i$ で局所枠を固定し，係数の通常の微分を接続 $\nabla^{(i)}$ とする．
+\[
+\nabla_Xs=\sum_i\rho_i\nabla^{(i)}_Xs
+\]
+と定め，各項は $U_i$ の外で零とする．台が $U_i$ 内にあるので零延長は滑らかである．$X$ に関する函数線形性は各項から従い，$s$ に関する Leibniz 則は $\sum_i\rho_i=1$ による．なおこの証明は局所有限な従属分割の一が得られる場合にもそのまま成立する．
+\end{proof}
+% genron:end K-002295
+
+% genron:begin K-002296
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002289
+% genron:use K-002291
+% genron:use K-002029
+% genron:use K-002166
+\begin{defn}[Christoffel記号]
+接束の線形接続を座標枠 $\partial_1,\ldots,\partial_m$ で表し，
+\[
+\nabla_{\partial_i}\partial_j=\sum_k\Gamma^k_{ij}\partial_k
+\]
+と定める．滑らかな函数 $\Gamma^k_{ij}$ をその座標に関する Christoffel 記号という．
+\end{defn}
+% genron:end K-002296
+
+% genron:begin K-002297
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002292
+% genron:use K-002296
+\begin{prop}[線形接続の座標表示]
+$X=\sum_iX^i\partial_i$，$Y=\sum_jY^j\partial_j$ とすれば
+\[
+\nabla_XY=\sum_k\left(\sum_iX^i\partial_iY^k+
+\sum_{i,j}X^iY^j\Gamma^k_{ij}\right)\partial_k.
+\]
+\end{prop}
+\begin{proof}
+局所枠に関する共変微分の表示式に $A_{kj}(X)=\sum_iX^i\Gamma^k_{ij}$ を代入する．
+\end{proof}
+% genron:end K-002297
+
+% genron:begin K-002298
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002289
+% genron:use K-002296
+% genron:use K-002297
+% genron:use K-002166
+\begin{example}[座標によって異なる接続係数]
+$\mathbb R$ の標準座標 $x$ に関して $\nabla_{\partial_x}\partial_x=0$ とする．$x>0$ で $y=\log x$ と置くと
+\[
+\nabla_{\partial_y}\partial_y=\partial_y.
+\]
+従って接続係数の消滅は座標に依存する．
+\end{example}
+\begin{proof}
+$\partial_y=x\partial_x$ である．従って $\nabla_{x\partial_x}(x\partial_x)=x\partial_x(x)\partial_x+x^2\nabla_{\partial_x}\partial_x=x\partial_x=\partial_y$ となる．
+\end{proof}
+% genron:end K-002298

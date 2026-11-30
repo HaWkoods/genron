@@ -1,0 +1,181 @@
+% Web専用初稿．2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(ii)（https://dlmf.nist.gov/1.10.ii）の道に沿う接続を照合．モノドロミーの証明は有限円板鎖と一様連続性から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．
+\section{解析接続}
+
+% genron:begin K-002342
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002111
+\begin{defn}[正則函数の芽]
+開集合 $U\subseteq\mathbb C$ と $a\in U$ を取る．$a$ の開近傍 $V\subseteq U$ 上の正則函数 $f$ の組 $(V,f)$ を考える．二組が $a$ のある共通の開近傍上で一致するとき同値とする．この同値類を $a$ における正則函数の芽といい $[f]_a$ と記す．反射性・対称性・推移性は近傍の有限共通部分を取ることから従う．
+\end{defn}
+% genron:end K-002342
+
+% genron:begin K-002343
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002342
+% genron:use K-002108
+% genron:use K-002109
+% genron:use K-002110
+\begin{prop}[芽と収束冪級数の対応]
+点 $a$ における正則函数の芽は，$a$ を中心とする正の収束半径を持つ冪級数の係数列と一対一に対応する．
+\end{prop}
+\begin{proof}
+芽の代表函数の Taylor 係数を取る．代表を変えても共通近傍で一致するので係数列は変わらない．逆に正の収束半径を持つ級数は十分小さい円板で正則函数を定める．二つの係数列が一致すれば小円板で級数の和が一致し，芽は等しい．
+\end{proof}
+% genron:end K-002343
+
+% genron:begin K-002344
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002342
+% genron:use K-000940
+\begin{defn}[道に沿う解析接続]
+開集合 $U\subseteq\mathbb C$ 内の道 $\gamma:[0,1]\to U$ と $\gamma(0)$ における芽 $g_0$ を取る．各 $t$ において $\gamma(t)$ の芽 $g_t$ を与え，次の条件を満たすものを $g_0$ の $\gamma$ に沿う解析接続という．任意の $t_0$ に対し相対開区間 $J\subseteq[0,1]$，開円板 $V\subseteq U$，その上の正則函数 $F$ が存在し，$t_0\in J$，$\gamma(J)\subseteq V$ かつ $g_t=[F]_{\gamma(t)}$ ($t\in J$) となる．
+\end{defn}
+% genron:end K-002344
+
+% genron:begin K-002345
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002344
+% genron:use K-002114
+% genron:use K-000365
+\begin{prop}[道に沿う解析接続の一意性]
+同一の初期芽と同一の道に沿う二つの解析接続が存在するならば，それらは全ての時刻で一致する．
+\end{prop}
+\begin{proof}
+二つの接続を $g_t,h_t$ とし $A=\{t:g_t=h_t\}$ と置く．任意の $t_0$ で二つの局所代表が定められる共通の小円板を $\gamma(t_0)$ の周りに選び，時刻区間を縮めて道の像がその円板に入るようにする．その小円板上で二つの函数が一点の芽として一致すれば，一致の定理によって円板上で一致する．従ってこの区間では芽が全時刻で一致するか，全時刻で不一致となるかのいずれかである．$A$ とその補集合は相対開集合であり，$0\in A$ だから区間の連結性により $A=[0,1]$ となる．
+\end{proof}
+% genron:end K-002345
+
+% genron:begin K-002346
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002344
+% genron:use K-000801
+% genron:use K-002114
+\begin{prop}[有限円板鎖による解析接続]
+道に沿う解析接続は，有限分割 $0=t_0<t_1<\cdots<t_m=1$，開円板 $V_i\subseteq U$ 及び $V_i$ 上の正則函数 $F_i$ によって表せる．すなわち $\gamma([t_{i-1},t_i])\subseteq V_i$ であり，隣接函数は $\gamma(t_i)$ の芽として一致する．逆にこのような鎖で初期芽が所与の芽に一致すれば解析接続を定める．
+\end{prop}
+\begin{proof}
+解析接続の定義で得られる時刻区間は $[0,1]$ の開被覆をなす．Lebesgue 数を用いて各小閉区間がそのいずれかに含まれるよう有限分割する．隣接時刻で芽が一致するのは元の接続を表すからである．逆に，隣接函数が継目の芽として一致するなら継目を含む共通小円板上で一致する．道の連続性によって継目の時刻近傍の像がそこに入り，定義に要求される局所代表を得る．
+\end{proof}
+% genron:end K-002346
+
+% genron:begin K-002347
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002346
+% genron:use K-000376
+\begin{prop}[道の小変形と終点の芽]
+$\gamma$ に沿って初期芽 $g_0$ が解析接続可能であるとする．ある $\varepsilon>0$ が存在し，同一の始点と終点を持つ道 $\eta:[0,1]\to U$ が
+\[
+\sup_{0\le t\le1}|\eta(t)-\gamma(t)|<\varepsilon
+\]
+を満たせば，$g_0$ は $\eta$ に沿っても解析接続可能であり，終点の芽は $\gamma$ の場合と一致する．
+\end{prop}
+\begin{proof}
+有限円板鎖を選ぶ．各閉小区間の $\gamma$ の像は対応する円板のコンパクト部分集合であるから，その補集合までの距離は正である（円板が全平面なら距離条件を課さなくてよい）．さらに各継目の周りに隣接函数の一致する開円板を選ぶ．有限個の正の距離及び継目円板の半径より小さい $\varepsilon$ を選べば，$\eta$ の各小区間の像も同じ円板に入り，継目も一致円板内にある．従って同一の函数鎖は $\eta$ の解析接続を定める．始点と終点は固定されているから初期芽及び終点芽は変わらない．
+\end{proof}
+% genron:end K-002347
+
+% genron:begin K-002348
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002345
+% genron:use K-002346
+% genron:use K-002347
+% genron:use K-001855
+% genron:use K-001856
+% genron:use K-000365
+% genron:use K-002114
+\begin{prop}[モノドロミー定理]
+道連結な開集合 $U$ の点 $a$ における芽 $g$ が，$a$ から始まる任意の道に沿って解析接続可能であると仮定する．二つの道 $\gamma,\eta$ が端点を固定したホモトピーで結ばれるならば，その終点の芽は一致する．特に $U$ が単連結ならば，$g$ を芽として持つ $U$ 全体の正則函数が一意に存在する．
+\end{prop}
+\begin{proof}
+端点固定ホモトピー $H:[0,1]^2\to U$ において $\gamma_s(t)=H(s,t)$ と置く．仮定から各 $\gamma_s$ に沿う解析接続が存在する．$H$ はコンパクトな正方形上で一様連続なので，任意の $s_0$ について $s$ が十分近ければ $\gamma_s$ と $\gamma_{s_0}$ の一様距離は前命題の $\varepsilon$ より小さい．従って終点の芽は $s$ について局所的に一定であり，区間の連結性によって一定である．
+単連結の場合，$a$ から任意の点 $b$ への二つの道は端点固定ホモトピーで結ばれる（基本群が自明であることと道の合成・逆向きの性質による）．従って $b$ で得られる芽 $g_b$ は道に依らない．その芽の値を $F(b)$ とする．$g_b$ の代表を小円板 $V$ 上の $h$ とすれば，$a$ から $b$ への道を $V$ 内の線分で延長することで，任意の $c\in V$ に対して $g_c=[h]_c$ を得る．従って $F|_V=h$ であり $F$ は正則である．一意性は一致の定理から従う．
+\end{proof}
+% genron:end K-002348
+
+% genron:begin K-002349
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001943
+% genron:use K-002109
+% genron:use K-000974
+% genron:use K-001935
+% genron:use K-001936
+\begin{prop}[零点のない函数の正則対数の存在]
+単連結な非空開集合 $U\subseteq\mathbb C$ 上の零点を持たない正則函数 $f$ に対し，ある正則函数 $G$ が存在して $E(G)=f$ となる．ここで $E(z)=\sum_{n\ge0}z^n/n!$ である．
+\end{prop}
+\begin{proof}
+$f'/f$ は $U$ 上正則である．\GenronRef{K-001943} によって原始函数 $H$ を取る．複素指数函数の微分及び加法公式から $(fE(-H))'=0$ である．$U$ は連結なのでこの函数は非零定数 $c$ である．$c=|c|(\cos\theta+i\sin\theta)$ と書き，$d=\log|c|+i\theta$ と置けば，指数函数の冪級数を偶数項・奇数項に分けることから $E(d)=c$ である．従って $G=H+d$ が求める函数である．
+\end{proof}
+% genron:end K-002349
+
+% genron:begin K-002350
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002345
+% genron:use K-002346
+% genron:use K-001941
+% genron:use K-001065
+% genron:use K-001061
+\begin{example}[対数の解析接続と経路依存性]
+$U=\mathbb C\setminus\{0\}$ とし，$1$ の近傍で $L(1)=0$ かつ $L'(z)=1/z$ となる正則函数の芽を取る．この芽を $\gamma(t)=e^{2\pi it}$ ($0\le t\le1$) に沿って解析接続すると終点での値は $2\pi i$ となる．従って初期芽とは異なる．
+\end{example}
+\begin{proof}
+各点の周りの原点を含まない円板では $1/z$ は原始函数を持つ．道を有限個の小区間に分け，各円板上の原始函数の加法定数を継目での値が一致するよう順次選ぶ．原始函数の差は共通小円板で定数なので，値の一致により芽も一致する．これで解析接続が得られる．線積分と原始函数の関係から終点値と始点値の差は
+\[
+\int_\gamma\frac{dz}{z}=\int_0^1 2\pi i\,dt=2\pi i
+\]
+である．定値道に沿う接続では終点値は零のままである．
+\end{proof}
+% genron:end K-002350

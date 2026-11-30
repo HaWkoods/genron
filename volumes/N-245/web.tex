@@ -1,0 +1,236 @@
+% Web専用初稿．2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．
+\section{Lie環}
+
+% genron:begin K-002368
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002173
+\begin{defn}[Lie環]
+実線形空間 $\mathfrak g$ 上の実双線形演算 $[\, ,\, ]:\mathfrak g\times\mathfrak g\to\mathfrak g$ が
+\[
+[X,X]=0,\qquad [X,[Y,Z]]+[Y,[Z,X]]+[Z,[X,Y]]=0
+\]
+を満たすとき，$\mathfrak g$ を Lie 環（実 Lie 代数）という．第二式を Jacobi の恒等式という．線形写像が括弧を保存するとき Lie 環の準同型という．部分空間が括弧について閉じているとき Lie 部分環という．
+\end{defn}
+% genron:end K-002368
+
+% genron:begin K-002369
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002368
+% genron:use K-000658
+\begin{example}[結合代数の交換子]
+実結合代数 $A$ は $[a,b]=ab-ba$ によって Lie 環となる．特に実正方行列の空間 $\operatorname{Mat}_n(\mathbb R)$ はこの括弧を持つ．
+\end{example}
+\begin{proof}
+双線形性及び交代性は積の双線形性から従う．$[a,[b,c]]=abc-acb-bca+cba$ であり，巡回置換による三式を加えれば全ての項が相殺される．
+\end{proof}
+% genron:end K-002369
+
+% genron:begin K-002370
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001931
+% genron:use K-001932
+% genron:use K-002165
+\begin{defn}[滑らかなLie群と左不変ベクトル場]
+以下では積及び逆元写像が $C^\infty$ 級である有限次元 Lie 群 $G$ を考え，単位元を $e$ とする．$L_g(h)=gh$ と置く．滑らかなベクトル場 $X$ が任意の $g,h\in G$ について
+\[
+T_hL_g(X_h)=X_{gh}
+\]
+を満たすとき左不変という．その全体を $\mathfrak X_L(G)$ と記す．
+\end{defn}
+% genron:end K-002370
+
+% genron:begin K-002371
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002370
+% genron:use K-001955
+% genron:use K-001954
+\begin{prop}[左不変ベクトル場の単位元での評価]
+評価写像 $\operatorname{ev}_e:\mathfrak X_L(G)\to T_eG$，$X\mapsto X_e$ は実線形同型である．逆写像は $v\mapsto X^v$，
+\[
+X^v_g=T_eL_g(v)
+\]
+によって与えられる．
+\end{prop}
+\begin{proof}
+左不変性に $h=e$ を代入すると上の表示が得られるから評価写像は単射である．逆に $v$ に対してこの式を定めると，積写像の第二変数の微分を単位元で取ったものであるから局所座標において $g$ について滑らかである．$L_k\circ L_g=L_{kg}$ と接写像の連鎖律により $T_g L_k(X^v_g)=X^v_{kg}$ である．$X^v_e=v$ であり線形性も従う．
+\end{proof}
+% genron:end K-002371
+
+% genron:begin K-002372
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002368
+% genron:use K-002370
+% genron:use K-002175
+% genron:use K-002173
+\begin{prop}[左不変ベクトル場の括弧]
+$X,Y\in\mathfrak X_L(G)$ ならば $[X,Y]\in\mathfrak X_L(G)$ である．従って $\mathfrak X_L(G)$ は Lie 環をなす．
+\end{prop}
+\begin{proof}
+任意の $g$ に対し $(L_g)_*X=X$，$(L_g)_*Y=Y$ である．微分同相による Lie 括弧の自然性から $(L_g)_*[X,Y]=[(L_g)_*X,(L_g)_*Y]=[X,Y]$ を得る．Lie 環の諸恒等式はベクトル場の Lie 括弧の恒等式から従う．
+\end{proof}
+% genron:end K-002372
+
+% genron:begin K-002373
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002371
+% genron:use K-002372
+\begin{defn}[Lie群のLie環]
+滑らかな Lie 群 $G$ の単位元での接空間 $T_eG$ に
+\[
+[v,w]=[X^v,X^w]_e
+\]
+によって括弧を定めた Lie 環を $\mathfrak g$ と記す．評価写像の線形同型と左不変ベクトル場の括弧の閉性により，これは Lie 環であり，$\dim\mathfrak g=\dim G$ である．
+\end{defn}
+% genron:end K-002373
+
+% genron:begin K-002374
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002373
+% genron:use K-002174
+% genron:use K-001955
+% genron:use K-001934
+\begin{prop}[Lie群準同型の微分]
+滑らかな Lie 群準同型 $\Phi:G\to H$ に対し，$T_e\Phi:\mathfrak g\to\mathfrak h$ は Lie 環の準同型である．また合成と恒等写像を保存する．
+\end{prop}
+\begin{proof}
+$\Phi\circ L_g=L_{\Phi(g)}\circ\Phi$ を単位元で微分すると
+\[
+T_g\Phi(X^v_g)=T_{e_H}L_{\Phi(g)}(T_e\Phi(v))
+\]
+を得る．従って $X^v$ と $X^{T_e\Phi(v)}$ は $\Phi$ に関係する．$w$ についても同様であるから，写像に関係するベクトル場の括弧の性質を適用し，単位元で評価すれば括弧の保存が従う．合成及び恒等写像に関する主張は接写像の連鎖律による．
+\end{proof}
+% genron:end K-002374
+
+% genron:begin K-002375
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002369
+% genron:use K-002371
+% genron:use K-002373
+% genron:use K-001933
+% genron:use K-002172
+\begin{prop}[一般線形群のLie環]
+$\operatorname{GL}_n(\mathbb R)$ の Lie 環は $\operatorname{Mat}_n(\mathbb R)$ であり，Lie 括弧は $[A,B]=AB-BA$ である．
+\end{prop}
+\begin{proof}
+一般線形群は行列空間の開部分集合なので単位行列での接空間は行列空間と同一視される．積は行列成分の多項式，逆元は余因子と行列式の商であり，滑らかである．$T_I L_g(A)=gA$ なので $X^A(g)=gA$ である．通常の座標で Lie 括弧は $DY(X)-DX(Y)$ と表される．$D X^A_g(C)=CA$，$D X^B_g(C)=CB$ であるから
+\[
+[X^A,X^B](g)=(gA)B-(gB)A=g(AB-BA)
+\]
+となる．$g=I$ を代入すればよい．
+\end{proof}
+% genron:end K-002375
+
+% genron:begin K-002376
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002373
+% genron:use K-002374
+% genron:use K-001932
+\begin{prop}[随伴表現]
+$c_g(h)=ghg^{-1}$ と置く．$\operatorname{Ad}_g=T_e c_g:\mathfrak g\to\mathfrak g$ は Lie 環の自己同型であり，
+\[
+\operatorname{Ad}_{gh}=\operatorname{Ad}_g\operatorname{Ad}_h
+\]
+である．この対応 $G\to\operatorname{GL}(\mathfrak g)$ は滑らかな群準同型である．
+\end{prop}
+\begin{proof}
+$c_g$ は滑らかな群自己同型であり，$c_g^{-1}=c_{g^{-1}}$ である．Lie 群準同型の微分の性質により $\operatorname{Ad}_g$ は Lie 環の自己同型である．$c_{gh}=c_g\circ c_h$ から乗法性を得る．写像 $(g,h)\mapsto ghg^{-1}$ は滑らかであり，第二変数の微分を $h=e$ で取った係数は $g$ について滑らかである．従って対応は行列空間への滑らかな写像であり，その値は可逆行列に含まれる．
+\end{proof}
+% genron:end K-002376
+
+% genron:begin K-002377
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002371
+% genron:use K-002373
+% genron:use K-002171
+% genron:use K-001079
+\begin{prop}[可換Lie群のLie環]
+滑らかな可換 Lie 群の Lie 環の括弧は恒等的に零である．
+\end{prop}
+\begin{proof}
+任意の $v,w\in T_eG$ に対し $a(0)=b(0)=e$，$a'(0)=v$，$b'(0)=w$ となる滑らかな局所曲線を取る．滑らかな局所函数 $f$ に対して $F(s,t)=f(ga(s)b(t))$ と置く．左不変性により $X^v(X^wf)(g)=\partial_s\partial_t F(0,0)$ である．可換性から $ga(s)b(t)=gb(t)a(s)$ であり，逆順の作用は $\partial_t\partial_s F(0,0)$ に等しい．混合偏導函数の対称性からこれらは一致するので $[X^v,X^w]f=0$ である．従って括弧は零である．
+\end{proof}
+% genron:end K-002377
+
+% genron:begin K-002378
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002368
+% genron:use K-002369
+% genron:use K-002375
+% genron:use K-000658
+\begin{example}[三次元回転の無限小生成元]
+三次の実歪対称行列全体は交換子に関して Lie 部分環となる．$E_{ij}$ を行列単位とし
+\[
+A=E_{32}-E_{23},\quad B=E_{13}-E_{31},\quad C=E_{21}-E_{12}
+\]
+と置けば $[A,B]=C$，$[B,C]=A$，$[C,A]=B$ である．
+\end{example}
+\begin{proof}
+歪対称な $X,Y$ について $(XY-YX)^T=YX-XY$ であるから閉性が成立する．行列単位の積 $E_{ij}E_{kl}=\delta_{jk}E_{il}$ を用いて三つの括弧を計算すれば所要の等式となる．
+\end{proof}
+% genron:end K-002378

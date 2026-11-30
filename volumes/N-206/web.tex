@@ -1,0 +1,226 @@
+% Web専用初稿．2026-12-01 初稿・数学的自己点検．A Course in Functional Analysis を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．
+\section{Plancherelの定理}
+
+% genron:begin K-002351
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000932
+% genron:use K-000935
+% genron:use K-000858
+\begin{prop}[可積分かつ二乗可積分な函数の稠密性]
+$D=L^1(\mathbb R^n)\cap L^2(\mathbb R^n)$ は $L^2(\mathbb R^n)$ の稠密線形部分空間である．
+\end{prop}
+\begin{proof}
+$f\in L^2$ に対して $f_m=f\mathbf1_{\{|x|\le m,\ |f|\le m\}}$ と置く．$f_m$ は有界で有界な台を持つから $D$ に属する．$|f-f_m|^2\le |f|^2$ であり，$f$ はほとんど至る所有限なので優収束定理から $\|f-f_m\|_2\to0$ となる．
+\end{proof}
+% genron:end K-002351
+
+% genron:begin K-002352
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002351
+% genron:use K-002122
+% genron:use K-001020
+% genron:use K-000935
+\begin{prop}[二乗平均における平行移動の連続性]
+任意の $f\in L^2(\mathbb R^n)$ に対し $\|\tau_h f-f\|_2\to0$ ($h\to0$) である．
+\end{prop}
+\begin{proof}
+有界で有界な台を持つ函数 $g$ について，$|\tau_h g-g|\le2\|g\|_\infty$ より
+\[
+\|\tau_hg-g\|_2^2\le2\|g\|_\infty\|\tau_hg-g\|_1\longrightarrow0
+\]
+である．一般の $f$ は前命題の切断によりこのような $g$ で近似できる．平行移動は Lebesgue 測度の不変性により $L^2$ の等長写像なので
+\[
+\|\tau_hf-f\|_2\le2\|f-g\|_2+\|\tau_hg-g\|_2
+\]
+となる．近似誤差を任意に小さく取ればよい．
+\end{proof}
+% genron:end K-002352
+
+% genron:begin K-002353
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002352
+% genron:use K-002127
+% genron:use K-000900
+% genron:use K-000933
+% genron:use K-000858
+\begin{prop}[Gauss核の二乗平均近似]
+$G_t(x)=t^{-n/2}e^{-\pi|x|^2/t}$ ($t>0$) とする．$f\in L^2$ について畳込みはほとんど至る所定義され，
+\[
+\|G_t*f\|_2\le\|f\|_2,\qquad \|G_t*f-f\|_2\longrightarrow0\quad(t\downarrow0).
+\]
+\end{prop}
+\begin{proof}
+Tonelli の定理から $\iint G_t(y)|f(x-y)|^2\,dy\,dx=\|f\|_2^2$ である．$\int G_t=1$ なので Cauchy–Schwarz の不等式によって畳込みの絶対可積分性がほとんど至る所成立し，$|G_t*f(x)|^2\le\int G_t(y)|f(x-y)|^2\,dy$ を得る．積分して第一不等式を得る．同様に
+\[
+\|G_t*f-f\|_2^2\le\int G_t(y)\|\tau_y f-f\|_2^2\,dy .
+\]
+前命題により原点の十分小さい近傍で右辺のノルムは任意に小さくできる．その外ではノルムの二乗は $4\|f\|_2^2$ 以下である．変数変換 $y=\sqrt t\,u$ により任意の $\delta>0$ について $\int_{|y|\ge\delta}G_t(y)\,dy\to0$ となるから第二の主張が従う．
+\end{proof}
+% genron:end K-002353
+
+% genron:begin K-002354
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002353
+% genron:use K-002120
+% genron:use K-002127
+% genron:use K-000901
+% genron:use K-000784
+% genron:use K-000933
+\begin{prop}[Plancherelの等式（共通定義域）]
+$f\in D$ なら通常の Fourier 変換 $\widehat f$ は $L^2$ に属し，
+\[
+\int_{\mathbb R^n}|\widehat f(\xi)|^2\,d\xi=\int_{\mathbb R^n}|f(x)|^2\,dx
+\]
+である．逆向きの Fourier 変換についても同じ等式が成り立つ．
+\end{prop}
+\begin{proof}
+$t>0$ とする．Gauss函数の Fourier 変換の公式及び Fubini の定理から
+\[
+\begin{aligned}
+\int e^{-\pi t|\xi|^2}|\widehat f(\xi)|^2\,d\xi
+&=\iint f(x)\overline{f(y)}G_t(y-x)\,dx\,dy\\
+&=\int (G_t*f)(y)\overline{f(y)}\,dy .
+\end{aligned}
+\]
+積分順序の交換は，三重積分の絶対値の積分が $\|f\|_1^2\int e^{-\pi t|\xi|^2}\,d\xi<\infty$ であることから正当化される．右辺は前命題及び Cauchy–Schwarz の不等式により $\|f\|_2^2$ に収束する．左辺は $t=1/m$ として単調収束定理を適用すれば $\int|\widehat f|^2$ に収束する．逆向きの変換は $\check f(\xi)=\widehat f(-\xi)$ であり同じノルムを持つ．
+\end{proof}
+% genron:end K-002354
+
+% genron:begin K-002355
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002351
+% genron:use K-002354
+% genron:use K-000936
+\begin{defn}[二乗可積分函数のFourier変換]
+$f\in L^2(\mathbb R^n)$ に対し，$D$ の函数列 $f_m$ で $\|f_m-f\|_2\to0$ となるものを取り，
+\[
+\mathcal F_2 f=\lim_{m\to\infty}\widehat f_m\quad\text{（$L^2$ における極限）}
+\]
+と定める．逆向きの変換 $\mathcal G_2$ も同様に $\check f_m$ の極限で定める．
+\end{defn}
+% genron:end K-002355
+
+% genron:begin K-002356
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002351
+% genron:use K-002354
+% genron:use K-002355
+% genron:use K-000936
+\begin{prop}[等長延長の存在と一意性]
+$\mathcal F_2,\mathcal G_2$ は良定義な複素線形等長写像 $L^2\to L^2$ であり，$D$ 上の各通常変換の唯一の連続延長である．
+\end{prop}
+\begin{proof}
+近似列の変換は前の等式から Cauchy 列であり，$L^2$ の完備性によって極限を持つ．二つの近似列の差は零に収束するから，変換後の差も零に収束し，極限は選択に依らない．線形性及びノルム保存性は近似列での対応する性質を極限に移して得る．一意性は $D$ の稠密性から従う．
+\end{proof}
+% genron:end K-002356
+
+% genron:begin K-002357
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002356
+% genron:use K-000874
+% genron:use K-000875
+% genron:use K-000907
+% genron:use K-000901
+% genron:use K-002120
+% genron:use K-001020
+\begin{prop}[Plancherelの定理と反転]
+$\mathcal F_2$ は $L^2(\mathbb R^n)$ 上のユニタリ作用素（全射線形内積保存写像）であり，
+\[
+\mathcal F_2^{-1}=\mathcal G_2=\mathcal F_2^*,\qquad
+\langle\mathcal F_2f,\mathcal F_2g\rangle=\langle f,g\rangle .
+\]
+また $\mathcal F_2^2 f(x)=f(-x)$ がほとんど至る所成立する．
+\end{prop}
+\begin{proof}
+$f,g\in D$ に対し Fubini により $\langle\widehat f,g\rangle=\langle f,\check g\rangle$ である．絶対積分は $\|f\|_1\|g\|_1$ 以下である．等長性と稠密性により全ての $f,g\in L^2$ に拡張され，$\mathcal F_2^*=\mathcal G_2$ となる．線形等長写像は偏極公式により内積を保存するので $\mathcal G_2\mathcal F_2=I$ である．同様に $\mathcal G_2$ も等長写像であることから $\mathcal F_2\mathcal G_2=I$ を得る．反転 $Rf(x)=f(-x)$ は等長写像であり，$D$ 上では $\check f=R\widehat f$ である．連続性により $\mathcal G_2=R\mathcal F_2$ が成立し，$I=\mathcal G_2\mathcal F_2=R\mathcal F_2^2$ から最後の等式が従う．
+\end{proof}
+% genron:end K-002357
+
+% genron:begin K-002358
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002354
+% genron:use K-002356
+% genron:use K-002357
+% genron:use K-000933
+% genron:use K-000858
+\begin{prop}[周波数切断による二乗平均反転]
+$f\in L^2$，$h=\mathcal F_2 f$ とし $h_R=h\mathbf1_{\{|\xi|\le R\}}$ と置く．
+\[
+f_R(x)=\int_{|\xi|\le R}h(\xi)e^{2\pi i x\cdot\xi}\,d\xi
+\]
+は $L^2$ に属し，$\|f_R-f\|_2\to0$ ($R\to\infty$) である．
+\end{prop}
+\begin{proof}
+有限測度の球上で Cauchy–Schwarz の不等式を適用すれば $h_R\in D$ である．優収束定理から $h_R\to h$ が $L^2$ で成立する．$f_R=\mathcal G_2 h_R$ であるから等長性と反転公式により $\|f_R-f\|_2=\|h_R-h\|_2\to0$ となる．この主張は各点収束を要求しない．
+\end{proof}
+% genron:end K-002358
+
+% genron:begin K-002359
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002354
+% genron:use K-002132
+\begin{example}[sinc函数の二乗積分]
+次の積分が成立する．
+\[
+\int_{\mathbb R}\left(\frac{\sin(\pi\xi)}{\pi\xi}\right)^2\,d\xi=1
+\]
+（原点での値は $1$ とする）．
+\end{example}
+\begin{proof}
+$f=\mathbf1_{[-1/2,1/2]}$ は $D$ に属し $\|f\|_2^2=1$ である．\GenronRef{K-002132} の Fourier 変換に Plancherel の等式を適用すればよい．通常の変換が $L^1$ に属さなくても，二乗平均の理論は適用できる．
+\end{proof}
+% genron:end K-002359

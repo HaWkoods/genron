@@ -1,0 +1,259 @@
+% Web専用初稿．2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．
+\section{Lagrange力学}
+
+% genron:begin K-002312
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002029
+% genron:use K-001926
+% genron:use K-002206
+\begin{defn}[配置空間とLagrange函数]
+滑らかな有限次元多様体 $Q$ を配置空間とし，その接束を $TQ$ とする．開区間 $I\subseteq\mathbb R$ に対する滑らかな実函数 $L:I\times TQ\to\mathbb R$ を Lagrange 函数という．$[a,b]\subset I$ 上の $C^1$ 級曲線 $q$ に対し
+\[
+S(q)=\int_a^b L(t,q(t),\dot q(t))\,dt
+\]
+を作用という．局所座標では $(q^1,\ldots,q^d,v^1,\ldots,v^d)$ を接束の座標とし，曲線に沿って $v^i=\dot q^i$ とする．
+\end{defn}
+% genron:end K-002312
+
+% genron:begin K-002313
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002312
+\begin{defn}[固定端点変分と停留曲線]
+$C^2$ 級曲線 $q:[a,b]\to Q$ に対し，$(-\varepsilon,\varepsilon)\times[a,b]$ 上の $C^2$ 級写像 $c$ で
+\[
+c(0,t)=q(t),\qquad c(s,a)=q(a),\quad c(s,b)=q(b)
+\]
+を満たすものを固定端点変分という．全てのそのような変分について $\left.\frac{d}{ds}S(c(s,\cdot))\right|_{s=0}=0$ が成立するとき $q$ を停留曲線という．
+\end{defn}
+% genron:end K-002313
+
+% genron:begin K-002314
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002312
+% genron:use K-002313
+% genron:use K-001927
+% genron:use K-001008
+% genron:use K-000896
+% genron:use K-001079
+\begin{prop}[作用の第一変分]
+曲線と変分が一つの座標近傍に含まれるとし，$h^i(t)=\partial_s c^i(0,t)$ と置く．このとき
+\[
+\left.\frac{d}{ds}S(c(s,\cdot))\right|_{s=0}
+=\int_a^b\sum_i(L_{q^i}h^i+L_{v^i}\dot h^i)\,dt
+=\int_a^b\sum_i\left(L_{q^i}-\frac{d}{dt}L_{v^i}\right)h^i\,dt.
+\]
+各偏導函数は $(t,q(t),\dot q(t))$ で評価する．
+\end{prop}
+\begin{proof}
+連鎖律により被積分函数の $s$ に関する偏導函数が第一式の被積分函数に等しい．積分区間はコンパクトであり，偏導函数が連続なので積分の下で微分できる．$h^i(a)=h^i(b)=0$ であるから各項を部分積分して第二式を得る．
+\end{proof}
+% genron:end K-002314
+
+% genron:begin K-002315
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002313
+% genron:use K-002314
+% genron:use K-001928
+% genron:use K-002167
+% genron:use K-001955
+\begin{prop}[Euler–Lagrange方程式]
+$C^2$ 級曲線 $q$ が作用の停留曲線であるための必要十分条件は，各局所座標において
+\[
+\frac{d}{dt}L_{v^i}(t,q,\dot q)=L_{q^i}(t,q,\dot q)
+\qquad (1\le i\le d)
+\]
+を満たすことである．
+\end{prop}
+\begin{proof}
+必要性について，任意の内点の近傍に曲線像が一つの座標近傍に入る閉小区間を選ぶ．一つの成分だけが非零で，その小区間の内部にコンパクト台を持つ滑らかな函数 $h$ を座標に加える変分を作る．十分小さい変分幅なら曲線像は座標内にあり，区間の外で元の曲線と一致する．第一変分の公式から各成分の Euler–Lagrange 残差と任意の $h$ との積分が零となる．残差は連続であるから，もし非零なら同符号となる小区間に非負の滑らかな切断函数を取って矛盾を得る．
+十分性については $[a,b]$ を有限個の小区間に分け，各区間の曲線像が一つの座標近傍に含まれるようにする．変分幅を小さくすれば各区間の変分も同じ座標内にある．第一変分を区間ごとに部分積分すれば内部の積分項は消え，端点項 $\sum_i L_{v^i}h^i$ だけが残る．これは接空間における速度方向の微分を変分ベクトルに作用させた値であり，連鎖律により座標に依らない．隣接区間の端点項は相殺され，全体の端点では変分ベクトルが零なので第一変分は零となる．
+\end{proof}
+% genron:end K-002315
+
+% genron:begin K-002316
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002312
+% genron:use K-002315
+% genron:use K-001079
+% genron:use K-000896
+\begin{prop}[Euler–Lagrange残差の座標変換]
+座標変換 $q^i=q^i(y)$ のもとで $\widetilde L(t,y,w)=L(t,q(y),Dq(y)w)$ とする．曲線に沿う残差を $E_i=L_{q^i}-\frac d{dt}L_{v^i}$，$\widetilde E_j=\widetilde L_{y^j}-\frac d{dt}\widetilde L_{w^j}$ とすると
+\[
+\widetilde E_j=\sum_i E_i\,\frac{\partial q^i}{\partial y^j}.
+\]
+\end{prop}
+\begin{proof}
+$v^i=\sum_k q^i_{y^k}w^k$ であるから $\widetilde L_{w^j}=\sum_i L_{v^i}q^i_{y^j}$ 及び $\widetilde L_{y^j}=\sum_i L_{q^i}q^i_{y^j}+\sum_{i,k}L_{v^i}q^i_{y^jy^k}w^k$ となる．前者を時間微分して後者から引けば，混合偏導函数の対称性により二階微分項が相殺される．
+\end{proof}
+% genron:end K-002316
+
+% genron:begin K-002317
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002315
+% genron:use K-000896
+\begin{prop}[正則Lagrange函数の運動方程式]
+速度に関する Hess 行列 $W=(L_{v^iv^j})$ が可逆な点の近傍では Euler–Lagrange 方程式を二階の常微分方程式
+\[
+\ddot q=W^{-1}b,\qquad b_i=L_{q^i}-L_{v^it}-\sum_j L_{v^iq^j}\dot q^j
+\]
+と書ける．
+\end{prop}
+\begin{proof}
+連鎖律によって $\frac d{dt}L_{v^i}=L_{v^it}+\sum_j L_{v^iq^j}\dot q^j+\sum_j W_{ij}\ddot q^j$ と展開する．可逆性は開条件であり，逆行列の成分は行列式と余因子による表示から滑らかである．
+\end{proof}
+% genron:end K-002317
+
+% genron:begin K-002318
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002312
+% genron:use K-002316
+% genron:use K-002030
+\begin{defn}[一般化運動量とエネルギー]
+局所座標で $p_i=L_{v^i}$ を一般化運動量の成分とする．
+\[
+\mathcal E(t,q,v)=\sum_i v^ip_i-L(t,q,v)
+\]
+をエネルギー函数という．速度方向の微分 $p$ は余接ベクトルであり，$\sum_i v^ip_i=p(v)$ であるから $\mathcal E$ は座標に依らない．
+\end{defn}
+% genron:end K-002318
+
+% genron:begin K-002319
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002315
+% genron:use K-002318
+% genron:use K-000896
+\begin{prop}[循環座標とエネルギーの保存]
+Euler–Lagrange 方程式の解に沿って $\dot p_i=L_{q^i}$ であり，
+\[
+\frac d{dt}\mathcal E(t,q,\dot q)=-L_t(t,q,\dot q)
+\]
+が成立する．特に $L$ が $q^i$ に陽に依存しなければ $p_i$ はその座標近傍内で保存され，$L$ が時刻に陽に依存しなければ $\mathcal E$ は保存される．
+\end{prop}
+\begin{proof}
+第一式は運動方程式そのものである．積及び連鎖律によって
+\[
+\frac d{dt}(v^ip_i-L)=\sum_i \dot v^ip_i+\sum_i v^i\dot p_i-L_t-\sum_i L_{q^i}v^i-\sum_i L_{v^i}\dot v^i
+\]
+（左辺の $v^ip_i$ は $i$ についての総和）である．$p_i=L_{v^i}$ と運動方程式を代入すれば主張を得る．
+\end{proof}
+% genron:end K-002319
+
+% genron:begin K-002320
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002315
+% genron:use K-002317
+% genron:use K-002318
+% genron:use K-002319
+% genron:use K-002206
+% genron:use K-002208
+\begin{prop}[自然なLagrange函数]
+Riemann多様体 $(Q,g)$ と滑らかなポテンシャル $V:Q\to\mathbb R$ に対し
+\[
+L(q,v)=\tfrac12 g_q(v,v)-V(q)
+\]
+とする．この函数は速度に関して正則であり，停留曲線のエネルギーは $\tfrac12 g_q(\dot q,\dot q)+V(q)$ である．座標での運動方程式は
+\[
+\sum_j g_{ij}\ddot q^j+
+\tfrac12\sum_{j,k}(\partial_jg_{ik}+\partial_kg_{ij}-\partial_i g_{jk})\dot q^j\dot q^k
+=-\partial_i V
+\]
+となる．
+\end{prop}
+\begin{proof}
+$p_i=\sum_jg_{ij}v^j$，$W_{ij}=g_{ij}$ であり，正定値性から可逆である．$L_{q^i}=\tfrac12\sum_{j,k}\partial_i g_{jk}v^jv^k-\partial_iV$ である．$\dot p_i$ を展開し，速度の二次項について添字 $j,k$ を対称化すれば運動方程式を得る．エネルギー函数の表示と時間に依存しないことから保存則も従う．
+\end{proof}
+% genron:end K-002320
+
+% genron:begin K-002321
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002320
+\begin{example}[Euclid空間の保存力とNewton方程式]
+$Q=\mathbb R^d$，$g=m\langle\cdot,\cdot\rangle$ ($m>0$) とする．自然な Lagrange 函数の運動方程式は $m\ddot q=-\nabla V(q)$ であり，$\frac m2\|\dot q\|^2+V(q)$ は保存される．
+\end{example}
+\begin{proof}
+座標に関して $g_{ij}=m\delta_{ij}$ であるから計量成分の偏導函数は零である．従って自然な Lagrange 函数の運動方程式と保存則に代入すればよい．
+\end{proof}
+% genron:end K-002321
+
+% genron:begin K-002322
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002315
+% genron:use K-002319
+% genron:use K-002320
+\begin{example}[単振子の方程式]
+質量 $m>0$，長さ $\ell>0$，重力加速度 $g_0>0$ の平面単振子を，下向き鉛直線からの角度 $\theta$ で表す．Lagrange 函数
+\[
+L(\theta,\dot\theta)=\tfrac12m\ell^2\dot\theta^2-mg_0\ell(1-\cos\theta)
+\]
+の運動方程式は $\ddot\theta+(g_0/\ell)\sin\theta=0$ であり，$\frac12m\ell^2\dot\theta^2+mg_0\ell(1-\cos\theta)$ は保存される．
+\end{example}
+\begin{proof}
+$L_{\dot\theta}=m\ell^2\dot\theta$，$L_\theta=-mg_0\ell\sin\theta$ であるから運動方程式が従う．エネルギーの保存は $L_t=0$ による．角度は局所座標だが，計量とポテンシャルは円周全体で定義されており，エネルギーの表示は全体で意味を持つ．
+\end{proof}
+% genron:end K-002322

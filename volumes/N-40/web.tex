@@ -1,0 +1,265 @@
+% Web専用初稿．2026-12-01 初稿・数学的自己点検．NIST DLMF §1.16(i),(ii),(iii),(iv),(vi) の定義・標準例を照合．所蔵文献の検索は実施したが本文照合なし．独立査読・正式CLI検証未了．
+\section{試験函数と分布}
+
+% genron:begin K-002299
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000921
+% genron:use K-001958
+% genron:use K-001957
+\begin{defn}[試験函数と試験函数列の収束]
+$\Omega\subseteq\mathbb R^n$ を開集合とする．
+\[
+\mathcal D(\Omega)=C_c^\infty(\Omega;\mathbb C),\qquad
+\mathcal D_K=\{\varphi\in\mathcal D(\Omega):\operatorname{supp}\varphi\subseteq K\}
+\]
+と置く．ここで $K\subseteq\Omega$ はコンパクトとする．多重指数 $\alpha$ に対し $\partial^\alpha$ は対応する偏導函数とし，
+\[
+p_{K,m}(\varphi)=\max_{|\alpha|\le m}\sup_{x\in K}|\partial^\alpha\varphi(x)|
+\]
+とする（$K=\varnothing$ なら零とする）．$\varphi_j\to\varphi$ とは，共通の $K$ にすべての台が含まれ，任意の $m\ge0$ について $p_{K,m}(\varphi_j-\varphi)\to0$ となることをいう．
+\end{defn}
+% genron:end K-002299
+
+% genron:begin K-002300
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002299
+\begin{defn}[分布]
+$\mathcal D(\Omega)$ 上の複素線形汎函数 $T$ であって，試験函数列 $\varphi_j\to0$ に対して $T(\varphi_j)\to0$ を満たすものを分布という．全分布の空間を $\mathcal D'(\Omega)$ とし，作用を $\langle T,\varphi\rangle$ と記す．この対は複素双線形の規約を採用する．
+\end{defn}
+% genron:end K-002300
+
+% genron:begin K-002301
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002299
+% genron:use K-002300
+\begin{prop}[分布の局所有限階数評価]
+複素線形汎函数 $T$ が分布であるための必要十分条件は，任意のコンパクト集合 $K\subseteq\Omega$ に対してある $C\ge0$ と整数 $m\ge0$ が存在し，
+\[
+|\langle T,\varphi\rangle|\le C p_{K,m}(\varphi)\qquad(\varphi\in\mathcal D_K)
+\]
+を満たすことである．
+\end{prop}
+\begin{proof}
+この評価があれば試験函数列の収束から直ちに連続性が従う．逆に，ある $K$ で評価が存在しなければ，各 $j\ge1$ について $|\langle T,\psi_j\rangle|>j p_{K,j}(\psi_j)$ となる $\psi_j\in\mathcal D_K$ を取れる．$\varphi_j=\psi_j/\langle T,\psi_j\rangle$ とおけば $T(\varphi_j)=1$ であり，固定した $m$ に対し $j\ge m$ なら $p_{K,m}(\varphi_j)\le p_{K,j}(\varphi_j)<1/j$ となる．従って $\varphi_j\to0$ となって連続性に反する．
+\end{proof}
+% genron:end K-002301
+
+% genron:begin K-002302
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002301
+% genron:use K-002120
+% genron:use K-002122
+\begin{prop}[局所可積分函数の定める分布]
+$f$ を $\Omega$ 上の複素局所 Lebesgue 可積分函数とする．
+\[
+\langle T_f,\varphi\rangle=\int_\Omega f(x)\varphi(x)\,dx
+\]
+は分布を定める．ほとんど至る所等しい函数は同じ分布を定める．
+\end{prop}
+\begin{proof}
+台が $K$ に含まれるとき積は可積分であり，$|T_f(\varphi)|\le (\int_K|f|)p_{K,0}(\varphi)$ を得る．線形性と有限階数評価によって分布である．零集合上の変更は積分を変えない．
+\end{proof}
+% genron:end K-002302
+
+% genron:begin K-002303
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002301
+\begin{defn}[Dirac分布]
+$a\in\Omega$ に対して $\langle\delta_a,\varphi\rangle=\varphi(a)$ と定める．これは分布である．実際，$a\in K$ のとき絶対値は $p_{K,0}(\varphi)$ 以下であり，$a\notin K$ のときは零である．
+\end{defn}
+% genron:end K-002303
+
+% genron:begin K-002304
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002302
+% genron:use K-002303
+% genron:use K-002167
+% genron:use K-000858
+% genron:use K-001021
+\begin{prop}[Dirac分布の非正則性]
+$\delta_a$ はいかなる局所可積分函数 $f$ によっても $T_f$ と表示できない．
+\end{prop}
+\begin{proof}
+$a$ を中心とする閉球 $\overline B(a,r)\subseteq\Omega$ を取り，$0\le\chi\le1$，$\chi(a)=1$，$\operatorname{supp}\chi\subseteq B(a,r)$ となる滑らかな切断函数を選ぶ．$\chi_j(x)=\chi(a+j(x-a))$ とすれば $\chi_j(a)=1$ であり，台は半径 $r/j$ の球内にある．もし $\delta_a=T_f$ なら
+\[
+1=|T_f(\chi_j)|\le\int_{\overline B(a,r/j)}|f(x)|\,dx\longrightarrow0
+\]
+となる．最後の極限は $f$ の局所可積分性と Lebesgue の優収束定理（単点は零集合）による．矛盾である．
+\end{proof}
+% genron:end K-002304
+
+% genron:begin K-002305
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002299
+% genron:use K-002301
+\begin{defn}[分布微分]
+$T\in\mathcal D'(\Omega)$ と多重指数 $\alpha$ に対して
+\[
+\langle\partial^\alpha T,\varphi\rangle
+=(-1)^{|\alpha|}\langle T,\partial^\alpha\varphi\rangle
+\]
+と定める．これは分布である．実際，$\operatorname{supp}\partial^\alpha\varphi\subseteq\operatorname{supp}\varphi$ であり，有限階数評価は $p_{K,m+|\alpha|}$ によって得られる．
+\end{defn}
+% genron:end K-002305
+
+% genron:begin K-002306
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002302
+% genron:use K-002305
+% genron:use K-002167
+% genron:use K-000901
+% genron:use K-001008
+\begin{prop}[古典微分と分布微分の一致]
+$f\in C^k(\Omega)$，$|\alpha|\le k$ ならば $\partial^\alpha T_f=T_{\partial^\alpha f}$ である．
+\end{prop}
+\begin{proof}
+一階偏微分について，$\varphi$ の台の近傍で $1$ となる滑らかなコンパクト台函数 $\chi$ を取る．具体的には台の各点に対する局所切断函数の有限族 $\chi_i$ を選び，$\chi=1-\prod_i(1-\chi_i)$ とすればよい．$\chi f$ と $\varphi$ を $\mathbb R^n$ 上に零延長し，Fubini の定理と一変数の部分積分を適用すれば $\int f\,\partial_i\varphi=-\int(\partial_i f)\varphi$ を得る．切断函数は台の近傍で恒等的に $1$ なので余分な項は消える．反復すれば多重指数の場合が従う．
+\end{proof}
+% genron:end K-002306
+
+% genron:begin K-002307
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002305
+% genron:use K-001079
+\begin{prop}[分布微分の可換性]
+任意の分布 $T$ と多重指数 $\alpha,\beta$ について $\partial^\alpha\partial^\beta T=\partial^{\alpha+\beta}T$ が成立する．
+\end{prop}
+\begin{proof}
+任意の試験函数に作用させると左辺は $(-1)^{|\alpha|+|\beta|}\langle T,\partial^\beta\partial^\alpha\varphi\rangle$ となる．試験函数は滑らかであり偏微分の順序を交換できるから右辺と一致する．
+\end{proof}
+% genron:end K-002307
+
+% genron:begin K-002308
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002301
+% genron:use K-002305
+\begin{prop}[滑らかな函数と分布の積]
+$g\in C^\infty(\Omega)$ に対し $\langle gT,\varphi\rangle=\langle T,g\varphi\rangle$ と定めると分布を得る．また
+\[
+\partial_i(gT)=(\partial_i g)T+g\partial_iT
+\]
+である．
+\end{prop}
+\begin{proof}
+積 $g\varphi$ の台は $\varphi$ の台に含まれ，積の微分公式と $g$ の導函数のコンパクト集合上の有界性によって $p_{K,m}(g\varphi)\le C' p_{K,m}(\varphi)$ を得る．従って有限階数評価を満たす．さらに
+\[
+\langle g\partial_iT,\varphi\rangle
+=-\langle T,(\partial_i g)\varphi+g\partial_i\varphi\rangle
+\]
+であるから右辺の第一項を移項して所要の等式を得る．
+\end{proof}
+% genron:end K-002308
+
+% genron:begin K-002309
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002302
+% genron:use K-002303
+% genron:use K-002305
+% genron:use K-002306
+% genron:use K-001008
+\begin{example}[階段函数とDirac分布]
+$\mathbb R$ 上の階段函数 $H(x)=1$ ($x>0$)，$H(x)=0$ ($x<0$) の分布微分は $\partial T_H=\delta_0$ である．$H(0)$ の値は任意でよい．さらに $\partial^2T_{|x|}=2\delta_0$ である．
+\end{example}
+\begin{proof}
+試験函数の台が有界であるので $-\int_0^\infty\varphi'(x)\,dx=\varphi(0)$ である．$|x|$ について原点で積分を分けて部分積分すると $\partial T_{|x|}=T_{2H-1}$ を得る．定数函数の分布微分は零であるから第二式が従う．
+\end{proof}
+% genron:end K-002309
+
+% genron:begin K-002310
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002300
+\begin{defn}[分布の弱収束]
+分布列 $(T_j)$ が分布 $T$ に弱収束するとは，すべての $\varphi\in\mathcal D(\Omega)$ に対して $\langle T_j,\varphi\rangle\to\langle T,\varphi\rangle$ となることをいう．
+\end{defn}
+% genron:end K-002310
+
+% genron:begin K-002311
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002305
+% genron:use K-002308
+% genron:use K-002310
+\begin{prop}[分布微分の弱収束保存]
+$T_j\to T$ が分布の弱収束ならば $\partial^\alpha T_j\to\partial^\alpha T$ であり，任意の滑らかな $g$ に対して $gT_j\to gT$ である．
+\end{prop}
+\begin{proof}
+$\partial^\alpha\varphi$ と $g\varphi$ が再び試験函数であるから，分布微分及び積の定義に従って弱収束を適用する．
+\end{proof}
+% genron:end K-002311

@@ -1,0 +1,147 @@
+% 2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．
+% 所蔵 Lie 群文献の検索を実施．指数写像の滑らかさのため変分方程式ノートを計画上の前提に追加．
+\section{指数写像}
+
+% genron:begin K-002456
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002370
+% genron:use K-002373
+% genron:use K-001934
+\begin{defn}[一径数部分群]
+滑らかな Lie 群 $G$ に対し，滑らかな群準同型 $\gamma:(\mathbb R,+)\to G$ を一径数部分群という．その初速度を $\gamma'(0)\in\mathfrak g=T_eG$ とする．
+\end{defn}
+% genron:end K-002456
+
+% genron:begin K-002457
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002456
+% genron:use K-002371
+% genron:use K-001963
+% genron:use K-001965
+\begin{prop}[一径数部分群と左不変ベクトル場]
+任意の $v\in\mathfrak g$ に対し初速度 $v$ の一径数部分群 $\gamma_v$ がただ一つ存在する．これは単位元を通る左不変ベクトル場 $X^v$ の積分曲線である．
+\end{prop}
+\begin{proof}
+$X^v_g=T_eL_g(v)$ とする．座標に移せば滑らかな常微分方程式であるから \GenronRef{K-001963} により単位元を通る局所解 $\eta:(-\delta,\delta)\to G$ が一意に存在する．左不変性から $g\eta(t)$ は任意の $g$ を通る同じ時間区間上の解である．従って最大解が有限の右端 $b$ を持つと仮定すれば，$b-\delta/2<t_0<b$ を最大解の定義域内から選んで $\gamma(t_0)\eta(t-t_0)$ により延長でき，矛盾する．左端も同様である．よって全実数上の解 $\gamma_v$ が存在する．固定した $s$ に対し $\gamma_v(s+t)$ と $\gamma_v(s)\gamma_v(t)$ は同じ初期値を持つ解であるから一致する．逆に一径数部分群の等式 $\gamma(s+t)=\gamma(s)\gamma(t)$ を $t=0$ で微分すれば $\gamma'=X^{\gamma'(0)}$ となるので一意性が従う．
+\end{proof}
+% genron:end K-002457
+
+% genron:begin K-002458
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002457
+\begin{defn}[Lie群の指数写像]
+$\exp_G:\mathfrak g\to G$ を $\exp_G(v)=\gamma_v(1)$ と定める．
+\end{defn}
+% genron:end K-002458
+
+% genron:begin K-002459
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002457
+% genron:use K-002458
+\begin{prop}[指数写像の一径数性]
+任意の $t,s\in\mathbb R$，$v\in\mathfrak g$ に対し
+\[
+\exp_G(tv)=\gamma_v(t),\qquad
+\exp_G((s+t)v)=\exp_G(sv)\exp_G(tv).
+\]
+特に $\exp_G(0)=e$，$\exp_G(-v)=\exp_G(v)^{-1}$ である．
+\end{prop}
+\begin{proof}
+$\tau\mapsto\gamma_v(t\tau)$ は初速度 $tv$ の一径数部分群である．\GenronRef{K-002457} の一意性によって $\gamma_{tv}(\tau)=\gamma_v(t\tau)$ であり，$\tau=1$ とすれば第一式を得る．残りは準同型性による．
+\end{proof}
+% genron:end K-002459
+
+% genron:begin K-002460
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002457
+% genron:use K-002458
+% genron:use K-002459
+% genron:use K-002230
+% genron:use K-000978
+\begin{prop}[指数写像の滑らかさと局所可逆性]
+$\exp_G$ は滑らかであり，$T_0\exp_G:\mathfrak g\to T_eG=\mathfrak g$ は恒等写像である．従って $0$ と $e$ の適当な開近傍の間で滑らかな微分同相を定める．
+\end{prop}
+\begin{proof}
+積分曲線の座標方程式は $x'=F(x,v)$ と書け，$F$ は $(x,v)$ に関して滑らかである．$v'=0$ を加えれば初期値 $(x(e),v)$ を持つ滑らかな自律系となる．任意に固定した $v_0$ について $\gamma_{v_0}$ の $[0,1]$ の像を有限個の座標近傍で覆い，その区間を有限分割して各小区間の解が一つの座標内にあるようにする．\GenronRef{K-002230} により各小区間の終点は初期値と $v$ の滑らかな函数であり，連続依存性により $v_0$ の近傍でも同じ有限分割が利用できる．合成して $v\mapsto\gamma_v(1)$ の滑らかさを得る．一径数性から $T_0\exp_G(v)=\left.\frac d{dt}\gamma_v(t)\right|_{t=0}=v$ である．座標内で \GenronRef{K-000978} を適用し，高階の滑らかさは逆写像の微分が元の微分の逆行列であることを繰り返し微分して従う．
+\end{proof}
+% genron:end K-002460
+
+% genron:begin K-002461
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002456
+% genron:use K-002457
+% genron:use K-002458
+% genron:use K-002374
+% genron:use K-001955
+\begin{prop}[指数写像の自然性]
+滑らかな Lie 群準同型 $\Phi:G\to H$ に対し
+\[
+\Phi(\exp_G v)=\exp_H(T_e\Phi(v)).
+\]
+\end{prop}
+\begin{proof}
+$\Phi\circ\gamma_v$ は $H$ の一径数部分群であり，初速度は連鎖律によって $T_e\Phi(v)$ である．一意性を適用する．
+\end{proof}
+% genron:end K-002461
+
+% genron:begin K-002462
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002457
+% genron:use K-002458
+% genron:use K-002375
+% genron:use K-002061
+% genron:use K-002062
+\begin{example}[加法群と一般線形群の指数写像]
+加法群 $\mathbb R^n$ では指数写像は恒等写像である．$\operatorname{GL}_n(\mathbb R)$ では
+\[
+\exp_G(A)=\sum_{k=0}^\infty \frac{A^k}{k!}
+\]
+である．
+\end{example}
+\begin{proof}
+加法群では $t\mapsto tv$ が初速度 $v$ の一径数部分群である．一般線形群では行列指数の収束，微分公式および加法則 \GenronRef{K-002062} によって $t\mapsto e^{tA}$ は可逆行列からなる滑らかな一径数部分群であり，初速度は $A$ である．両者とも一意性から結論を得る．
+\end{proof}
+% genron:end K-002462
+
