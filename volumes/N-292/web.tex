@@ -115,6 +115,8 @@ $0<\alpha<1/4$ とする．整数 $N\ge1$ に対し，ほとんど全ての標�
 % genron:end K-002532
 
 % genron:begin K-002533
+% genron:use K-002394
+% genron:use K-000858
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -137,7 +139,7 @@ $0<\alpha<1/4$ とする．整数 $N\ge1$ に対し，ほとんど全ての標�
 が成立する．逆に中心 Gaussian 過程で共分散が $\min(s,t)$ であるものは標準 Brown 運動と同じ有限次元分布を持つ．
 \end{prop}
 \begin{proof}
-有限個の時刻の線形結合は独立正規増分の線形結合である．その特性函数を積として計算すれば正規分布に従う．$s\le t$ とすると $B_t=B_s+(B_t-B_s)$ であり，増分は $B_s$ と独立かつ中心化されているので $\mathbb E B_sB_t=\mathbb E B_s^2=s$ である．逆に任意の実線形結合の分散は共分散行列によって定まる．従って同じ共分散を持つ二つの中心 Gaussian ベクトルの特性函数は $\mathbb E e^{i\sum a_jX_j}=\exp(-\frac12\sum a_i a_j\min(t_i,t_j))$ と一致する．多変量の特性函数の一意性（Gauss平滑化の議論を各座標について行うことで得られる）によって有限次元分布が一致する．
+有限個の時刻の線形結合は独立正規増分の線形結合である．その特性函数を積として計算すれば正規分布に従う．$s\le t$ とすると $B_t=B_s+(B_t-B_s)$ であり，増分は $B_s$ と独立かつ中心化されているので $\mathbb E B_sB_t=\mathbb E B_s^2=s$ である．逆に任意の実線形結合の分散は共分散行列によって定まる．従って同じ共分散を持つ二つの中心 Gaussian ベクトルの特性函数は $\mathbb E e^{i\sum a_jX_j}=\exp(-\frac12\sum a_i a_j\min(t_i,t_j))$ と一致する．多変量の特性函数も分布を一意に定める．実際，二つの有限次元 Borel 確率測度 $\mu,\nu$ の特性函数が一致するとする．各座標に独立な分散 $\varepsilon>0$ の中心正規変数を加えた分布は連続密度 $x\mapsto\int g_\varepsilon(x-y)\,d\mu(y)$ を持つ（$g_\varepsilon$ は各座標の正規密度の積）．一次元の Gauss 函数の反転公式を積にして $g_\varepsilon$ を表示し，絶対収束によって積分を交換すれば，この密度は $\nu$ についても同一となる．任意の有界連続函数に対する平滑化後の積分は $\varepsilon\downarrow0$ で元の積分へ収束する．これは固定した標準正規ベクトル $Z$ を用い，$x+\sqrt\varepsilon Z\to x$ と優収束定理を適用すればよい．従って二測度は有界連続函数の積分に関して一致する．開集合 $O$ の指示函数を $\min(1,k\operatorname{dist}(x,O^c))$ で増加近似し（$O=\mathbb R^k$ なら定数 $1$），Borel 加法族の生成性から二測度は一致する．これを有限次元分布に適用する．
 \end{proof}
 % genron:end K-002533
 
