@@ -1,0 +1,232 @@
+% Web専用初稿．2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(iii)（https://dlmf.nist.gov/1.10.iii）の Laurent 係数公式・特異点分類を照合，証明を独立に再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．
+\section{Laurent展開と孤立特異点}
+
+% genron:begin K-002332
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002108
+\begin{defn}[円環とLaurent級数]
+$0\le r<R\le+\infty$ に対し $A(a;r,R)=\{z:r<|z-a|<R\}$ を円環という．整数添字の複素数列 $(c_n)_{n\in\mathbb Z}$ に対する Laurent 級数
+\[
+\sum_{n\in\mathbb Z}c_n(z-a)^n
+=\sum_{n=0}^\infty c_n(z-a)^n+\sum_{k=1}^\infty c_{-k}(z-a)^{-k}
+\]
+の収束とは右辺の二つの級数がそれぞれ収束することをいう．後者を主要部と呼ぶ．
+\end{defn}
+% genron:end K-002332
+
+% genron:begin K-002333
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002332
+% genron:use K-002109
+% genron:use K-000974
+\begin{prop}[Laurent級数の正則性と局所一様収束]
+Laurent 級数が円環 $A(a;r,R)$ の各点で収束するなら，その任意の閉部分円環 $r<\rho\le |z-a|\le\sigma<R$ において絶対かつ一様に収束し，和は円環上正則である．
+\end{prop}
+\begin{proof}
+正冪部分は $z-a$ の冪級数であり，収束半径は少なくとも $R$ である．負冪部分は $u=(z-a)^{-1}$ の冪級数であり，収束半径は少なくとも $1/r$ （$r=0$ なら無限大）である．それぞれ \GenronRef{K-002109} を適用すれば，閉部分円環上の一様絶対収束と正則性を得る．
+\end{proof}
+% genron:end K-002333
+
+% genron:begin K-002334
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001942
+% genron:use K-001979
+% genron:use K-001941
+% genron:use K-002110
+\begin{prop}[円環上のCauchy積分公式]
+$f$ を $A(a;r,R)$ 上正則とし，$r<s<|w-a|<t<R$ とする．正向き円周 $C_u:\ |z-a|=u$ に対し
+\[
+f(w)=\frac1{2\pi i}\int_{C_t}\frac{f(z)}{z-w}\,dz-
+\frac1{2\pi i}\int_{C_s}\frac{f(z)}{z-w}\,dz.
+\]
+\end{prop}
+\begin{proof}
+$g(z)=(f(z)-f(w))/(z-w)$ ($z\ne w$)，$g(w)=f'(w)$ と置けば Taylor 展開によって円環全体で正則となる．半径を $s$ から $t$ まで連続に変える閉曲線ホモトピーにより $\int_{C_t}g=\int_{C_s}g$ である．他方 $\int_{C_t}(z-w)^{-1}dz=2\pi i$ は円板上の Cauchy 積分公式を定数函数に適用すればよい．$\int_{C_s}(z-w)^{-1}dz=0$ は被積分函数が半径 $s$ の閉円板の近傍で正則だから従う．両等式を合わせれば主張を得る．
+\end{proof}
+% genron:end K-002334
+
+% genron:begin K-002335
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002333
+% genron:use K-002334
+% genron:use K-001942
+% genron:use K-001064
+% genron:use K-002109
+\begin{prop}[Laurent展開定理]
+円環 $A(a;r,R)$ 上の正則函数 $f$ はそこで一意な Laurent 展開を持つ．係数は任意の $r<u<R$ に対し
+\[
+c_n=\frac1{2\pi i}\int_{C_u}\frac{f(z)}{(z-a)^{n+1}}\,dz\quad(n\in\mathbb Z)
+\]
+で与えられ，$u$ に依存しない．級数は閉部分円環上で一様絶対収束する．
+\end{prop}
+\begin{proof}
+被積分函数は円環全体で正則であるから閉曲線のホモトピー不変性によって係数は半径に依らない．$r<s<|w-a|<t<R$ として円環上の積分公式を適用する．外円周では
+\[
+\frac1{z-w}=\sum_{n\ge0}\frac{(w-a)^n}{(z-a)^{n+1}}
+\]
+であり，内円周では
+\[
+\frac1{z-w}=-\sum_{k\ge1}\frac{(z-a)^{k-1}}{(w-a)^k}
+\]
+である．いずれも円周上で一様絶対収束する幾何級数であり項別積分できるので所要の展開を得る．任意の閉部分円環を $s,t$ の間に挟めば，ML 評価から $|c_n|\le M_t t^{-n}$ ($n\ge0$)，$|c_{-k}|\le M_s s^k$ ($k\ge1$) が得られ，一様絶対収束が従う．ここで $M_u=\max_{C_u}|f|$ とした．
+一意性について任意の Laurent 表示を円周上で $(z-a)^{-n-1}$ 倍して項別積分する．$\int_{C_u}(z-a)^l dz$ は $l=-1$ なら $2\pi i$，その他の整数 $l$ なら零である（円周のパラメータ表示から直接従う）．従って係数公式が得られ，一意性が従う．
+\end{proof}
+% genron:end K-002335
+
+% genron:begin K-002336
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002335
+\begin{defn}[孤立特異点の分類]
+$f$ が $0<|z-a|<R$ 上で正則であるとき，中心 $a$ を孤立特異点の候補とする．Laurent 展開の主要部が零なら除去可能特異点，主要部が有限かつ非零なら極，主要部の非零項が無限個なら真性特異点という．極の場合，$c_{-m}\ne0$ かつ $c_{-k}=0$ ($k>m$) を満たす正整数 $m$ を極の位数とする．中心で既に正則な場合も除去可能の場合に含めて述べる．
+\end{defn}
+% genron:end K-002336
+
+% genron:begin K-002337
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002335
+% genron:use K-002336
+% genron:use K-002109
+% genron:use K-002114
+\begin{prop}[除去可能特異点の判定]
+$f$ が $0<|z-a|<R$ で正則なら，次の三条件は同値である．
+\[
+\begin{gathered}
+a\text{ は除去可能特異点},\\
+f\text{ は }a\text{ のある穿孔近傍で有界},\\
+\lim_{z\to a}(z-a)f(z)=0.
+\end{gathered}
+\]
+この場合 $f$ は円板 $|z-a|<R$ へ一意に正則に延長される．
+\end{prop}
+\begin{proof}
+主要部が零なら正冪級数によって正則に延長される．延長された函数は中心近傍で有界であり，有界性から第三条件が従う．逆に第三条件を仮定し，任意の $\varepsilon>0$ に対し十分小さい $u>0$ では $\max_{C_u}|f|\le\varepsilon/u$ である．係数評価により $k\ge1$ に対して $|c_{-k}|\le\varepsilon u^{k-1}$ である．$0<u<1$ とできるから $\varepsilon\downarrow0$ によって全ての負冪係数が零となる．一意性は一致の定理による．
+\end{proof}
+% genron:end K-002337
+
+% genron:begin K-002338
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002335
+% genron:use K-002336
+% genron:use K-002337
+% genron:use K-002113
+% genron:use K-000974
+\begin{prop}[極の局所表示と発散]
+$a$ が位数 $m$ の極であることは，ある円板近傍で正則な函数 $g$ が存在して
+\[
+f(z)=(z-a)^{-m}g(z),\quad g(a)\ne0
+\]
+と書けることと同値である．また $a$ が極であるための必要十分条件は $|f(z)|\to+\infty$ ($z\to a$) である．
+\end{prop}
+\begin{proof}
+主要部が $-m$ 次から始まるなら Laurent 級数に $(z-a)^m$ を掛けると冪級数が得られ，定数項は $c_{-m}\ne0$ である．逆に $g$ の Taylor 展開から位数 $m$ が従う．この表示は $|f|\to+\infty$ を含意する．
+逆に $|f(z)|\to+\infty$ なら穿孔近傍で $1/f$ は正則であり零へ収束する．除去可能特異点の判定によって中心で零となる正則函数に延長される．恒等的に零ではないから局所的因数分解により $1/f=(z-a)^m h(z)$ ($m\ge1,h(a)\ne0$) と書ける．従って $f=(z-a)^{-m}/h$ であり極である．
+\end{proof}
+% genron:end K-002338
+
+% genron:begin K-002339
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002336
+% genron:use K-002337
+% genron:use K-002338
+% genron:use K-002113
+% genron:use K-000974
+\begin{prop}[Casorati–Weierstrassの定理]
+$a$ が $f$ の真性特異点ならば，任意の十分小さい $r>0$ に対し
+\[
+f(\{z:0<|z-a|<r\})
+\]
+は $\mathbb C$ において稠密である．
+\end{prop}
+\begin{proof}
+稠密でないならある $b\in\mathbb C$，$\varepsilon>0$ が存在し，穿孔円板上で $|f(z)-b|\ge\varepsilon$ が成立する．$h=1/(f-b)$ はそこで正則かつ有界であるから中心へ正則に延長される．$h(a)\ne0$ なら $f=b+1/h$ も中心へ正則に延長される．$h(a)=0$ なら $h$ は恒等的には零でないので局所的因数分解から $1/h$ は極を持つ．従って $f$ も極を持つ．どちらも真性特異点の仮定に反する．
+\end{proof}
+% genron:end K-002339
+
+% genron:begin K-002340
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002335
+\begin{example}[円環によって異なるLaurent展開]
+函数 $f(z)=1/[z(1-z)]$ は $0<|z|<1$ と $1<|z|<\infty$ においてそれぞれ
+\[
+f(z)=\sum_{n=0}^\infty z^{n-1},\qquad
+f(z)=-\sum_{k=0}^\infty z^{-k-2}
+\]
+と展開される．
+\end{example}
+\begin{proof}
+第一の領域では $1/(1-z)=\sum_{n\ge0}z^n$，第二の領域では $1/(1-z)=-z^{-1}/(1-z^{-1})$ であり，幾何級数を展開すればよい．Laurent 展開の一意性は円環を固定した上での主張である．
+\end{proof}
+% genron:end K-002340
+
+% genron:begin K-002341
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002335
+% genron:use K-002336
+% genron:use K-002109
+\begin{example}[三種類の孤立特異点]
+$f(z)=(E(z)-1)/z$，$g(z)=z^{-3}(1+z)$，$h(z)=E(1/z)$ （$E(z)=\sum_{n\ge0}z^n/n!$）を $z\ne0$ で考える．原点は順に除去可能特異点，位数 $3$ の極，真性特異点である．
+\end{example}
+\begin{proof}
+第一の函数は $\sum_{n\ge1}z^{n-1}/n!$ であり主要部を持たない．第二の函数は $z^{-3}+z^{-2}$ である．第三の函数は $\sum_{n\ge0}z^{-n}/n!$ であり負冪係数が無限個非零である．Laurent 展開の一意性と分類の定義を適用する．
+\end{proof}
+% genron:end K-002341

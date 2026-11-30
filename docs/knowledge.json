@@ -71639,6 +71639,829 @@
       "status": "draft",
       "source": "volumes/N-45/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002323",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則函数の平均値公式",
+      "statement": "開集合 $U\\subseteq\\mathbb C$ 上の正則函数 $f$ と，$U$ に含まれる閉円板 $\\overline D(a,r)$ を取る ($r>0$)．このとき\n\\[\nf(a)=\\frac1{2\\pi}\\int_0^{2\\pi} f(a+r e^{it})\\,dt,\\qquad\n|f(a)|\\le\\frac1{2\\pi}\\int_0^{2\\pi}|f(a+r e^{it})|\\,dt.\n\\]",
+      "assumptions": [],
+      "position": [
+        187,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001979",
+        "K-001060"
+      ],
+      "status": "draft",
+      "source": "volumes/N-187/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．公開講義ノート Complex Analysis Notes, Week 11（https://bclins.github.io/fall24/math444/notes.html）及び MIT 18.112 L12 の索引を参照，論証は先行知識から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002324",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "最大値原理",
+      "statement": "連結な非空開集合 $U\\subseteq\\mathbb C$ 上の正則函数 $f$ について，$|f|$ が $U$ 内の一点 $a$ で局所最大値を取るなら $f$ は定数である．",
+      "assumptions": [],
+      "position": [
+        187,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002323",
+        "K-002114",
+        "K-000974"
+      ],
+      "status": "draft",
+      "source": "volumes/N-187/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．公開講義ノート Complex Analysis Notes, Week 11（https://bclins.github.io/fall24/math444/notes.html）及び MIT 18.112 L12 の索引を参照，論証は先行知識から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002325",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "境界上の最大値",
+      "statement": "$U\\subseteq\\mathbb C$ を非空有界連結開集合とする．$f$ が $\\overline U$ 上連続で $U$ 上正則なら\n\\[\n\\max_{\\overline U}|f|=\\max_{\\partial U}|f|.\n\\]",
+      "assumptions": [],
+      "position": [
+        187,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002324",
+        "K-000376",
+        "K-000889"
+      ],
+      "status": "draft",
+      "source": "volumes/N-187/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．公開講義ノート Complex Analysis Notes, Week 11（https://bclins.github.io/fall24/math444/notes.html）及び MIT 18.112 L12 の索引を参照，論証は先行知識から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002326",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "最小値原理",
+      "statement": "$U$ を非空連結開集合，$f$ を $U$ 上の正則函数とする．$f(a)\\ne0$ であり $|f|$ が $a\\in U$ で局所最小値を取るならば $f$ は定数である．",
+      "assumptions": [],
+      "position": [
+        187,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002324",
+        "K-000974",
+        "K-002114"
+      ],
+      "status": "draft",
+      "source": "volumes/N-187/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．公開講義ノート Complex Analysis Notes, Week 11（https://bclins.github.io/fall24/math444/notes.html）及び MIT 18.112 L12 の索引を参照，論証は先行知識から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002327",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "整函数の多項式増大条件",
+      "statement": "複素平面全体で正則な函数 $f$ に対し，ある非負整数 $m$ と定数 $C>0$ が存在して\n\\[\n|f(z)|\\le C(1+|z|)^m\\qquad(z\\in\\mathbb C)\n\\]\nならば $f$ は次数高々 $m$ の多項式である．特に $m=0$ は \\GenronRef{K-001982} の場合である．",
+      "assumptions": [],
+      "position": [
+        187,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001981",
+        "K-002110",
+        "K-001982"
+      ],
+      "status": "draft",
+      "source": "volumes/N-187/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．公開講義ノート Complex Analysis Notes, Week 11（https://bclins.github.io/fall24/math444/notes.html）及び MIT 18.112 L12 の索引を参照，論証は先行知識から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002328",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "代数学の基本定理の複素解析的証明",
+      "statement": "複素係数の正次数多項式 $p$ は複素根を持ち，一次式の積に分解される．これは \\GenronRef{K-001775} に対する別証明である．",
+      "assumptions": [],
+      "position": [
+        187,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001982",
+        "K-000974",
+        "K-001234",
+        "K-001775",
+        "K-000889"
+      ],
+      "status": "draft",
+      "source": "volumes/N-187/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．公開講義ノート Complex Analysis Notes, Week 11（https://bclins.github.io/fall24/math444/notes.html）及び MIT 18.112 L12 の索引を参照，論証は先行知識から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002329",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "開写像原理（複素解析）",
+      "statement": "非空連結開集合 $U$ 上の非定数正則函数 $f$ は開写像である．",
+      "assumptions": [],
+      "position": [
+        187,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002326",
+        "K-002116",
+        "K-000889"
+      ],
+      "status": "draft",
+      "source": "volumes/N-187/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．公開講義ノート Complex Analysis Notes, Week 11（https://bclins.github.io/fall24/math444/notes.html）及び MIT 18.112 L12 の索引を参照，論証は先行知識から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002330",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Schwarzの補題",
+      "statement": "単位開円板 $D=\\{z:|z|<1\\}$ 上の正則函数 $f:D\\to D$ が $f(0)=0$ を満たすなら\n\\[\n|f(z)|\\le |z|,\\qquad |f'(0)|\\le1.\n\\]\n$z\\ne0$ で第一不等式に等号が成立するか，第二不等式に等号が成立するなら，ある $|\\lambda|=1$ に対し $f(z)=\\lambda z$ である．",
+      "assumptions": [],
+      "position": [
+        187,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002324",
+        "K-002325",
+        "K-002110",
+        "K-000974"
+      ],
+      "status": "draft",
+      "source": "volumes/N-187/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．公開講義ノート Complex Analysis Notes, Week 11（https://bclins.github.io/fall24/math444/notes.html）及び MIT 18.112 L12 の索引を参照，論証は先行知識から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002331",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "有界整函数と有界調和函数への展望",
+      "statement": "整函数 $f$ の実部が上に有界なら $f$ は定数である．",
+      "assumptions": [],
+      "position": [
+        187,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002109",
+        "K-001935",
+        "K-001936",
+        "K-001982",
+        "K-000974"
+      ],
+      "status": "draft",
+      "source": "volumes/N-187/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．公開講義ノート Complex Analysis Notes, Week 11（https://bclins.github.io/fall24/math444/notes.html）及び MIT 18.112 L12 の索引を参照，論証は先行知識から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002332",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "円環とLaurent級数",
+      "statement": "$0\\le r<R\\le+\\infty$ に対し $A(a;r,R)=\\{z:r<|z-a|<R\\}$ を円環という．整数添字の複素数列 $(c_n)_{n\\in\\mathbb Z}$ に対する Laurent 級数\n\\[\n\\sum_{n\\in\\mathbb Z}c_n(z-a)^n\n=\\sum_{n=0}^\\infty c_n(z-a)^n+\\sum_{k=1}^\\infty c_{-k}(z-a)^{-k}\n\\]\nの収束とは右辺の二つの級数がそれぞれ収束することをいう．後者を主要部と呼ぶ．",
+      "assumptions": [],
+      "position": [
+        188,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002108"
+      ],
+      "status": "draft",
+      "source": "volumes/N-188/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(iii)（https://dlmf.nist.gov/1.10.iii）の Laurent 係数公式・特異点分類を照合，証明を独立に再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002333",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Laurent級数の正則性と局所一様収束",
+      "statement": "Laurent 級数が円環 $A(a;r,R)$ の各点で収束するなら，その任意の閉部分円環 $r<\\rho\\le |z-a|\\le\\sigma<R$ において絶対かつ一様に収束し，和は円環上正則である．",
+      "assumptions": [],
+      "position": [
+        188,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002332",
+        "K-002109",
+        "K-000974"
+      ],
+      "status": "draft",
+      "source": "volumes/N-188/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(iii)（https://dlmf.nist.gov/1.10.iii）の Laurent 係数公式・特異点分類を照合，証明を独立に再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002334",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "円環上のCauchy積分公式",
+      "statement": "$f$ を $A(a;r,R)$ 上正則とし，$r<s<|w-a|<t<R$ とする．正向き円周 $C_u:\\ |z-a|=u$ に対し\n\\[\nf(w)=\\frac1{2\\pi i}\\int_{C_t}\\frac{f(z)}{z-w}\\,dz-\n\\frac1{2\\pi i}\\int_{C_s}\\frac{f(z)}{z-w}\\,dz.\n\\]",
+      "assumptions": [],
+      "position": [
+        188,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001942",
+        "K-001979",
+        "K-001941",
+        "K-002110"
+      ],
+      "status": "draft",
+      "source": "volumes/N-188/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(iii)（https://dlmf.nist.gov/1.10.iii）の Laurent 係数公式・特異点分類を照合，証明を独立に再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002335",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Laurent展開定理",
+      "statement": "円環 $A(a;r,R)$ 上の正則函数 $f$ はそこで一意な Laurent 展開を持つ．係数は任意の $r<u<R$ に対し\n\\[\nc_n=\\frac1{2\\pi i}\\int_{C_u}\\frac{f(z)}{(z-a)^{n+1}}\\,dz\\quad(n\\in\\mathbb Z)\n\\]\nで与えられ，$u$ に依存しない．級数は閉部分円環上で一様絶対収束する．",
+      "assumptions": [],
+      "position": [
+        188,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002333",
+        "K-002334",
+        "K-001942",
+        "K-001064",
+        "K-002109"
+      ],
+      "status": "draft",
+      "source": "volumes/N-188/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(iii)（https://dlmf.nist.gov/1.10.iii）の Laurent 係数公式・特異点分類を照合，証明を独立に再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002336",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "孤立特異点の分類",
+      "statement": "$f$ が $0<|z-a|<R$ 上で正則であるとき，中心 $a$ を孤立特異点の候補とする．Laurent 展開の主要部が零なら除去可能特異点，主要部が有限かつ非零なら極，主要部の非零項が無限個なら真性特異点という．極の場合，$c_{-m}\\ne0$ かつ $c_{-k}=0$ ($k>m$) を満たす正整数 $m$ を極の位数とする．中心で既に正則な場合も除去可能の場合に含めて述べる．",
+      "assumptions": [],
+      "position": [
+        188,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002335"
+      ],
+      "status": "draft",
+      "source": "volumes/N-188/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(iii)（https://dlmf.nist.gov/1.10.iii）の Laurent 係数公式・特異点分類を照合，証明を独立に再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002337",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "除去可能特異点の判定",
+      "statement": "$f$ が $0<|z-a|<R$ で正則なら，次の三条件は同値である．\n\\[\n\\begin{gathered}\na\\text{ は除去可能特異点},\\\\\nf\\text{ は }a\\text{ のある穿孔近傍で有界},\\\\\n\\lim_{z\\to a}(z-a)f(z)=0.\n\\end{gathered}\n\\]\nこの場合 $f$ は円板 $|z-a|<R$ へ一意に正則に延長される．",
+      "assumptions": [],
+      "position": [
+        188,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002335",
+        "K-002336",
+        "K-002109",
+        "K-002114"
+      ],
+      "status": "draft",
+      "source": "volumes/N-188/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(iii)（https://dlmf.nist.gov/1.10.iii）の Laurent 係数公式・特異点分類を照合，証明を独立に再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002338",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "極の局所表示と発散",
+      "statement": "$a$ が位数 $m$ の極であることは，ある円板近傍で正則な函数 $g$ が存在して\n\\[\nf(z)=(z-a)^{-m}g(z),\\quad g(a)\\ne0\n\\]\nと書けることと同値である．また $a$ が極であるための必要十分条件は $|f(z)|\\to+\\infty$ ($z\\to a$) である．",
+      "assumptions": [],
+      "position": [
+        188,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002335",
+        "K-002336",
+        "K-002337",
+        "K-002113",
+        "K-000974"
+      ],
+      "status": "draft",
+      "source": "volumes/N-188/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(iii)（https://dlmf.nist.gov/1.10.iii）の Laurent 係数公式・特異点分類を照合，証明を独立に再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002339",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Casorati–Weierstrassの定理",
+      "statement": "$a$ が $f$ の真性特異点ならば，任意の十分小さい $r>0$ に対し\n\\[\nf(\\{z:0<|z-a|<r\\})\n\\]\nは $\\mathbb C$ において稠密である．",
+      "assumptions": [],
+      "position": [
+        188,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002336",
+        "K-002337",
+        "K-002338",
+        "K-002113",
+        "K-000974"
+      ],
+      "status": "draft",
+      "source": "volumes/N-188/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(iii)（https://dlmf.nist.gov/1.10.iii）の Laurent 係数公式・特異点分類を照合，証明を独立に再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002340",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "円環によって異なるLaurent展開",
+      "statement": "函数 $f(z)=1/[z(1-z)]$ は $0<|z|<1$ と $1<|z|<\\infty$ においてそれぞれ\n\\[\nf(z)=\\sum_{n=0}^\\infty z^{n-1},\\qquad\nf(z)=-\\sum_{k=0}^\\infty z^{-k-2}\n\\]\nと展開される．",
+      "assumptions": [],
+      "position": [
+        188,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002335"
+      ],
+      "status": "draft",
+      "source": "volumes/N-188/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(iii)（https://dlmf.nist.gov/1.10.iii）の Laurent 係数公式・特異点分類を照合，証明を独立に再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002341",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "三種類の孤立特異点",
+      "statement": "$f(z)=(E(z)-1)/z$，$g(z)=z^{-3}(1+z)$，$h(z)=E(1/z)$ （$E(z)=\\sum_{n\\ge0}z^n/n!$）を $z\\ne0$ で考える．原点は順に除去可能特異点，位数 $3$ の極，真性特異点である．",
+      "assumptions": [],
+      "position": [
+        188,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002335",
+        "K-002336",
+        "K-002109"
+      ],
+      "status": "draft",
+      "source": "volumes/N-188/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(iii)（https://dlmf.nist.gov/1.10.iii）の Laurent 係数公式・特異点分類を照合，証明を独立に再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002342",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "正則函数の芽",
+      "statement": "開集合 $U\\subseteq\\mathbb C$ と $a\\in U$ を取る．$a$ の開近傍 $V\\subseteq U$ 上の正則函数 $f$ の組 $(V,f)$ を考える．二組が $a$ のある共通の開近傍上で一致するとき同値とする．この同値類を $a$ における正則函数の芽といい $[f]_a$ と記す．反射性・対称性・推移性は近傍の有限共通部分を取ることから従う．",
+      "assumptions": [],
+      "position": [
+        190,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002111"
+      ],
+      "status": "draft",
+      "source": "volumes/N-190/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(ii)（https://dlmf.nist.gov/1.10.ii）の道に沿う接続を照合．モノドロミーの証明は有限円板鎖と一様連続性から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002343",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "芽と収束冪級数の対応",
+      "statement": "点 $a$ における正則函数の芽は，$a$ を中心とする正の収束半径を持つ冪級数の係数列と一対一に対応する．",
+      "assumptions": [],
+      "position": [
+        190,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002342",
+        "K-002108",
+        "K-002109",
+        "K-002110"
+      ],
+      "status": "draft",
+      "source": "volumes/N-190/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(ii)（https://dlmf.nist.gov/1.10.ii）の道に沿う接続を照合．モノドロミーの証明は有限円板鎖と一様連続性から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002344",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "道に沿う解析接続",
+      "statement": "開集合 $U\\subseteq\\mathbb C$ 内の道 $\\gamma:[0,1]\\to U$ と $\\gamma(0)$ における芽 $g_0$ を取る．各 $t$ において $\\gamma(t)$ の芽 $g_t$ を与え，次の条件を満たすものを $g_0$ の $\\gamma$ に沿う解析接続という．任意の $t_0$ に対し相対開区間 $J\\subseteq[0,1]$，開円板 $V\\subseteq U$，その上の正則函数 $F$ が存在し，$t_0\\in J$，$\\gamma(J)\\subseteq V$ かつ $g_t=[F]_{\\gamma(t)}$ ($t\\in J$) となる．",
+      "assumptions": [],
+      "position": [
+        190,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002342",
+        "K-000940"
+      ],
+      "status": "draft",
+      "source": "volumes/N-190/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(ii)（https://dlmf.nist.gov/1.10.ii）の道に沿う接続を照合．モノドロミーの証明は有限円板鎖と一様連続性から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002345",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "道に沿う解析接続の一意性",
+      "statement": "同一の初期芽と同一の道に沿う二つの解析接続が存在するならば，それらは全ての時刻で一致する．",
+      "assumptions": [],
+      "position": [
+        190,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002344",
+        "K-002114",
+        "K-000365"
+      ],
+      "status": "draft",
+      "source": "volumes/N-190/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(ii)（https://dlmf.nist.gov/1.10.ii）の道に沿う接続を照合．モノドロミーの証明は有限円板鎖と一様連続性から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002346",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限円板鎖による解析接続",
+      "statement": "道に沿う解析接続は，有限分割 $0=t_0<t_1<\\cdots<t_m=1$，開円板 $V_i\\subseteq U$ 及び $V_i$ 上の正則函数 $F_i$ によって表せる．すなわち $\\gamma([t_{i-1},t_i])\\subseteq V_i$ であり，隣接函数は $\\gamma(t_i)$ の芽として一致する．逆にこのような鎖で初期芽が所与の芽に一致すれば解析接続を定める．",
+      "assumptions": [],
+      "position": [
+        190,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002344",
+        "K-000801",
+        "K-002114"
+      ],
+      "status": "draft",
+      "source": "volumes/N-190/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(ii)（https://dlmf.nist.gov/1.10.ii）の道に沿う接続を照合．モノドロミーの証明は有限円板鎖と一様連続性から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002347",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "道の小変形と終点の芽",
+      "statement": "$\\gamma$ に沿って初期芽 $g_0$ が解析接続可能であるとする．ある $\\varepsilon>0$ が存在し，同一の始点と終点を持つ道 $\\eta:[0,1]\\to U$ が\n\\[\n\\sup_{0\\le t\\le1}|\\eta(t)-\\gamma(t)|<\\varepsilon\n\\]\nを満たせば，$g_0$ は $\\eta$ に沿っても解析接続可能であり，終点の芽は $\\gamma$ の場合と一致する．",
+      "assumptions": [],
+      "position": [
+        190,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002346",
+        "K-000376"
+      ],
+      "status": "draft",
+      "source": "volumes/N-190/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(ii)（https://dlmf.nist.gov/1.10.ii）の道に沿う接続を照合．モノドロミーの証明は有限円板鎖と一様連続性から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002348",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "モノドロミー定理",
+      "statement": "道連結な開集合 $U$ の点 $a$ における芽 $g$ が，$a$ から始まる任意の道に沿って解析接続可能であると仮定する．二つの道 $\\gamma,\\eta$ が端点を固定したホモトピーで結ばれるならば，その終点の芽は一致する．特に $U$ が単連結ならば，$g$ を芽として持つ $U$ 全体の正則函数が一意に存在する．",
+      "assumptions": [],
+      "position": [
+        190,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002345",
+        "K-002346",
+        "K-002347",
+        "K-001855",
+        "K-001856",
+        "K-000365",
+        "K-002114"
+      ],
+      "status": "draft",
+      "source": "volumes/N-190/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(ii)（https://dlmf.nist.gov/1.10.ii）の道に沿う接続を照合．モノドロミーの証明は有限円板鎖と一様連続性から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002349",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "零点のない函数の正則対数の存在",
+      "statement": "単連結な非空開集合 $U\\subseteq\\mathbb C$ 上の零点を持たない正則函数 $f$ に対し，ある正則函数 $G$ が存在して $E(G)=f$ となる．ここで $E(z)=\\sum_{n\\ge0}z^n/n!$ である．",
+      "assumptions": [],
+      "position": [
+        190,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001943",
+        "K-002109",
+        "K-000974",
+        "K-001935",
+        "K-001936"
+      ],
+      "status": "draft",
+      "source": "volumes/N-190/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(ii)（https://dlmf.nist.gov/1.10.ii）の道に沿う接続を照合．モノドロミーの証明は有限円板鎖と一様連続性から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002350",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "対数の解析接続と経路依存性",
+      "statement": "$U=\\mathbb C\\setminus\\{0\\}$ とし，$1$ の近傍で $L(1)=0$ かつ $L'(z)=1/z$ となる正則函数の芽を取る．この芽を $\\gamma(t)=e^{2\\pi it}$ ($0\\le t\\le1$) に沿って解析接続すると終点での値は $2\\pi i$ となる．従って初期芽とは異なる．",
+      "assumptions": [],
+      "position": [
+        190,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002345",
+        "K-002346",
+        "K-001941",
+        "K-001065",
+        "K-001061"
+      ],
+      "status": "draft",
+      "source": "volumes/N-190/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(ii)（https://dlmf.nist.gov/1.10.ii）の道に沿う接続を照合．モノドロミーの証明は有限円板鎖と一様連続性から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -74688,21 +75511,24 @@
       "number": 187,
       "title": "最大値原理と代数学の基本定理",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
-        186
+        186,
+        128
       ],
       "goals": [
         "Liouville・最大値原理・基本定理"
       ],
       "treatise": "T-26",
-      "display_index": 6
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 188,
       "title": "Laurent展開と孤立特異点",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         186
       ],
@@ -74710,7 +75536,9 @@
         "Laurent級数・特異点の分類"
       ],
       "treatise": "T-26",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 189,
@@ -74730,7 +75558,7 @@
       "number": 190,
       "title": "解析接続",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         186,
         216
@@ -74739,7 +75567,9 @@
         "芽・解析接続・モノドロミー"
       ],
       "treatise": "T-26",
-      "display_index": 9
+      "display_index": 9,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 191,
