@@ -81537,6 +81537,241 @@
       "status": "draft",
       "source": "volumes/N-283/web.tex",
       "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002661",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "二次変動",
+      "statement": "連続確率過程 $X$ と $t>0$ に対し，確定的分割 $\\pi=(0=t_0<\\cdots<t_m=t)$ の幅を $|\\pi|=\\max_i(t_{i+1}-t_i)$ とし，$Q_\\pi(X)=\\sum_i(X_{t_{i+1}}-X_{t_i})^2$ と置く．$|\\pi|\\to0$ の任意の分割列についてこの和が確率収束し，極限が分割列に依存しないとき，その極限を時刻 $t$ までの二次変動といい $[X]_t$ と書く．",
+      "assumptions": [],
+      "position": [
+        295,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002528"
+      ],
+      "status": "draft",
+      "source": "volumes/N-295/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002662",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Brown運動の二次変動",
+      "statement": "標準 Brown 運動 $B$ について $[B]_t=t$ であり，二次変動和は $L^2(P)$ でも収束する．",
+      "assumptions": [],
+      "position": [
+        295,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002661",
+        "K-002530",
+        "K-002528"
+      ],
+      "status": "draft",
+      "source": "volumes/N-295/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002663",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有界な適合重みを持つ二次変動和",
+      "statement": "各分割の左端において $\\mathcal F_{t_i}$ 可測な確率変数 $H_i$ が $|H_i|\\le C$ を満たすなら\n\\[\n\\sum_i H_i((\\Delta_iB)^2-h_i)\\longrightarrow0\n\\]\nが分割幅を零にするとき $L^2(P)$ で成立する．",
+      "assumptions": [],
+      "position": [
+        295,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002662",
+        "K-002598"
+      ],
+      "status": "draft",
+      "source": "volumes/N-295/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002664",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "連続係数を持つItô過程",
+      "statement": "$B$ をフィルトレーションに関する Brown 運動とする．有界で適合し，ほとんど確実に連続な実過程 $a,b$ と $\\mathcal F_0$ 可測な有限実確率変数 $X_0$ に対し\n\\[\nX_t=X_0+\\int_0^t a_s\\,ds+\\int_0^t b_s\\,dB_s\n\\]\nと表される連続過程をここでは Itô 過程という．係数の有界性は全時刻・標本に共通の定数によるものとし，連続修正を取る．略記 $dX_t=a_tdt+b_tdB_t$ を用いる．",
+      "assumptions": [],
+      "position": [
+        295,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002603",
+        "K-002604",
+        "K-002605"
+      ],
+      "status": "draft",
+      "source": "volumes/N-295/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002665",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Itô過程の二次変動",
+      "statement": "前定義の過程について $[X]_t=\\int_0^t b_s^2ds$ である．さらに任意の有界な連続適合過程 $H$ に対し\n\\[\n\\sum_i H_{t_i}(\\Delta_iX)^2\\longrightarrow\\int_0^t H_sb_s^2ds\n\\]\nが確率収束で成立する．",
+      "assumptions": [],
+      "position": [
+        295,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002664",
+        "K-002663",
+        "K-002603"
+      ],
+      "status": "draft",
+      "source": "volumes/N-295/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002666",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Itô公式（有界連続係数の場合）",
+      "statement": "前定義の Itô 過程と $f\\in C^2(\\mathbb R)$ に対し，まず $f',f''$ が有界なら\n\\[\nf(X_t)=f(X_0)+\\int_0^t f'(X_s)a_sds+\n\\int_0^t f'(X_s)b_s dB_s+\n\\frac12\\int_0^t f''(X_s)b_s^2ds\n\\]\nが一つの確率 $1$ の事象上で全ての $t$ について成立する．",
+      "assumptions": [],
+      "position": [
+        295,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002665",
+        "K-001082",
+        "K-002603",
+        "K-002604",
+        "K-002605",
+        "K-002534"
+      ],
+      "status": "draft",
+      "source": "volumes/N-295/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002667",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "局所化によるItô公式",
+      "statement": "$f\\in C^2(\\mathbb R)$ の導函数が有界でなくても，前命題の公式は停止時刻 $\\tau_R=\\inf\\{s\\in[0,T]:|X_s|\\ge R\\}\\wedge T$ までの局所確率積分として成立する．$R$ を無限大にすると各連続経路のコンパクト時間区間上で公式が成立する．",
+      "assumptions": [],
+      "position": [
+        295,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002666",
+        "K-001918",
+        "K-001921",
+        "K-002603",
+        "K-002604"
+      ],
+      "status": "draft",
+      "source": "volumes/N-295/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002668",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "Brown運動の二乗と指数過程",
+      "statement": "標準 Brown 運動について\n\\[\nB_t^2=t+2\\int_0^t B_s\\,dB_s .\n\\]\nまた定数 $\\theta\\in\\mathbb R$ に対して $Z_t=\\exp(\\theta B_t-\\theta^2t/2)$ はマルチンゲールであり，局所積分の意味で $dZ_t=\\theta Z_t\\,dB_t$ である．",
+      "assumptions": [],
+      "position": [
+        295,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002667",
+        "K-002606",
+        "K-002598",
+        "K-002605"
+      ],
+      "status": "draft",
+      "source": "volumes/N-295/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
     }
   ],
   "notes": [
@@ -86466,7 +86701,7 @@
       "number": 295,
       "title": "Itô公式",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         294,
         156
@@ -86475,7 +86710,9 @@
         "二次変動・Itô公式"
       ],
       "treatise": "T-42",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 296,
