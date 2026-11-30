@@ -82812,6 +82812,267 @@
       "status": "draft",
       "source": "volumes/N-297/web.tex",
       "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002705",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "計量による接束と余接束の同一視",
+      "statement": "Riemann 多様体 $(Q,g)$ において $v\\in T_qQ$ を $g_q(v,\\cdot)\\in T_q^*Q$ に移す写像を $g^\\flat:TQ\\to T^*Q$ と書く．その逆写像を $g^\\sharp$ と書く．余接束上の運動エネルギーを\n\\[\nH(q,p)=\\tfrac12 g_q(g^\\sharp p,g^\\sharp p)=\\tfrac12\\sum_{i,j}g^{ij}(q)p_ip_j\n\\]\nと定める．",
+      "assumptions": [],
+      "position": [
+        314,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002206",
+        "K-002030"
+      ],
+      "status": "draft",
+      "source": "volumes/N-314/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002706",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "測地線流のHamilton表示",
+      "statement": "前定義の $H$ に関する Hamilton ベクトル場の積分曲線 $(q(t),p(t))$ は，$q(t)$ が測地線で $p(t)=g^\\flat(\\dot q(t))$ であることと同値である．",
+      "assumptions": [],
+      "position": [
+        314,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002705",
+        "K-002620",
+        "K-002453",
+        "K-002546"
+      ],
+      "status": "draft",
+      "source": "volumes/N-314/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002707",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "測地線流の保存則",
+      "statement": "測地線流を余接束上に移した局所流は標準シンプレクティック形式，運動エネルギー及びシンプレクティック体積を保存する．",
+      "assumptions": [],
+      "position": [
+        314,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002706",
+        "K-002621",
+        "K-002622"
+      ],
+      "status": "draft",
+      "source": "volumes/N-314/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002708",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "正準変換",
+      "statement": "シンプレクティック多様体 $(M,\\omega),(N,\\eta)$ 間の微分同相 $F$ が $F^*\\eta=\\omega$ を満たすとき，$F$ を正準変換という．開部分多様体の間にも同じ定義を用いる．",
+      "assumptions": [],
+      "position": [
+        314,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002615",
+        "K-002684"
+      ],
+      "status": "draft",
+      "source": "volumes/N-314/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002709",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正準変換とHamilton方程式",
+      "statement": "正準変換 $F:M\\to N$ と滑らかな函数 $H:N\\to\\mathbb R$ に対し\n\\[\nT_xF(X_{H\\circ F}(x))=X_H(F(x))\n\\]\nが成立する．従って $F$ は $H\\circ F$ の積分曲線を $H$ の積分曲線に移す．",
+      "assumptions": [],
+      "position": [
+        314,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002708",
+        "K-002619",
+        "K-002684"
+      ],
+      "status": "draft",
+      "source": "volumes/N-314/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002710",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "余接束への変換の持ち上げ",
+      "statement": "微分同相 $f:Q\\to Q$ に対し\n\\[\n\\widetilde f(q,p)=(f(q),p\\circ T_{f(q)}f^{-1})\n\\]\nと定めると $\\widetilde f$ は標準一形式及び標準シンプレクティック形式を保存する微分同相である．",
+      "assumptions": [],
+      "position": [
+        314,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002617",
+        "K-002618",
+        "K-002361",
+        "K-002708"
+      ],
+      "status": "draft",
+      "source": "volumes/N-314/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002711",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "余接束の運動量写像",
+      "statement": "Lie 群 $G$ の配置多様体 $Q$ への滑らかな左作用を考える．$\\mathfrak g=T_eG$ とし，$\\xi\\in\\mathfrak g$ に対する生成ベクトル場を $\\xi_Q(q)=\\left.\\frac d{dt}\\right|_{t=0}\\exp(t\\xi)\\cdot q$ とする．\n\\[\nJ:T^*Q\\to\\mathfrak g^*,\\qquad \\langle J(q,p),\\xi\\rangle=p(\\xi_Q(q))\n\\]\nを余接束の運動量写像という．$\\xi_Q(q)$ は軌道写像 $a\\mapsto a\\cdot q$ の単位元での微分を $\\xi$ に施したものであるため，右辺は $\\xi$ に関して線形である．",
+      "assumptions": [],
+      "position": [
+        314,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002373",
+        "K-002457",
+        "K-002710"
+      ],
+      "status": "draft",
+      "source": "volumes/N-314/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002712",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "余接束の運動量写像と保存量",
+      "statement": "$J_\\xi=\\langle J,\\xi\\rangle$ と置く．余接束へ持ち上げた一径数変換 $\\widetilde{\\exp(t\\xi)}$ の生成ベクトル場は $X_{J_\\xi}$ に等しい．Hamilton 函数 $H$ が持ち上げた群作用で不変なら，Hamilton 流に沿って $J$ は一定である．",
+      "assumptions": [],
+      "position": [
+        314,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002711",
+        "K-002620",
+        "K-002677",
+        "K-002682"
+      ],
+      "status": "draft",
+      "source": "volumes/N-314/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002713",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "平行移動と運動量",
+      "statement": "$Q=\\mathbb R^n$ に加法群 $\\mathbb R^n$ を平行移動によって作用させると，運動量写像は $J(q,p)=p$ である．$H(q,p)=|p|^2/(2m)$ ($m>0$) の流れは $q(t)=q(0)+tp(0)/m$，$p(t)=p(0)$ となる．",
+      "assumptions": [],
+      "position": [
+        314,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002712",
+        "K-002620"
+      ],
+      "status": "draft",
+      "source": "volumes/N-314/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
     }
   ],
   "notes": [
@@ -88070,16 +88331,19 @@
       "number": 314,
       "title": "幾何学的力学",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         313,
-        242
+        242,
+        246
       ],
       "goals": [
         "測地線流・正準変換・運動量写像入門"
       ],
       "treatise": "T-45",
-      "display_index": 6
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 315,
