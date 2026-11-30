@@ -1,0 +1,44 @@
+% 応用・例題ノート初稿．所蔵文献候補検索済み（本文未照合）．独立査読・正式CLI検査未了．
+\section{具体的な問題と解答}
+既存の理論を具体的な問題に適用する．問題を先に提示し，解答で使用する理論とその役割を明らかにする．
+
+% genron:begin K-002737
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000365
+% genron:use K-000366
+% genron:use K-000223
+% genron:use K-000890
+\begin{example}[閉区間と円周の非同相性]
+$[0,1]$ と単位円周 $S^1$ が同相でないことを示せ．
+\end{example}
+\begin{proof}
+$[0,1]\setminus\{1/2\}$ は二つの空でない開閉部分集合に分かれるので \GenronRef{K-000365} により非連結である．他方，任意の $p\in S^1$ に対して $S^1\setminus\{p\}$ は連結である．回転により $p=(1,0)$ としてよい．連続写像 $t\mapsto((t^2-1)/(t^2+1),2t/(t^2+1))$ は実直線からその補集合への全射であり，実直線の連結性（中間値の定理）と \GenronRef{K-000366} を用いる．同相写像は点を除いた部分空間にも同相を誘導するので矛盾する．連結性は空間の点の配置を区別する不変量となる．
+\end{proof}
+% genron:end K-002737
+
+% genron:begin K-002738
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001760
+% genron:use K-001735
+% genron:use K-001214
+% genron:use K-001216
+\begin{example}[五進体における三乗根]
+$x^3=2$ は $\mathbb Q$ では解を持たないが，五進体 $\mathbb Q_5$ では $x\equiv3\pmod5$ を満たす解を持つことを示せ．
+\end{example}
+\begin{proof}
+有理解 $a/b$ があれば $a^3=2b^3$ となり，素因数 $2$ の指数を比較して $3v_2(a)=1+3v_2(b)$ という矛盾を得る．一方 $f(X)=X^3-2$ と置けば $f(3)=25$，$f'(3)=27$ なので五進絶対値に関して $|f(3)|_5<1$，$|f'(3)|_5=1$ である．\GenronRef{K-001760} により剰余類 $3+5\mathbb Z_5$ にただ一つの根が存在する．完備化の選択によって方程式の可解性が変わる．
+\end{proof}
+% genron:end K-002738
+

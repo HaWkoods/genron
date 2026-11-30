@@ -1,0 +1,42 @@
+% 応用・例題ノート初稿．所蔵文献候補検索済み（本文未照合）．独立査読・正式CLI検査未了．
+\section{具体的な問題と解答}
+既存の理論を具体的な問題に適用する．問題を先に提示し，解答で使用する理論とその役割を明らかにする．
+
+% genron:begin K-002743
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001152
+% genron:use K-001444
+% genron:use K-001447
+\begin{example}[整数加群の拡大群の計算]
+$\operatorname{Ext}^1_{\mathbb Z}(\mathbb Z/4\mathbb Z,\mathbb Z/6\mathbb Z)$ を求めよ．
+\end{example}
+\begin{proof}
+$M=\mathbb Z/4\mathbb Z$，$N=\mathbb Z/6\mathbb Z$ とする．射影分解 $0\to\mathbb Z\xrightarrow{4}\mathbb Z\to M\to0$ に $\operatorname{Hom}_{\mathbb Z}(-,N)$ を施すと $N\xrightarrow{4}N$ を得る．\GenronRef{K-001444} により一次 Ext はその余核 $N/4N$ である．$4N=\{0,2,4\}$ なので $\operatorname{Ext}^1_{\mathbb Z}(M,N)\simeq\mathbb Z/2\mathbb Z$ である．\GenronRef{K-001447} により同値を除けば分裂拡大と非分裂拡大が一つずつ存在する．整数の合同計算が拡大の分類を与える．
+\end{proof}
+% genron:end K-002743
+
+% genron:begin K-002744
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001152
+% genron:use K-001449
+% genron:use K-001448
+\begin{example}[係数変更による情報の消失]
+$\operatorname{Tor}_1^{\mathbb Z}(\mathbb Z/4\mathbb Z,\mathbb Z/6\mathbb Z)$ を求めよ．
+\end{example}
+\begin{proof}
+前と同じ射影分解に $-\otimes_{\mathbb Z}\mathbb Z/6\mathbb Z$ を施す．\GenronRef{K-001449} により一次 Tor は $\mathbb Z/6\mathbb Z$ 上の四倍写像の核である．$4x=0\pmod6$ は $x=0,3$ に限るので $\operatorname{Tor}_1^{\mathbb Z}(\mathbb Z/4\mathbb Z,\mathbb Z/6\mathbb Z)\simeq\mathbb Z/2\mathbb Z$ である．この非零群はテンソル積によって単射性が失われ得ることを測る．
+\end{proof}
+% genron:end K-002744
+

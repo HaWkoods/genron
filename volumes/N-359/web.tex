@@ -1,0 +1,44 @@
+% 応用・例題ノート初稿．所蔵文献候補検索済み（本文未照合）．独立査読・正式CLI検査未了．
+\section{具体的な問題と解答}
+既存の理論を具体的な問題に適用する．問題を先に提示し，解答で使用する理論とその役割を明らかにする．
+
+% genron:begin K-002733
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001214
+% genron:use K-001216
+% genron:use K-000709
+% genron:use K-000623
+\begin{example}[有理平方根の判定]
+$\sqrt{12/5}$ が有理数でないことを示せ．
+\end{example}
+\begin{proof}
+有理数なら $\sqrt{12/5}=a/b$ と正整数 $a,b$ で表せる．すると $5a^2=12b^2$ となる．両辺の素因数 $5$ の指数はそれぞれ $1+2v_5(a)$，$2v_5(b)$ であり，奇偶性が異なる．\GenronRef{K-001214} に反する．平方根の存在そのものは \GenronRef{K-000709} による．数体の拡大が必要となる理由が整数の素因数分解から見える．
+\end{proof}
+% genron:end K-002733
+
+% genron:begin K-002734
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000709
+% genron:use K-000713
+% genron:use K-000706
+% genron:use K-000641
+\begin{example}[有理数による根の近似]
+$\sqrt3$ を含む有理端点の区間を幅 $2^{-10}$ 以下で一つ求めよ．また任意の精度で同様の近似が可能であることを示せ．
+\end{example}
+\begin{proof}
+$1773^2=3143529<3\cdot1024^2=3145728<3147076=1774^2$ であるから $[1773/1024,1774/1024]$ が求める区間である．一般に $[a,b]=[1,2]$ から出発し，中点 $c$ の平方を $3$ と比較して根を含む半区間を選べば，第 $n$ 段の幅は $2^{-n}$ である．左端列は単調増加，右端列は単調減少であり，\GenronRef{K-000713} により同じ実数に収束する．両端の平方の不等式からその実数は $\sqrt3$ である．有限の有理演算と完備性が実数の数値計算を結び付ける．
+\end{proof}
+% genron:end K-002734
+

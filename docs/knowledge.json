@@ -83587,6 +83587,612 @@
       "status": "draft",
       "source": "volumes/N-317/web.tex",
       "review": "2026-12-01 初稿・直接依存照合．Øksendal 第6版 §12.3 系12.3.8（298–299頁）本文照合．独立査読・正式CLI検査・生成目次同期未了．"
+    },
+    {
+      "id": "K-002731",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "有限部分集合の全体",
+      "statement": "$\\mathbb N$ の有限部分集合全体が可算無限集合であることを示せ．",
+      "assumptions": [],
+      "position": [
+        358,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000100",
+        "K-000117",
+        "K-000135",
+        "K-000138"
+      ],
+      "status": "draft",
+      "source": "volumes/N-358/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\mathbb N$ の有限部分集合全体が可算無限集合であることを示せ．"
+    },
+    {
+      "id": "K-002732",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "無限集合上の二色問題",
+      "statement": "自然数の相異なる二元からなる各集合を赤又は青で彩色する．全ての二元部分集合が同じ色となる無限部分集合が存在することを示せ．",
+      "assumptions": [],
+      "position": [
+        358,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000104",
+        "K-000105",
+        "K-000120",
+        "K-000140"
+      ],
+      "status": "draft",
+      "source": "volumes/N-358/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "自然数の相異なる二元からなる各集合を赤又は青で彩色する．全ての二元部分集合が同じ色となる無限部分集合が存在することを示せ．"
+    },
+    {
+      "id": "K-002733",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "有理平方根の判定",
+      "statement": "$\\sqrt{12/5}$ が有理数でないことを示せ．",
+      "assumptions": [],
+      "position": [
+        359,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001214",
+        "K-001216",
+        "K-000709",
+        "K-000623"
+      ],
+      "status": "draft",
+      "source": "volumes/N-359/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\sqrt{12/5}$ が有理数でないことを示せ．"
+    },
+    {
+      "id": "K-002734",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "有理数による根の近似",
+      "statement": "$\\sqrt3$ を含む有理端点の区間を幅 $2^{-10}$ 以下で一つ求めよ．また任意の精度で同様の近似が可能であることを示せ．",
+      "assumptions": [],
+      "position": [
+        359,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000709",
+        "K-000713",
+        "K-000706",
+        "K-000641"
+      ],
+      "status": "draft",
+      "source": "volumes/N-359/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\sqrt3$ を含む有理端点の区間を幅 $2^{-10}$ 以下で一つ求めよ．また任意の精度で同様の近似が可能であることを示せ．"
+    },
+    {
+      "id": "K-002735",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "位数35の群の分類",
+      "statement": "位数 $35$ の群はすべて互いに同型であることを示せ．",
+      "assumptions": [],
+      "position": [
+        360,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001296",
+        "K-001297",
+        "K-000315",
+        "K-000317",
+        "K-000265",
+        "K-000316"
+      ],
+      "status": "draft",
+      "source": "volumes/N-360/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "位数 $35$ の群はすべて互いに同型であることを示せ．"
+    },
+    {
+      "id": "K-002736",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "行列の冪の厳密計算",
+      "statement": "$A=\\begin{pmatrix}3&1\\\\-1&1\\end{pmatrix}$ とするとき $A^n$ を $n$ の式で表せ．",
+      "assumptions": [],
+      "position": [
+        360,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000839",
+        "K-000840",
+        "K-001210"
+      ],
+      "status": "draft",
+      "source": "volumes/N-360/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$A=\\begin{pmatrix}3&1\\\\-1&1\\end{pmatrix}$ とするとき $A^n$ を $n$ の式で表せ．"
+    },
+    {
+      "id": "K-002737",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "閉区間と円周の非同相性",
+      "statement": "$[0,1]$ と単位円周 $S^1$ が同相でないことを示せ．",
+      "assumptions": [],
+      "position": [
+        361,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000365",
+        "K-000366",
+        "K-000223",
+        "K-000890"
+      ],
+      "status": "draft",
+      "source": "volumes/N-361/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$[0,1]$ と単位円周 $S^1$ が同相でないことを示せ．"
+    },
+    {
+      "id": "K-002738",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "五進体における三乗根",
+      "statement": "$x^3=2$ は $\\mathbb Q$ では解を持たないが，五進体 $\\mathbb Q_5$ では $x\\equiv3\\pmod5$ を満たす解を持つことを示せ．",
+      "assumptions": [],
+      "position": [
+        361,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001760",
+        "K-001735",
+        "K-001214",
+        "K-001216"
+      ],
+      "status": "draft",
+      "source": "volumes/N-361/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$x^3=2$ は $\\mathbb Q$ では解を持たないが，五進体 $\\mathbb Q_5$ では $x\\equiv3\\pmod5$ を満たす解を持つことを示せ．"
+    },
+    {
+      "id": "K-002739",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "四次分母の広義積分",
+      "statement": "$\\displaystyle\\int_{-\\infty}^{\\infty}\\frac{dx}{1+x^4}$ を求めよ．",
+      "assumptions": [],
+      "position": [
+        362,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002426",
+        "K-002429",
+        "K-000927"
+      ],
+      "status": "draft",
+      "source": "volumes/N-362/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\displaystyle\\int_{-\\infty}^{\\infty}\\frac{dx}{1+x^4}$ を求めよ．"
+    },
+    {
+      "id": "K-002740",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "四乗逆数の総和",
+      "statement": "$\\displaystyle\\sum_{n=1}^{\\infty}n^{-4}$ の値を求めよ．",
+      "assumptions": [],
+      "position": [
+        362,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001983",
+        "K-001989",
+        "K-001008"
+      ],
+      "status": "draft",
+      "source": "volumes/N-362/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\displaystyle\\sum_{n=1}^{\\infty}n^{-4}$ の値を求めよ．"
+    },
+    {
+      "id": "K-002741",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "円板から円周への引戻しの不存在",
+      "statement": "閉単位円板 $D^2$ からその境界 $S^1$ への連続写像 $r$ で $r|_{S^1}=\\operatorname{id}_{S^1}$ を満たすものは存在しないことを示せ．",
+      "assumptions": [],
+      "position": [
+        363,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001857",
+        "K-001858",
+        "K-001996"
+      ],
+      "status": "draft",
+      "source": "volumes/N-363/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "閉単位円板 $D^2$ からその境界 $S^1$ への連続写像 $r$ で $r|_{S^1}=\\operatorname{id}_{S^1}$ を満たすものは存在しないことを示せ．"
+    },
+    {
+      "id": "K-002742",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "楕円の境界積分",
+      "statement": "$a,b>0$ とし，楕円 $x^2/a^2+y^2/b^2\\le1$ の境界を反時計回りに一周する．$\\displaystyle\\int_{\\partial E}(x\\,dy-y\\,dx)$ を求めよ．",
+      "assumptions": [],
+      "position": [
+        363,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002540",
+        "K-002439"
+      ],
+      "status": "draft",
+      "source": "volumes/N-363/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$a,b>0$ とし，楕円 $x^2/a^2+y^2/b^2\\le1$ の境界を反時計回りに一周する．$\\displaystyle\\int_{\\partial E}(x\\,dy-y\\,dx)$ を求めよ．"
+    },
+    {
+      "id": "K-002743",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "整数加群の拡大群の計算",
+      "statement": "$\\operatorname{Ext}^1_{\\mathbb Z}(\\mathbb Z/4\\mathbb Z,\\mathbb Z/6\\mathbb Z)$ を求めよ．",
+      "assumptions": [],
+      "position": [
+        364,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001152",
+        "K-001444",
+        "K-001447"
+      ],
+      "status": "draft",
+      "source": "volumes/N-364/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\operatorname{Ext}^1_{\\mathbb Z}(\\mathbb Z/4\\mathbb Z,\\mathbb Z/6\\mathbb Z)$ を求めよ．"
+    },
+    {
+      "id": "K-002744",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "係数変更による情報の消失",
+      "statement": "$\\operatorname{Tor}_1^{\\mathbb Z}(\\mathbb Z/4\\mathbb Z,\\mathbb Z/6\\mathbb Z)$ を求めよ．",
+      "assumptions": [],
+      "position": [
+        364,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001152",
+        "K-001449",
+        "K-001448"
+      ],
+      "status": "draft",
+      "source": "volumes/N-364/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\operatorname{Tor}_1^{\\mathbb Z}(\\mathbb Z/4\\mathbb Z,\\mathbb Z/6\\mathbb Z)$ を求めよ．"
+    },
+    {
+      "id": "K-002745",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "上限制約付き整数解の数",
+      "statement": "$x_1+x_2+x_3+x_4=12$，$0\\le x_i\\le5$ を満たす整数四つ組の個数を求めよ．",
+      "assumptions": [],
+      "position": [
+        365,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001206",
+        "K-001327"
+      ],
+      "status": "draft",
+      "source": "volumes/N-365/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$x_1+x_2+x_3+x_4=12$，$0\\le x_i\\le5$ を満たす整数四つ組の個数を求めよ．"
+    },
+    {
+      "id": "K-002746",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "長さの異なる敷詰め",
+      "statement": "長さ $1,2,3$ のタイルを順序付きで並べ，長さ $10$ の区間を隙間なく敷き詰める方法は何通りか．",
+      "assumptions": [],
+      "position": [
+        365,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001335",
+        "K-001204"
+      ],
+      "status": "draft",
+      "source": "volumes/N-365/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "長さ $1,2,3$ のタイルを順序付きで並べ，長さ $10$ の区間を隙間なく敷き詰める方法は何通りか．"
+    },
+    {
+      "id": "K-002747",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "条件付き比率の逆転",
+      "statement": "二群における成功数と総数が，方法 A では $(9,10),(20,100)$，方法 B では $(80,100),(1,10)$ である．各群と全体で成功率を比較せよ．",
+      "assumptions": [],
+      "position": [
+        366,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001838",
+        "K-001837"
+      ],
+      "status": "draft",
+      "source": "volumes/N-366/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "二群における成功数と総数が，方法 A では $(9,10),(20,100)$，方法 B では $(80,100),(1,10)$ である．各群と全体で成功率を比較せよ．"
+    },
+    {
+      "id": "K-002748",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "欧州型オプションの価格関係",
+      "statement": "無配当株式の現在価格が $100$，満期の行使価格 $100$ の確定支払の現在価値が $95$ である．同一満期・行使価格の欧州型コールが $12$ なら，対応するプットの無裁定価格を求めよ．",
+      "assumptions": [],
+      "position": [
+        366,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002730",
+        "K-002721"
+      ],
+      "status": "draft",
+      "source": "volumes/N-366/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "無配当株式の現在価格が $100$，満期の行使価格 $100$ の確定支払の現在価値が $95$ である．同一満期・行使価格の欧州型コールが $12$ なら，対応するプットの無裁定価格を求めよ．"
+    },
+    {
+      "id": "K-002749",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "二進表記と有限オートマトン",
+      "statement": "二進文字列が表す非負整数が $3$ の倍数であるかを判定する有限オートマトンを構成せよ．先頭の零と空語（値零）を許す．",
+      "assumptions": [],
+      "position": [
+        367,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001472",
+        "K-001473",
+        "K-001272",
+        "K-000100"
+      ],
+      "status": "draft",
+      "source": "volumes/N-367/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "二進文字列が表す非負整数が $3$ の倍数であるかを判定する有限オートマトンを構成せよ．先頭の零と空語（値零）を許す．"
+    },
+    {
+      "id": "K-002750",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "標準自然数以外の算術モデル",
+      "statement": "標準自然数構造で真となる一階算術の文をすべて満たしながら，標準自然数構造と同型でないモデルが存在することを示せ．",
+      "assumptions": [],
+      "position": [
+        367,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001485",
+        "K-001486",
+        "K-001488",
+        "K-001489"
+      ],
+      "status": "draft",
+      "source": "volumes/N-367/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "標準自然数構造で真となる一階算術の文をすべて満たしながら，標準自然数構造と同型でないモデルが存在することを示せ．"
     }
   ],
   "notes": [
@@ -89584,6 +90190,198 @@
       "display_index": 7,
       "web_only": true,
       "web_preview": true
+    },
+    {
+      "number": 358,
+      "title": "基礎数学の応用・例題",
+      "area": "基礎",
+      "status": "draft",
+      "depends_on": [
+        7
+      ],
+      "goals": [
+        "有限部分集合の全体",
+        "無限集合上の二色問題"
+      ],
+      "treatise": "T-53",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "application"
+    },
+    {
+      "number": 359,
+      "title": "数体系の応用・例題",
+      "area": "数体系",
+      "status": "draft",
+      "depends_on": [
+        76,
+        82
+      ],
+      "goals": [
+        "有理平方根の判定",
+        "有理数による根の近似"
+      ],
+      "treatise": "T-54",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "application"
+    },
+    {
+      "number": 360,
+      "title": "代数学の応用・例題",
+      "area": "代数",
+      "status": "draft",
+      "depends_on": [
+        38,
+        101,
+        123
+      ],
+      "goals": [
+        "位数35の群の分類",
+        "行列の冪の厳密計算"
+      ],
+      "treatise": "T-55",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "application"
+    },
+    {
+      "number": 361,
+      "title": "位相と一様構造の応用・例題",
+      "area": "位相",
+      "status": "draft",
+      "depends_on": [
+        59,
+        145,
+        200
+      ],
+      "goals": [
+        "閉区間と円周の非同相性",
+        "五進体における三乗根"
+      ],
+      "treatise": "T-56",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "application"
+    },
+    {
+      "number": 362,
+      "title": "解析学の応用・例題",
+      "area": "解析",
+      "status": "draft",
+      "depends_on": [
+        189,
+        204
+      ],
+      "goals": [
+        "四次分母の広義積分",
+        "四乗逆数の総和"
+      ],
+      "treatise": "T-57",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "application"
+    },
+    {
+      "number": 363,
+      "title": "幾何学と代数的位相の応用・例題",
+      "area": "幾何",
+      "status": "draft",
+      "depends_on": [
+        219,
+        238
+      ],
+      "goals": [
+        "円板から円周への引戻しの不存在",
+        "楕円の境界積分"
+      ],
+      "treatise": "T-58",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "application"
+    },
+    {
+      "number": 364,
+      "title": "圏・層・ホモロジー代数の応用・例題",
+      "area": "構造",
+      "status": "draft",
+      "depends_on": [
+        213,
+        214
+      ],
+      "goals": [
+        "整数加群の拡大群の計算",
+        "係数変更による情報の消失"
+      ],
+      "treatise": "T-59",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "application"
+    },
+    {
+      "number": 365,
+      "title": "離散数学の応用・例題",
+      "area": "離散",
+      "status": "draft",
+      "depends_on": [
+        266,
+        267
+      ],
+      "goals": [
+        "上限制約付き整数解の数",
+        "長さの異なる敷詰め"
+      ],
+      "treatise": "T-60",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "application"
+    },
+    {
+      "number": 366,
+      "title": "確率・最適化・応用数学の応用・例題",
+      "area": "応用",
+      "status": "draft",
+      "depends_on": [
+        317
+      ],
+      "goals": [
+        "条件付き比率の逆転",
+        "欧州型オプションの価格関係"
+      ],
+      "treatise": "T-61",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "application"
+    },
+    {
+      "number": 367,
+      "title": "数学の形式的研究の応用・例題",
+      "area": "数学の研究",
+      "status": "draft",
+      "depends_on": [
+        77,
+        320,
+        329,
+        331
+      ],
+      "goals": [
+        "二進表記と有限オートマトン",
+        "標準自然数以外の算術モデル"
+      ],
+      "treatise": "T-62",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "application"
     }
   ],
   "parts": [
@@ -90150,6 +90948,96 @@
         "Čechコホモロジーと比較（成立条件を明示）・弛緩層と非輪状分解",
         "局所から大域への障害・連結準同型と長完全列"
       ]
+    },
+    {
+      "id": "T-53",
+      "part": "P-01",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-54",
+      "part": "P-02",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-55",
+      "part": "P-03",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-56",
+      "part": "P-04",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-57",
+      "part": "P-05",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-58",
+      "part": "P-06",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-59",
+      "part": "P-07",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-60",
+      "part": "P-08",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-61",
+      "part": "P-09",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-62",
+      "part": "P-10",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
     }
   ],
   "note_aliases": {

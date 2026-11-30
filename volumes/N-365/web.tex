@@ -1,0 +1,40 @@
+% 応用・例題ノート初稿．所蔵文献候補検索済み（本文未照合）．独立査読・正式CLI検査未了．
+\section{具体的な問題と解答}
+既存の理論を具体的な問題に適用する．問題を先に提示し，解答で使用する理論とその役割を明らかにする．
+
+% genron:begin K-002745
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001206
+% genron:use K-001327
+\begin{example}[上限制約付き整数解の数]
+$x_1+x_2+x_3+x_4=12$，$0\le x_i\le5$ を満たす整数四つ組の個数を求めよ．
+\end{example}
+\begin{proof}
+上限を除けば，十二個の印と三本の仕切りの配置により解は $\binom{15}{3}=455$ 個である．$x_i\ge6$ を課すと $x_i$ から $6$ を引けば $\binom9{3}=84$ 個，異なる二変数について同時に課すと $\binom3{3}=1$ 個となる．三変数に同時に課すことは不可能である．\GenronRef{K-001327} により $455-4\cdot84+6=125$ 個である．包除原理は重なり合う制約を正確に処理する．
+\end{proof}
+% genron:end K-002745
+
+% genron:begin K-002746
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001335
+% genron:use K-001204
+\begin{example}[長さの異なる敷詰め]
+長さ $1,2,3$ のタイルを順序付きで並べ，長さ $10$ の区間を隙間なく敷き詰める方法は何通りか．
+\end{example}
+\begin{proof}
+長さ $n$ の敷詰めの個数を $a_n$ とする．最後のタイルの長さで分類すれば $n\ge3$ について $a_n=a_{n-1}+a_{n-2}+a_{n-3}$ であり，$a_0=1,a_1=1,a_2=2$ である．\GenronRef{K-001335} から形式母函数は $A(X)=1/(1-X-X^2-X^3)$ となる．順に係数を求めると $a_3,\ldots,a_{10}=4,7,13,24,44,81,149,274$ である．従って $274$ 通りである．幾何的な配置問題が形式冪級数の係数計算に帰着する．
+\end{proof}
+% genron:end K-002746
+
