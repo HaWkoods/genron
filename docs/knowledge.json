@@ -82002,6 +82002,266 @@
       "status": "draft",
       "source": "volumes/N-308/web.tex",
       "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002677",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Poisson括弧",
+      "statement": "シンプレクティック多様体 $(M,\\omega)$ 上の滑らかな実函数 $f,g$ に対して\n\\[\n\\{f,g\\}=\\omega(X_f,X_g)=df(X_g)=X_gf\n\\]\nと定める．これを Poisson 括弧という．ここで Hamilton ベクトル場は $\\iota_{X_f}\\omega=df$ の符号規約による．",
+      "assumptions": [],
+      "position": [
+        313,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002615",
+        "K-002619"
+      ],
+      "status": "draft",
+      "source": "volumes/N-313/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002678",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Poisson括弧の双線形性と積の法則",
+      "statement": "Poisson 括弧は実双線形かつ反対称であり，\n\\[\n\\{fg,h\\}=f\\{g,h\\}+g\\{f,h\\},\\qquad\n\\{f,gh\\}=g\\{f,h\\}+h\\{f,g\\}\n\\]\nを満たす．定数函数との括弧は零である．",
+      "assumptions": [],
+      "position": [
+        313,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002677",
+        "K-002619"
+      ],
+      "status": "draft",
+      "source": "volumes/N-313/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002679",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hamiltonベクトル場の括弧",
+      "statement": "任意の滑らかな実函数 $f,g$ に対して\n\\[\n[X_f,X_g]=-X_{\\{f,g\\}}\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        313,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002677",
+        "K-002621",
+        "K-002172",
+        "K-002619"
+      ],
+      "status": "draft",
+      "source": "volumes/N-313/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002680",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Poisson括弧のJacobi恒等式",
+      "statement": "任意の滑らかな実函数 $f,g,h$ について\n\\[\n\\{f,\\{g,h\\}\\}+\\{g,\\{h,f\\}\\}+\\{h,\\{f,g\\}\\}=0\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        313,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002679",
+        "K-002678"
+      ],
+      "status": "draft",
+      "source": "volumes/N-313/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002681",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "余接束におけるPoisson括弧の座標表示",
+      "statement": "余接束 $T^*Q$ の標準シンプレクティック形式に関する局所座標 $(q^i,p_i)$ では\n\\[\n\\{f,g\\}=\\sum_i\\left(\\frac{\\partial f}{\\partial q^i}\\frac{\\partial g}{\\partial p_i}-\\frac{\\partial f}{\\partial p_i}\\frac{\\partial g}{\\partial q^i}\\right)\n\\]\nが成立する．特に $\\{q^i,q^j\\}=\\{p_i,p_j\\}=0$，$\\{q^i,p_j\\}=\\delta^i_j$ である．",
+      "assumptions": [],
+      "position": [
+        313,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002677",
+        "K-002620"
+      ],
+      "status": "draft",
+      "source": "volumes/N-313/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002682",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hamilton力学における保存量",
+      "statement": "時間に依存しない Hamilton 函数 $H$ の積分曲線 $\\gamma$ と滑らかな函数 $f$ について\n\\[\n\\frac d{dt}f(\\gamma(t))=\\{f,H\\}(\\gamma(t))\n\\]\nが成立する．従って $f$ が全積分曲線に沿って一定であるための必要十分条件は $\\{f,H\\}=0$ である．",
+      "assumptions": [],
+      "position": [
+        313,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002677",
+        "K-002379",
+        "K-002388",
+        "K-002678"
+      ],
+      "status": "draft",
+      "source": "volumes/N-313/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002683",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Poisson括弧による保存量の生成",
+      "statement": "$\\{f,H\\}=\\{g,H\\}=0$ なら $af+bg$（$a,b\\in\\mathbb R$），$fg$ 及び $\\{f,g\\}$ も Hamilton 函数 $H$ の保存量である．",
+      "assumptions": [],
+      "position": [
+        313,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002678",
+        "K-002680",
+        "K-002682"
+      ],
+      "status": "draft",
+      "source": "volumes/N-313/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002684",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "シンプレクティック写像とPoisson括弧",
+      "statement": "シンプレクティック多様体間の微分同相 $F:(M,\\omega)\\to(N,\\eta)$ が $F^*\\eta=\\omega$ を満たすとする．任意の滑らかな実函数 $f,g$（$N$ 上） について\n\\[\n\\{f\\circ F,g\\circ F\\}_M=\\{f,g\\}_N\\circ F\n\\]\nが成立する．局所微分同相である場合にも同じ主張が各定義域で成立する．",
+      "assumptions": [],
+      "position": [
+        313,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002677",
+        "K-002619",
+        "K-002621"
+      ],
+      "status": "draft",
+      "source": "volumes/N-313/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002685",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "中心力における角運動量の保存",
+      "statement": "$T^*(\\mathbb R^3\\setminus\\{0\\})$ 上で $m>0$，$V\\in C^\\infty((0,\\infty))$ とし，\n\\[\nH(q,p)=\\frac{|p|^2}{2m}+V(|q|),\\qquad L=q\\times p\n\\]\nと置く．角運動量 $L$ の各成分 $L_i$ は保存量であり，\n\\[\n\\{L_1,L_2\\}=L_3,\\quad \\{L_2,L_3\\}=L_1,\\quad \\{L_3,L_1\\}=L_2\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        313,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002620",
+        "K-002681",
+        "K-002682",
+        "K-002683"
+      ],
+      "status": "draft",
+      "source": "volumes/N-313/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
     }
   ],
   "notes": [
@@ -87240,7 +87500,7 @@
       "number": 313,
       "title": "Poisson括弧",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         312
       ],
@@ -87248,7 +87508,9 @@
         "Poisson括弧・保存則"
       ],
       "treatise": "T-45",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 314,

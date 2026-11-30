@@ -1,0 +1,229 @@
+% 2026-12-01 Web専用初稿．所蔵文献検索実施，本文照合・独立査読未了．
+\section{Poisson括弧と保存則}
+
+% genron:begin K-002677
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002615
+% genron:use K-002619
+\begin{defn}[Poisson括弧]
+シンプレクティック多様体 $(M,\omega)$ 上の滑らかな実函数 $f,g$ に対して
+\[
+\{f,g\}=\omega(X_f,X_g)=df(X_g)=X_gf
+\]
+と定める．これを Poisson 括弧という．ここで Hamilton ベクトル場は $\iota_{X_f}\omega=df$ の符号規約による．
+\end{defn}
+% genron:end K-002677
+
+% genron:begin K-002678
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002677
+% genron:use K-002619
+\begin{prop}[Poisson括弧の双線形性と積の法則]
+Poisson 括弧は実双線形かつ反対称であり，
+\[
+\{fg,h\}=f\{g,h\}+g\{f,h\},\qquad
+\{f,gh\}=g\{f,h\}+h\{f,g\}
+\]
+を満たす．定数函数との括弧は零である．
+\end{prop}
+\begin{proof}
+Hamilton ベクトル場の一意性及び微分の線形性から $X_{af+bg}=aX_f+bX_g$ である．従って双線形性は $\omega$ の双線形性から従う．反対称性は $\omega$ が交代形式であることによる．第一の積の法則は $X_h(fg)=fX_hg+gX_hf$ から従い，第二は反対称性による．定数函数の微分は零であり，非退化性からその Hamilton ベクトル場は零となる．
+\end{proof}
+% genron:end K-002678
+
+% genron:begin K-002679
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002677
+% genron:use K-002621
+% genron:use K-002172
+% genron:use K-002619
+\begin{prop}[Hamiltonベクトル場の括弧]
+任意の滑らかな実函数 $f,g$ に対して
+\[
+[X_f,X_g]=-X_{\{f,g\}}
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+$X=X_f$ の局所流を $\Phi_t$ とする．\GenronRef{K-002621} により $\Phi_t^*\omega=\omega$ である．任意の局所ベクトル場 $Y,Z$ についてこの等式を $t=0$ で微分すると
+\[
+X(\omega(Y,Z))=\omega([X,Y],Z)+\omega(Y,[X,Z])
+\]
+を得る．実際 $\Phi_t^*Y(p)=T_{\Phi_t(p)}\Phi_{-t}(Y(\Phi_t(p)))$ を座標で微分すると $\partial_jY^i X^j-\partial_j X^iY^j=[X,Y]^i$ となり，上式は積の微分則から従う．ここで $Y=X_g$ とすれば任意の $Z$ に対して
+\[
+\begin{aligned}
+\omega([X_f,X_g],Z)
+&=X_f(dg(Z))-dg([X_f,Z])\\
+&=X_f(Zg)-[X_f,Z]g\\
+&=Z(X_fg)=-d\{f,g\}(Z).
+\end{aligned}
+\]
+非退化性により結論を得る．符号は Hamilton ベクトル場の定義に依存するので注意する．
+\end{proof}
+% genron:end K-002679
+
+% genron:begin K-002680
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002679
+% genron:use K-002678
+\begin{prop}[Poisson括弧のJacobi恒等式]
+任意の滑らかな実函数 $f,g,h$ について
+\[
+\{f,\{g,h\}\}+\{g,\{h,f\}\}+\{h,\{f,g\}\}=0
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+\GenronRef{K-002679} を函数 $h$ に作用させると
+\[
+X_f(X_gh)-X_g(X_fh)=-X_{\{f,g\}}h
+\]
+となる．$X_ab=\{b,a\}$ を用いて書き換えれば $\{\{h,g\},f\}-\{\{h,f\},g\}=-\{h,\{f,g\}\}$ である．反対称性により左辺は $\{f,\{g,h\}\}+\{g,\{h,f\}\}$ に等しい．移項して主張を得る．Hamilton ベクトル場の写像は定数函数を消すため，ベクトル場の Jacobi 恒等式から単に函数の括弧が零であると結論することはできない．ここでは函数そのものに作用させて証明した．
+\end{proof}
+% genron:end K-002680
+
+% genron:begin K-002681
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002677
+% genron:use K-002620
+\begin{prop}[余接束におけるPoisson括弧の座標表示]
+余接束 $T^*Q$ の標準シンプレクティック形式に関する局所座標 $(q^i,p_i)$ では
+\[
+\{f,g\}=\sum_i\left(\frac{\partial f}{\partial q^i}\frac{\partial g}{\partial p_i}-\frac{\partial f}{\partial p_i}\frac{\partial g}{\partial q^i}\right)
+\]
+が成立する．特に $\{q^i,q^j\}=\{p_i,p_j\}=0$，$\{q^i,p_j\}=\delta^i_j$ である．
+\end{prop}
+\begin{proof}
+Hamilton ベクトル場の座標表示 \GenronRef{K-002620} により $X_g f=\sum_i(g_{p_i}f_{q^i}-g_{q^i}f_{p_i})$ である．定義によりこれは $\{f,g\}$ に等しい．座標函数を代入すれば最後の三式を得る．
+\end{proof}
+% genron:end K-002681
+
+% genron:begin K-002682
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002677
+% genron:use K-002379
+% genron:use K-002388
+% genron:use K-002678
+\begin{prop}[Hamilton力学における保存量]
+時間に依存しない Hamilton 函数 $H$ の積分曲線 $\gamma$ と滑らかな函数 $f$ について
+\[
+\frac d{dt}f(\gamma(t))=\{f,H\}(\gamma(t))
+\]
+が成立する．従って $f$ が全積分曲線に沿って一定であるための必要十分条件は $\{f,H\}=0$ である．
+\end{prop}
+\begin{proof}
+積分曲線の定義から $\dot\gamma=X_H(\gamma)$ である．連鎖律により左辺は $df(X_H)=\{f,H\}$ となる．括弧が零なら函数値は各積分曲線上で一定である．逆に全積分曲線上で一定なら，各点を初期値とする局所積分曲線における時刻零の微分を取って括弧が零であることを得る．特に $\{H,H\}=0$ によりエネルギーは保存される．
+\end{proof}
+% genron:end K-002682
+
+% genron:begin K-002683
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002678
+% genron:use K-002680
+% genron:use K-002682
+\begin{prop}[Poisson括弧による保存量の生成]
+$\{f,H\}=\{g,H\}=0$ なら $af+bg$（$a,b\in\mathbb R$），$fg$ 及び $\{f,g\}$ も Hamilton 函数 $H$ の保存量である．
+\end{prop}
+\begin{proof}
+線形結合と積については双線形性と積の法則を用いればよい．Jacobi 恒等式を反対称性によって
+\[
+\{\{f,g\},H\}=\{\{f,H\},g\}+\{f,\{g,H\}\}
+\]
+と書き換えると，右辺の両項は仮定により零である．従って保存量の集合は Poisson 括弧についても閉じている．
+\end{proof}
+% genron:end K-002683
+
+% genron:begin K-002684
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002677
+% genron:use K-002619
+% genron:use K-002621
+\begin{prop}[シンプレクティック写像とPoisson括弧]
+シンプレクティック多様体間の微分同相 $F:(M,\omega)\to(N,\eta)$ が $F^*\eta=\omega$ を満たすとする．任意の滑らかな実函数 $f,g$（$N$ 上） について
+\[
+\{f\circ F,g\circ F\}_M=\{f,g\}_N\circ F
+\]
+が成立する．局所微分同相である場合にも同じ主張が各定義域で成立する．
+\end{prop}
+\begin{proof}
+任意の $v\in T_pM$ について
+$\eta_{F(p)}(T_pF(X_{f\circ F}),T_pF(v))=\omega_p(X_{f\circ F},v)=d(f\circ F)_p(v)=df_{F(p)}(T_pF(v))$ である．$T_pF$ の全射性と $\eta$ の非退化性から $T_pF(X_{f\circ F})=X_f(F(p))$ となる．$g$ についても同様であるから括弧の定義を用いればよい．特に Hamilton 流はシンプレクティック形式を保存するので各時間写像は Poisson 括弧を保存する．
+\end{proof}
+% genron:end K-002684
+
+% genron:begin K-002685
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002620
+% genron:use K-002681
+% genron:use K-002682
+% genron:use K-002683
+\begin{example}[中心力における角運動量の保存]
+$T^*(\mathbb R^3\setminus\{0\})$ 上で $m>0$，$V\in C^\infty((0,\infty))$ とし，
+\[
+H(q,p)=\frac{|p|^2}{2m}+V(|q|),\qquad L=q\times p
+\]
+と置く．角運動量 $L$ の各成分 $L_i$ は保存量であり，
+\[
+\{L_1,L_2\}=L_3,\quad \{L_2,L_3\}=L_1,\quad \{L_3,L_1\}=L_2
+\]
+が成立する．
+\end{example}
+\begin{proof}
+Hamilton 方程式から $\dot q=p/m$，$\dot p=-V'(|q|)q/|q|$ である．従って $\dot L=\dot q\times p+q\times\dot p=0$ となる．また $L_1=q^2p_3-q^3p_2$，$L_2=q^3p_1-q^1p_3$ であり，座標表示を用いると $\{L_1,L_2\}=q^1p_2-q^2p_1=L_3$ となる．添字を巡回置換して残りの二式を得る．この例は保存量の Poisson 括弧がさらに保存量を与えることを具体化している．
+\end{proof}
+% genron:end K-002685
+
