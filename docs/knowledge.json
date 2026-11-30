@@ -68207,7 +68207,7 @@
       "id": "K-002213",
       "kind": "definition",
       "heading_kind": "definition",
-      "title": "区分的滑らかな曲線と長さ",
+      "title": "区分的 C^1 級曲線と長さ",
       "statement": "連続写像 $\\gamma:[a,b]\\to M$ が区分的 $C^1$ 級であるとは，有限分割 $a=t_0<\\cdots<t_k=b$ の各閉区間で $C^1$ 級（端点は片側微分）であることをいう．その長さを\n\\[\n L_g(\\gamma)=\\sum_{i=1}^k\\int_{t_{i-1}}^{t_i}|\\dot\\gamma(t)|_g\\,dt\n\\]\nと定める．$\\dot\\gamma(t)$ は曲線の速度接ベクトルである．$a=b$ のとき長さを $0$ とする．",
       "assumptions": [],
       "position": [
@@ -68274,7 +68274,7 @@
       "kind": "proposition",
       "heading_kind": "proposition",
       "title": "局所座標における計量の一様比較",
-      "statement": "座標 $(U,x)$ と空でないコンパクト集合 $K\\subset U$ に対し，正の定数 $c,C$ が存在して，任意の $p\\in K$ と $v\\in T_pM$ に対して\n\\[\n c|T_px(v)|\\leq |v|_g\\leq C|T_px(v)|\n\\]\nが成り立つ．右辺と左辺の座標ベクトルの長さは Euclid ノルムである．",
+      "statement": "座標 $(U,x)$ と空でないコンパクト集合 $K\\subset U$ に対し，正の定数 $c,C$ が存在して，任意の $p\\in K$ と $v\\in T_pM$ に対して\n\\[\n c|T_px(v)|\\leq |v|_g\\leq C|T_px(v)|\n\\]\nが成り立つ．座標ベクトルの長さは Euclid ノルムである．",
       "assumptions": [],
       "position": [
         240,
@@ -68296,7 +68296,8 @@
         "K-000850",
         "K-000380",
         "K-000376",
-        "K-000889"
+        "K-000889",
+        "K-000709"
       ],
       "status": "draft",
       "source": "volumes/N-240/web.tex",
@@ -68306,7 +68307,7 @@
       "id": "K-002216",
       "kind": "proposition",
       "heading_kind": "proposition",
-      "title": "連結多様体の区分的滑らかな道",
+      "title": "連結多様体の区分的 C^1 級の道",
       "statement": "連結な滑らかな多様体の任意の二点は区分的 $C^1$ 級曲線によって結ばれる．",
       "assumptions": [],
       "position": [
@@ -68328,7 +68329,8 @@
         "K-000364",
         "K-000365",
         "K-002163",
-        "K-002213"
+        "K-002213",
+        "K-002214"
       ],
       "status": "draft",
       "source": "volumes/N-240/web.tex",
@@ -68395,7 +68397,10 @@
         "K-001006",
         "K-000969",
         "K-000875",
-        "K-000947"
+        "K-000947",
+        "K-000850",
+        "K-000376",
+        "K-000377"
       ],
       "status": "draft",
       "source": "volumes/N-240/web.tex",
@@ -68457,7 +68462,9 @@
         "K-000024",
         "K-002211",
         "K-002024",
-        "K-002213"
+        "K-002213",
+        "K-001938",
+        "K-001939"
       ],
       "status": "draft",
       "source": "volumes/N-240/web.tex",
