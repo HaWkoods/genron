@@ -17,7 +17,11 @@
 $\operatorname{Ext}^1_{\mathbb Z}(\mathbb Z/4\mathbb Z,\mathbb Z/6\mathbb Z)$ を求めよ．
 \end{example}
 \begin{proof}
-$M=\mathbb Z/4\mathbb Z$，$N=\mathbb Z/6\mathbb Z$ とする．射影分解 $0\to\mathbb Z\xrightarrow{4}\mathbb Z\to M\to0$ に $\operatorname{Hom}_{\mathbb Z}(-,N)$ を施すと $N\xrightarrow{4}N$ を得る．\GenronRef{K-001444} により一次 Ext はその余核 $N/4N$ である．$4N=\{0,2,4\}$ なので $\operatorname{Ext}^1_{\mathbb Z}(M,N)\simeq\mathbb Z/2\mathbb Z$ である．\GenronRef{K-001447} により同値を除けば分裂拡大と非分裂拡大が一つずつ存在する．整数の合同計算が拡大の分類を与える．
+$M=\mathbb Z/4\mathbb Z$，$N=\mathbb Z/6\mathbb Z$ とする．\GenronRef{K-001447} により一次 Ext の元を短完全列 $0\to N\xrightarrow{i}E\xrightarrow{q}M\to0$ の同値類として数える．$q(e)=1$ となる $e\in E$ を取れば $4e=i(a)$ となる $a\in N$ が一意に定まる．$e$ を $e+i(b)$ に取り替えると $a$ は $a+4b$ に変わるから，剰余類 $a+4N$ は拡大の同値類の不変量である．逆に任意の $a\in N$ から
+\[
+ E_a=(N\oplus\mathbb Z)/\langle(-a,4)\rangle
+\]
+を作る．$n\mapsto[(n,0)]$ は単射（第二成分が零の関係は零のみ），$[(n,k)]\mapsto k\bmod4$ は全射で，その核は第一成分の像に等しい．任意の拡大は $[(n,k)]\mapsto i(n)+ke$ により $E_a$ と同型である．実際この写像は全射であり，核では $k=4l$，$n=-la$ なので商における零元のみとなる．$a'=a+4b$ の場合，$E_a$ で持上げを $e+i(b)$ に選び直せば $E_{a'}$ と同型になる．従って拡大の同値類は $N/4N$ に一対一に対応する．$4N=\{0,2,4\}$ なので Ext は二元の Abel 群，従って $\mathbb Z/2\mathbb Z$ に同型である．分裂拡大と非分裂拡大が一つずつ存在する．整数の合同計算が拡大の分類を与える．
 \end{proof}
 % genron:end K-002743
 
@@ -36,7 +40,7 @@ $M=\mathbb Z/4\mathbb Z$，$N=\mathbb Z/6\mathbb Z$ とする．射影分解 $0\
 $\operatorname{Tor}_1^{\mathbb Z}(\mathbb Z/4\mathbb Z,\mathbb Z/6\mathbb Z)$ を求めよ．
 \end{example}
 \begin{proof}
-前と同じ射影分解に $-\otimes_{\mathbb Z}\mathbb Z/6\mathbb Z$ を施す．\GenronRef{K-001449} により一次 Tor は $\mathbb Z/6\mathbb Z$ 上の四倍写像の核である．$4x=0\pmod6$ は $x=0,3$ に限るので $\operatorname{Tor}_1^{\mathbb Z}(\mathbb Z/4\mathbb Z,\mathbb Z/6\mathbb Z)\simeq\mathbb Z/2\mathbb Z$ である．この非零群はテンソル積によって単射性が失われ得ることを測る．
+射影分解 $0\to\mathbb Z\xrightarrow{4}\mathbb Z\to\mathbb Z/4\mathbb Z\to0$ に $-\otimes_{\mathbb Z}\mathbb Z/6\mathbb Z$ を施す．\GenronRef{K-001449} により一次 Tor は $\mathbb Z/6\mathbb Z$ 上の四倍写像の核である．$4x=0\pmod6$ は $x=0,3$ に限るので $\operatorname{Tor}_1^{\mathbb Z}(\mathbb Z/4\mathbb Z,\mathbb Z/6\mathbb Z)\simeq\mathbb Z/2\mathbb Z$ である．この非零群はテンソル積によって単射性が失われ得ることを測る．
 \end{proof}
 % genron:end K-002744
 

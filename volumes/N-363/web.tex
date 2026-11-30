@@ -13,11 +13,12 @@
 % genron:use K-001857
 % genron:use K-001858
 % genron:use K-001996
-\begin{example}[円板から円周への引戻しの不存在]
+% genron:use K-001945
+\begin{example}[円板から円周へのレトラクションの不存在]
 閉単位円板 $D^2$ からその境界 $S^1$ への連続写像 $r$ で $r|_{S^1}=\operatorname{id}_{S^1}$ を満たすものは存在しないことを示せ．
 \end{example}
 \begin{proof}
-包含 $i:S^1\to D^2$ を取る．$r$ が存在すれば $r\circ i=\operatorname{id}_{S^1}$ である．基点を境界上に固定し \GenronRef{K-001857} を適用すると $r_*\circ i_*=\operatorname{id}_{\pi_1(S^1)}$ となる．ところが円板は星形集合だから \GenronRef{K-001858} により $\pi_1(D^2)$ は自明である．一方 \GenronRef{K-001996} により $\pi_1(S^1)\simeq\mathbb Z$ である．従って左辺は自明準同型，右辺はそうではない．この矛盾は代数的不変量が連続写像の不存在を証明することを示す．
+包含 $i:S^1\to D^2$ を取る．$r$ が存在すれば $r\circ i=\operatorname{id}_{S^1}$ である．基点を境界上に固定し \GenronRef{K-001857} を適用すると $r_*\circ i_*=\operatorname{id}_{\pi_1(S^1)}$ となる．ところが円板は星形集合だから \GenronRef{K-001858} により $\pi_1(D^2)$ は自明である．一方，$\pi_1(S^1)$ は自明でない．実際，基点を $(1,0)$ とする一周の閉道 $\gamma(t)=(\cos2\pi t,\sin2\pi t)$ は \GenronRef{K-001996} の被覆に関して $t\mapsto t$ に持ち上がる．零ホモトピックなら \GenronRef{K-001945} により定値道の持上げと終点が一致するはずであるが，前者の終点は $1$，後者は $0$ である．従って左辺は自明準同型，右辺はそうではない．この矛盾は代数的不変量が連続写像の不存在を証明することを示す．
 \end{proof}
 % genron:end K-002741
 
