@@ -72462,6 +72462,837 @@
       "status": "draft",
       "source": "volumes/N-190/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.10(ii)（https://dlmf.nist.gov/1.10.ii）の道に沿う接続を照合．モノドロミーの証明は有限円板鎖と一様連続性から再構成．所蔵文献は検索のみ，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002351",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "可積分かつ二乗可積分な函数の稠密性",
+      "statement": "$D=L^1(\\mathbb R^n)\\cap L^2(\\mathbb R^n)$ は $L^2(\\mathbb R^n)$ の稠密線形部分空間である．",
+      "assumptions": [],
+      "position": [
+        206,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000932",
+        "K-000935",
+        "K-000858"
+      ],
+      "status": "draft",
+      "source": "volumes/N-206/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．A Course in Functional Analysis を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002352",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二乗平均における平行移動の連続性",
+      "statement": "任意の $f\\in L^2(\\mathbb R^n)$ に対し $\\|\\tau_h f-f\\|_2\\to0$ ($h\\to0$) である．",
+      "assumptions": [],
+      "position": [
+        206,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002351",
+        "K-002122",
+        "K-001020",
+        "K-000935"
+      ],
+      "status": "draft",
+      "source": "volumes/N-206/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．A Course in Functional Analysis を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002353",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Gauss核の二乗平均近似",
+      "statement": "$G_t(x)=t^{-n/2}e^{-\\pi|x|^2/t}$ ($t>0$) とする．$f\\in L^2$ について畳込みはほとんど至る所定義され，\n\\[\n\\|G_t*f\\|_2\\le\\|f\\|_2,\\qquad \\|G_t*f-f\\|_2\\longrightarrow0\\quad(t\\downarrow0).\n\\]",
+      "assumptions": [],
+      "position": [
+        206,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002352",
+        "K-002127",
+        "K-000900",
+        "K-000933",
+        "K-000858"
+      ],
+      "status": "draft",
+      "source": "volumes/N-206/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．A Course in Functional Analysis を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002354",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Plancherelの等式（共通定義域）",
+      "statement": "$f\\in D$ なら通常の Fourier 変換 $\\widehat f$ は $L^2$ に属し，\n\\[\n\\int_{\\mathbb R^n}|\\widehat f(\\xi)|^2\\,d\\xi=\\int_{\\mathbb R^n}|f(x)|^2\\,dx\n\\]\nである．逆向きの Fourier 変換についても同じ等式が成り立つ．",
+      "assumptions": [],
+      "position": [
+        206,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002353",
+        "K-002120",
+        "K-002127",
+        "K-000901",
+        "K-000784",
+        "K-000933"
+      ],
+      "status": "draft",
+      "source": "volumes/N-206/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．A Course in Functional Analysis を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002355",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "二乗可積分函数のFourier変換",
+      "statement": "$f\\in L^2(\\mathbb R^n)$ に対し，$D$ の函数列 $f_m$ で $\\|f_m-f\\|_2\\to0$ となるものを取り，\n\\[\n\\mathcal F_2 f=\\lim_{m\\to\\infty}\\widehat f_m\\quad\\text{（$L^2$ における極限）}\n\\]\nと定める．逆向きの変換 $\\mathcal G_2$ も同様に $\\check f_m$ の極限で定める．",
+      "assumptions": [],
+      "position": [
+        206,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002351",
+        "K-002354",
+        "K-000936"
+      ],
+      "status": "draft",
+      "source": "volumes/N-206/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．A Course in Functional Analysis を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002356",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "等長延長の存在と一意性",
+      "statement": "$\\mathcal F_2,\\mathcal G_2$ は良定義な複素線形等長写像 $L^2\\to L^2$ であり，$D$ 上の各通常変換の唯一の連続延長である．",
+      "assumptions": [],
+      "position": [
+        206,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002351",
+        "K-002354",
+        "K-002355",
+        "K-000936"
+      ],
+      "status": "draft",
+      "source": "volumes/N-206/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．A Course in Functional Analysis を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002357",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Plancherelの定理と反転",
+      "statement": "$\\mathcal F_2$ は $L^2(\\mathbb R^n)$ 上のユニタリ作用素（全射線形内積保存写像）であり，\n\\[\n\\mathcal F_2^{-1}=\\mathcal G_2=\\mathcal F_2^*,\\qquad\n\\langle\\mathcal F_2f,\\mathcal F_2g\\rangle=\\langle f,g\\rangle .\n\\]\nまた $\\mathcal F_2^2 f(x)=f(-x)$ がほとんど至る所成立する．",
+      "assumptions": [],
+      "position": [
+        206,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002356",
+        "K-000874",
+        "K-000875",
+        "K-000907",
+        "K-000901",
+        "K-002120",
+        "K-001020"
+      ],
+      "status": "draft",
+      "source": "volumes/N-206/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．A Course in Functional Analysis を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002358",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "周波数切断による二乗平均反転",
+      "statement": "$f\\in L^2$，$h=\\mathcal F_2 f$ とし $h_R=h\\mathbf1_{\\{|\\xi|\\le R\\}}$ と置く．\n\\[\nf_R(x)=\\int_{|\\xi|\\le R}h(\\xi)e^{2\\pi i x\\cdot\\xi}\\,d\\xi\n\\]\nは $L^2$ に属し，$\\|f_R-f\\|_2\\to0$ ($R\\to\\infty$) である．",
+      "assumptions": [],
+      "position": [
+        206,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002354",
+        "K-002356",
+        "K-002357",
+        "K-000933",
+        "K-000858"
+      ],
+      "status": "draft",
+      "source": "volumes/N-206/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．A Course in Functional Analysis を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002359",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "sinc函数の二乗積分",
+      "statement": "次の積分が成立する．\n\\[\n\\int_{\\mathbb R}\\left(\\frac{\\sin(\\pi\\xi)}{\\pi\\xi}\\right)^2\\,d\\xi=1\n\\]\n（原点での値は $1$ とする）．",
+      "assumptions": [],
+      "position": [
+        206,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002354",
+        "K-002132"
+      ],
+      "status": "draft",
+      "source": "volumes/N-206/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．A Course in Functional Analysis を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002360",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "座標開集合における外微分",
+      "statement": "$\\Omega\\subseteq\\mathbb R^n$ を開集合とする．$\\omega=\\sum_I a_I dx^{i_1}\\wedge\\cdots\\wedge dx^{i_k}$ に対し\n\\[\nd\\omega=\\sum_I\\sum_{j=1}^n \\partial_j a_I\\,dx^j\\wedge dx^{i_1}\\wedge\\cdots\\wedge dx^{i_k}\n\\]\nと定める．ここで $I=(i_1<\\cdots<i_k)$ である．この写像は実線形で，零次では通常の微分と一致し，$d^2=0$ 及び\n\\[\nd(\\omega\\wedge\\eta)=d\\omega\\wedge\\eta+(-1)^k\\omega\\wedge d\\eta\n\\]\nを満たす．",
+      "assumptions": [],
+      "position": [
+        235,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002184",
+        "K-002185",
+        "K-001079",
+        "K-001012"
+      ],
+      "status": "draft",
+      "source": "volumes/N-235/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Introduction to Smooth Manifolds を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002361",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "座標開集合における外微分の自然性",
+      "statement": "Euclid空間の開集合の間の滑らかな写像 $F$ と微分形式 $\\omega$ に対し，\n\\[\nd(F^*\\omega)=F^*(d\\omega)\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        235,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002360",
+        "K-002186",
+        "K-002187",
+        "K-001955"
+      ],
+      "status": "draft",
+      "source": "volumes/N-235/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Introduction to Smooth Manifolds を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002362",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "外微分の存在と一意性",
+      "statement": "滑らかな多様体 $M$ には，各次数の実線形写像 $d:\\Omega^k(M)\\to\\Omega^{k+1}(M)$ であって，零次では通常の微分と一致し，$d^2=0$，次数付き積の法則を満たし，開部分集合への制限と可換であるものがただ一つ存在する．滑らかな写像 $F:M\\to N$ に対して $dF^*=F^*d$ である．",
+      "assumptions": [],
+      "position": [
+        235,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002360",
+        "K-002361",
+        "K-002183",
+        "K-002184"
+      ],
+      "status": "draft",
+      "source": "volumes/N-235/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Introduction to Smooth Manifolds を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002363",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一形式の外微分とLie括弧",
+      "statement": "$\\alpha\\in\\Omega^1(M)$ と $X,Y\\in\\mathfrak X(M)$ に対して\n\\[\n(d\\alpha)(X,Y)=X(\\alpha(Y))-Y(\\alpha(X))-\\alpha([X,Y]).\n\\]",
+      "assumptions": [],
+      "position": [
+        235,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002362",
+        "K-002172",
+        "K-002166"
+      ],
+      "status": "draft",
+      "source": "volumes/N-235/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Introduction to Smooth Manifolds を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002364",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "閉形式と完全形式",
+      "statement": "$\\omega\\in\\Omega^k(M)$ が $d\\omega=0$ を満たすとき閉形式という．$k\\ge1$ に対してある $\\eta\\in\\Omega^{k-1}(M)$ が存在して $\\omega=d\\eta$ となるとき完全形式という．$d^2=0$ により完全形式は閉形式である．零次では完全形式を零函数に限る．",
+      "assumptions": [],
+      "position": [
+        235,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002362"
+      ],
+      "status": "draft",
+      "source": "volumes/N-235/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Introduction to Smooth Manifolds を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002365",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "区間に沿うホモトピー作用素",
+      "statement": "$U\\subseteq\\mathbb R^n$ を開集合とし，$H:[0,1]\\times U\\to M$ を滑らかなホモトピー（端点で局所的な滑らかな延長を持つもの）とする．$H_t(x)=H(t,x)$ と記す．任意の $k\\ge1$ と $\\omega\\in\\Omega^k(M)$ に対し\n\\[\nH^*\\omega=dt\\wedge\\alpha_t+\\beta_t,\\qquad\nK\\omega=\\int_0^1\\alpha_t\\,dt\n\\]\nと置く．$\\alpha_t,\\beta_t$ はそれぞれ $U$ 上の $k-1$ 次，$k$ 次形式の滑らかな族であり，積分は係数ごとに取る．零次形式には $K=0$ とする．このとき\n\\[\nH_1^*\\omega-H_0^*\\omega=dK\\omega+K(d\\omega)\n\\]\nが各次数で成立する．",
+      "assumptions": [],
+      "position": [
+        235,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002362",
+        "K-002184",
+        "K-002187",
+        "K-000858",
+        "K-001005"
+      ],
+      "status": "draft",
+      "source": "volumes/N-235/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Introduction to Smooth Manifolds を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002366",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Poincaréの補題",
+      "statement": "$U\\subseteq\\mathbb R^n$ を点 $a$ に関して星形な開集合とする．任意の正次数閉形式は完全形式である．また滑らかな多様体上では任意の正次数閉形式は各点の近傍で完全形式である．",
+      "assumptions": [],
+      "position": [
+        235,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002364",
+        "K-002365",
+        "K-002186",
+        "K-002191"
+      ],
+      "status": "draft",
+      "source": "volumes/N-235/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Introduction to Smooth Manifolds を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002367",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "穿孔平面上の閉一形式",
+      "statement": "$\\mathbb R^2\\setminus\\{0\\}$ 上の一形式\n\\[\n\\omega=\\frac{-y\\,dx+x\\,dy}{x^2+y^2}\n\\]\nは閉形式であるが完全形式ではない．",
+      "assumptions": [],
+      "position": [
+        235,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002362",
+        "K-002364",
+        "K-002187",
+        "K-001005"
+      ],
+      "status": "draft",
+      "source": "volumes/N-235/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Introduction to Smooth Manifolds を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002368",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Lie環",
+      "statement": "実線形空間 $\\mathfrak g$ 上の実双線形演算 $[\\, ,\\, ]:\\mathfrak g\\times\\mathfrak g\\to\\mathfrak g$ が\n\\[\n[X,X]=0,\\qquad [X,[Y,Z]]+[Y,[Z,X]]+[Z,[X,Y]]=0\n\\]\nを満たすとき，$\\mathfrak g$ を Lie 環（実 Lie 代数）という．第二式を Jacobi の恒等式という．線形写像が括弧を保存するとき Lie 環の準同型という．部分空間が括弧について閉じているとき Lie 部分環という．",
+      "assumptions": [],
+      "position": [
+        245,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002173"
+      ],
+      "status": "draft",
+      "source": "volumes/N-245/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002369",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "結合代数の交換子",
+      "statement": "実結合代数 $A$ は $[a,b]=ab-ba$ によって Lie 環となる．特に実正方行列の空間 $\\operatorname{Mat}_n(\\mathbb R)$ はこの括弧を持つ．",
+      "assumptions": [],
+      "position": [
+        245,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002368",
+        "K-000658"
+      ],
+      "status": "draft",
+      "source": "volumes/N-245/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002370",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "滑らかなLie群と左不変ベクトル場",
+      "statement": "以下では積及び逆元写像が $C^\\infty$ 級である有限次元 Lie 群 $G$ を考え，単位元を $e$ とする．$L_g(h)=gh$ と置く．滑らかなベクトル場 $X$ が任意の $g,h\\in G$ について\n\\[\nT_hL_g(X_h)=X_{gh}\n\\]\nを満たすとき左不変という．その全体を $\\mathfrak X_L(G)$ と記す．",
+      "assumptions": [],
+      "position": [
+        245,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001931",
+        "K-001932",
+        "K-002165"
+      ],
+      "status": "draft",
+      "source": "volumes/N-245/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002371",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "左不変ベクトル場の単位元での評価",
+      "statement": "評価写像 $\\operatorname{ev}_e:\\mathfrak X_L(G)\\to T_eG$，$X\\mapsto X_e$ は実線形同型である．逆写像は $v\\mapsto X^v$，\n\\[\nX^v_g=T_eL_g(v)\n\\]\nによって与えられる．",
+      "assumptions": [],
+      "position": [
+        245,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002370",
+        "K-001955",
+        "K-001954"
+      ],
+      "status": "draft",
+      "source": "volumes/N-245/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002372",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "左不変ベクトル場の括弧",
+      "statement": "$X,Y\\in\\mathfrak X_L(G)$ ならば $[X,Y]\\in\\mathfrak X_L(G)$ である．従って $\\mathfrak X_L(G)$ は Lie 環をなす．",
+      "assumptions": [],
+      "position": [
+        245,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002368",
+        "K-002370",
+        "K-002175",
+        "K-002173"
+      ],
+      "status": "draft",
+      "source": "volumes/N-245/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002373",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Lie群のLie環",
+      "statement": "滑らかな Lie 群 $G$ の単位元での接空間 $T_eG$ に\n\\[\n[v,w]=[X^v,X^w]_e\n\\]\nによって括弧を定めた Lie 環を $\\mathfrak g$ と記す．評価写像の線形同型と左不変ベクトル場の括弧の閉性により，これは Lie 環であり，$\\dim\\mathfrak g=\\dim G$ である．",
+      "assumptions": [],
+      "position": [
+        245,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002371",
+        "K-002372"
+      ],
+      "status": "draft",
+      "source": "volumes/N-245/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002374",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lie群準同型の微分",
+      "statement": "滑らかな Lie 群準同型 $\\Phi:G\\to H$ に対し，$T_e\\Phi:\\mathfrak g\\to\\mathfrak h$ は Lie 環の準同型である．また合成と恒等写像を保存する．",
+      "assumptions": [],
+      "position": [
+        245,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002373",
+        "K-002174",
+        "K-001955",
+        "K-001934"
+      ],
+      "status": "draft",
+      "source": "volumes/N-245/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002375",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一般線形群のLie環",
+      "statement": "$\\operatorname{GL}_n(\\mathbb R)$ の Lie 環は $\\operatorname{Mat}_n(\\mathbb R)$ であり，Lie 括弧は $[A,B]=AB-BA$ である．",
+      "assumptions": [],
+      "position": [
+        245,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002369",
+        "K-002371",
+        "K-002373",
+        "K-001933",
+        "K-002172"
+      ],
+      "status": "draft",
+      "source": "volumes/N-245/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002376",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "随伴表現",
+      "statement": "$c_g(h)=ghg^{-1}$ と置く．$\\operatorname{Ad}_g=T_e c_g:\\mathfrak g\\to\\mathfrak g$ は Lie 環の自己同型であり，\n\\[\n\\operatorname{Ad}_{gh}=\\operatorname{Ad}_g\\operatorname{Ad}_h\n\\]\nである．この対応 $G\\to\\operatorname{GL}(\\mathfrak g)$ は滑らかな群準同型である．",
+      "assumptions": [],
+      "position": [
+        245,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002373",
+        "K-002374",
+        "K-001932"
+      ],
+      "status": "draft",
+      "source": "volumes/N-245/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002377",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "可換Lie群のLie環",
+      "statement": "滑らかな可換 Lie 群の Lie 環の括弧は恒等的に零である．",
+      "assumptions": [],
+      "position": [
+        245,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002371",
+        "K-002373",
+        "K-002171",
+        "K-001079"
+      ],
+      "status": "draft",
+      "source": "volumes/N-245/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002378",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "三次元回転の無限小生成元",
+      "statement": "三次の実歪対称行列全体は交換子に関して Lie 部分環となる．$E_{ij}$ を行列単位とし\n\\[\nA=E_{32}-E_{23},\\quad B=E_{13}-E_{31},\\quad C=E_{21}-E_{12}\n\\]\nと置けば $[A,B]=C$，$[B,C]=A$，$[C,A]=B$ である．",
+      "assumptions": [],
+      "position": [
+        245,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002368",
+        "K-002369",
+        "K-002375",
+        "K-000658"
+      ],
+      "status": "draft",
+      "source": "volumes/N-245/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -75844,15 +76675,18 @@
       "number": 206,
       "title": "Plancherelの定理",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
-        205
+        205,
+        174
       ],
       "goals": [
         "L^2 Fourier変換・Parseval"
       ],
       "treatise": "T-29",
-      "display_index": 6
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 207,
@@ -76336,16 +77170,20 @@
       "number": 235,
       "title": "外微分",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         234,
-        232
+        232,
+        158,
+        168
       ],
       "goals": [
         "外微分・自然性・Poincaréの補題"
       ],
       "treatise": "T-33",
-      "display_index": 8
+      "display_index": 8,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 236,
@@ -76500,7 +77338,7 @@
       "number": 245,
       "title": "Lie環",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         35,
         232
@@ -76509,7 +77347,9 @@
         "左不変ベクトル場・Lie環"
       ],
       "treatise": "T-35",
-      "display_index": 2
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 246,
