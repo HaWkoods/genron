@@ -63114,6 +63114,342 @@
       "status": "draft",
       "source": "volumes/N-273/web.tex",
       "review": "2026-11-30 初稿・自己点検．Øksendal 第5章演習5.17のGronwall不等式を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002054",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "線形微分方程式系",
+      "statement": "開区間 $J\\subset\\mathbb R$ と連続函数 $A:J\\to M_m(\\mathbb R)$，$b:J\\to\\mathbb R^m$ に対して $x'=A(t)x+b(t)$ を線形微分方程式系という．$b=0$ の場合を斉次系という．以下，$m\\geq1$ とする．",
+      "assumptions": [],
+      "position": [
+        274,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001068",
+        "K-000658"
+      ],
+      "status": "draft",
+      "source": "volumes/N-274/web.tex",
+      "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
+    },
+    {
+      "id": "K-002055",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "線形系の大域存在一意性",
+      "statement": "任意の $s\\in J$ と $\\xi\\in\\mathbb R^m$ に対して $x'=A(t)x+b(t)$，$x(s)=\\xi$ の解は $J$ 全体上に一意に存在する．",
+      "assumptions": [],
+      "position": [
+        274,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002054",
+        "K-000854",
+        "K-000849",
+        "K-001045",
+        "K-001005",
+        "K-001069",
+        "K-001963",
+        "K-001965",
+        "K-001936"
+      ],
+      "status": "draft",
+      "source": "volumes/N-274/web.tex",
+      "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
+    },
+    {
+      "id": "K-002056",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "斉次系の解空間",
+      "statement": "斉次系の $J$ 上の解全体 $\\mathcal S$ は実線形空間であり，任意の $s\\in J$ において評価写像 $\\operatorname{ev}_s:\\mathcal S\\to\\mathbb R^m,\\ x\\mapsto x(s)$ は線形同型である．特に $\\dim\\mathcal S=m$ である．",
+      "assumptions": [],
+      "position": [
+        274,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002055",
+        "K-000638"
+      ],
+      "status": "draft",
+      "source": "volumes/N-274/web.tex",
+      "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
+    },
+    {
+      "id": "K-002057",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "基本解行列と発展作用素",
+      "statement": "斉次系の解空間の基底 $x_1,\\ldots,x_m$ を列とする行列函数 $X(t)=(x_1(t),\\ldots,x_m(t))$ を基本解行列という．$X'(t)=A(t)X(t)$ を満たす．時刻 $s$ の評価によって各標準基底を初期値とする解を列に並べた基本解行列を $\\Phi(t,s)$ と記す．従って $\\Phi(s,s)=I$ である．",
+      "assumptions": [],
+      "position": [
+        274,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002056",
+        "K-000658"
+      ],
+      "status": "draft",
+      "source": "volumes/N-274/web.tex",
+      "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
+    },
+    {
+      "id": "K-002058",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "基本解行列の正則性と合成則",
+      "statement": "基本解行列 $X(t)$ は全ての $t\\in J$ において可逆であり，\n\\[\n\\Phi(t,s)=X(t)X(s)^{-1},\\qquad\n\\Phi(t,u)\\Phi(u,s)=\\Phi(t,s),\\quad\n\\Phi(t,s)^{-1}=\\Phi(s,t)\n\\]\nが成立する．特に初期値 $\\xi$ の斉次解は $\\Phi(t,s)\\xi$ である．",
+      "assumptions": [],
+      "position": [
+        274,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002056",
+        "K-002057",
+        "K-000691"
+      ],
+      "status": "draft",
+      "source": "volumes/N-274/web.tex",
+      "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
+    },
+    {
+      "id": "K-002059",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Liouvilleの公式",
+      "statement": "行列函数 $Y:J\\to M_m(\\mathbb R)$ が $Y'=AY$ を満たすならば，任意の $t,s\\in J$ に対し\n\\[\n\\det Y(t)=\\det Y(s)\\exp\\left(\\int_s^t\\operatorname{tr}A(u)\\,du\\right)\n\\]\nである．ここで $\\operatorname{tr}A=\\sum_i a_{ii}$ とする．",
+      "assumptions": [],
+      "position": [
+        274,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002054",
+        "K-000687",
+        "K-001005",
+        "K-001936"
+      ],
+      "status": "draft",
+      "source": "volumes/N-274/web.tex",
+      "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
+    },
+    {
+      "id": "K-002060",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "定数変化法",
+      "statement": "非斉次系 $x'=A(t)x+b(t)$ の初期条件 $x(s)=\\xi$ を満たす解は\n\\[\nx(t)=\\Phi(t,s)\\xi+\\int_s^t\\Phi(t,u)b(u)\\,du\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        274,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002055",
+        "K-002058",
+        "K-000691",
+        "K-001005"
+      ],
+      "status": "draft",
+      "source": "volumes/N-274/web.tex",
+      "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
+    },
+    {
+      "id": "K-002061",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "行列指数函数",
+      "statement": "任意の実正方行列 $B$ に対し\n\\[\n\\exp B=\\sum_{j=0}^\\infty B^j/j!\n\\]\nと定める．この級数は作用素ノルムに関して絶対収束する．",
+      "assumptions": [],
+      "position": [
+        274,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000854",
+        "K-000855",
+        "K-001935"
+      ],
+      "status": "draft",
+      "source": "volumes/N-274/web.tex",
+      "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
+    },
+    {
+      "id": "K-002062",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "行列指数函数の微分と加法則",
+      "statement": "固定行列 $B$ に対して\n\\[\n\\frac d{dt}\\exp(tB)=B\\exp(tB)=\\exp(tB)B,\\qquad \\exp(0B)=I\n\\]\nが成立する．また $BC=CB$ ならば $\\exp(B+C)=\\exp B\\exp C$ である．特に $\\exp B$ の逆行列は $\\exp(-B)$ である．",
+      "assumptions": [],
+      "position": [
+        274,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002061",
+        "K-001047",
+        "K-002055"
+      ],
+      "status": "draft",
+      "source": "volumes/N-274/web.tex",
+      "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
+    },
+    {
+      "id": "K-002063",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "定係数系と行列指数",
+      "statement": "定係数系 $x'=Bx+b(t)$ の解は\n\\[\nx(t)=e^{(t-s)B}\\xi+\\int_s^t e^{(t-u)B}b(u)\\,du\n\\]\nである．また全ての実正方行列 $B$ に対して $\\det(e^B)=e^{\\operatorname{tr}B}$ が成立する．",
+      "assumptions": [],
+      "position": [
+        274,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002062",
+        "K-002060",
+        "K-002059"
+      ],
+      "status": "draft",
+      "source": "volumes/N-274/web.tex",
+      "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
+    },
+    {
+      "id": "K-002064",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "調和振動子と非対角化可能な系",
+      "statement": "$\\omega>0$ に対し $B=\\begin{pmatrix}0&1\\\\-\\omega^2&0\\end{pmatrix}$ とすると\n\\[\ne^{tB}=\\begin{pmatrix}\\cos(\\omega t)&\\omega^{-1}\\sin(\\omega t)\\\\-\\omega\\sin(\\omega t)&\\cos(\\omega t)\\end{pmatrix}.\n\\]\nまた $C=\\begin{pmatrix}\\lambda&1\\\\0&\\lambda\\end{pmatrix}$ なら $e^{tC}=e^{\\lambda t}\\begin{pmatrix}1&t\\\\0&1\\end{pmatrix}$ である．",
+      "assumptions": [],
+      "position": [
+        274,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002063",
+        "K-002062",
+        "K-001073",
+        "K-001938"
+      ],
+      "status": "draft",
+      "source": "volumes/N-274/web.tex",
+      "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
     }
   ],
   "notes": [
@@ -67687,18 +68023,20 @@
       "number": 274,
       "title": "線形微分方程式系",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         272,
         101,
         151,
-        154
+        154,
+        152
       ],
       "goals": [
         "基本解行列・行列指数"
       ],
       "treatise": "T-39",
-      "display_index": 4
+      "display_index": 4,
+      "web_only": true
     },
     {
       "number": 275,
