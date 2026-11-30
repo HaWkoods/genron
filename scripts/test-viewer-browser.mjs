@@ -30,20 +30,33 @@ try{
  assert.equal(await page.locator(".part-group[open]").count(),1);
  assert.equal(await page.locator(".treatise-group[open]").count(),0);
  assert.equal(await page.locator(".note-result").count(),planData.plan.length);
- assert.equal(await page.locator('.note-result[data-status="planned"] a[href*="note="]').count()>0,true,"Published prerequisites may link to Web notes");
- assert.equal(await page.locator('.note-result[data-status="planned"] > a[href*="note="]').count(),0);
- // Choose fixtures from the current plan, rather than assuming a particular note stays unwritten.
+ // Test actual publication state, including the fully published plan.
  const publishedNumbers=new Set(planData.notes.map(n=>n.number));
- const plannedFixture=planData.plan.find(n=>n.status==="planned"&&!publishedNumbers.has(n.number));
- assert.ok(plannedFixture,"Need an unpublished planned note for this search test");
- await page.getByRole("searchbox").fill("N-"+plannedFixture.number);
- const planned=page.locator('.note-result[data-note="'+plannedFixture.number+'"]');
- await planned.waitFor();
- assert.equal(await planned.getAttribute("data-status"),"planned");
- assert.equal(await planned.locator("strong.planned-title").count(),1);
- assert.equal(await planned.locator(':scope > a[href*="note="]').count(),0);
- await page.getByRole("button",{name:"公開済み",exact:true}).click();
- assert.equal(await page.locator(".note-result").count(),0);
+ const plannedNotes=planData.plan.filter(n=>n.status==="planned"&&!publishedNumbers.has(n.number));
+ assert.equal(await page.locator('.note-result[data-status="planned"]').count(),plannedNotes.length);
+ assert.equal(await page.locator('.note-result[data-status="planned"] > a[href*="note="]').count(),0);
+ assert.equal(await page.locator('.note-result > a[href*="note="]').count(),publishedNumbers.size,"Every published note has a body link");
+ for(const n of plannedNotes){
+  const row=page.locator('.note-result[data-note="'+n.number+'"]');
+  const links=await row.locator('a[href*="note="]').evaluateAll(els=>els.map(e=>Number(new URL(e.href).searchParams.get("note"))));
+  assert.deepEqual(links.sort((a,b)=>a-b),n.depends_on.filter(d=>publishedNumbers.has(d)).sort((a,b)=>a-b),"Published prerequisite links for N-"+n.number);
+ }
+ const plannedFixture=plannedNotes[0];
+ if(plannedFixture){
+  await page.getByRole("searchbox").fill("N-"+plannedFixture.number);
+  const planned=page.locator('.note-result[data-note="'+plannedFixture.number+'"]');
+  await planned.waitFor();
+  assert.equal(await planned.getAttribute("data-status"),"planned");
+  assert.equal(await planned.locator("strong.planned-title").count(),1);
+  assert.equal(await planned.locator(':scope > a[href*="note="]').count(),0);
+  await page.getByRole("button",{name:"公開済み",exact:true}).click();
+  assert.equal(await page.locator(".note-result").count(),0);
+ }else{
+  await page.getByRole("button",{name:"制作予定",exact:true}).click();
+  assert.equal(await page.locator(".note-result").count(),planData.plan.filter(n=>!publishedNumbers.has(n.number)).length);
+  await page.getByRole("button",{name:"公開済み",exact:true}).click();
+  assert.equal(await page.locator(".note-result").count(),publishedNumbers.size);
+ }
  // A newly published draft must be searchable and link to its Web body.
  const draftFixture=planData.notes.find(n=>n.review_status==="draft");
  if(draftFixture){
