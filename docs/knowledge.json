@@ -70153,7 +70153,7 @@
       "kind": "definition",
       "heading_kind": "definition",
       "title": "統計モデルと推定量",
-      "statement": "可測空間 $(Y,\\mathcal Y)$，空でないパラメータ集合 $\\Theta\\subset\\mathbb R^d$，確率測度の族 $(P_\\theta)_{\\theta\\in\\Theta}$ を取る．この族を統計モデルという．各 $\\theta$ に対し観測列 $(X_i)_{i\\ge1}$ は共通の分布 $P_\\theta$ を持つ独立な確率変数列であると仮定する（その確率空間を $\\theta$ ごとに指定してよい）．Borel可測写像 $T_n:Y^n\\to\\mathbb R^q$ を推定規則，確率変数 $\\widehat t_n=T_n(X_1,\\ldots,X_n)$ を推定量という（$Y^n$ には積加法族を入れる）．推定対象は予め指定した写像 $t:\\Theta\\to\\mathbb R^q$ の値 $t(\\theta)$ である．以下 $\\mathbb P_\\theta,\\mathbb E_\\theta$ は観測列の確率・期待値を表す．",
+      "statement": "可測空間 $(Y,\\mathcal Y)$，空でないパラメータ集合 $\\Theta\\subset\\mathbb R^d$，確率測度の族 $(P_\\theta)_{\\theta\\in\\Theta}$ を取る．この族を統計モデルという．各 $\\theta$ に対し観測列 $(X_i)_{i\\ge1}$ は共通の分布 $P_\\theta$ を持つ独立な確率変数列であると仮定する（その確率空間を $\\theta$ ごとに指定してよい）．可測写像 $T_n:Y^n\\to\\mathbb R^q$ を推定規則，確率変数 $\\widehat t_n=T_n(X_1,\\ldots,X_n)$ を推定量という（$Y^n$ には積加法族を入れる）．推定対象は予め指定した写像 $t:\\Theta\\to\\mathbb R^q$ の値 $t(\\theta)$ である．以下 $\\mathbb P_\\theta,\\mathbb E_\\theta$ は観測列の確率・期待値を表す．",
       "assumptions": [],
       "position": [
         340,
@@ -70173,7 +70173,8 @@
         "K-001736",
         "K-001738",
         "K-001744",
-        "K-001824"
+        "K-001824",
+        "K-000758"
       ],
       "status": "draft",
       "source": "volumes/N-340/web.tex",
@@ -70233,7 +70234,9 @@
         "K-000024",
         "K-002274",
         "K-001744",
-        "K-001738"
+        "K-001738",
+        "K-000819",
+        "K-000820"
       ],
       "status": "draft",
       "source": "volumes/N-340/web.tex",
@@ -70453,7 +70456,10 @@
         "K-000744",
         "K-001863",
         "K-001765",
-        "K-001736"
+        "K-001736",
+        "K-000741",
+        "K-000144",
+        "K-000758"
       ],
       "status": "draft",
       "source": "volumes/N-340/web.tex",
@@ -70576,7 +70582,9 @@
         "K-001767",
         "K-001771",
         "K-001773",
-        "K-001772"
+        "K-001772",
+        "K-001746",
+        "K-000758"
       ],
       "status": "draft",
       "source": "volumes/N-340/web.tex",
