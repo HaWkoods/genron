@@ -69,3 +69,5 @@ jobs:
       - uses: actions/configure-pages@v5
       - id: deployment
         uses: actions/deploy-pages@v4
+
+# Rebuild reader for the current published-note ledger (2026-11-30).
