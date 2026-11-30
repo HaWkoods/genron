@@ -1,0 +1,202 @@
+% Web専用初稿．独立査読・文献本文照合・正式CLI検査未了．
+\section{幾何学的力学}
+Riemann 幾何における測地線を余接束上の力学として捉え，次いで正準変換と対称性から生じる保存量を論じる．
+
+% genron:begin K-002705
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002206
+% genron:use K-002030
+\begin{defn}[計量による接束と余接束の同一視]
+Riemann 多様体 $(Q,g)$ において $v\in T_qQ$ を $g_q(v,\cdot)\in T_q^*Q$ に移す写像を $g^\flat:TQ\to T^*Q$ と書く．その逆写像を $g^\sharp$ と書く．余接束上の運動エネルギーを
+\[
+H(q,p)=\tfrac12 g_q(g^\sharp p,g^\sharp p)=\tfrac12\sum_{i,j}g^{ij}(q)p_ip_j
+\]
+と定める．
+\end{defn}
+\begin{proof}
+正定値性により各ファイバー上の写像は線形同型である．座標表示は $p_i=\sum_jg_{ij}v^j$ であり，逆行列の成分も滑らかであるから両写像は滑らかである．
+\end{proof}
+% genron:end K-002705
+
+% genron:begin K-002706
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002705
+% genron:use K-002620
+% genron:use K-002453
+% genron:use K-002546
+\begin{prop}[測地線流のHamilton表示]
+前定義の $H$ に関する Hamilton ベクトル場の積分曲線 $(q(t),p(t))$ は，$q(t)$ が測地線で $p(t)=g^\flat(\dot q(t))$ であることと同値である．
+\end{prop}
+\begin{proof}
+正準方程式の第一式は $\dot q^i=\sum_jg^{ij}p_j$ である．第二式と逆行列の微分公式 $\partial_kG^{-1}=-G^{-1}(\partial_kG)G^{-1}$ から
+\[
+\dot p_k=\tfrac12\sum_{i,j}(\partial_k g_{ij})\dot q^i\dot q^j
+\]
+を得る．一方 $p_k=\sum_jg_{kj}\dot q^j$ を微分して代入すれば
+\[
+\sum_jg_{kj}\ddot q^j+
+\tfrac12\sum_{i,j}(\partial_i g_{kj}+\partial_j g_{ki}-\partial_k g_{ij})\dot q^i\dot q^j=0.
+\]
+逆行列を掛け，Levi-Civita 接続の Christoffel 記号を用いれば測地線方程式を得る．計算は逆向きにも成立する．
+\end{proof}
+% genron:end K-002706
+
+% genron:begin K-002707
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002706
+% genron:use K-002621
+% genron:use K-002622
+\begin{prop}[測地線流の保存則]
+測地線流を余接束上に移した局所流は標準シンプレクティック形式，運動エネルギー及びシンプレクティック体積を保存する．
+\end{prop}
+\begin{proof}
+前命題によってこの流れは時間に依存しない $H$ の Hamilton 局所流に等しい．従って \GenronRef{K-002621} と \GenronRef{K-002622} を適用すればよい．測地線の速度ノルム一定性も $2H=|\dot q|_g^2$ から従う．流れの定義域を越えた大域的存在はこの主張に含まない．
+\end{proof}
+% genron:end K-002707
+
+% genron:begin K-002708
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002615
+% genron:use K-002684
+\begin{defn}[正準変換]
+シンプレクティック多様体 $(M,\omega),(N,\eta)$ 間の微分同相 $F$ が $F^*\eta=\omega$ を満たすとき，$F$ を正準変換という．開部分多様体の間にも同じ定義を用いる．
+\end{defn}
+% genron:end K-002708
+
+% genron:begin K-002709
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002708
+% genron:use K-002619
+% genron:use K-002684
+\begin{prop}[正準変換とHamilton方程式]
+正準変換 $F:M\to N$ と滑らかな函数 $H:N\to\mathbb R$ に対し
+\[
+T_xF(X_{H\circ F}(x))=X_H(F(x))
+\]
+が成立する．従って $F$ は $H\circ F$ の積分曲線を $H$ の積分曲線に移す．
+\end{prop}
+\begin{proof}
+任意の $v\in T_xM$ に対し $\eta(TF X_{H\circ F},TFv)=\omega(X_{H\circ F},v)=d(H\circ F)(v)=dH(TFv)$ である．$TF$ は全射であり $\eta$ は非退化だから結論を得る．曲線については合成写像の微分公式を用いる．
+\end{proof}
+% genron:end K-002709
+
+% genron:begin K-002710
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002617
+% genron:use K-002618
+% genron:use K-002361
+% genron:use K-002708
+\begin{prop}[余接束への変換の持ち上げ]
+微分同相 $f:Q\to Q$ に対し
+\[
+\widetilde f(q,p)=(f(q),p\circ T_{f(q)}f^{-1})
+\]
+と定めると $\widetilde f$ は標準一形式及び標準シンプレクティック形式を保存する微分同相である．
+\end{prop}
+\begin{proof}
+逆写像は $\widetilde{f^{-1}}$ である．余接束の射影を $\pi$ とすれば $\pi\circ\widetilde f=f\circ\pi$ である．標準一形式の定義により，任意の $Z\in T_{(q,p)}(T^*Q)$ について
+\[
+(\widetilde f^*\theta)(Z)
+=p\circ Tf^{-1}\circ T\pi\circ T\widetilde f(Z)=p(T\pi(Z))=\theta(Z).
+\]
+外微分の引戻しとの可換性により $\widetilde f^*\omega=\omega$ も従う．
+\end{proof}
+% genron:end K-002710
+
+% genron:begin K-002711
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002373
+% genron:use K-002457
+% genron:use K-002710
+\begin{defn}[余接束の運動量写像]
+Lie 群 $G$ の配置多様体 $Q$ への滑らかな左作用を考える．$\mathfrak g=T_eG$ とし，$\xi\in\mathfrak g$ に対する生成ベクトル場を $\xi_Q(q)=\left.\frac d{dt}\right|_{t=0}\exp(t\xi)\cdot q$ とする．
+\[
+J:T^*Q\to\mathfrak g^*,\qquad \langle J(q,p),\xi\rangle=p(\xi_Q(q))
+\]
+を余接束の運動量写像という．$\xi_Q(q)$ は軌道写像 $a\mapsto a\cdot q$ の単位元での微分を $\xi$ に施したものであるため，右辺は $\xi$ に関して線形である．
+\end{defn}
+% genron:end K-002711
+
+% genron:begin K-002712
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002711
+% genron:use K-002620
+% genron:use K-002677
+% genron:use K-002682
+\begin{prop}[余接束の運動量写像と保存量]
+$J_\xi=\langle J,\xi\rangle$ と置く．余接束へ持ち上げた一径数変換 $\widetilde{\exp(t\xi)}$ の生成ベクトル場は $X_{J_\xi}$ に等しい．Hamilton 函数 $H$ が持ち上げた群作用で不変なら，Hamilton 流に沿って $J$ は一定である．
+\end{prop}
+\begin{proof}
+局所座標で $\xi_Q=\sum_i a^i(q)\partial_{q^i}$ と書く．配置空間上の変換 $f_t$ の微分は $Df_t=I+tDa+o(t)$ であり，余接ベクトルの座標列は $Df_t(q)^{-\mathsf T}p$ に移る．従って生成ベクトル場は
+\[
+\sum_i a^i\partial_{q^i}-\sum_{i,j}p_j(\partial_i a^j)\partial_{p_i}
+\]
+である．$J_\xi=\sum_jp_ja^j$ に対する正準方程式のベクトル場はこれに一致する．不変性を時刻零で微分すると $dH(X_{J_\xi})=\{H,J_\xi\}=0$ である．反対称性により $\{J_\xi,H\}=0$ であり，保存量の判定から各 $\xi$ に対する値は一定となる．双対空間の元は全ての $\xi$ での評価によって決まるので $J$ 自身も一定である．
+\end{proof}
+% genron:end K-002712
+
+% genron:begin K-002713
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002712
+% genron:use K-002620
+\begin{prop}[平行移動と運動量]
+$Q=\mathbb R^n$ に加法群 $\mathbb R^n$ を平行移動によって作用させると，運動量写像は $J(q,p)=p$ である．$H(q,p)=|p|^2/(2m)$ ($m>0$) の流れは $q(t)=q(0)+tp(0)/m$，$p(t)=p(0)$ となる．
+\end{prop}
+\begin{proof}
+生成ベクトル場は定数ベクトル $\xi$ であり，$\langle J(q,p),\xi\rangle=p(\xi)$ となる．平行移動に対して $H$ は不変である．前命題から $p$ は保存され，第一正準方程式を積分すれば $q(t)$ の表示を得る．
+\end{proof}
+% genron:end K-002713
