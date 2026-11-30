@@ -1,0 +1,203 @@
+% Web専用初稿．2026-12-01 初稿・数学的自己点検．Numerical Optimization，Introductory Lectures on Convex Optimization の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．
+\section{意思決定と最適化}
+
+% genron:begin K-002414
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001828
+% genron:use K-002234
+\begin{defn}[決定問題と実行可能集合]
+決定変数を $x\in D\subseteq\mathbb R^n$ とし，実数値制約函数 $g_i,h_j$ によって
+\[
+C=\{x\in D:g_i(x)\le0\ (1\le i\le m),\ h_j(x)=0\ (1\le j\le q)\}
+\]
+を実行可能集合とする．目的函数 $f:C\to\mathbb R$ を最小化することを決定問題という．確率的な観測に対する損失 $\ell(x,\omega)$ が与えられる場合は，期待損失 $f(x)=\mathbb E\ell(x,\cdot)$ を目的函数に選ぶことができる．ただし有限性等の必要な仮定を個別に明示する．
+\end{defn}
+% genron:end K-002414
+
+% genron:begin K-002415
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002414
+% genron:use K-000376
+% genron:use K-000889
+% genron:use K-001790
+\begin{prop}[最適決定の存在と一意性]
+$C$ が非空コンパクトで $f$ が連続なら最適決定は存在する．$C$ が凸で $f$ が狭義凸なら最適決定は存在すれば一意である．
+\end{prop}
+\begin{proof}
+第一の主張は連続像のコンパクト性と実数のコンパクト集合における最小値の存在から従う．第二の主張について異なる二つの最小点 $a,b$ が存在すると仮定すれば，その中点は実行可能であり，狭義凸性によって $f((a+b)/2)<(f(a)+f(b))/2$ となるので矛盾する．
+\end{proof}
+% genron:end K-002415
+
+% genron:begin K-002416
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002414
+\begin{prop}[目的函数の誤差と最適値の安定性]
+同一の非空実行可能集合 $C$ 上の二つの実数値目的函数 $f,\widetilde f$ に対し $\sup_{x\in C}|f(x)-\widetilde f(x)|\le\epsilon<\infty$ とする．$p=\inf_C f$ が有限なら $\widetilde p=\inf_C\widetilde f$ も有限で，
+\[
+|p-\widetilde p|\le\epsilon
+\]
+である．さらに $\widetilde f(a)\le\widetilde p+\delta$ ($\delta\ge0$) を満たす実行可能点 $a$ について $f(a)-p\le2\epsilon+\delta$ となる．
+\end{prop}
+\begin{proof}
+全ての $x\in C$ で $f(x)-\epsilon\le\widetilde f(x)\le f(x)+\epsilon$ なので下限を取って $p-\epsilon\le\widetilde p\le p+\epsilon$ を得る．また $f(a)\le\widetilde f(a)+\epsilon\le\widetilde p+\delta+\epsilon\le p+2\epsilon+\delta$ である．
+\end{proof}
+% genron:end K-002416
+
+% genron:begin K-002417
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002414
+\begin{defn}[多目的問題とPareto最適性]
+非空集合 $C$ 上の目的写像 $F=(f_1,\ldots,f_k):C\to\mathbb R^k$ を考え，各成分を小さくすることを目標とする．$a\in C$ に対し $F(b)\le F(a)$ が成分ごとに成立し少なくとも一成分で狭義不等号となる $b\in C$ が存在しないとき $a$ を Pareto 最適という．全成分で $F(b)<F(a)$ となる $b$ が存在しないとき弱 Pareto 最適という．Pareto 最適なら弱 Pareto 最適である．
+\end{defn}
+% genron:end K-002417
+
+% genron:begin K-002418
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002415
+% genron:use K-002417
+\begin{prop}[重み付き和によるスカラー化]
+$\lambda\in\mathbb R^k$ が全成分非負で零ベクトルではないとする．$\sum_i\lambda_i f_i$ の最小点は弱 Pareto 最適である．全成分が正ならばその最小点は Pareto 最適である．さらに $C$ が非空コンパクトで各 $f_i$ が連続なら Pareto 最適点が存在する．
+\end{prop}
+\begin{proof}
+全成分で改善する点があれば非負の非零重みによる和も狭義に減少する．全成分が正なら一成分だけの狭義改善でも和は狭義に減少する．従って最小性に反する．存在について全成分が $1$ の重みを取り，連続函数のコンパクト集合上での最小点の存在を適用すればよい．
+\end{proof}
+% genron:end K-002418
+
+% genron:begin K-002419
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002417
+% genron:use K-002418
+% genron:use K-001790
+% genron:use K-001871
+\begin{prop}[凸多目的問題の支持重み]
+$C\subseteq\mathbb R^n$ を非空凸集合とし，各 $f_i:C\to\mathbb R$ は凸函数であるとする．任意の弱 Pareto 最適点 $a$ に対し，ある $\lambda\in\mathbb R^k$ が存在して $\lambda_i\ge0$，$\sum_i\lambda_i=1$ であり，
+\[
+\sum_i\lambda_i f_i(a)=\inf_{x\in C}\sum_i\lambda_i f_i(x)
+\]
+となる．ただし全ての重みが正であるとは限らない．
+\end{prop}
+\begin{proof}
+上方集合 $P=F(C)+\mathbb R_+^k$ は凸である．実際，$x,y\in C$ に対して $F((1-t)x+ty)\le(1-t)F(x)+tF(y)$ が成分ごとに成立する．弱 Pareto 最適性によって $P$ と開凸集合 $B=F(a)-\operatorname{int}\mathbb R_+^k$ は交わらない．開凸集合と凸集合の分離により，ある非零線形汎函数 $\lambda$ が存在して $\lambda^{\mathsf T}b\le\lambda^{\mathsf T}p$ ($b\in B,p\in P$) である．もし $\lambda_i<0$ なら $p+te_i\in P$ ($t\ge0$) を用いて右辺を任意に小さくでき，矛盾する．従って $\lambda_i\ge0$ である．$b=F(a)-\epsilon\mathbf1$ として $\epsilon\downarrow0$ とすると $\lambda^{\mathsf T}F(a)\le\lambda^{\mathsf T}p$ を得る．$\lambda$ を成分の和で割って正規化すれば結論となる．
+\end{proof}
+% genron:end K-002419
+
+% genron:begin K-002420
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002417
+\begin{prop}[制約化によるPareto最適点の特徴]
+$a\in C$ が Pareto 最適なら，任意の $j$ に対し $a$ は
+\[
+\min f_j(x)\quad\text{subject to }x\in C,\ f_i(x)\le f_i(a)\ (i\ne j)
+\]
+の最小点である．逆に $a$ が全ての $j$ についてこの条件を満たすなら $a$ は Pareto 最適である．またある一つの $j$ について唯一の最小点なら Pareto 最適である．
+\end{prop}
+\begin{proof}
+もし表示の問題で $f_j(b)<f_j(a)$ となる実行可能点があれば $b$ は $a$ を支配するので矛盾する．逆に Pareto 最適でないなら少なくとも一つの成分 $j$ で狭義改善が起き，その $j$ の最小性が破れる．最後の主張について $b$ が $a$ を支配するとすれば，同じ $j$ において $f_j(b)\le f_j(a)$ なので，最小性から等号となり，$b$ も最小点となる．一意性から $b=a$ となって矛盾する．
+\end{proof}
+% genron:end K-002420
+
+% genron:begin K-002421
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002417
+% genron:use K-002418
+% genron:use K-002419
+% genron:use K-002420
+\begin{example}[非凸な目的値集合と重み付き和の限界]
+三つの決定 $a,b,c$ の二目的値が
+\[
+F(a)=(0,3),\qquad F(b)=(2,2),\qquad F(c)=(3,0)
+\]
+であるとする．三点はいずれも Pareto 最適であるが $b$ は任意の非負非零重みの重み付き和の最小点にはならない．
+\end{example}
+\begin{proof}
+どの二点の比較でも一方の成分を改善すれば他方が悪化する．$\lambda_1+\lambda_2=1$ と正規化すると $b$ の重み付き値は $2$ であり，$a,c$ の値の小さい方は $3\min(\lambda_1,\lambda_2)\le3/2$ である．従って $b$ は最小点にならない．他方 $f_1$ を最小化し $f_2\le2$ と制約すれば $b$ が選ばれる．凸性を欠く場合には重み付き和だけでは効率的な決定を全て列挙できない．
+\end{proof}
+% genron:end K-002421
+
+% genron:begin K-002422
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002418
+\begin{prop}[重みの変更と目的値の単調性]
+二つの目的函数 $f,g$ に対し $a_1,a_2$ がそれぞれ $f+\lambda_1g$，$f+\lambda_2g$ の最小点であるとし，$0\le\lambda_1<\lambda_2$ とする．このとき $g(a_2)\le g(a_1)$，$f(a_1)\le f(a_2)$ である．
+\end{prop}
+\begin{proof}
+最小性によって
+\[
+f(a_1)+\lambda_1g(a_1)\le f(a_2)+\lambda_1g(a_2),\quad
+f(a_2)+\lambda_2g(a_2)\le f(a_1)+\lambda_2g(a_1)
+\]
+である．加えると $(\lambda_2-\lambda_1)(g(a_2)-g(a_1))\le0$ となり，第一の主張を得る．第一不等式を移項し $\lambda_1\ge0$ を用いると $f(a_1)-f(a_2)\le\lambda_1(g(a_2)-g(a_1))\le0$ となる．
+\end{proof}
+% genron:end K-002422
+
+% genron:begin K-002423
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002414
+% genron:use K-002415
+\begin{example}[制約と罰則による決定の相違]
+$C=[0,2]$ 上で $f(x)=(x-2)^2$ を $x\le1$ の下で最小化すれば唯一の解は $x=1$ である．一方，罰則函数 $f(x)+\rho(\max(x-1,0))^2$ ($0<\rho<\infty$) の $C$ 上の唯一の最小点は $x=(2+\rho)/(1+\rho)>1$ である．
+\end{example}
+\begin{proof}
+$[0,1]$ 上では目的函数は狭義減少であり最小値は $1$ である．$[1,2]$ 上では罰則付き目的函数は二次函数で，微分が $2(x-2)+2\rho(x-1)$ である．唯一の停留点は表示の値であり $(1,2)$ に含まれる．その点での値は $\rho/(1+\rho)<1$ となるので全体の唯一の最小点である．有限の二乗罰則による置換は制約問題と一般に等価ではない．
+\end{proof}
+% genron:end K-002423
