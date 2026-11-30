@@ -1,0 +1,125 @@
+% Web専用初稿．独立査読・文献本文照合・正式CLI検査未了．
+\section{社会システムの数理}
+社会現象の数理模型では，記述，予測，政策の評価を区別する必要がある．以下では有限主体の模型に限ってこれらの相違を論じる．
+
+% genron:begin K-002686
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002624
+% genron:use K-002414
+\begin{defn}[社会システムの状態と政策]
+有限個の主体の状態を $x_t\in X\subseteq\mathbb R^n$，政策を $u_t\in U$，外生変数を $w_t\in W$ とする．状態更新 $x_{t+1}=F(x_t,u_t,w_t)$ と観測 $y_t=H(x_t)$ を指定する．ここで $F:X\times U\times W\to X$，$H:X\to Y$ である．政策とは利用可能な観測履歴から許容される $u_t$ を選ぶ規則である．
+\end{defn}
+% genron:end K-002686
+
+% genron:begin K-002687
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001877
+\begin{prop}[社会的相互作用と平均の保存]
+$n\ge1$ とし，非負の $n$ 次正方行列 $P=(p_{ij})$ の各行和が $1$ であるとする．$x_{t+1}=Px_t$ において最小成分は非減少，最大成分は非増加である．さらに各列和も $1$ なら算術平均は保存される．
+\end{prop}
+\begin{proof}
+各成分は前時刻の成分の凸結合であるから最小値と最大値の間にある．列和の条件の下では $\sum_i(Px)_i=\sum_j(\sum_i p_{ij})x_j=\sum_jx_j$ である．
+\end{proof}
+% genron:end K-002687
+
+% genron:begin K-002688
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002687
+% genron:use K-001877
+\begin{prop}[正の相互作用による合意]
+上の行確率行列 $P$ の全成分が $\alpha>0$ 以上なら，任意の初期状態について $x_t$ の全成分は同一の実数に収束する．列和も $1$ なら極限は初期平均である．
+\end{prop}
+\begin{proof}
+$m_t=\min_i x_{t,i}$，$M_t=\max_i x_{t,i}$ とする．各行から共通の重み $\alpha$ を引くと残りの重みの和は $1-n\alpha$ である．従って各成分は $\alpha\sum_j x_{t,j}+(1-n\alpha)m_t$ と $\alpha\sum_j x_{t,j}+(1-n\alpha)M_t$ の間にある．よって $M_{t+1}-m_{t+1}\le(1-n\alpha)(M_t-m_t)$ である．両端の単調有界性と差の零への収束により結論を得る．列和も $1$ なら平均の保存から結論が従う．
+\end{proof}
+% genron:end K-002688
+
+% genron:begin K-002689
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002688
+\begin{prop}[合意と平均保存の相違]
+$P=\begin{pmatrix}3/4&1/4\\3/4&1/4\end{pmatrix}$，$x_0=(0,1)^{\mathsf T}$ とすると $x_t=(1/4,1/4)^{\mathsf T}$ ($t\ge1$) である．合意は初期平均 $1/2$ の保存を意味しない．
+\end{prop}
+\begin{proof}
+直接乗算すれば $Px_0=(1/4,1/4)^{\mathsf T}$ であり，定数ベクトルは $P$ により不変である．平均保存を公平性の一指標として採用する場合，合意のみではその指標を保証しない．
+\end{proof}
+% genron:end K-002689
+
+% genron:begin K-002690
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002414
+% genron:use K-002417
+\begin{prop}[資源配分と社会的評価]
+$B>0$，$a,b>0$ とする．$0\le x\le B$ の下で損失 $L(x)=ax^2+b(B-x)^2$ を最小化する配分は $x=bB/(a+b)$ である．一方，最大負担 $\max\{x,B-x\}$ を最小化する配分は $B/2$ である．
+\end{prop}
+\begin{proof}
+平方完成により $L(x)=(a+b)(x-bB/(a+b))^2+abB^2/(a+b)$ となる．また $\max\{x,B-x\}=B/2+|x-B/2|$ である．いずれの最小点も許容区間に属する．評価基準の選択によって最適配分は異なり得る．
+\end{proof}
+% genron:end K-002690
+
+% genron:begin K-002691
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002274
+% genron:use K-002288
+% genron:use K-002629
+\begin{prop}[政策効果の観測による非識別性]
+政策 $u\in\{0,1\}$ と観測値 $y$ の二つの模型 $y=u$ および $y=z$ を考える．観測時には外生変数 $z\in\{0,1\}$ に従って $u=z$ が選ばれるとする．両模型は同一の観測分布を与えるが，$z$ を固定して政策のみを変更したときの効果は異なる．
+\end{prop}
+\begin{proof}
+観測時には両模型で $(u,y)=(z,z)$ である．しかし $z$ を固定して $u$ を $0$ から $1$ に変えると第一模型では $y$ の差は $1$，第二模型では $0$ となる．従って観測分布の一致のみから政策効果を決定できない．
+\end{proof}
+% genron:end K-002691
+
+% genron:begin K-002692
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002416
+% genron:use K-002691
+\begin{prop}[政策評価の模型誤差]
+非空の有限政策集合 $C$ 上で真の期待損失 $L$ と模型による期待損失 $\widehat L$ が有限であり，$|L(u)-\widehat L(u)|\le\epsilon$ ($u\in C$) とする．模型の最適政策 $\widehat u$ の真の損失は $\min_C L+2\epsilon$ 以下である．
+\end{prop}
+\begin{proof}
+真の最適政策 $u_*$ を取る．$L(\widehat u)\le\widehat L(\widehat u)+\epsilon\le\widehat L(u_*)+\epsilon\le L(u_*)+2\epsilon$ である．この一様誤差の仮定は観測時の予測精度のみからは一般に従わない．
+\end{proof}
+% genron:end K-002692
