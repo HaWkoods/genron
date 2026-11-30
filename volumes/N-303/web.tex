@@ -1,7 +1,12 @@
-% Web専用草稿．独立査読・正式CLI検証未了．
+% Web専用草稿．同一AIによる再査読・文献照合済み．独立第三者査読・正式CLI検証未了．
+% 参考：Y. Nesterov, Introductory Lectures on Convex Optimization (2004), §§2.1.1, 2.1.3, 2.1.5；J. Nocedal and S. J. Wright, Numerical Optimization, 2nd ed., §§2.2, 3.2．
 \section{勾配法}
 
 % genron:begin K-002088
+% genron:use K-000893
+% genron:use K-000897
+% genron:use K-000874
+% genron:use K-000905
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -12,11 +17,15 @@
 % genron:use K-000024
 % genron:use K-001966
 \begin{defn}[勾配のLipschitz連続性]
-$f:\mathbb R^d\to\mathbb R$ を $C^1$ 級とする．$L>0$ に対して $\|\nabla f(x)-\nabla f(y)\|\le L\|x-y\|$ が任意の $x,y$ について成立するとき，勾配は $L$-Lipschitz連続であるという．
+$f:\mathbb R^d\to\mathbb R$ を $C^1$ 級とする．内積とノルムは標準Euclid内積とその誘導ノルムとし，勾配 $\nabla f(x)$ は $Df(x)h=\langle\nabla f(x),h\rangle$ を全ての $h\in\mathbb R^d$ について満たす唯一のベクトルとする．$L>0$ に対して $\|\nabla f(x)-\nabla f(y)\|\le L\|x-y\|$ が任意の $x,y$ について成立するとき，勾配は $L$-Lipschitz連続であるという．
 \end{defn}
 % genron:end K-002088
 
 % genron:begin K-002089
+% genron:use K-000896
+% genron:use K-000875
+% genron:use K-001006
+% genron:use K-000969
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -34,7 +43,7 @@ $f:\mathbb R^d\to\mathbb R$ を $C^1$ 級とする．$L>0$ に対して $\|\nabl
 \]
 \end{prop}
 \begin{proof}
-$h=y-x$ と置く．微積分学の基本定理により左辺の絶対値の内部は $\int_0^1\langle\nabla f(x+th)-\nabla f(x),h\rangle\,dt$ に等しい．Cauchy--Schwarzの不等式と仮定により被積分函数の絶対値は $Lt\|h\|^2$ 以下である．積分して結論を得る．
+$h=y-x$ と置く．\GenronRef{K-000896} と \GenronRef{K-001006} により左辺の絶対値の内部は $\int_0^1\langle\nabla f(x+th)-\nabla f(x),h\rangle\,dt$ に等しい．\GenronRef{K-000875} と仮定により被積分函数の絶対値は $Lt\|h\|^2$ 以下である．積分して結論を得る．
 \end{proof}
 % genron:end K-002089
 
@@ -76,6 +85,7 @@ f(x_{k+1})\le f(x_k)-\alpha(1-L\alpha/2)\|\nabla f(x_k)\|^2.
 % genron:end K-002091
 
 % genron:begin K-002092
+% genron:use K-000809
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -97,6 +107,9 @@ f(x_{k+1})\le f(x_k)-\alpha(1-L\alpha/2)\|\nabla f(x_k)\|^2.
 % genron:end K-002092
 
 % genron:begin K-002093
+% genron:use K-000850
+% genron:use K-000894
+% genron:use K-000874
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -115,7 +128,7 @@ f(x_{k+1})\le f(x_k)-\alpha(1-L\alpha/2)\|\nabla f(x_k)\|^2.
 また点列 $(x_k)$ はある最小点に収束する．
 \end{prop}
 \begin{proof}
-$g_k=\nabla f(x_k)$ と置く．凸函数の接平面不等式と降下性から
+$g_k=\nabla f(x_k)$ と置く．\GenronRef{K-001967} と降下性から
 \[
 f(x_{k+1})-f(a)\le\langle g_k,x_k-a\rangle-\frac{\|g_k\|^2}{2L}
 =\frac L2(\|x_k-a\|^2-\|x_{k+1}-a\|^2).
@@ -125,6 +138,8 @@ f(x_{k+1})-f(a)\le\langle g_k,x_k-a\rangle-\frac{\|g_k\|^2}{2L}
 % genron:end K-002093
 
 % genron:begin K-002094
+% genron:use K-000893
+% genron:use K-000874
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -144,6 +159,11 @@ f(y)\ge f(x)+\langle\nabla f(x),y-x\rangle+\frac\mu2\|y-x\|^2
 % genron:end K-002094
 
 % genron:begin K-002095
+% genron:use K-000850
+% genron:use K-000376
+% genron:use K-000889
+% genron:use K-002089
+% genron:use K-000875
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -168,6 +188,7 @@ f(x_k)-f(a)\le(1-\mu/L)^k(f(x_0)-f(a))
 % genron:end K-002095
 
 % genron:begin K-002096
+% genron:use K-000895
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
