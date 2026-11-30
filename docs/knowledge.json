@@ -76465,6 +76465,775 @@
       "status": "draft",
       "source": "volumes/N-311/web.tex",
       "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002488",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Lyapunov安定性と漸近安定性",
+      "statement": "開集合 $U\\subseteq\\mathbb R^n$ 上の $C^1$ 級自律系 $x'=F(x)$ において $F(a)=0$ とする．任意の $\\varepsilon>0$ に対しある $\\delta>0$ が存在し，$|x(0)-a|<\\delta$ なる解が全ての $t\\ge0$ で存在して $|x(t)-a|<\\varepsilon$ を満たすとき，平衡点 $a$ は Lyapunov 安定であるという．さらにある近傍から出発する全ての解が $t\\to\\infty$ で $a$ に収束するとき漸近安定という．安定でないとき不安定という．",
+      "assumptions": [],
+      "position": [
+        277,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002386",
+        "K-001965"
+      ],
+      "status": "draft",
+      "source": "volumes/N-277/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002489",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lyapunov函数による安定性",
+      "statement": "$a=0$ としてよい．ある閉球 $\\overline B(0,r)\\subset U$ の近傍上の $C^1$ 級函数 $V$ が $V(0)=0$，$V(x)>0$ ($0<|x|\\le r$)，$DV(x)F(x)\\le0$ を満たすなら，$0$ は安定である．さらに $DV(x)F(x)<0$ ($0<|x|\\le r$) なら漸近安定である．",
+      "assumptions": [],
+      "position": [
+        277,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002488",
+        "K-002047",
+        "K-000850"
+      ],
+      "status": "draft",
+      "source": "volumes/N-277/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002490",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "安定行列の指数評価",
+      "statement": "実正方行列 $A$ の全ての複素固有値の実部が負ならば，ある $C,c>0$ が存在して $\\|e^{tA}\\|\\le Ce^{-ct}$ ($t\\ge0$) となる．",
+      "assumptions": [],
+      "position": [
+        277,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002060",
+        "K-002062",
+        "K-002063",
+        "K-000704",
+        "K-001775",
+        "K-000848"
+      ],
+      "status": "draft",
+      "source": "volumes/N-277/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002491",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lyapunov行列方程式",
+      "statement": "$A$ の固有値の実部が全て負なら，任意の対称正定値行列 $Q$ に対し\n\\[\nA^{\\mathsf T}P+PA=-Q\n\\]\nを満たす対称正定値行列 $P$ がただ一つ存在する．",
+      "assumptions": [],
+      "position": [
+        277,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002490",
+        "K-002062"
+      ],
+      "status": "draft",
+      "source": "volumes/N-277/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002492",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "線形化による漸近安定性",
+      "statement": "$F(0)=0$，$A=DF(0)$ とし，$A$ の複素固有値の実部が全て負であるとする．このとき平衡点 $0$ は漸近安定であり，ある $\\delta,C,c>0$ に対し $|x(0)|<\\delta$ なら\n\\[\n|x(t)|\\le C e^{-ct}|x(0)|\\qquad(t\\ge0)\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        277,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002488",
+        "K-002489",
+        "K-002491",
+        "K-000850"
+      ],
+      "status": "draft",
+      "source": "volumes/N-277/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002493",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "線形化による不安定性",
+      "statement": "$F(0)=0$ とし，$A=DF(0)$ が実部正の複素固有値を少なくとも一つ持つなら $0$ は不安定である．",
+      "assumptions": [],
+      "position": [
+        277,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002488",
+        "K-002491",
+        "K-000839",
+        "K-001775",
+        "K-002047"
+      ],
+      "status": "draft",
+      "source": "volumes/N-277/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002494",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "線形化の固有値が零の場合",
+      "statement": "一次元系 $x'=-x^3$ と $x'=x^3$ は共に原点での線形化が零であるが，前者の原点は漸近安定，後者は不安定である．",
+      "assumptions": [],
+      "position": [
+        277,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002488",
+        "K-002489"
+      ],
+      "status": "draft",
+      "source": "volumes/N-277/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002495",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "分布と試験函数の畳込み",
+      "statement": "$T\\in\\mathcal D'(\\mathbb R^n)$，$\\varphi\\in\\mathcal D(\\mathbb R^n)$ に対して\n\\[\n(T*\\varphi)(x)=\\langle T,\\varphi(x-\\cdot)\\rangle\n\\]\nと定める．",
+      "assumptions": [],
+      "position": [
+        278,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002299",
+        "K-002300"
+      ],
+      "status": "draft",
+      "source": "volumes/N-278/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002496",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "畳込みによる正則化",
+      "statement": "$T*\\varphi$ は滑らかな函数であり，\n\\[\n\\partial^\\alpha(T*\\varphi)=T*(\\partial^\\alpha\\varphi)=(\\partial^\\alpha T)*\\varphi\n\\]\nが任意の多重指数 $\\alpha$ について成立する．",
+      "assumptions": [],
+      "position": [
+        278,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002495",
+        "K-002305",
+        "K-002301"
+      ],
+      "status": "draft",
+      "source": "volumes/N-278/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002497",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "Dirac分布の畳込み",
+      "statement": "$\\delta_a*\\varphi=\\varphi(\\cdot-a)$，特に $\\delta_0*\\varphi=\\varphi$ である．",
+      "assumptions": [],
+      "position": [
+        278,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002495",
+        "K-002303"
+      ],
+      "status": "draft",
+      "source": "volumes/N-278/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002498",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "近似単位による分布の正則化",
+      "statement": "非負の $\\rho\\in\\mathcal D(\\mathbb R^n)$ で $\\int\\rho=1$ とし，$\\rho_\\varepsilon(x)=\\varepsilon^{-n}\\rho(x/\\varepsilon)$ と置く．滑らかな函数 $T*\\rho_\\varepsilon$ の定める分布は $\\varepsilon\\downarrow0$ で $T$ に弱収束する．",
+      "assumptions": [],
+      "position": [
+        278,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002495",
+        "K-002496",
+        "K-002299",
+        "K-002300",
+        "K-002302",
+        "K-002310"
+      ],
+      "status": "draft",
+      "source": "volumes/N-278/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002499",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Schwartz空間と緩増加分布",
+      "statement": "$\\mathcal S(\\mathbb R^n)$ を，任意の多重指数 $\\alpha,\\beta$ に対し\n\\[\np_{\\alpha,\\beta}(\\varphi)=\\sup_x|x^\\alpha\\partial^\\beta\\varphi(x)|<\\infty\n\\]\nを満たす滑らかな複素函数全体とする．全てのこれらの半ノルムに関する収束について連続な複素線形汎函数全体を $\\mathcal S'(\\mathbb R^n)$ と記し，緩増加分布という．",
+      "assumptions": [],
+      "position": [
+        278,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002299",
+        "K-002300"
+      ],
+      "status": "draft",
+      "source": "volumes/N-278/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002500",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "緩増加分布の有限半ノルム評価",
+      "statement": "$\\mathcal S$ 上の線形汎函数 $T$ が緩増加分布であるための必要十分条件は，ある有限個の半ノルムと $C>0$ によって\n\\[\n|\\langle T,\\varphi\\rangle|\\le C\\max_{|\\alpha|,|\\beta|\\le m}p_{\\alpha,\\beta}(\\varphi)\n\\]\nと評価できることである．",
+      "assumptions": [],
+      "position": [
+        278,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002499"
+      ],
+      "status": "draft",
+      "source": "volumes/N-278/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002501",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Schwartz空間の試験函数による近似",
+      "statement": "$\\mathcal D(\\mathbb R^n)$ は $\\mathcal S(\\mathbb R^n)$ において全半ノルムに関し稠密である．従って緩増加分布の試験函数への制限は分布であり，この制限写像は単射である．",
+      "assumptions": [],
+      "position": [
+        278,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002499",
+        "K-002500",
+        "K-002167"
+      ],
+      "status": "draft",
+      "source": "volumes/N-278/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002502",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Schwartz空間上のFourier変換",
+      "statement": "$\\mathcal F\\varphi(\\xi)=\\int\\varphi(x)e^{-2\\pi i x\\cdot\\xi}\\,dx$ は $\\mathcal S$ の連続線形自己同型であり，逆は逆向きの Fourier 変換である．\n\\[\n\\mathcal F(\\partial_j\\varphi)=2\\pi i\\xi_j\\mathcal F\\varphi,\\qquad\n\\partial_{\\xi_j}\\mathcal F\\varphi=\\mathcal F(-2\\pi i x_j\\varphi).\n\\]",
+      "assumptions": [],
+      "position": [
+        278,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002499",
+        "K-002120",
+        "K-002126",
+        "K-002129"
+      ],
+      "status": "draft",
+      "source": "volumes/N-278/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002503",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "緩増加分布のFourier変換",
+      "statement": "$T\\in\\mathcal S'$ に対し\n\\[\n\\langle\\widehat T,\\varphi\\rangle=\\langle T,\\mathcal F\\varphi\\rangle\n\\quad(\\varphi\\in\\mathcal S)\n\\]\nと定める．対は複素双線形であって共役を取らない．",
+      "assumptions": [],
+      "position": [
+        278,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002499",
+        "K-002502",
+        "K-002300"
+      ],
+      "status": "draft",
+      "source": "volumes/N-278/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002504",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "分布微分とFourier変換",
+      "statement": "Fourier 変換は $\\mathcal S'$ の線形自己同型であり，\n\\[\n\\widehat{\\partial_jT}=2\\pi i\\xi_j\\widehat T,\\qquad\n\\widehat{x_jT}=-\\frac1{2\\pi i}\\partial_{\\xi_j}\\widehat T\n\\]\nが成立する．$f\\in L^1$ の定める緩増加分布では通常の Fourier 変換と一致する．",
+      "assumptions": [],
+      "position": [
+        278,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002500",
+        "K-002502",
+        "K-002503",
+        "K-002305",
+        "K-002308",
+        "K-000901"
+      ],
+      "status": "draft",
+      "source": "volumes/N-278/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002505",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "定数分布とDirac分布のFourier変換",
+      "statement": "$\\widehat{\\delta_0}=1$，$\\widehat 1=\\delta_0$ である．一般に $\\widehat{\\delta_a}$ は函数 $\\xi\\mapsto e^{-2\\pi i a\\cdot\\xi}$ の定める分布である．",
+      "assumptions": [],
+      "position": [
+        278,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002502",
+        "K-002503",
+        "K-002303",
+        "K-002129"
+      ],
+      "status": "draft",
+      "source": "volumes/N-278/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002506",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "局所可積分函数の分布表示の単射性",
+      "statement": "$f\\in L^1_{\\mathrm{loc}}(\\Omega)$ が全ての $\\varphi\\in C_c^\\infty(\\Omega)$ に対し $\\int_\\Omega f\\varphi=0$ を満たすなら $f=0$ がほとんど至る所成り立つ．",
+      "assumptions": [],
+      "position": [
+        279,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002302",
+        "K-002122",
+        "K-000901",
+        "K-002167"
+      ],
+      "status": "draft",
+      "source": "volumes/N-279/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002507",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "弱微分",
+      "statement": "$u,v\\in L^1_{\\mathrm{loc}}(\\Omega)$ に対し\n\\[\n\\int_\\Omega u\\,\\partial^\\alpha\\varphi\n=(-1)^{|\\alpha|}\\int_\\Omega v\\,\\varphi\\quad(\\varphi\\in C_c^\\infty(\\Omega))\n\\]\nが成立するとき $v$ を $u$ の $\\alpha$ 次弱微分といい $D^\\alpha u$ と記す．これは $\\partial^\\alpha T_u=T_v$ という条件であり，ほとんど至る所の同値を除いて一意である．",
+      "assumptions": [],
+      "position": [
+        279,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002506",
+        "K-002305"
+      ],
+      "status": "draft",
+      "source": "volumes/N-279/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002508",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Sobolev空間とそのノルム",
+      "statement": "整数 $k\\ge0$，$1\\le p\\le\\infty$ に対し，$\\Omega$ 上の $L^p$ 函数で全ての $|\\alpha|\\le k$ について弱微分 $D^\\alpha u$ が $L^p$ に属するものの空間を $W^{k,p}(\\Omega)$ とする．$D^0u=u$ とする．\n\\[\n\\|u\\|_{W^{k,p}}=\n\\begin{cases}\n(\\sum_{|\\alpha|\\le k}\\|D^\\alpha u\\|_p^p)^{1/p},&p<\\infty,\\\\\n\\max_{|\\alpha|\\le k}\\|D^\\alpha u\\|_\\infty,&p=\\infty\n\\end{cases}\n\\]\nと定める．",
+      "assumptions": [],
+      "position": [
+        279,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002507",
+        "K-000932",
+        "K-000935",
+        "K-000937"
+      ],
+      "status": "draft",
+      "source": "volumes/N-279/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002509",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Sobolev空間の完備性",
+      "statement": "$W^{k,p}(\\Omega)$ は Banach 空間である．特に $H^k(\\Omega)=W^{k,2}(\\Omega)$ は\n\\[\n(u,v)_{H^k}=\\sum_{|\\alpha|\\le k}\\int_\\Omega D^\\alpha u\\,\\overline{D^\\alpha v}\n\\]\nに関して Hilbert 空間である．",
+      "assumptions": [],
+      "position": [
+        279,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002507",
+        "K-002508",
+        "K-000933",
+        "K-000936",
+        "K-000938",
+        "K-000939"
+      ],
+      "status": "draft",
+      "source": "volumes/N-279/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002510",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "滑らかな函数との積",
+      "statement": "$u\\in W^{k,p}(\\Omega)$，$\\chi\\in C^\\infty(\\Omega)$ とし，$\\chi$ と $k$ 次以下の全導函数が有界なら $\\chi u\\in W^{k,p}(\\Omega)$ であり，\n\\[\nD^\\alpha(\\chi u)=\\sum_{\\beta\\le\\alpha}{\\alpha\\choose\\beta}\n(\\partial^\\beta\\chi)D^{\\alpha-\\beta}u\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        279,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002507",
+        "K-002508",
+        "K-002308"
+      ],
+      "status": "draft",
+      "source": "volumes/N-279/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002511",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "内部での局所正則化",
+      "statement": "$1\\le p<\\infty$，$u\\in W^{k,p}(\\Omega)$ とする．非負の単位球に台を持つ滑らかな函数 $\\rho$ で積分 $1$ のものから $\\rho_\\varepsilon$ を定め，$\\Omega_\\varepsilon=\\{x\\in\\Omega:\\operatorname{dist}(x,\\mathbb R^n\\setminus\\Omega)>\\varepsilon\\}$ 上で $u_\\varepsilon(x)=\\int_\\Omega u(y)\\rho_\\varepsilon(x-y)\\,dy$ と置く．$u_\\varepsilon$ は滑らかで，$D^\\alpha u_\\varepsilon(x)=\\int_\\Omega D^\\alpha u(y)\\rho_\\varepsilon(x-y)\\,dy$ である．任意の開集合 $V$ で $\\overline V$ が $\\Omega$ のコンパクト部分集合なら $\\|u_\\varepsilon-u\\|_{W^{k,p}(V)}\\to0$ である．",
+      "assumptions": [],
+      "position": [
+        279,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002507",
+        "K-002508",
+        "K-002510",
+        "K-002167",
+        "K-002122",
+        "K-000933",
+        "K-000901"
+      ],
+      "status": "draft",
+      "source": "volumes/N-279/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002512",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "零境界値Sobolev空間",
+      "statement": "$W_0^{k,p}(\\Omega)$ を $W^{k,p}(\\Omega)$ における $C_c^\\infty(\\Omega)$ の閉包とする．これは閉部分空間であるから Banach 空間であり，$p=2$ のとき Hilbert 空間である．",
+      "assumptions": [],
+      "position": [
+        279,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002508",
+        "K-002509",
+        "K-000771"
+      ],
+      "status": "draft",
+      "source": "volumes/N-279/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002513",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "絶対値函数の弱微分",
+      "statement": "$u(x)=|x|$ は $(-1,1)$ 上で全ての $1\\le p\\le\\infty$ に対し $W^{1,p}$ に属するが，$W^{2,p}$ には属さない．",
+      "assumptions": [],
+      "position": [
+        279,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002507",
+        "K-002508",
+        "K-002309",
+        "K-002304"
+      ],
+      "status": "draft",
+      "source": "volumes/N-279/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献検索済み，本文照合・独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -81066,7 +81835,7 @@
       "number": 277,
       "title": "安定性",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         274,
         275
@@ -81075,13 +81844,15 @@
         "Lyapunov安定性・線形化"
       ],
       "treatise": "T-39",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 278,
       "title": "分布の畳込みとFourier変換",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         40
       ],
@@ -81089,13 +81860,15 @@
         "畳込み・緩増加分布"
       ],
       "treatise": "T-40",
-      "display_index": 2
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 279,
       "title": "Sobolev空間",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         40
       ],
@@ -81103,7 +81876,9 @@
         "弱微分・Sobolevノルム・完備性"
       ],
       "treatise": "T-40",
-      "display_index": 3
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 280,
