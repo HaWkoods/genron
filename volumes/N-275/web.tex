@@ -1,0 +1,243 @@
+% Web専用初稿．2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．
+\section{流れと力学系}
+
+% genron:begin K-002379
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002177
+% genron:use K-002178
+% genron:use K-001963
+% genron:use K-000365
+% genron:use K-002045
+\begin{prop}[積分曲線の最大存在一意性]
+$M$ を境界のない滑らかな多様体，$X$ をその滑らかなベクトル場とする．各 $p\in M$ に対して，$0$ を含む開区間 $I_p$ 上の最大積分曲線 $\gamma_p$ が一意に存在し，$\gamma_p(0)=p$ である．他の同じ初期値を持つ積分曲線はその制限である．
+\end{prop}
+\begin{proof}
+座標表示において積分曲線は滑らかな自律常微分方程式の解である．\GenronRef{K-001963} により各点で局所解が存在し，局所一意性が成立する．二つの積分曲線が共通の時刻で一致すれば，共通定義区間における一致時刻の集合は局所一意性により開，Hausdorff 性により閉であり，連結性から全区間で一致する．従って初期値 $p$ を持つ全解の定義区間の合併は一つの開区間であり，その上で解を貼り合わせれば最大解を得る．滑らかさ及び微分方程式は局所的に成立する．
+\end{proof}
+% genron:end K-002379
+
+% genron:begin K-002380
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002379
+\begin{defn}[最大流と時間写像]
+最大積分曲線を用い
+\[
+\mathcal D=\{(t,p)\in\mathbb R\times M:t\in I_p\},\qquad
+\Phi(t,p)=\gamma_p(t)
+\]
+と定める．これを $X$ の最大流という．$D_t=\{p:(t,p)\in\mathcal D\}$，$\Phi_t(p)=\Phi(t,p)$ と書く．
+\end{defn}
+% genron:end K-002380
+
+% genron:begin K-002381
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002379
+% genron:use K-002380
+\begin{prop}[最大流の合成則]
+$s\in I_p$，$q=\Phi_s(p)$ なら $I_q=I_p-s$ であり，任意の $t\in I_q$ について
+\[
+\Phi_t(\Phi_s(p))=\Phi_{t+s}(p),\qquad \Phi_0(p)=p
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+曲線 $t\mapsto\gamma_p(t+s)$ は $I_p-s$ 上で初期値 $q$ を持つ積分曲線であるから $\gamma_q$ の制限となる．逆に $\gamma_q(t-s)$ は $I_q+s$ 上の積分曲線で，$t=s$ で $\gamma_p$ と一致する．共通区間上で一致し，かつ $I_p\subseteq I_q+s$ であるから $0$ での初期値も $p$ である．最大性によって $I_q+s=I_p$ となる．
+\end{proof}
+% genron:end K-002381
+
+% genron:begin K-002382
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002381
+% genron:use K-002050
+% genron:use K-002230
+% genron:use K-000801
+\begin{prop}[最大流の定義域の開性と滑らかさ]
+$\mathcal D$ は $\mathbb R\times M$ の開集合であり，$\Phi$ は滑らかである．各 $t$ について $D_t$ は開集合で，$\Phi_t:D_t\to D_{-t}$ は逆写像 $\Phi_{-t}$ を持つ微分同相である．
+\end{prop}
+\begin{proof}
+座標内の滑らかな自律方程式の解写像は，\GenronRef{K-002230} により最大定義域上で滑らかである．任意の $(t_0,p_0)\in\mathcal D$ を取る．$0$ から $t_0$ までの閉区間を有限個の小区間に分け，各小区間の基準積分曲線が一つの座標開集合に含まれるようにする．このような分割は曲線の連続性と開被覆の Lebesgue 数から得られる．各区間の始点の近傍において，座標方程式の連続依存性によって同じ時間幅の解が存在し，終点写像は滑らかである．有限個の終点写像の合成が定義されるよう最初の近傍を順次縮める．最後の小区間は基準解が $t_0$ の近傍まで存在するので時間を $t_0$ の近傍で動かすことができる．従って $(t_0,p_0)$ の積近傍で流が滑らかに定義される．負時刻についても逆向きに同じ議論を行う．$t_0=0$ は局所解の主張そのものである．開性が得られたので $D_t$ は開であり，前命題から $\Phi_t$ と $\Phi_{-t}$ は互いに逆である．
+\end{proof}
+% genron:end K-002382
+
+% genron:begin K-002383
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002380
+% genron:use K-002381
+% genron:use K-002382
+\begin{defn}[完備ベクトル場と大域力学系]
+すべての $p$ について $I_p=\mathbb R$ となるベクトル場を完備という．完備な場合の流は $\mathbb R\times M$ 上の滑らかな写像であり，$\Phi_0=\operatorname{id}$，$\Phi_{t+s}=\Phi_t\circ\Phi_s$ を満たす．このような写像を滑らかな連続時間力学系という．
+\end{defn}
+% genron:end K-002383
+
+% genron:begin K-002384
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002381
+% genron:use K-002382
+% genron:use K-002383
+\begin{prop}[コンパクト多様体上の完備性]
+境界のないコンパクト多様体上の滑らかなベクトル場は完備である．
+\end{prop}
+\begin{proof}
+$\mathcal D$ の開性により各 $p$ に対して $(-\epsilon_p,\epsilon_p)\times U_p\subseteq\mathcal D$ となる開近傍 $U_p$ と $\epsilon_p>0$ が存在する．有限部分被覆を取り，その $\epsilon_p$ の最小値を $\epsilon>0$ とすれば $(-\epsilon,\epsilon)\times M\subseteq\mathcal D$ である．もしある $I_p$ が有限右端点 $b$ を持てば，$s\in I_p$ を $b-\epsilon/2<s<b$ と取る．$I_{\Phi_s(p)}=I_p-s$ は $\epsilon/2$ を含むはずであるが，$s+\epsilon/2>b$ であり矛盾する．左端点についても同様である．
+\end{proof}
+% genron:end K-002384
+
+% genron:begin K-002385
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002379
+% genron:use K-002383
+\begin{prop}[大域流からの無限小生成元]
+滑らかな連続時間力学系 $\Psi:\mathbb R\times M\to M$ に対し
+\[
+X_p=\left.\frac{d}{dt}\Psi(t,p)\right|_{t=0}
+\]
+は完備な滑らかなベクトル場であり，その最大流は $\Psi$ に等しい．
+\end{prop}
+\begin{proof}
+座標表示で時間偏微分を $t=0$ で取れば滑らかさが従う．$\Psi(t+h,p)=\Psi(h,\Psi(t,p))$ を $h=0$ で微分すれば $\partial_t\Psi(t,p)=X_{\Psi(t,p)}$ を得る．初期値は $p$ であり，全実数時刻で定義された積分曲線なので最大性及び一意性から結論を得る．
+\end{proof}
+% genron:end K-002385
+
+% genron:begin K-002386
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002380
+% genron:use K-002383
+\begin{defn}[軌道と平衡点]
+点 $p$ の軌道を $\{\Phi(t,p):t\in I_p\}$ とする．$X_p=0$ のとき $p$ を平衡点という．完備な場合に $p$ の軌道が一点でなく，ある $T>0$ に対して $\Phi_T(p)=p$ となるとき周期軌道という．
+\end{defn}
+% genron:end K-002386
+
+% genron:begin K-002387
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002379
+% genron:use K-002381
+% genron:use K-002386
+\begin{prop}[軌道による分割と平衡点の特徴づけ]
+二つの軌道は一致するか互いに素である．また $p$ が平衡点であることと $\gamma_p$ が定値であることは同値である．
+\end{prop}
+\begin{proof}
+$q=\Phi_s(p)$ なら合成則と定義区間の平行移動から $q$ と $p$ の軌道は一致する．従って交点を持つ二軌道はともにその交点の軌道と一致する．$X_p=0$ なら定値曲線は全実数上の積分曲線であり一意性により最大解となる．逆は $t=0$ で微分すれば従う．
+\end{proof}
+% genron:end K-002387
+
+% genron:begin K-002388
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002379
+% genron:use K-002165
+% genron:use K-002178
+\begin{prop}[第一積分]
+滑らかな実函数 $H:M\to\mathbb R$ が全積分曲線に沿って一定であることは $XH=0$ と同値である．このような $H$ を第一積分という．
+\end{prop}
+\begin{proof}
+積分曲線に沿って $(H\circ\gamma_p)'(t)=(XH)(\gamma_p(t))$ である．右辺が零なら区間上で一定となる．逆に全曲線上で一定なら $t=0$ で微分して各 $p$ で $(XH)(p)=0$ を得る．
+\end{proof}
+% genron:end K-002388
+
+% genron:begin K-002389
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002379
+% genron:use K-002383
+% genron:use K-002386
+% genron:use K-002387
+% genron:use K-002388
+\begin{example}[平面回転の大域流]
+$\mathbb R^2$ 上のベクトル場 $X=-y\partial_x+x\partial_y$ は完備で，
+\[
+\Phi_t(x,y)=(x\cos t-y\sin t,\ x\sin t+y\cos t)
+\]
+である．原点は平衡点，その他の軌道は原点を中心とする円で周期 $2\pi$ を持つ．$H=x^2+y^2$ は第一積分である．
+\end{example}
+\begin{proof}
+表示式を $t$ で微分して微分方程式と初期条件を確認すれば一意性により流である．回転の式から軌道及び周期の主張が従う．また $XH=-2xy+2xy=0$ である．
+\end{proof}
+% genron:end K-002389
+
+% genron:begin K-002390
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002379
+% genron:use K-002380
+% genron:use K-002383
+% genron:use K-002053
+\begin{example}[有限時間で発散する局所流]
+$\mathbb R$ 上の $X=x^2\partial_x$ の最大流は
+\[
+\mathcal D=\{(t,x):1-tx>0\},\qquad \Phi_t(x)=\frac{x}{1-tx}
+\]
+である．従って滑らかなベクトル場でも完備とは限らない．
+\end{example}
+\begin{proof}
+右辺を微分すれば積分曲線であり，初期値は $x$ である．$x=0$ では全時刻で定値である．$x\ne0$ では $t=1/x$ に定義区間の側から近づくと絶対値が無限大となり，実数値連続曲線への延長は不可能である．一意性によって最大流である．
+\end{proof}
+% genron:end K-002390

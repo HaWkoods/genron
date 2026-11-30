@@ -73293,6 +73293,745 @@
       "status": "draft",
       "source": "volumes/N-245/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．Foundations of Differentiable Manifolds and Lie Groups を所蔵文献として検索したが本文照合は未了．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002379",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "積分曲線の最大存在一意性",
+      "statement": "$M$ を境界のない滑らかな多様体，$X$ をその滑らかなベクトル場とする．各 $p\\in M$ に対して，$0$ を含む開区間 $I_p$ 上の最大積分曲線 $\\gamma_p$ が一意に存在し，$\\gamma_p(0)=p$ である．他の同じ初期値を持つ積分曲線はその制限である．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002177",
+        "K-002178",
+        "K-001963",
+        "K-000365",
+        "K-002045"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002380",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "最大流と時間写像",
+      "statement": "最大積分曲線を用い\n\\[\n\\mathcal D=\\{(t,p)\\in\\mathbb R\\times M:t\\in I_p\\},\\qquad\n\\Phi(t,p)=\\gamma_p(t)\n\\]\nと定める．これを $X$ の最大流という．$D_t=\\{p:(t,p)\\in\\mathcal D\\}$，$\\Phi_t(p)=\\Phi(t,p)$ と書く．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002379"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002381",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "最大流の合成則",
+      "statement": "$s\\in I_p$，$q=\\Phi_s(p)$ なら $I_q=I_p-s$ であり，任意の $t\\in I_q$ について\n\\[\n\\Phi_t(\\Phi_s(p))=\\Phi_{t+s}(p),\\qquad \\Phi_0(p)=p\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002379",
+        "K-002380"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002382",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "最大流の定義域の開性と滑らかさ",
+      "statement": "$\\mathcal D$ は $\\mathbb R\\times M$ の開集合であり，$\\Phi$ は滑らかである．各 $t$ について $D_t$ は開集合で，$\\Phi_t:D_t\\to D_{-t}$ は逆写像 $\\Phi_{-t}$ を持つ微分同相である．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002381",
+        "K-002050",
+        "K-002230",
+        "K-000801"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002383",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "完備ベクトル場と大域力学系",
+      "statement": "すべての $p$ について $I_p=\\mathbb R$ となるベクトル場を完備という．完備な場合の流は $\\mathbb R\\times M$ 上の滑らかな写像であり，$\\Phi_0=\\operatorname{id}$，$\\Phi_{t+s}=\\Phi_t\\circ\\Phi_s$ を満たす．このような写像を滑らかな連続時間力学系という．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002380",
+        "K-002381",
+        "K-002382"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002384",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト多様体上の完備性",
+      "statement": "境界のないコンパクト多様体上の滑らかなベクトル場は完備である．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002381",
+        "K-002382",
+        "K-002383"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002385",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "大域流からの無限小生成元",
+      "statement": "滑らかな連続時間力学系 $\\Psi:\\mathbb R\\times M\\to M$ に対し\n\\[\nX_p=\\left.\\frac{d}{dt}\\Psi(t,p)\\right|_{t=0}\n\\]\nは完備な滑らかなベクトル場であり，その最大流は $\\Psi$ に等しい．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002379",
+        "K-002383"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002386",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "軌道と平衡点",
+      "statement": "点 $p$ の軌道を $\\{\\Phi(t,p):t\\in I_p\\}$ とする．$X_p=0$ のとき $p$ を平衡点という．完備な場合に $p$ の軌道が一点でなく，ある $T>0$ に対して $\\Phi_T(p)=p$ となるとき周期軌道という．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002380",
+        "K-002383"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002387",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "軌道による分割と平衡点の特徴づけ",
+      "statement": "二つの軌道は一致するか互いに素である．また $p$ が平衡点であることと $\\gamma_p$ が定値であることは同値である．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002379",
+        "K-002381",
+        "K-002386"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002388",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "第一積分",
+      "statement": "滑らかな実函数 $H:M\\to\\mathbb R$ が全積分曲線に沿って一定であることは $XH=0$ と同値である．このような $H$ を第一積分という．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002379",
+        "K-002165",
+        "K-002178"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002389",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "平面回転の大域流",
+      "statement": "$\\mathbb R^2$ 上のベクトル場 $X=-y\\partial_x+x\\partial_y$ は完備で，\n\\[\n\\Phi_t(x,y)=(x\\cos t-y\\sin t,\\ x\\sin t+y\\cos t)\n\\]\nである．原点は平衡点，その他の軌道は原点を中心とする円で周期 $2\\pi$ を持つ．$H=x^2+y^2$ は第一積分である．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002379",
+        "K-002383",
+        "K-002386",
+        "K-002387",
+        "K-002388"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002390",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "有限時間で発散する局所流",
+      "statement": "$\\mathbb R$ 上の $X=x^2\\partial_x$ の最大流は\n\\[\n\\mathcal D=\\{(t,x):1-tx>0\\},\\qquad \\Phi_t(x)=\\frac{x}{1-tx}\n\\]\nである．従って滑らかなベクトル場でも完備とは限らない．",
+      "assumptions": [],
+      "position": [
+        275,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002379",
+        "K-002380",
+        "K-002383",
+        "K-002053"
+      ],
+      "status": "draft",
+      "source": "volumes/N-275/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．常微分方程式及び微分多様体の文献 の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002391",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "特性函数",
+      "statement": "実直線上の Borel 確率測度 $\\mu$ に対し\n\\[\n\\varphi_\\mu(t)=\\int_{\\mathbb R} e^{itx}\\,d\\mu(x)\\quad(t\\in\\mathbb R)\n\\]\nを特性函数という．実確率変数 $X$ の分布 $\\mu_X$ に対し $\\varphi_X=\\varphi_{\\mu_X}$ と書く．ここでは確率論の規約 $e^{itx}=\\cos(tx)+i\\sin(tx)$ を用いる．密度 $f$ が存在する場合，\\GenronRef{K-002120} の規約では $\\varphi_\\mu(t)=\\widehat f(-t/(2\\pi))$ である．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001738",
+        "K-001766",
+        "K-002120"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002392",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "特性函数の基本性質",
+      "statement": "$\\varphi_\\mu(0)=1$，$|\\varphi_\\mu(t)|\\le1$，$\\varphi_\\mu(-t)=\\overline{\\varphi_\\mu(t)}$ であり，$\\varphi_\\mu$ は一様連続である．独立な $X_1,\\ldots,X_m$ について\n\\[\n\\varphi_{\\sum_j X_j}(t)=\\prod_j\\varphi_{X_j}(t),\\qquad\n\\varphi_{aX+b}(t)=e^{itb}\\varphi_X(at)\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002391",
+        "K-000858",
+        "K-001744",
+        "K-001767"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002393",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "標準正規分布の特性函数",
+      "statement": "$Z\\sim N(0,1)$ なら $\\varphi_Z(t)=e^{-t^2/2}$ である．従って $N(m,\\sigma^2)$ の特性函数は $e^{imt-\\sigma^2t^2/2}$ である（$\\sigma\\ge0$）．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002391",
+        "K-002392",
+        "K-002075",
+        "K-002127"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002394",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Gauss平滑化と特性函数",
+      "statement": "$\\sigma>0$ とし，$g_\\sigma$ を $N(0,\\sigma^2)$ の密度とする．確率測度 $\\mu$ の Gauss 平滑化\n\\[\np_{\\mu,\\sigma}(x)=\\int g_\\sigma(x-y)\\,d\\mu(y)\n\\]\nは確率密度であり，その表示は\n\\[\np_{\\mu,\\sigma}(x)=\\frac1{2\\pi}\\int_{\\mathbb R}e^{-itx}e^{-\\sigma^2t^2/2}\\varphi_\\mu(t)\\,dt\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002391",
+        "K-002393",
+        "K-000900",
+        "K-000901",
+        "K-002127"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002395",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "特性函数による分布の一意性",
+      "statement": "Borel 確率測度 $\\mu,\\nu$ に対して $\\varphi_\\mu=\\varphi_\\nu$ なら $\\mu=\\nu$ である．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002394",
+        "K-000901",
+        "K-000858",
+        "K-001742"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002396",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "分布収束と緊密性",
+      "statement": "確率測度列 $\\mu_n$ が $\\mu$ に弱収束するとは，分布函数 $F_n,F$ について $F_n(x)\\to F(x)$ が $F$ の全ての連続点で成立することをいう．確率変数について対応する分布の弱収束を分布収束という．また確率測度族が緊密であるとは，任意の $\\epsilon>0$ に対してある $R>0$ が存在し，全ての測度について $\\mu([-R,R]^c)<\\epsilon$ となることをいう．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001740",
+        "K-001741"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002397",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "分布収束と有界連続函数",
+      "statement": "分布収束の必要十分条件は，任意の有界連続実函数 $h$ について $\\int h\\,d\\mu_n\\to\\int h\\,d\\mu$ である．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002396",
+        "K-001741",
+        "K-000892",
+        "K-000858"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002398",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "特性函数による緊密性の判定",
+      "statement": "確率測度列 $\\mu_n$ の特性函数が各実数 $t$ で $\\varphi(t)$ に収束し，$\\varphi$ が $0$ で連続であるとする．このとき $(\\mu_n)$ は緊密である．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002392",
+        "K-002396",
+        "K-000901",
+        "K-000858"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002399",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "緊密な確率測度列の部分列選択",
+      "statement": "実直線上の緊密な確率測度列は弱収束する部分列を持つ．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002396",
+        "K-000768",
+        "K-001739",
+        "K-002071",
+        "K-001741"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002400",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lévyの連続性定理",
+      "statement": "確率測度列 $\\mu_n$ の特性函数が各点で $\\varphi$ に収束し，$\\varphi$ が原点で連続であるなら，$\\varphi$ は一意な確率測度 $\\mu$ の特性函数であり，$\\mu_n$ は $\\mu$ に弱収束する．逆に弱収束は特性函数の各点収束を導く．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002395",
+        "K-002397",
+        "K-002398",
+        "K-002399"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002401",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限二次モーメントと特性函数の展開",
+      "statement": "$\\mathbb E X^2<\\infty$ なら\n\\[\n\\varphi_X(t)=1+it\\mathbb EX-\\tfrac12t^2\\mathbb E X^2+o(t^2)\\quad(t\\to0)\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002391",
+        "K-000858",
+        "K-001768"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002402",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "中心極限定理（独立同分布・有限分散）",
+      "statement": "$(X_j)_{j\\ge1}$ は独立同分布な実確率変数列であり，$\\mathbb EX_j=m$，$\\operatorname{Var}(X_j)=\\sigma^2\\in(0,\\infty)$ とする．\n\\[\nZ_n=\\frac{\\sum_{j=1}^n X_j-nm}{\\sigma\\sqrt n}\n\\]\nは標準正規分布に分布収束する．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002392",
+        "K-002393",
+        "K-002400",
+        "K-002401",
+        "K-002109",
+        "K-001769"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002403",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "二項分布の正規近似",
+      "statement": "$0<p<1$ とし $S_n\\sim\\operatorname{Bin}(n,p)$ とする．任意の $a<b$ に対し\n\\[\n\\lim_{n\\to\\infty}P\\left(a<\\frac{S_n-np}{\\sqrt{np(1-p)}}\\le b\\right)\n=\\frac1{\\sqrt{2\\pi}}\\int_a^b e^{-x^2/2}\\,dx\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        289,
+        1,
+        1,
+        13
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002402",
+        "K-002067",
+        "K-002068",
+        "K-002075"
+      ],
+      "status": "draft",
+      "source": "volumes/N-289/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Probability Theory and Examples の所蔵検索を実施，本文照合・独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -77844,16 +78583,19 @@
       "number": 275,
       "title": "流れと力学系",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         273,
-        232
+        232,
+        276
       ],
       "goals": [
         "局所流・軌道・平衡点"
       ],
       "treatise": "T-39",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 276,
@@ -78070,17 +78812,20 @@
       "number": 289,
       "title": "特性函数と中心極限定理",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         286,
         205,
-        291
+        291,
+        186
       ],
       "goals": [
         "特性函数・連続性定理・CLT"
       ],
       "treatise": "T-41",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 290,
