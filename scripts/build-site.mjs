@@ -98,7 +98,7 @@ for(const n of published){
  for(const p of problems){
   if(!/^[a-z0-9-]+$/.test(p.id)||problemIds.has(p.id)||!["area","title","background","question","solution","purpose"].every(k=>typeof p[k]==="string"&&p[k].trim())||!Array.isArray(p.refs)||!p.refs.length||new Set(p.refs).size!==p.refs.length||p.refs.some(id=>!publicIds.has(id))||p.status!=="draft")throw Error("Invalid theory problem "+p.id);
   for(const k of ["background","question","solution","purpose"])if((p[k].match(/(?<!\\)\$/g)??[]).length%2)throw Error("Unbalanced math in problem "+p.id);
-  if(p.treatise!==undefined&&(!/^T-\d{2}$/.test(p.treatise)||!ledger.treatises.some(t=>t.id===p.treatise)||Number(p.treatise.slice(2))>52))throw Error("Invalid problem treatise "+p.id);
+  if(!/^T-\d{2}$/.test(p.treatise??"")||!ledger.treatises.some(t=>t.id===p.treatise&&ledger.parts.some(part=>part.id===t.part&&part.title===p.area))||Number(p.treatise.slice(2))>52)throw Error("Invalid problem treatise "+p.id);
   problemIds.add(p.id);
  }
  const publicEntries=entries.map(({id,kind,heading_kind,problem_tex,title,statement,assumptions,position,depends_on})=>({id,heading_kind:headingKind({kind,heading_kind}),problem_tex,display_number:entryDisplayNumber(ledger,{position}),kind,title,statement,assumptions,position,depends_on,knowledge_depth:knowledgeDepth.get(id),webProof:webProofs.get(id),figures:figuresById.get(id)??[],preview:{statement:previewParts(statement),assumptions:previewParts(assumptions.join("；"))}}));
