@@ -396,7 +396,7 @@ x_{k+1}=\operatorname{prox}_{\alpha g}\bigl(x_k-\alpha A^{\mathsf T}(Ax_k-b)\big
 は反復軟閾値法となる．ここで $A$ は実 $m\times d$ 行列，$b\in\mathbb R^m$ である．
 \end{example}
 \begin{proof}
-最初の主張は射影の特徴づけによる．後半では二乗ノルムを展開すると $\nabla f(x)=A^{\mathsf T}(Ax-b)$ となり，近接写像は軟閾値写像である．$f$ は凸で，$\|A^{\mathsf T}A\|$ を作用素ノルムとすれば $\|\nabla f(x)-\nabla f(y)\|\le\|A^{\mathsf T}A\|\|x-y\|$ である．$L>0$ をこのノルム以上に取る（$A=0$ でもよい）．$F(x)\ge\lambda\|x\|$ であり $F$ は連続だから最小点が存在する．従って $0<\alpha\le1/L$ のとき収束速度の命題が適用される．特に $A=I$ の場合，$\alpha=1$ と選ぶと任意の初期点から一回で $\operatorname{prox}_{g}(b)$ に達し，その各成分の絶対値が $\lambda$ 以下であれば対応する解の成分は零となる（閾値判定は $b_i$ に対して行う）．
+最初の主張は射影の特徴づけによる．後半では二乗ノルムを展開すると $\nabla f(x)=A^{\mathsf T}(Ax-b)$ となり，近接写像は軟閾値写像である．$f$ は凸で，$\|A^{\mathsf T}A\|$ を作用素ノルムとすれば $\|\nabla f(x)-\nabla f(y)\|\le\|A^{\mathsf T}A\|\|x-y\|$ である．$L>0$ をこのノルム以上に取る（$A=0$ でもよい）．$F(x)\ge\lambda\|x\|$ であり $F$ は連続だから最小点が存在する．従って $0<\alpha\le1/L$ のとき収束速度の命題が適用される．特に $A=I$ の場合，$\alpha=1$ と選ぶと任意の初期点から一回で $\operatorname{prox}_{g}(b)$ に達し，$|b_i|\le\lambda$ である成分について，解の第 $i$ 成分は零となる．
 \end{proof}
 % genron:end K-002261
 
