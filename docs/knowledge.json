@@ -63450,6 +63450,421 @@
       "status": "draft",
       "source": "volumes/N-274/web.tex",
       "review": "2026-11-30 初稿・自己点検．独立査読・正式CLI検証・該当文献本文照合未了．"
+    },
+    {
+      "id": "K-002065",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "離散分布と密度による分布",
+      "statement": "可算集合 $D\\subset\\mathbb R$ と非負数族 $(p_d)_{d\\in D}$ が $\\sum_{d\\in D}p_d=1$ を満たすとき，$\\mu(B)=\\sum_{d\\in D\\cap B}p_d$ により定まる確率測度を離散分布という．非負 Borel 可測函数 $f$ が $\\int_{\\mathbb R} f\\,dm=1$ を満たすとき，$\\mu(B)=\\int_B f\\,dm$ により定まる確率測度の密度を $f$ という．ここで $m$ は Borel Lebesgue 測度である．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001019",
+        "K-001738",
+        "K-000784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002066",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "分布の質量と密度による積分",
+      "statement": "実確率変数 $X$ の分布が離散分布 $(p_d)$ 又は密度 $f$ を持つ分布なら，非負 Borel 函数 $g$ に対してそれぞれ\n\\[\n\\mathbb E g(X)=\\sum_{d\\in D}g(d)p_d,\\qquad\n\\mathbb E g(X)=\\int_{\\mathbb R}g(x)f(x)\\,dm(x)\n\\]\nである．実数値 $g$ についても絶対可積分なら成立する．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002065",
+        "K-001766",
+        "K-000784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002067",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "Bernoulli分布",
+      "statement": "$0\\leq p\\leq1$ に対し $P(X=1)=p,\\ P(X=0)=1-p$ となる分布を $\\operatorname{Bern}(p)$ と記す．このとき $\\mathbb EX=p$，$\\operatorname{Var}(X)=p(1-p)$ である．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002065",
+        "K-002066",
+        "K-001769"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002068",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "二項分布",
+      "statement": "整数 $n\\geq1$ と $0\\leq p\\leq1$ に対し\n\\[\nP(X=k)=\\binom nk p^k(1-p)^{n-k}\\quad(0\\leq k\\leq n)\n\\]\nで定まる分布を $\\operatorname{Bin}(n,p)$ と記す（零乗は $1$ とする）．独立な $n$ 個の $\\operatorname{Bern}(p)$ に従う変数の和はこの分布を持ち，$\\mathbb EX=np$，$\\operatorname{Var}(X)=np(1-p)$ である．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002067",
+        "K-001206",
+        "K-001210",
+        "K-001744",
+        "K-001765",
+        "K-001771"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002069",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "Poisson分布",
+      "statement": "$\\lambda\\geq0$ に対し\n\\[\nP(X=k)=e^{-\\lambda}\\frac{\\lambda^k}{k!}\\quad(k=0,1,\\ldots)\n\\]\nで定まる分布を $\\operatorname{Pois}(\\lambda)$ と記す（$\\lambda=0$ では零に集中する分布）．このとき $\\mathbb EX=\\operatorname{Var}(X)=\\lambda$ である．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002066",
+        "K-001935",
+        "K-001936",
+        "K-001769"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002070",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Poisson分布の加法性と二項分布の極限",
+      "statement": "独立な $X\\sim\\operatorname{Pois}(\\lambda)$，$Y\\sim\\operatorname{Pois}(\\nu)$ に対し $X+Y\\sim\\operatorname{Pois}(\\lambda+\\nu)$ である．また $p_n\\in[0,1]$，$np_n\\to\\lambda\\geq0$ なら，$X_n\\sim\\operatorname{Bin}(n,p_n)$ に対して\n\\[\n\\lim_{n\\to\\infty}P(X_n=k)=e^{-\\lambda}\\lambda^k/k!\\quad(k=0,1,\\ldots)\n\\]\nであり，分布函数も全ての実数点で Poisson 分布の分布函数に収束する．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002068",
+        "K-002069",
+        "K-001210",
+        "K-001744",
+        "K-001937",
+        "K-001936",
+        "K-001740"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002071",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "一様分布",
+      "statement": "$a<b$ に対し密度 $f(x)=(b-a)^{-1}\\mathbf1_{(a,b)}(x)$ で定まる分布を $\\operatorname{Unif}(a,b)$ と記す．その分布函数は $x\\leq a$ で $0$，$a<x<b$ で $(x-a)/(b-a)$，$x\\geq b$ で $1$ である．期待値は $(a+b)/2$，分散は $(b-a)^2/12$ である．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002066",
+        "K-001019",
+        "K-001006",
+        "K-001768"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002072",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "指数分布",
+      "statement": "$\\lambda>0$ に対し密度 $f(x)=\\lambda e^{-\\lambda x}\\mathbf1_{[0,\\infty)}(x)$ を持つ分布を $\\operatorname{Exp}(\\lambda)$ と記す．$t\\geq0$ に対して $P(X>t)=e^{-\\lambda t}$，期待値は $1/\\lambda$，分散は $1/\\lambda^2$ である．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002066",
+        "K-001006",
+        "K-001008",
+        "K-001936",
+        "K-000784",
+        "K-001769"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002073",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "指数分布の無記憶性",
+      "statement": "$X\\sim\\operatorname{Exp}(\\lambda)$ なら任意の $s,t\\geq0$ について\n\\[\nP(X>s+t\\mid X>s)=P(X>t)\n\\]\nが成立する．逆に非負有限実確率変数 $X$ について $P(X>t)>0$ が全ての $t\\geq0$ で成り立ち，この等式が成立するなら $X$ はある指数分布に従う．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002072",
+        "K-001937",
+        "K-001741",
+        "K-001743"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002074",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Gauss積分",
+      "statement": "Lebesgue 積分について\n\\[\n\\int_{\\mathbb R}e^{-x^2/2}\\,dx=\\sqrt{2\\pi}\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001021",
+        "K-000900",
+        "K-001892",
+        "K-001936",
+        "K-001938",
+        "K-001939",
+        "K-001006"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002075",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "正規分布",
+      "statement": "$\\mu\\in\\mathbb R,\\ \\sigma>0$ に対し密度\n\\[\nf_{\\mu,\\sigma}(x)=\\frac1{\\sqrt{2\\pi}\\sigma}\n\\exp\\left(-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right)\n\\]\nで定まる分布を $N(\\mu,\\sigma^2)$ と記す．その期待値と分散はそれぞれ $\\mu,\\sigma^2$ である．$N(0,1)$ を標準正規分布といい，$N(\\mu,0)$ は便宜上 $\\mu$ に集中する点質量を表す．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002074",
+        "K-002066",
+        "K-001890",
+        "K-001008",
+        "K-000784",
+        "K-001769",
+        "K-001936"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002076",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正規分布の指数モーメント",
+      "statement": "$X\\sim N(\\mu,\\sigma^2)$（$\\sigma\\geq0$）なら任意の $t\\in\\mathbb R$ に対して\n\\[\n\\mathbb E e^{tX}=\\exp(\\mu t+\\sigma^2t^2/2)\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002075",
+        "K-001020",
+        "K-002066",
+        "K-001936"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002077",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "独立正規変数の線形結合",
+      "statement": "独立な $X\\sim N(\\mu_1,\\sigma_1^2)$，$Y\\sim N(\\mu_2,\\sigma_2^2)$ に対し\n\\[\naX+bY\\sim N(a\\mu_1+b\\mu_2,a^2\\sigma_1^2+b^2\\sigma_2^2)\n\\]\nが任意の実数 $a,b$ について成立する．",
+      "assumptions": [],
+      "position": [
+        291,
+        1,
+        1,
+        13
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002075",
+        "K-001744",
+        "K-001746",
+        "K-000866",
+        "K-000900",
+        "K-001892"
+      ],
+      "status": "draft",
+      "source": "volumes/N-291/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -68296,17 +68711,21 @@
       "number": 291,
       "title": "確率分布の基本例",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         285,
         164,
-        152
+        152,
+        38,
+        160,
+        170
       ],
       "goals": [
         "Bernoulli・二項・Poisson・正規分布と基本計算"
       ],
       "treatise": "T-41",
-      "display_index": 9
+      "display_index": 9,
+      "web_only": true
     },
     {
       "number": 292,
