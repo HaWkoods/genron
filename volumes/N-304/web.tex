@@ -1,0 +1,402 @@
+% Web専用草稿．2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．
+% 所蔵文献 Introductory Lectures on Convex Optimization は検索で所在確認のみ．
+% 参考：Junwei Lu, BST236 Computing, Proximal Gradient Descent, https://junwei-lu.github.io/bst236/chapter_optimization/proximal_gradient_descent/
+\section{近接写像}
+
+本節では有限次元実Euclid空間を扱う．非微分可能な凸函数を二次項とともに最小化し，その最小点を写像として捉える．
+
+% genron:begin K-002248
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001922
+% genron:use K-000874
+% genron:use K-001790
+\begin{defn}[下半連続な真凸函数]
+$E=\mathbb R^d$ とし，標準内積及びその誘導ノルムを用いる．函数 $g:E\to\mathbb R\cup\{+\infty\}$ の有効定義域を $\operatorname{dom}g=\{x\in E:g(x)<+\infty\}$ とする．これが空でなく，$g((1-t)x+ty)\le (1-t)g(x)+tg(y)$ が $x,y\in\operatorname{dom}g$，$0<t<1$ について成り立つとき，$g$ は真凸函数であるという．ここで $g$ が下半連続であるとは，任意の収束点列 $x_n\to x$ に対し $g(x)\le\liminf_n g(x_n)$ が成立することをいう．
+\end{defn}
+% genron:end K-002248
+
+% genron:begin K-002249
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002248
+% genron:use K-000850
+% genron:use K-000800
+% genron:use K-000875
+\begin{prop}[近接最小化問題の可解性]
+$g$ を下半連続な真凸函数とする．任意の $v\in E$ と $\alpha>0$ に対し，函数
+\[
+Q_v(z)=g(z)+\frac{1}{2\alpha}\|z-v\|^2
+\]
+は有限な最小値をただ一つの点で取る．
+\end{prop}
+\begin{proof}
+$u\in\operatorname{dom}g$ を取る．下半連続性により，ある $r>0$ について $\|z-u\|\le r$ なら $g(z)\ge g(u)-1$ となる（成り立たなければ $u$ に収束する反例点列を取れる）．$\|z-u\|>r$ かつ $g(z)<+\infty$ のとき，$t=r/\|z-u\|$ とすれば凸性から
+\[
+g(u)-1\le g(u+t(z-u))\le g(u)+t(g(z)-g(u)).
+\]
+従って全ての $z$ について $g(z)\ge g(u)-1-\|z-u\|/r$ である．二次項がこの一次の下界を支配するので $Q_v(z)\to+\infty$ ($\|z\|\to\infty$) であり，下界は有限である．最小化列は有界であるから \GenronRef{K-000850} と \GenronRef{K-000800} により収束部分列を持つ．$Q_v$ の下半連続性によりその極限が最小点となる．また $z,w\in\operatorname{dom}g$，$0<t<1$ に対して内積を展開すると
+\[
+Q_v((1-t)z+tw)\le(1-t)Q_v(z)+tQ_v(w)-\frac{t(1-t)}{2\alpha}\|z-w\|^2.
+\]
+異なる二つの最小点があれば右辺が最小値より真に小さくなるので矛盾する．
+\end{proof}
+% genron:end K-002249
+
+% genron:begin K-002250
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002249
+\begin{defn}[近接写像]
+$g$ を下半連続な真凸函数，$\alpha>0$ とする．写像 $\operatorname{prox}_{\alpha g}:E\to E$ を
+\[
+\operatorname{prox}_{\alpha g}(v)=\mathop{\mathrm{argmin}}_{z\in E}
+\left(g(z)+\frac{\|z-v\|^2}{2\alpha}\right)
+\]
+により定め，$g$ の近接写像という．右辺は最小点の集合ではなく，ただ一つの最小点を表す．
+\end{defn}
+% genron:end K-002250
+
+% genron:begin K-002251
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002250
+% genron:use K-001922
+% genron:use K-000874
+\begin{prop}[近接写像の劣微分による特徴づけ]
+$p=\operatorname{prox}_{\alpha g}(v)$ であるための必要十分条件は $p\in\operatorname{dom}g$ かつ
+\[
+(v-p)/\alpha\in\partial g(p)
+\]
+である．ここでは線形汎函数 $h\mapsto\langle s,h\rangle$ をベクトル $s$ と同一視する．
+\end{prop}
+\begin{proof}
+$p$ が最小点であれば $z\in\operatorname{dom}g$，$0<t<1$ に対し，$Q_v(p)\le Q_v(p+t(z-p))$ 及び凸性から
+\[
+0\le t(g(z)-g(p))+\frac{t}{\alpha}\langle p-v,z-p\rangle+\frac{t^2}{2\alpha}\|z-p\|^2.
+\]
+$t$ で除して $t\downarrow0$ とすれば劣微分の不等式を得る．逆にその不等式と二乗ノルムの展開を合わせると
+\[
+Q_v(z)-Q_v(p)\ge \frac{\|z-p\|^2}{2\alpha}
+\]
+となる．$g(z)=+\infty$ の点では不等式は自明である．従って $p$ は唯一の最小点である．
+\end{proof}
+% genron:end K-002251
+
+% genron:begin K-002252
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002251
+% genron:use K-000875
+\begin{prop}[近接写像の堅非拡大性]
+$P=\operatorname{prox}_{\alpha g}$ とおけば，任意の $v,w\in E$ に対し
+\[
+\|Pv-Pw\|^2\le\langle Pv-Pw,v-w\rangle.
+\]
+特に $\|Pv-Pw\|\le\|v-w\|$ である．
+\end{prop}
+\begin{proof}
+$p=Pv,q=Pw$ とする．劣微分の特徴づけを二点に適用すると
+\[
+g(q)-g(p)\ge\alpha^{-1}\langle v-p,q-p\rangle,\qquad
+g(p)-g(q)\ge\alpha^{-1}\langle w-q,p-q\rangle.
+\]
+辺々加えることにより $\langle v-w-(p-q),p-q\rangle\ge0$ を得る．Cauchy--Schwarzの不等式を適用し，$p=q$ の場合を別に扱えば後半も従う．
+\end{proof}
+% genron:end K-002252
+
+% genron:begin K-002253
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002248
+% genron:use K-002251
+% genron:use K-001784
+\begin{prop}[閉凸集合への射影]
+空でない閉凸集合 $C\subset E$ の指示函数 $\iota_C$ を $C$ 上で $0$，$E\setminus C$ 上で $+\infty$ と定める．$\iota_C$ は下半連続な真凸函数であり，$\operatorname{prox}_{\alpha\iota_C}(v)$ は $\alpha$ に依らず $C$ への最近点射影 $P_Cv$ に等しい．さらに
+\[
+p=P_Cv\ \Longleftrightarrow\ p\in C,\quad \langle v-p,z-p\rangle\le0\quad(z\in C).
+\]
+\end{prop}
+\begin{proof}
+凸性は $C$ の凸性から従う．$x\notin C$ に収束する点列は閉性から最終的に $C$ の外にあり，$x\in C$ では全ての函数値が非負であるから下半連続である．近接最小化は $C$ 上で距離の二乗を最小化することに等しい．特徴づけに指示函数を代入すれば最後の同値を得る．
+\end{proof}
+% genron:end K-002253
+
+% genron:begin K-002254
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002251
+% genron:use K-001922
+\begin{prop}[絶対値函数の近接写像]
+$g(x)=\lambda\sum_{i=1}^d |x_i|$ ($\lambda>0$) とする．$P=\operatorname{prox}_{\alpha g}$ は成分ごとに
+\[
+(Pv)_i=
+\begin{cases}
+v_i-\alpha\lambda& (v_i>\alpha\lambda),\\
+0& (|v_i|\le\alpha\lambda),\\
+v_i+\alpha\lambda& (v_i<-\alpha\lambda)
+\end{cases}
+\]
+で与えられる．これを軟閾値写像という．
+\end{prop}
+\begin{proof}
+目的函数は成分ごとの和であるから一次元の問題を解けばよい．$h(s)=\lambda|s|$ の劣微分は $s>0$ で $\{\lambda\}$，$s<0$ で $\{-\lambda\}$，$s=0$ で $[-\lambda,\lambda]$ となる．実際，零点では $\lambda|z|\ge az$ が全ての $z$ で成り立つことと $|a|\le\lambda$ は同値であり，非零点では同符号の近傍の点を両側から取れば傾きが一意に定まる．近接写像の特徴づけ $(v-p)/\alpha\in\partial h(p)$ に代入して三つの場合を得る．
+\end{proof}
+% genron:end K-002254
+
+\section{近接勾配法}
+
+滑らかな凸函数と下半連続な真凸函数の和の最小化を考える．前者には勾配を，後者には近接写像を用いる．
+
+% genron:begin K-002255
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002250
+% genron:use K-002088
+% genron:use K-001790
+\begin{defn}[近接勾配法]
+$f:E\to\mathbb R$ を凸な $C^1$ 級函数，$g:E\to\mathbb R\cup\{+\infty\}$ を下半連続な真凸函数とし，$F=f+g$ とおく．$\alpha>0$ に対し
+\[
+T_\alpha x=\operatorname{prox}_{\alpha g}(x-\alpha\nabla f(x)),\qquad
+G_\alpha(x)=\frac{x-T_\alpha x}{\alpha}
+\]
+と定める．初期点 $x_0\in E$ から $x_{k+1}=T_\alpha x_k$ とする反復を近接勾配法といい，$G_\alpha$ を勾配写像という．
+\end{defn}
+% genron:end K-002255
+
+% genron:begin K-002256
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002255
+% genron:use K-002251
+% genron:use K-001967
+\begin{prop}[近接勾配法の不動点と最適性]
+任意の $x\in E$ について
+\[
+x=T_\alpha x\ \Longleftrightarrow\ G_\alpha(x)=0
+\ \Longleftrightarrow\ x\in\operatorname{dom}g,\ -\nabla f(x)\in\partial g(x)
+\ \Longleftrightarrow\ F(x)=\min_E F.
+\]
+\end{prop}
+\begin{proof}
+最初の同値は定義による．次の同値は近接写像の特徴づけに $v=x-\alpha\nabla f(x)$ を代入して従う．劣微分の条件と \GenronRef{K-001967} を加えれば最小性を得る．逆に $x$ が最小点なら有限値点であり，$z\in\operatorname{dom}g$ と $0<t<1$ に対し
+\[
+0\le F(x+t(z-x))-F(x)
+\le f(x+t(z-x))-f(x)+t(g(z)-g(x)).
+\]
+$t$ で除して $t\downarrow0$ とすれば $g(z)-g(x)\ge-\langle\nabla f(x),z-x\rangle$ となる．これは劣微分の条件である．一般の劣微分の和の公式を仮定する必要はない．
+\end{proof}
+% genron:end K-002256
+
+% genron:begin K-002257
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002255
+% genron:use K-002251
+% genron:use K-002089
+% genron:use K-001967
+\begin{prop}[近接勾配法の基本不等式]
+$\nabla f$ は $L$-Lipschitz連続 ($L>0$) であるとする．$p=T_\alpha x$ とおくと，任意の $z\in\operatorname{dom}g$ に対して
+\[
+F(p)-F(z)\le\frac{\|x-z\|^2-\|p-z\|^2}{2\alpha}
+-\left(\frac{1}{2\alpha}-\frac L2\right)\|p-x\|^2.
+\]
+特に $x\in\operatorname{dom}g$ かつ $0<\alpha<2/L$ なら
+\[
+F(p)\le F(x)-\alpha(1-L\alpha/2)\|G_\alpha(x)\|^2.
+\]
+\end{prop}
+\begin{proof}
+近接写像の特徴づけから $(x-p)/\alpha-\nabla f(x)\in\partial g(p)$ である．従って
+\[
+g(p)-g(z)\le\langle(x-p)/\alpha-\nabla f(x),p-z\rangle.
+\]
+降下補題及び凸函数の接平面不等式から
+\[
+f(p)-f(z)\le\langle\nabla f(x),p-z\rangle+\frac L2\|p-x\|^2.
+\]
+加えて $2\langle x-p,p-z\rangle=\|x-z\|^2-\|p-z\|^2-\|x-p\|^2$ を用いる．$z=x$ と置けば後半が従う．
+\end{proof}
+% genron:end K-002257
+
+% genron:begin K-002258
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002257
+% genron:use K-000850
+% genron:use K-000800
+% genron:use K-002248
+% genron:use K-000894
+\begin{prop}[近接勾配法の収束速度]
+$\nabla f$ は $L$-Lipschitz連続とし，$F$ は最小点 $a$ を持つとする．一定歩幅 $0<\alpha\le1/L$ で反復すれば，任意の $x_0\in E$，$N\ge1$ について
+\[
+0\le F(x_N)-F(a)\le\frac{\|x_0-a\|^2}{2\alpha N}.
+\]
+また点列 $(x_k)$ はある最小点に収束する．
+\end{prop}
+\begin{proof}
+$z=a$ とした基本不等式から
+\[
+0\le F(x_{k+1})-F(a)\le
+\frac{\|x_k-a\|^2-\|x_{k+1}-a\|^2}{2\alpha}
+\]
+を得る．$k\ge1$ では $x_k\in\operatorname{dom}g$ であり，基本不等式の後半により函数値は非増加である．従って $k=0,\ldots,N-1$ について加えると主張の評価が得られる．任意の最小点への距離は非増加なので点列は有界である．有限次元性から収束部分列を持ち，その極限 $b$ は $F$ の下半連続性及び函数値の収束から最小点である．$b$ への距離も非増加であり部分列に沿って零に収束するから，全点列が $b$ に収束する．
+\end{proof}
+% genron:end K-002258
+
+% genron:begin K-002259
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002257
+% genron:use K-002252
+% genron:use K-002256
+% genron:use K-000809
+\begin{prop}[勾配写像のノルムの収束]
+$\nabla f$ は $L$-Lipschitz連続，$F_*=\inf_E F>-\infty$ とする．$x_0\in\operatorname{dom}g$，$0<\alpha<2/L$ なら
+\[
+\min_{0\le k<N}\|G_\alpha(x_k)\|^2\le
+\frac{F(x_0)-F_*}{N\alpha(1-L\alpha/2)},\qquad G_\alpha(x_k)\to0.
+\]
+点列の任意の集積点は最小点である．
+\end{prop}
+\begin{proof}
+降下不等式を $k=0,\ldots,N-1$ について加えると $\sum_{k=0}^{N-1}\|G_\alpha(x_k)\|^2$ は $(F(x_0)-F_*)/[\alpha(1-L\alpha/2)]$ 以下である．非負級数の収束判定により各項は零に収束し，最小値は平均以下なので評価も得る．近接写像は非拡大であり $\nabla f$ は連続であるから $G_\alpha$ は連続である．集積点では $G_\alpha=0$ となり，不動点の特徴づけから最小点である．
+\end{proof}
+% genron:end K-002259
+
+% genron:begin K-002260
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002249
+% genron:use K-002255
+% genron:use K-002256
+% genron:use K-002094
+% genron:use K-002089
+% genron:use K-000850
+% genron:use K-000800
+\begin{prop}[強凸な滑らかな項を持つ近接勾配法]
+$d\ge1$ とし，$f$ が $\mu$-強凸 ($\mu>0$)，$\nabla f$ が $L$-Lipschitz連続であるとする．$F=f+g$ は唯一の最小点 $a$ を持つ．$x_0\in\operatorname{dom}g$，$0<\alpha\le1/L$ なら
+\[
+F(x_{k+1})-F(a)\le (1-\alpha\mu)(F(x_k)-F(a)),\qquad
+\|x_k-a\|^2\le\frac{2}{\mu}(F(x_k)-F(a)).
+\]
+\end{prop}
+\begin{proof}
+近接最小化問題の証明で得た $g$ の一次の下界と $f$ の強凸性を $x=0$ に適用すれば $F$ は下に有界であり，$\|x\|\to\infty$ で $+\infty$ に発散する．下半連続性と有限次元性から最小点 $a$ が存在する．不動点の特徴づけ及び強凸性から $F(x)\ge F(a)+\mu\|x-a\|^2/2$ を得るので一意性と距離評価が従う．強凸性と降下補題を比較して $\mu\le L$ である．$p=T_\alpha x$ は
+\[
+M_x(z)=f(x)+\langle\nabla f(x),z-x\rangle+\frac{\|z-x\|^2}{2\alpha}+g(z)
+\]
+の最小点である（平方完成）．$\alpha\le1/L$ なので $F(p)\le M_x(p)\le M_x(z)$ である．$\theta=\alpha\mu\in(0,1]$，$z=(1-\theta)x+\theta a$ とおき，$g$ の凸性及び $f$ の強凸性を用いると
+\[
+M_x(z)\le(1-\theta)F(x)+\theta F(a)
++\left(\frac{\theta^2}{2\alpha}-\frac{\theta\mu}{2}\right)\|x-a\|^2.
+\]
+最後の係数は零であり，所期の不等式を得る．
+\end{proof}
+% genron:end K-002260
+
+% genron:begin K-002261
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002253
+% genron:use K-002254
+% genron:use K-002255
+% genron:use K-002258
+% genron:use K-002088
+% genron:use K-000875
+\begin{example}[射影勾配法と反復軟閾値法]
+空でない閉凸集合 $C$ 上の $f$ の最小化に対し，$g=\iota_C$ と選べば近接勾配法は $x_{k+1}=P_C(x_k-\alpha\nabla f(x_k))$ となる．また $f(x)=\|Ax-b\|^2/2$，$g(x)=\lambda\sum_i|x_i|$ ($\lambda>0$) のとき，
+\[
+x_{k+1}=\operatorname{prox}_{\alpha g}\bigl(x_k-\alpha A^{\mathsf T}(Ax_k-b)\bigr)
+\]
+は反復軟閾値法となる．ここで $A$ は実 $m\times d$ 行列，$b\in\mathbb R^m$ である．
+\end{example}
+\begin{proof}
+最初の主張は射影の特徴づけによる．後半では二乗ノルムを展開すると $\nabla f(x)=A^{\mathsf T}(Ax-b)$ となり，近接写像は軟閾値写像である．$f$ は凸で，$\|A^{\mathsf T}A\|$ を作用素ノルムとすれば $\|\nabla f(x)-\nabla f(y)\|\le\|A^{\mathsf T}A\|\|x-y\|$ である．$L>0$ をこのノルム以上に取る（$A=0$ でもよい）．$F(x)\ge\lambda\|x\|$ であり $F$ は連続だから最小点が存在する．従って $0<\alpha\le1/L$ のとき収束速度の命題が適用される．特に $A=I$ の場合，$\alpha=1$ と選ぶと任意の初期点から一回で $\operatorname{prox}_{g}(b)$ に達し，その各成分の絶対値が $\lambda$ 以下であれば対応する解の成分は零となる（閾値判定は $b_i$ に対して行う）．
+\end{proof}
+% genron:end K-002261
+
