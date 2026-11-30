@@ -1,0 +1,314 @@
+% Web専用草稿．2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．
+\section{向きと基本類}
+
+本節では境界のない位相多様体と整数係数特異ホモロジーを扱う．向きは局所ホモロジーの生成元の整合した族として定義する．
+
+% genron:begin K-002152
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001947
+% genron:use K-000947
+\begin{defn}[局所ホモロジー群]
+$M$ を境界のない $n$ 次元位相多様体とする．$x\in M$ における $q$ 次局所ホモロジー群とは $H_q(M,M\setminus\{x\})$ のことである．閉集合 $K\subset M$ に対し $G_q(K)=H_q(M,M\setminus K)$ と書く．閉集合 $L\subset K$ に対し，対の包含による写像を $\rho^K_L:G_q(K)\to G_q(L)$ と書く．特に $L=\{x\}$ のとき $\rho^K_x$ と略記する．
+\end{defn}
+% genron:end K-002152
+
+% genron:begin K-002153
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002152
+% genron:use K-002005
+% genron:use K-001948
+% genron:use K-001909
+% genron:use K-002151
+% genron:use K-002149
+% genron:use K-001843
+\begin{prop}[多様体の局所ホモロジーの計算]
+$x\in M$ に対し
+\[
+ G_q(\{x\})\simeq
+ \begin{cases}\mathbb Z&q=n,\\0&q\ne n\end{cases}
+\]
+である．
+\end{prop}
+\begin{proof}
+座標近傍内に $x$ を中心とする開球を取る．この開球は $\mathbb R^n$ と同相であり，$x$ は原点に対応するようにできる．その補集合は $M\setminus\{x\}$ に含まれる閉集合なので，\GenronRef{K-002005} により局所ホモロジーは $H_q(\mathbb R^n,\mathbb R^n\setminus\{0\})$ と同型である．$n=0$ では一点空間と空集合の対であり，結論を得る．$n\geq1$ とする．$\mathbb R^n$ は可縮であり，\GenronRef{K-001948} から $q\geq2$ では $H_q(\mathbb R^n,\mathbb R^n\setminus\{0\})\simeq H_{q-1}(\mathbb R^n\setminus\{0\})$ である．低次数では
+\[
+0\to H_1(\mathbb R^n,\mathbb R^n\setminus\{0\})
+\to H_0(\mathbb R^n\setminus\{0\})
+\to\mathbb Z\to H_0(\mathbb R^n,\mathbb R^n\setminus\{0\})\to0
+\]
+が完全であり，中間の写像は各成分の生成元を $1$ に送る．\GenronRef{K-002151} により $n=1$ ではその核が $\mathbb Z$，$n\geq2$ では零であり，常に全射である．以上から結論を得る．
+\end{proof}
+% genron:end K-002153
+
+% genron:begin K-002154
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002152
+% genron:use K-002153
+% genron:use K-002005
+% genron:use K-001948
+% genron:use K-001908
+% genron:use K-001909
+% genron:use K-002150
+% genron:use K-001784
+% genron:use K-000377
+\begin{prop}[座標内のコンパクト凸集合に沿うホモロジー]
+座標近傍 $U$ が $\mathbb R^n$ と同相であり，空でないコンパクト集合 $K\subset U$ の座標像が凸であるとする．任意の $x\in K$ と任意の次数 $q$ について $\rho^K_x:G_q(K)\to G_q(\{x\})$ は同型である．
+\end{prop}
+\begin{proof}
+切除により $U$ 内で計算できる．座標を通じて $U=\mathbb R^n$ とする．$n=0$ は自明である．$n\geq1$ とし，$x\in K$ を固定する．$K$ が中心 $x$，半径 $R$ の開球に含まれるように $R$ を取る．$\mathbb R^n\setminus K$ と $\mathbb R^n\setminus\{x\}$ はともに球面 $\|y-x\|=R$ に変形収縮する．実際，$y\ne x$ に対し
+\[
+ F(y,t)=x+\left((1-t)+\frac{tR}{\|y-x\|}\right)(y-x)
+\]
+とする．$\|y-x\|<R$ かつ $y\notin K$ ならば，$y$ より外側の半直線上の点も $K$ に属さない（さもなければ $x$ とその点との凸結合として $y\in K$ となる）．$\|y-x\|\geq R$ ならば変形中も半径 $R$ 以上である．従ってこの変形は双方の補集合で定義でき，同じ球面を固定する．補集合の包含はホモロジー同型を誘導する．対の長完全列において，$q\geq2$ の相対群は補集合の $q-1$ 次群と自然に同型であり，$q=1$ の相対群は補集合の零次群から $H_0(\mathbb R^n)$ への写像の核と自然に同型である．$q=0$ の相対群は双方で零である．従ってすべての次数で相対群の写像も同型である．自然性は鎖の包含と境界の可換性から従う．
+\end{proof}
+% genron:end K-002154
+
+% genron:begin K-002155
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002152
+% genron:use K-002153
+% genron:use K-002154
+\begin{defn}[局所的に整合する向き]
+各 $x\in M$ に対し局所ホモロジー群 $G_n(\{x\})$ の生成元 $o_x$ を選ぶ．任意の点 $x$ の近傍に座標内のコンパクト閉球 $B$（$x$ はその内部にある）と元 $b\in G_n(B)$ が存在して，すべての $y\in\operatorname{Int}_M B$ に対し $\rho^B_y(b)=o_y$ となるとき，族 $(o_x)_{x\in M}$ を $M$ の向きという．向きが存在する多様体を向き付け可能といい，向きを指定した多様体を向き付き多様体という．$n=0$ では座標内の閉球を一点とする．
+\end{defn}
+% genron:end K-002155
+
+% genron:begin K-002156
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002154
+% genron:use K-002155
+% genron:use K-000365
+% genron:use K-000947
+\begin{prop}[向きの局所存在と符号の局所一定性]
+座標近傍は向き付け可能である．二つの向き $o,o'$ が共通の開部分空間上で定義されていれば，$o'_x=\varepsilon(x)o_x$ を満たす符号 $\varepsilon(x)\in\{1,-1\}$ は局所一定である．従って空でない連結な向き付け可能多様体の向きはちょうど二つである．
+\end{prop}
+\begin{proof}
+まず $\mathbb R^n$ を考える．原点中心の閉球 $B_k$（半径 $k=1,2,\ldots$）は全空間を尽くす．\GenronRef{K-002154} により $G_n(B_{k+1})\to G_n(B_k)$ は同型である（双方から原点への制限が同型であり合成が一致する）．$G_n(B_1)$ の生成元を選び，この同型で順次持ち上げれば，各球の生成元は制限に関して整合する．任意の点の局所生成元を，点が内部に入る球からの制限として定める．任意のさらに小さな閉球への制限で向きの条件も満たす．$n=0$ は一点で明らかである．任意の座標近傍については座標像内の局所ホモロジーと $\mathbb R^n$ の局所ホモロジーを切除により同一視して得る．
+
+二つの向きが点 $x$ で一致する（又は互いに反対である）とする．両者の局所表示を取った後，それらの内部に共通の小さな座標閉球 $B$ を取る．両者の表示を $G_n(B)$ に制限する．$\rho^B_x$ は同型であるため，この二元も一致する（又は互いに反対である）．従って $B$ の内部の各点でも同じ符号関係が成立する．符号は局所一定であり，連結空間では一定である．
+\end{proof}
+% genron:end K-002156
+
+% genron:begin K-002157
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002152
+% genron:use K-001142
+% genron:use K-001144
+% genron:use K-001947
+% genron:use K-001997
+% genron:use K-002004
+% genron:use K-002145
+\begin{prop}[閉集合に関する相対Mayer–Vietoris系列]
+位相多様体 $M$ の閉集合 $K,L$ について，完全列
+\[
+\begin{aligned}
+ \cdots\to G_{q+1}(K\cap L)&\to G_q(K\cup L)\\
+ &\xrightarrow{(\rho^{K\cup L}_K,\rho^{K\cup L}_L)}
+ G_q(K)\oplus G_q(L)\\
+ &\xrightarrow{\rho^K_{K\cap L}-\rho^L_{K\cap L}}
+ G_q(K\cap L)\to\cdots
+\end{aligned}
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+$A=M\setminus K$，$B=M\setminus L$，$C=C_\bullet(M)$，$P=C_\bullet(A)$，$Q=C_\bullet(B)$ と置く．自由基底の比較により $P\cap Q=C_\bullet(A\cap B)$ である．各次数で
+\[
+ 0\to C/(P\cap Q)\to C/P\oplus C/Q\to C/(P+Q)\to0
+\]
+は完全である．第一の写像は対角写像，第二は差を取る写像とする．実際，第一の核は零であり，第二は全射である．第二の核に属する $(c+P,d+Q)$ について $c-d=p+q$ と書けば $c-p=d+q$ が第一の写像の持上げである．全写像は境界と可換である．
+
+$A,B$ は開集合である．$P+Q$ は $A\cup B$ の開被覆 $\{A,B\}$ に従属する鎖複体であるため，\GenronRef{K-002004} の空部分空間の場合から $P+Q\hookrightarrow C_\bullet(A\cup B)$ はホモロジー同型を誘導する．その商複体は長完全列によりすべての次数でホモロジーが零である．さらに
+\[
+ 0\to C_\bullet(A\cup B)/(P+Q)
+ \to C/(P+Q)\to C/C_\bullet(A\cup B)\to0
+\]
+の長完全列により右への写像はホモロジー同型を誘導する．従って最初の短完全列の長完全列の右端を $G_q(K\cap L)$ に置き換えればよい．
+\end{proof}
+% genron:end K-002157
+
+% genron:begin K-002158
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002152
+% genron:use K-002154
+% genron:use K-002157
+% genron:use K-000374
+% genron:use K-000377
+% genron:use K-000850
+% genron:use K-000947
+% genron:use K-001947
+\begin{prop}[コンパクト集合に沿う局所検出定理]
+任意のコンパクト集合 $K\subset M$ について
+\[
+ G_q(K)=0\quad(q>n),\qquad
+ G_n(K)\longrightarrow\prod_{x\in K}G_n(\{x\}),
+ \quad a\longmapsto(\rho^K_x(a))_{x\in K}
+\]
+の後者の写像は単射である．
+\end{prop}
+\begin{proof}
+以下，二つの主張がともに成立することを性質 $P(K)$ と書く．空集合はこれを満たす．座標像がコンパクト凸集合の場合は \GenronRef{K-002154} と局所ホモロジーの計算による．
+
+まず $K,L,K\cap L$ が性質を満たすならば $K\cup L$ も満たす．実際，\GenronRef{K-002157} において $q>n$ なら左右の $G_{q+1}(K\cap L)$ と $G_q(K)\oplus G_q(L)$ は零である．また $G_{n+1}(K\cap L)=0$ から $G_n(K\cup L)$ は $G_n(K)\oplus G_n(L)$ に単射で写る．全点への制限が零である元は双方において零となるから，もとの元も零である．
+
+次に $K_1\supset K_2\supset\cdots$ をコンパクト集合の減少列とし，$K=\bigcap_jK_j$ とする．任意のコンパクト集合 $D$ が $K$ と交わらなければ，ある $K_j$ とも交わらない．そうでなければ $D\cap K_j$ は非空コンパクト集合の減少列となり，有限交叉性に反する．相対サイクルの代表 $c$ は $\partial c$ の台（現れる単体の像の有限和集合）が $K$ と交わらない．従って十分大きい $j$ で $c$ は $G_q(K_j)$ の元を表す．すべての $K_j$ が性質を満たせば $q>n$ の消滅が従う．
+
+$q=n$ で $[c]$ の各点への制限が零とする．各 $x\in K$ について $c=\partial b_x+a_x$，$a_x\in C_n(M\setminus\{x\})$ と書ける．$a_x$ の台はコンパクトで $x$ を含まないため，ある開近傍 $V_x$ の全点で $c$ は局所的に零となる．有限個の $V_x$ が $K$ を覆う．その和を $V$ とすると，十分大きい $j$ で $K_j\subset V$ である（$K_1\setminus V$ を上の $D$ に取る）．同時に $\partial c$ の台を避けるよう $j$ を取る．$P(K_j)$ の単射性から $[c]=0$ in $G_n(K_j)$，従って $G_n(K)$ においても零である．これで減少交叉に対する閉性が示された．
+
+一つの座標近傍内ではコンパクト凸集合の有限和集合は性質を満たす．これは個数に関する帰納法と，二つの凸集合の共通部分も凸であることによる（最後の一集合と残りの和集合の共通部分は，より少数の凸集合の和集合である）．任意のコンパクト座標像は十分細かい二進格子の閉立方体のうち，その像と交わるものの有限和集合の減少交叉として表される．格子を十分細かくすればこれらの立方体は座標像の開領域内に収まり，二進格子の細分により包含が保たれる．従って減少交叉の場合から座標近傍内の任意のコンパクト集合について性質が成立する．
+
+最後に $K$ を有限個の座標閉球の内部で覆い，$K$ とそれぞれの閉球との共通部分を $K_i$ とする．各 $K_i$ は一つの座標近傍内のコンパクト集合である．最後の $K_i$ とそれ以前の和集合との共通部分も最後の座標近傍内のコンパクト集合であるから，有限和についての上の議論を繰り返せば $P(K)$ を得る．
+\end{proof}
+% genron:end K-002158
+
+% genron:begin K-002159
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002154
+% genron:use K-002155
+% genron:use K-002156
+% genron:use K-002157
+% genron:use K-002158
+% genron:use K-000374
+\begin{prop}[コンパクト集合に沿う向きの類]
+向き付き多様体 $(M,o)$ とコンパクト集合 $K\subset M$ に対し，唯一の元 $[M]_K\in G_n(K)$ が存在し，すべての $x\in K$ に対し $\rho^K_x([M]_K)=o_x$ を満たす．コンパクト集合 $L\subset K$ に対して $\rho^K_L([M]_K)=[M]_L$ である．
+\end{prop}
+\begin{proof}
+一意性は \GenronRef{K-002158} による．各点の向きの定義に現れる閉球の内部から $K$ の有限被覆を選び，閉球を $B_1,\ldots,B_r$ とする．$K_i=K\cap B_i$ と置く．必要なら閉球を小さく取り直し，その全体がもとの局所表示の内部に含まれるようにする．このとき局所表示の元を $G_n(K_i)$ に制限すれば $K_i$ の全点で向きと一致する元が得られる．
+
+$K'$ と $K''$ がこのような元 $a',a''$ を持つとする．その共通部分への制限はすべての点で一致するから，局所検出定理により共通部分に沿う相対群で一致する．\GenronRef{K-002157} の完全性により $(a',a'')$ は $G_n(K'\cup K'')$ の元の像である．この元の各点への制限は向きに一致する．有限回この議論を適用すれば $K=\bigcup_i K_i$ に対して所要の元を得る．$K=\varnothing$ なら零元とする．制限の整合性は一意性による．
+\end{proof}
+% genron:end K-002159
+
+% genron:begin K-002160
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002155
+% genron:use K-002159
+% genron:use K-001947
+\begin{defn}[基本類]
+境界のないコンパクト向き付き $n$ 次元多様体 $M$ に対し，$K=M$ の場合の元
+\[
+ [M]=[M]_M\in H_n(M,M\setminus M)=H_n(M)
+\]
+を基本類という．すなわち各点で指定された局所生成元へ移る唯一の絶対ホモロジー類である．
+\end{defn}
+% genron:end K-002160
+
+% genron:begin K-002161
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002152
+% genron:use K-002153
+% genron:use K-002154
+% genron:use K-002155
+% genron:use K-002158
+% genron:use K-002159
+% genron:use K-002160
+% genron:use K-000365
+% genron:use K-000377
+% genron:use K-001947
+\begin{prop}[コンパクト連結多様体の最高次ホモロジー]
+空でないコンパクト連結な境界のない $n$ 次元位相多様体 $M$ について
+\[
+ H_n(M)\simeq
+ \begin{cases}
+ \mathbb Z & M\text{ が向き付け可能},\\
+ 0 & M\text{ が向き付け不可能}
+ \end{cases}
+\]
+である．さらに $H_q(M)=0$ ($q>n$) である．向き付きの場合，基本類が $H_n(M)$ の生成元となる．
+\end{prop}
+\begin{proof}
+$K=M$ に \GenronRef{K-002158} を適用すれば局所検出性と $q>n$ の消滅を得る．任意の絶対 $n$ 次類 $a$ の局所像は，各座標閉球 $B$ において $G_n(B)$ からの制限である．\GenronRef{K-002154} により $G_n(B)$ の生成元は各点の局所生成元へ移る．従って局所生成元に関する整数係数の絶対値は $B$ の内部で一定であり，連結性から全 $M$ で一定である．これが零なら $a=0$ である．正整数 $m$ なら，各点で $a$ の局所像を $m$ で割った生成元は向きを与える．実際 $G_n(B)$ の元も $m$ で割ることができるので，向きの局所整合条件を満たす．従って向き付け不可能なら零群である．向き付きの場合は固定した向きに関する符号付き整数係数も局所一定であり，全 $M$ で同一の整数 $k$ である．局所検出性から $a=k[M]$ となる．基本類の局所像は生成元であるから，$[M]$ は無限位数を持つ．
+\end{proof}
+% genron:end K-002161
+
+% genron:begin K-002162
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002150
+% genron:use K-002161
+% genron:use K-002155
+% genron:use K-000952
+\begin{example}[球面の向きと基本類]
+$n\geq1$ に対し球面 $S^n$ は向き付け可能であり，$H_n(S^n)$ の任意の生成元を一方の向きの基本類とすることができる．
+\end{example}
+\begin{proof}
+\GenronRef{K-002150} より $H_n(S^n)\simeq\mathbb Z$ である．球面はコンパクト連結な位相多様体であるから \GenronRef{K-002161} により向き付け可能である．一方の向きを取ればその基本類は生成元であり，反対の向きを取れば一意性から基本類はその負となる．
+\end{proof}
+% genron:end K-002162
+

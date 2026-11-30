@@ -66225,6 +66225,366 @@
       "status": "draft",
       "source": "volumes/N-224/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．Lee, Introduction to Topological Manifolds, 2nd ed., Ch. 13, pp. 355–365 のMayer–Vietoris系列と球面計算を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002152",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "局所ホモロジー群",
+      "statement": "$M$ を境界のない $n$ 次元位相多様体とする．$x\\in M$ における $q$ 次局所ホモロジー群とは $H_q(M,M\\setminus\\{x\\})$ のことである．閉集合 $K\\subset M$ に対し $G_q(K)=H_q(M,M\\setminus K)$ と書く．閉集合 $L\\subset K$ に対し，対の包含による写像を $\\rho^K_L:G_q(K)\\to G_q(L)$ と書く．特に $L=\\{x\\}$ のとき $\\rho^K_x$ と略記する．",
+      "assumptions": [],
+      "position": [
+        227,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001947",
+        "K-000947"
+      ],
+      "status": "draft",
+      "source": "volumes/N-227/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002153",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "多様体の局所ホモロジーの計算",
+      "statement": "$x\\in M$ に対し\n\\[\n G_q(\\{x\\})\\simeq\n \\begin{cases}\\mathbb Z&q=n,\\\\0&q\\ne n\\end{cases}\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        227,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002152",
+        "K-002005",
+        "K-001948",
+        "K-001909",
+        "K-002151",
+        "K-002149",
+        "K-001843"
+      ],
+      "status": "draft",
+      "source": "volumes/N-227/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002154",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "座標内のコンパクト凸集合に沿うホモロジー",
+      "statement": "座標近傍 $U$ が $\\mathbb R^n$ と同相であり，空でないコンパクト集合 $K\\subset U$ の座標像が凸であるとする．任意の $x\\in K$ と任意の次数 $q$ について $\\rho^K_x:G_q(K)\\to G_q(\\{x\\})$ は同型である．",
+      "assumptions": [],
+      "position": [
+        227,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002152",
+        "K-002153",
+        "K-002005",
+        "K-001948",
+        "K-001908",
+        "K-001909",
+        "K-002150",
+        "K-001784",
+        "K-000377"
+      ],
+      "status": "draft",
+      "source": "volumes/N-227/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002155",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "局所的に整合する向き",
+      "statement": "各 $x\\in M$ に対し局所ホモロジー群 $G_n(\\{x\\})$ の生成元 $o_x$ を選ぶ．任意の点 $x$ の近傍に座標内のコンパクト閉球 $B$（$x$ はその内部にある）と元 $b\\in G_n(B)$ が存在して，すべての $y\\in\\operatorname{Int}_M B$ に対し $\\rho^B_y(b)=o_y$ となるとき，族 $(o_x)_{x\\in M}$ を $M$ の向きという．向きが存在する多様体を向き付け可能といい，向きを指定した多様体を向き付き多様体という．$n=0$ では座標内の閉球を一点とする．",
+      "assumptions": [],
+      "position": [
+        227,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002152",
+        "K-002153",
+        "K-002154"
+      ],
+      "status": "draft",
+      "source": "volumes/N-227/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002156",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "向きの局所存在と符号の局所一定性",
+      "statement": "座標近傍は向き付け可能である．二つの向き $o,o'$ が共通の開部分空間上で定義されていれば，$o'_x=\\varepsilon(x)o_x$ を満たす符号 $\\varepsilon(x)\\in\\{1,-1\\}$ は局所一定である．従って空でない連結な向き付け可能多様体の向きはちょうど二つである．",
+      "assumptions": [],
+      "position": [
+        227,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002154",
+        "K-002155",
+        "K-000365",
+        "K-000947"
+      ],
+      "status": "draft",
+      "source": "volumes/N-227/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002157",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉集合に関する相対Mayer–Vietoris系列",
+      "statement": "位相多様体 $M$ の閉集合 $K,L$ について，完全列\n\\[\n\\begin{aligned}\n \\cdots\\to G_{q+1}(K\\cap L)&\\to G_q(K\\cup L)\\\\\n &\\xrightarrow{(\\rho^{K\\cup L}_K,\\rho^{K\\cup L}_L)}\n G_q(K)\\oplus G_q(L)\\\\\n &\\xrightarrow{\\rho^K_{K\\cap L}-\\rho^L_{K\\cap L}}\n G_q(K\\cap L)\\to\\cdots\n\\end{aligned}\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        227,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002152",
+        "K-001142",
+        "K-001144",
+        "K-001947",
+        "K-001997",
+        "K-002004",
+        "K-002145"
+      ],
+      "status": "draft",
+      "source": "volumes/N-227/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002158",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト集合に沿う局所検出定理",
+      "statement": "任意のコンパクト集合 $K\\subset M$ について\n\\[\n G_q(K)=0\\quad(q>n),\\qquad\n G_n(K)\\longrightarrow\\prod_{x\\in K}G_n(\\{x\\}),\n \\quad a\\longmapsto(\\rho^K_x(a))_{x\\in K}\n\\]\nの後者の写像は単射である．",
+      "assumptions": [],
+      "position": [
+        227,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002152",
+        "K-002154",
+        "K-002157",
+        "K-000374",
+        "K-000377",
+        "K-000850",
+        "K-000947",
+        "K-001947"
+      ],
+      "status": "draft",
+      "source": "volumes/N-227/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002159",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト集合に沿う向きの類",
+      "statement": "向き付き多様体 $(M,o)$ とコンパクト集合 $K\\subset M$ に対し，唯一の元 $[M]_K\\in G_n(K)$ が存在し，すべての $x\\in K$ に対し $\\rho^K_x([M]_K)=o_x$ を満たす．コンパクト集合 $L\\subset K$ に対して $\\rho^K_L([M]_K)=[M]_L$ である．",
+      "assumptions": [],
+      "position": [
+        227,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002154",
+        "K-002155",
+        "K-002156",
+        "K-002157",
+        "K-002158",
+        "K-000374"
+      ],
+      "status": "draft",
+      "source": "volumes/N-227/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002160",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "基本類",
+      "statement": "境界のないコンパクト向き付き $n$ 次元多様体 $M$ に対し，$K=M$ の場合の元\n\\[\n [M]=[M]_M\\in H_n(M,M\\setminus M)=H_n(M)\n\\]\nを基本類という．すなわち各点で指定された局所生成元へ移る唯一の絶対ホモロジー類である．",
+      "assumptions": [],
+      "position": [
+        227,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002155",
+        "K-002159",
+        "K-001947"
+      ],
+      "status": "draft",
+      "source": "volumes/N-227/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002161",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト連結多様体の最高次ホモロジー",
+      "statement": "空でないコンパクト連結な境界のない $n$ 次元位相多様体 $M$ について\n\\[\n H_n(M)\\simeq\n \\begin{cases}\n \\mathbb Z & M\\text{ が向き付け可能},\\\\\n 0 & M\\text{ が向き付け不可能}\n \\end{cases}\n\\]\nである．さらに $H_q(M)=0$ ($q>n$) である．向き付きの場合，基本類が $H_n(M)$ の生成元となる．",
+      "assumptions": [],
+      "position": [
+        227,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002152",
+        "K-002153",
+        "K-002154",
+        "K-002155",
+        "K-002158",
+        "K-002159",
+        "K-002160",
+        "K-000365",
+        "K-000377",
+        "K-001947"
+      ],
+      "status": "draft",
+      "source": "volumes/N-227/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002162",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "球面の向きと基本類",
+      "statement": "$n\\geq1$ に対し球面 $S^n$ は向き付け可能であり，$H_n(S^n)$ の任意の生成元を一方の向きの基本類とすることができる．",
+      "assumptions": [],
+      "position": [
+        227,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002150",
+        "K-002161",
+        "K-002155",
+        "K-000952"
+      ],
+      "status": "draft",
+      "source": "volumes/N-227/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
     }
   ],
   "notes": [
@@ -69927,17 +70287,20 @@
       "number": 227,
       "title": "向きと基本類",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         223,
         31,
-        18
+        18,
+        224
       ],
       "goals": [
         "局所ホモロジー・向き・基本類"
       ],
       "treatise": "T-32",
-      "display_index": 8
+      "display_index": 8,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 228,
