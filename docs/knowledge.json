@@ -68911,6 +68911,448 @@
       "status": "draft",
       "source": "volumes/N-276/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Appendix D, Theorems D.5–D.6（初期値の滑らかな依存性）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002234",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "主問題とLagrange双対問題",
+      "statement": "空でない集合 $D\\subset\\mathbb R^n$ 上の実数値函数 $f,g_1,\\ldots,g_m,h_1,\\ldots,h_q$ を取る．主問題の値及び Lagrange函数を\n\\[\n p^*=\\inf\\{f(x):x\\in D,\\ g_i(x)\\leq0,\\ h_j(x)=0\\},\\qquad\n L(x,\\lambda,\\nu)=f(x)+\\lambda^{\\mathsf T}g(x)+\\nu^{\\mathsf T}h(x)\n\\]\nとする．双対函数を $\\theta(\\lambda,\\nu)=\\inf_{x\\in D}L(x,\\lambda,\\nu)$ と定める．\n\\[\n d^*=\\sup_{\\lambda\\in\\mathbb R^m,\\ \\lambda\\geq0,\\ \\nu\\in\\mathbb R^q}\\theta(\\lambda,\\nu)\n\\]\nを双対問題の値という．不等式は成分ごとに解する．空集合の下限を $+\\infty$，下に有界でない集合の下限を $-\\infty$ とし，上限についても同様の約束を用いる．$m=0$ 又は $q=0$ のとき対応する項を省く．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002078",
+        "K-000707",
+        "K-000705"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002235",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "双対函数の凹性",
+      "statement": "双対函数 $\\theta$ は値域を $\\mathbb R\\cup\\{-\\infty\\}$ とする凹函数であり，有限値を取る領域は凸である．ここで凹性とは $0<t<1$ に対し $\\theta((1-t)y+tz)\\geq (1-t)\\theta(y)+t\\theta(z)$ が成り立つことをいう．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002234",
+        "K-001784",
+        "K-001790",
+        "K-000707"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002236",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "弱双対性",
+      "statement": "主問題と双対問題について $d^*\\leq p^*$ が成立する．特に実行可能点 $x$ と $\\lambda\\geq0$ なる乗数 $(\\lambda,\\nu)$ に対し $\\theta(\\lambda,\\nu)\\leq p^*\\leq f(x)$ である．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002234",
+        "K-000707"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002237",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "双対性の間隙と強双対性",
+      "statement": "$p^*,d^*$ が有限であるとき，非負数 $p^*-d^*$ を双対性の間隙という．本節で強双対性が成立するとは $p^*=d^*\\in\\mathbb R$ であることをいう．実行可能点 $x$ と有限な双対値を持つ乗数 $y=(\\lambda,\\nu)$（$\\lambda\\geq0$）に対し $f(x)-\\theta(y)$ を実行可能な組の間隙という．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002234",
+        "K-002236"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002238",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "鞍点と双対最適性",
+      "statement": "$a\\in D$ と $y^*=(\\lambda^*,\\nu^*)$（$\\lambda^*\\geq0$）について次の三条件は同値である．\n\n(i) $a$ は実行可能であり，$f(a)=\\theta(y^*)$ である．\n\n(ii) $a$ は主問題の最小点，$y^*$ は双対問題の最大点であり，強双対性が成立する．\n\n(iii) 任意の $x\\in D$ と $y=(\\lambda,\\nu)$（$\\lambda\\geq0$）に対して $L(a,y)\\leq L(a,y^*)\\leq L(x,y^*)$ が成立する．\n\nこれらは $a$ の実行可能性，$a$ における $L(\\cdot,y^*)$ の最小性，及び $\\lambda_i^*g_i(a)=0$ がすべて成立することとも同値である．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002234",
+        "K-002236",
+        "K-002237"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002239",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Slater条件による強双対性",
+      "statement": "$D\\subset\\mathbb R^n$ は空でない開凸集合とし，$f,g_i$ は $D$ 上の有限値凸函数，$h(x)=Ax-b$ はアフィン写像とする．ある $\\bar x\\in D$ で $g_i(\\bar x)<0$ が全ての $i$ について成り立ち，$h(\\bar x)=0$ であるとする（Slater条件）．主問題の値 $p^*$ が有限ならば強双対性が成立し，双対問題の最大点が存在する．主問題の最小点の存在は仮定しない．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002234",
+        "K-002236",
+        "K-002084",
+        "K-001871",
+        "K-001790",
+        "K-001794",
+        "K-000660",
+        "K-000847",
+        "K-000707",
+        "K-000634",
+        "K-001784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002240",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "凸微分可能問題のKKT条件と双対性",
+      "statement": "前命題の仮定のもとで $f,g_i$ が $C^1$ 級であり，$a$ が実行可能点であるとする．乗数 $(\\lambda,\\nu)$ が KKT条件を満たすことと，$a$ と $(\\lambda,\\nu)$ が鞍点をなすことは同値である．特に主問題の最小点が存在すれば KKT乗数も存在する．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002238",
+        "K-002239",
+        "K-002081",
+        "K-001967",
+        "K-001966"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002241",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "実行可能な組による誤差評価",
+      "statement": "$p^*$ が有限であり，$x$ が主実行可能点，$y=(\\lambda,\\nu)$ が $\\lambda\\geq0$ かつ $\\theta(y)>-\\infty$ を満たすとき\n\\[\n 0\\leq f(x)-p^*\\leq f(x)-\\theta(y).\n\\]\n更に $d^*$ も有限なら $0\\leq d^*-\\theta(y)\\leq f(x)-\\theta(y)$ である．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002236",
+        "K-002237"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002242",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "制約の摂動と値函数",
+      "statement": "主問題の不等式及び等式の右辺を $u\\in\\mathbb R^m,v\\in\\mathbb R^q$ に変えた値を\n\\[\n P(u,v)=\\inf\\{f(x):x\\in D,\\ g(x)\\leq u,\\ h(x)=v\\}\n\\]\nと書き，摂動値函数という．$P(0,0)=p^*$ である．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002234",
+        "K-001790"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002243",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "双対乗数による値函数の支持不等式",
+      "statement": "凸問題で $P(0,0)$ が有限であり，双対最大点 $(\\lambda^*,\\nu^*)$ において強双対性が成立するなら\n\\[\n P(u,v)\\geq P(0,0)-(\\lambda^*)^{\\mathsf T}u-(\\nu^*)^{\\mathsf T}v\n\\]\nが任意の $(u,v)$ について成立する．この場合 $P$ は $+\\infty$ を許す真凸函数であり，$(-\\lambda^*,-\\nu^*)$ は原点での劣勾配である．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002242",
+        "K-002234",
+        "K-002236",
+        "K-002239",
+        "K-001790",
+        "K-001922",
+        "K-000708"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002244",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Fenchel双対性（有限値凸函数）",
+      "statement": "$f:\\mathbb R^n\\to\\mathbb R,\\ g:\\mathbb R^k\\to\\mathbb R$ は有限値凸函数，$A:\\mathbb R^n\\to\\mathbb R^k$ は線形写像とする．$\\inf_x(f(x)+g(Ax))$ が有限ならば\n\\[\n \\inf_x\\{f(x)+g(Ax)\\}\n =\\max_{z\\in\\mathbb R^k}\\{-f^*(-A^{\\mathsf T}z)-g^*(z)\\}.\n\\]\n主問題の最小点 $a$ が存在するとき，$z$ が双対最大点であるための必要十分条件は $-A^{\\mathsf T}z\\in\\partial f(a)$，$z\\in\\partial g(Aa)$ である．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002239",
+        "K-001922",
+        "K-001923",
+        "K-001794",
+        "K-000660",
+        "K-002234",
+        "K-002236"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002245",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "二次最小化の主双対解",
+      "statement": "$c\\in\\mathbb R^n\\setminus\\{0\\}$，$b>0$ とする．$\\|x\\|^2/2$ を $c^{\\mathsf T}x\\geq b$ のもとで最小化する問題の主最小点は $a=bc/\\|c\\|^2$，双対最大点は $\\lambda^*=b/\\|c\\|^2$ であり，両最適値は $b^2/(2\\|c\\|^2)$ である．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002234",
+        "K-002238",
+        "K-001925",
+        "K-000875"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002246",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "強双対性と双対最大点の不存在",
+      "statement": "実直線上で $f(x)=x$ を $x^2\\leq0$ のもとで最小化すると，$p^*=d^*=0$ であるが双対最大点は存在しない．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        13
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002234",
+        "K-002236",
+        "K-002237"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002247",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "凸問題における正の双対性の間隙",
+      "statement": "開凸集合 $D=\\mathbb R\\times(0,\\infty)$ 上で $f(x,y)=e^{-x}$ を $x^2/y\\leq0$ のもとで最小化する凸問題について，$p^*=1$，$d^*=0$ である．",
+      "assumptions": [],
+      "position": [
+        302,
+        1,
+        1,
+        14
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002234",
+        "K-002237",
+        "K-001790",
+        "K-000875",
+        "K-001935",
+        "K-001936",
+        "K-001967",
+        "K-001793",
+        "K-001000"
+      ],
+      "status": "draft",
+      "source": "volumes/N-302/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -73836,15 +74278,19 @@
       "number": 302,
       "title": "凸双対性",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
-        301
+        301,
+        98,
+        152
       ],
       "goals": [
         "双対問題・強双対性・条件"
       ],
       "treatise": "T-43",
-      "display_index": 6
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 303,
