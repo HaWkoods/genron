@@ -63865,6 +63865,308 @@
       "status": "draft",
       "source": "volumes/N-291/web.tex",
       "review": "2026-11-30 初稿・自己点検．Durrett §§1.2,1.6 の分布・モーメントを照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002078",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "制約付き最小化問題とLagrange函数",
+      "statement": "開集合 $U\\subset\\mathbb R^n$ 上の $C^1$ 級函数 $f,g_1,\\ldots,g_m,h_1,\\ldots,h_q$ を取る．実行可能集合を\n\\[\nC=\\{x\\in U:g_i(x)\\leq0\\ (1\\leq i\\leq m),\\ h_j(x)=0\\ (1\\leq j\\leq q)\\}\n\\]\nとする．$C$ 上で $f$ を最小化する問題を制約付き最小化問題という．$x\\in C$ に対し $I(x)=\\{i:g_i(x)=0\\}$ を活性不等式の添字集合とする．Lagrange函数を\n\\[\nL(x,\\lambda,\\nu)=f(x)+\\sum_{i=1}^m\\lambda_i g_i(x)+\\sum_{j=1}^q\\nu_j h_j(x)\n\\]\nと定める．局所最小点は相対位相に関して定義する．",
+      "assumptions": [],
+      "position": [
+        301,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001966",
+        "K-001012"
+      ],
+      "status": "draft",
+      "source": "volumes/N-301/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Nocedal–Wright 第12章第2節のLICQ・KKT条件を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002079",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則な等式制約の局所座標",
+      "statement": "$H:U\\to\\mathbb R^k$ を $C^1$ 級とし $DH(a)$ が全射であるとする．$a$ の近傍には $C^1$ 級座標 $(z,w)\\in\\mathbb R^{n-k}\\times\\mathbb R^k$ が存在し，$a$ は原点に対応し，$w=H(x)-H(a)$ が成立する．従って $H(x)=H(a)$ 上を通る $C^1$ 級曲線の $a$ における速度全体は $\\ker DH(a)$ に等しい．",
+      "assumptions": [],
+      "position": [
+        301,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001013",
+        "K-001014",
+        "K-000633",
+        "K-000637"
+      ],
+      "status": "draft",
+      "source": "volumes/N-301/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Nocedal–Wright 第12章第2節のLICQ・KKT条件を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002080",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lagrangeの未定乗数法",
+      "statement": "等式制約 $h=(h_1,\\ldots,h_q)=0$ のもとで $a$ が $f$ の局所最小点又は局所最大点であり，$Dh(a)$ が全射なら，一意の $\\nu\\in\\mathbb R^q$ が存在して\n\\[\nDf(a)+\\sum_{j=1}^q\\nu_j Dh_j(a)=0\n\\]\nとなる．",
+      "assumptions": [],
+      "position": [
+        301,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002079",
+        "K-001966",
+        "K-000631",
+        "K-000633"
+      ],
+      "status": "draft",
+      "source": "volumes/N-301/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Nocedal–Wright 第12章第2節のLICQ・KKT条件を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002081",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "一次独立制約想定とKKT条件",
+      "statement": "実行可能点 $a$ において $(Dh_j(a))_{j=1}^q$ と $(Dg_i(a))_{i\\in I(a)}$ が合わせて一次独立であるとき，一次独立制約想定（LICQ）が成立するという．$(a,\\lambda,\\nu)$ が Karush--Kuhn--Tucker 条件（KKT条件）を満たすとは，\n\\[\na\\in C,\\quad D_xL(a,\\lambda,\\nu)=0,\\quad\n\\lambda_i\\geq0,\\quad \\lambda_i g_i(a)=0\n\\]\nが全ての $i$ について成立することをいう．等式制約の乗数 $\\nu_j$ に符号制限はない．",
+      "assumptions": [],
+      "position": [
+        301,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002078"
+      ],
+      "status": "draft",
+      "source": "volumes/N-301/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Nocedal–Wright 第12章第2節のLICQ・KKT条件を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002082",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "KKT条件の必要性（LICQ）",
+      "statement": "$a$ が制約付き最小化問題の局所最小点であり，$a$ において LICQ が成立するならば，一意の乗数 $(\\lambda,\\nu)$ が存在して KKT条件を満たす．",
+      "assumptions": [],
+      "position": [
+        301,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002079",
+        "K-002081",
+        "K-001966"
+      ],
+      "status": "draft",
+      "source": "volumes/N-301/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Nocedal–Wright 第12章第2節のLICQ・KKT条件を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002083",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "凸問題におけるKKT条件の十分性",
+      "statement": "$U$ が凸であり，$f,g_i$ が凸函数，$h_j$ がアフィン函数であるとする．実行可能点 $a$ と乗数が KKT条件を満たせば $a$ は $C$ 上の大域的最小点である．さらに $f$ が狭義凸なら最小点は一意である．",
+      "assumptions": [],
+      "position": [
+        301,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002081",
+        "K-001967",
+        "K-001790"
+      ],
+      "status": "draft",
+      "source": "volumes/N-301/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Nocedal–Wright 第12章第2節のLICQ・KKT条件を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002084",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Slater条件のもとでの凸KKT必要性",
+      "statement": "$U\\subset\\mathbb R^n$ は開凸集合，$f,g_i$ は $C^1$ 級凸函数，$h(x)=Ax-b$ はアフィン写像とする．ある $\\bar x\\in U$ が $h(\\bar x)=0$ かつ全ての $g_i(\\bar x)<0$ を満たすとする（Slater条件）．このとき大域的最小点 $a\\in C$ が存在すれば，KKT乗数が存在する．",
+      "assumptions": [],
+      "position": [
+        301,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002081",
+        "K-001871",
+        "K-001790",
+        "K-000634",
+        "K-001966"
+      ],
+      "status": "draft",
+      "source": "volumes/N-301/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Nocedal–Wright 第12章第2節のLICQ・KKT条件を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002085",
+      "kind": "example",
+      "heading_kind": "worked_example",
+      "title": "球面上の線形函数の極値",
+      "statement": "$c\\in\\mathbb R^n\\setminus\\{0\\}$，$R>0$ とする．$\\|x\\|^2=R^2$ のもとで $c\\cdot x$ の最大値と最小値を求めよ．",
+      "assumptions": [],
+      "position": [
+        301,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002080",
+        "K-000850",
+        "K-000889"
+      ],
+      "status": "draft",
+      "source": "volumes/N-301/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Nocedal–Wright 第12章第2節のLICQ・KKT条件を照合．独立査読・正式CLI検証未了．",
+      "problem_tex": "$c\\in\\mathbb R^n\\setminus\\{0\\}$，$R>0$ とする．$\\|x\\|^2=R^2$ のもとで $c\\cdot x$ の最大値と最小値を求めよ．"
+    },
+    {
+      "id": "K-002086",
+      "kind": "example",
+      "heading_kind": "worked_example",
+      "title": "非負制約下の二次最小化",
+      "statement": "$x,y\\geq0,\\ x+y\\geq1$ のもとで $x^2+2y^2$ を最小化せよ．",
+      "assumptions": [],
+      "position": [
+        301,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002081",
+        "K-002083"
+      ],
+      "status": "draft",
+      "source": "volumes/N-301/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Nocedal–Wright 第12章第2節のLICQ・KKT条件を照合．独立査読・正式CLI検証未了．",
+      "problem_tex": "$x,y\\geq0,\\ x+y\\geq1$ のもとで $x^2+2y^2$ を最小化せよ．"
+    },
+    {
+      "id": "K-002087",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "制約想定を欠くときの乗数の不存在",
+      "statement": "実直線上で $f(x)=x$ を $h(x)=x^2=0$ のもとで最小化する問題は唯一の実行可能点 $0$ を最小点に持つが，Lagrange乗数は存在しない．同じことは不等式 $g(x)=x^2\\leq0$ に置き換えても成立する．",
+      "assumptions": [],
+      "position": [
+        301,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002080",
+        "K-002081",
+        "K-002084"
+      ],
+      "status": "draft",
+      "source": "volumes/N-301/web.tex",
+      "review": "2026-11-30 初稿・自己点検．Nocedal–Wright 第12章第2節のLICQ・KKT条件を照合．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -68872,7 +69174,7 @@
       "number": 301,
       "title": "制約付き最適化",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         300,
         158
@@ -68881,7 +69183,8 @@
         "Lagrange乗数・KKT条件"
       ],
       "treatise": "T-43",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true
     },
     {
       "number": 302,
