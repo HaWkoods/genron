@@ -1,0 +1,151 @@
+% 2026-12-01 Web専用初稿．所蔵文献の検索は実施したが本文照合・独立査読は未了．
+\section{Stokesの定理}
+
+% genron:begin K-002537
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002362
+% genron:use K-002194
+% genron:use K-002199
+\begin{prop}[境界付き多様体上の外微分]
+境界付き滑らかな多様体 $M$ 上の微分形式に対しても局所座標公式により外微分 $d$ が定まり，$d^2=0$，次数付き積の法則及び滑らかな写像に対する自然性が成立する．
+\end{prop}
+\begin{proof}
+半空間座標で係数を局所的に滑らかに延長して通常の外微分を取る．二つの延長が相対開集合で一致すれば，その内部で全ての微分が一致し，連続性により境界でも一致する．従って延長の選択に依存しない．座標変換の自然性及び各恒等式は内部で \GenronRef{K-002362} により成立し，内部の稠密性と係数の連続性により境界でも成立する．
+\end{proof}
+% genron:end K-002537
+
+% genron:begin K-002538
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002537
+% genron:use K-002202
+% genron:use K-002437
+% genron:use K-000901
+% genron:use K-001006
+\begin{prop}[半空間におけるStokesの公式]
+$\mathbb H^n=\{x^n\geq0\}$ に標準の向きを入れ，$j:\partial\mathbb H^n\hookrightarrow\mathbb H^n$ とする．任意の滑らかなコンパクト台の $(n-1)$ 次形式 $\eta$ について
+\[
+\int_{\mathbb H^n}d\eta=\int_{\partial\mathbb H^n}j^*\eta
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+$\eta=\sum_{i=1}^n(-1)^{i-1}f_i\,dx^1\wedge\cdots\wedge\widehat{dx^i}\wedge\cdots\wedge dx^n$ と表す．帽子はその因子を除くことを意味する．外微分は $(\sum_i\partial_i f_i)dx^1\wedge\cdots\wedge dx^n$ である．各係数の台はコンパクトであるから，Fubini の定理と Newton--Leibniz の公式により $i<n$ の項の積分は零であり，最後の項の積分は $-\int_{\mathbb R^{n-1}}f_n(x',0)\,dx'$ である．一方 $j^*\eta=(-1)^{n-1}f_n(x',0)dx^1\wedge\cdots\wedge dx^{n-1}$ であり，\GenronRef{K-002202} により境界の向きの符号は $(-1)^n$ である．従って右辺も同じ値となる．$n=1$ の場合の右辺は原点における負の評価である．
+\end{proof}
+% genron:end K-002538
+
+% genron:begin K-002539
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002538
+% genron:use K-002435
+% genron:use K-002202
+% genron:use K-002438
+\begin{prop}[座標近傍に台を持つ形式のStokesの公式]
+向き付き境界付き $n$ 次元多様体 $M$ 上の滑らかな $(n-1)$ 次形式 $\eta$ が一つの座標近傍内にコンパクトな台を持つならば $\int_Md\eta=\int_{\partial M}j^*\eta$ である．
+\end{prop}
+\begin{proof}
+座標像は半空間内の相対開集合である．座標表示した形式をその像の外で零と定める．台が座標近傍内でコンパクトであるため，この延長は滑らかでありコンパクト台を持つ．半空間の公式を適用する．座標の向きの符号が $\varepsilon$ であれば両辺に同じ $\varepsilon$ が掛かる．境界の符号については外向き優先の定義から従う．内部座標だけを用いる場合，零延長した各係数の全空間における偏微分の積分が零になるので両辺が零である．
+\end{proof}
+% genron:end K-002539
+
+% genron:begin K-002540
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002539
+% genron:use K-002200
+% genron:use K-002195
+% genron:use K-002438
+\begin{prop}[Stokesの定理]
+$M$ を向き付き境界付き滑らかな $n$ 次元多様体（$n\geq1$）とし，境界には誘導された向きを入れる．任意の滑らかなコンパクト台の $(n-1)$ 次形式 $\omega$ に対し
+\[
+\int_M d\omega=\int_{\partial M}j^*\omega
+\]
+が成立する．ただし $j:\partial M\hookrightarrow M$ は包含写像である．
+\end{prop}
+\begin{proof}
+座標被覆に従属する滑らかな分割の一 $(\rho_i)$ を取る．$\operatorname{supp}\omega$ と交わる台を持つ $\rho_i$ は有限個である．$\omega=\sum_i\rho_i\omega$ より $d\omega=\sum_i d(\rho_i\omega)$，$j^*\omega=\sum_i j^*(\rho_i\omega)$ となる．境界は閉集合であるから引戻しの台もコンパクトである．各 $\rho_i\omega$ の台は座標近傍内に含まれるコンパクト集合なので \GenronRef{K-002539} が適用できる．積分の線形性を用いて有限和を取れば結論を得る．
+\end{proof}
+% genron:end K-002540
+
+% genron:begin K-002541
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002540
+\begin{prop}[境界のない多様体上の完全形式の積分]
+$M$ を境界のない向き付き $n$ 次元滑らかな多様体とする．コンパクト台の $(n-1)$ 次形式 $\eta$ に対して $\int_Md\eta=0$ である．特に $M$ がコンパクトなら任意の $(n-1)$ 次形式について成立する．
+\end{prop}
+\begin{proof}
+\GenronRef{K-002540} の右辺は空集合上の積分であるから零である．コンパクトな $M$ では任意の滑らかな形式の台がコンパクトである．
+\end{proof}
+% genron:end K-002541
+
+% genron:begin K-002542
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002540
+% genron:use K-002202
+% genron:use K-002537
+\begin{example}[平面のGreenの公式]
+平面内のコンパクトな滑らかな境界を持つ二次元領域 $D$ に標準の向きを入れる．その近傍で滑らかな函数 $P,Q$ に対し
+\[
+\int_{\partial D}(P\,dx+Q\,dy)=\int_D(\partial_x Q-\partial_y P)\,dx\,dy
+\]
+が成立する．境界の向きは領域を左に見る向きである．
+\end{example}
+\begin{proof}
+$\omega=P\,dx+Q\,dy$ と置くと $d\omega=(\partial_xQ-\partial_yP)\,dx\wedge dy$ である．外向きベクトルを先に置く境界の向きは，境界の進行方向から見て領域が左側にあることと同値である．\GenronRef{K-002540} を適用すればよい．
+\end{proof}
+% genron:end K-002542
+
+% genron:begin K-002543
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002205
+% genron:use K-002440
+% genron:use K-002364
+% genron:use K-002541
+\begin{example}[球面上の面積形式は完全でない]
+標準の向きを持つ単位球面 $S^2$ の向き形式 $\sigma_p(v,w)=\det(p,v,w)$ は閉形式であるが完全形式ではない．
+\end{example}
+\begin{proof}
+三次形式は二次元多様体上で零であるから $d\sigma=0$ である．$\sigma$ は至る所正であり，コンパクトな球面上で \GenronRef{K-002440} により $\int_{S^2}\sigma>0$ である．もし $\sigma=d\eta$ なら \GenronRef{K-002541} に反する．
+\end{proof}
+% genron:end K-002543
+

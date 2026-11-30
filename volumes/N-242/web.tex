@@ -1,0 +1,156 @@
+% 2026-12-01 Web専用初稿．所蔵文献の検索は実施したが本文照合・独立査読は未了．
+\section{測地線}
+
+% genron:begin K-002544
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002293
+% genron:use K-002296
+% genron:use K-002297
+\begin{prop}[曲線に沿う共変微分]
+線形接続 $\nabla$ を備える多様体 $M$ の滑らかな曲線 $\gamma:I\to M$ に沿う滑らかなベクトル場 $V(t)\in T_{\gamma(t)}M$ に対し，座標内で
+\[
+\frac{DV}{dt}=\sum_k\left(\frac{dV^k}{dt}+\sum_{i,j}\Gamma^k_{ij}(\gamma)\dot x^i V^j\right)\partial_k
+\]
+と置くと，これは座標に依存しない曲線に沿うベクトル場を定める．
+\end{prop}
+\begin{proof}
+局所枠を $e$，接続形式を $A$ とし，$V=e(\gamma)u$ と表すと右辺は $e(\gamma)(u'+A(\dot\gamma)u)$ である．別の枠 $e'=eg$ では $u'=g^{-1}u$（ここで枠の変更後の係数を表す）となる．微分の積の法則と \GenronRef{K-002293} の変換則により，$e'(\gamma)$ に掛かる係数は元の係数の $g(\gamma)^{-1}$ 倍となる．よって同じベクトルを表す．この定義は曲線に自己交差があっても各時刻に意味を持つ．
+\end{proof}
+% genron:end K-002544
+
+% genron:begin K-002545
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002543
+% genron:use K-002452
+\begin{defn}[測地線]
+Riemann 多様体 $(M,g)$ の Levi-Civita 接続に関して $\frac{D\dot\gamma}{dt}=0$ を満たす滑らかな曲線 $\gamma:I\to M$ を測地線という．
+\end{defn}
+% genron:end K-002545
+
+% genron:begin K-002546
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002543
+% genron:use K-002544
+\begin{prop}[測地線方程式]
+測地線であることは各座標近傍において
+\[
+\ddot x^k+\sum_{i,j}\Gamma^k_{ij}(x)\dot x^i\dot x^j=0
+\quad(1\leq k\leq n)
+\]
+を満たすことと同値である．
+\end{prop}
+\begin{proof}
+曲線に沿う共変微分の公式で $V=\dot\gamma$ と置く．座標枠が各点で基底であることから全ての係数が零であることが必要十分である．
+\end{proof}
+% genron:end K-002546
+
+% genron:begin K-002547
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002545
+% genron:use K-001963
+% genron:use K-001964
+\begin{prop}[測地線の存在と一意性]
+任意の $p\in M$ と $v\in T_pM$ に対して，$\gamma(0)=p$，$\dot\gamma(0)=v$ を満たす測地線は $0$ を含む開区間上で局所的にただ一つ存在する．その最大延長 $\gamma_v:I_v\to M$ もただ一つ存在する．
+\end{prop}
+\begin{proof}
+座標で $y^k=\dot x^k$ と置けば $x'=y$，$(y^k)'=-\sum_{i,j}\Gamma^k_{ij}(x)y^iy^j$ となる．右辺は滑らかであるから \GenronRef{K-001963} により局所解が一意に存在する．座標に依存しない方程式であるから重なりで解は一致する．同じ初期値を持つ二解の共通区間で一致する時刻の集合は，位置と速度についての連続性により閉じ，局所一意性により開く．共通区間は連結なので一致する．全ての延長をこの一致により貼り合わせると最大解が得られる．
+\end{proof}
+% genron:end K-002547
+
+% genron:begin K-002548
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002450
+% genron:use K-002543
+% genron:use K-002545
+\begin{prop}[測地線の速度一定性]
+測地線 $\gamma$ に沿う函数 $g(\dot\gamma,\dot\gamma)$ は一定である．また $a\ne0$ に対する $\gamma(at+b)$ は定義域の範囲で測地線である．
+\end{prop}
+\begin{proof}
+計量との両立条件を座標公式に適用すると，曲線に沿う任意の場 $V,W$ について $(g(V,W))'=g(DV/dt,W)+g(V,DW/dt)$ となる．$V=W=\dot\gamma$ の場合右辺は零である．再パラメータ化した曲線の座標方程式では左辺全体が $a^2$ 倍となる．
+\end{proof}
+% genron:end K-002548
+
+% genron:begin K-002549
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002546
+\begin{defn}[Riemann指数写像]
+$p\in M$ に対し，初期速度 $v\in T_pM$ の最大測地線 $\gamma_v$ が時刻 $1$ で定義されるとき $\exp_p(v)=\gamma_v(1)$ と置く．その定義域を $\mathcal D_p=\{v\in T_pM:1\in I_v\}$ とする．
+\end{defn}
+% genron:end K-002549
+
+% genron:begin K-002550
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002548
+% genron:use K-002547
+% genron:use K-002226
+% genron:use K-002230
+% genron:use K-000978
+\begin{prop}[指数写像の局所微分同相性]
+$\mathcal D_p$ は零ベクトルを含む開集合であり，$\exp_p$ は滑らかである．$T_0(T_pM)$ を $T_pM$ と自然に同一視すると $T_0\exp_p=\operatorname{id}_{T_pM}$ である．従って $\exp_p$ は零のある開近傍と $p$ のある開近傍の間の微分同相を定める．
+\end{prop}
+\begin{proof}
+零速度の測地線は定値曲線である．任意の $v\in\mathcal D_p$ の軌道の時刻区間 $[0,1]$ を有限個の座標内の解区間に分割する．座標上の位置と速度を変数とする一階方程式について \GenronRef{K-002230} と定義域の開性を適用し，有限個の解写像と座標変換を合成すれば，近傍の初期速度でも時刻 $1$ まで解が存在し，その終点が滑らかに依存する．再パラメータ化と一意性から，$t$ が零に十分近いとき $\exp_p(tv)=\gamma_v(t)$ である．両辺を $t=0$ で微分して $T_0\exp_p(v)=v$ を得る．逆写像定理を局所座標で適用する．
+\end{proof}
+% genron:end K-002550
+
+% genron:begin K-002551
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002454
+% genron:use K-002545
+% genron:use K-002548
+\begin{example}[Euclid空間の測地線]
+標準計量を持つ $\mathbb R^n$ の測地線は $\gamma(t)=p+tv$ の形に限られ，$\exp_p(v)=p+v$ である．
+\end{example}
+\begin{proof}
+直交座標では Christoffel 記号が全て零なので測地線方程式は $\ddot x=0$ である．初期条件を入れて積分する．
+\end{proof}
+% genron:end K-002551
+

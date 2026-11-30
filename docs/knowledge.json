@@ -77926,6 +77926,674 @@
       "status": "draft",
       "source": "volumes/N-292/web.tex",
       "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002537",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "境界付き多様体上の外微分",
+      "statement": "境界付き滑らかな多様体 $M$ 上の微分形式に対しても局所座標公式により外微分 $d$ が定まり，$d^2=0$，次数付き積の法則及び滑らかな写像に対する自然性が成立する．",
+      "assumptions": [],
+      "position": [
+        238,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002362",
+        "K-002194",
+        "K-002199"
+      ],
+      "status": "draft",
+      "source": "volumes/N-238/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002538",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "半空間におけるStokesの公式",
+      "statement": "$\\mathbb H^n=\\{x^n\\geq0\\}$ に標準の向きを入れ，$j:\\partial\\mathbb H^n\\hookrightarrow\\mathbb H^n$ とする．任意の滑らかなコンパクト台の $(n-1)$ 次形式 $\\eta$ について\n\\[\n\\int_{\\mathbb H^n}d\\eta=\\int_{\\partial\\mathbb H^n}j^*\\eta\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        238,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002537",
+        "K-002202",
+        "K-002437",
+        "K-000901",
+        "K-001006"
+      ],
+      "status": "draft",
+      "source": "volumes/N-238/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002539",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "座標近傍に台を持つ形式のStokesの公式",
+      "statement": "向き付き境界付き $n$ 次元多様体 $M$ 上の滑らかな $(n-1)$ 次形式 $\\eta$ が一つの座標近傍内にコンパクトな台を持つならば $\\int_Md\\eta=\\int_{\\partial M}j^*\\eta$ である．",
+      "assumptions": [],
+      "position": [
+        238,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002538",
+        "K-002435",
+        "K-002202",
+        "K-002438"
+      ],
+      "status": "draft",
+      "source": "volumes/N-238/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002540",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Stokesの定理",
+      "statement": "$M$ を向き付き境界付き滑らかな $n$ 次元多様体（$n\\geq1$）とし，境界には誘導された向きを入れる．任意の滑らかなコンパクト台の $(n-1)$ 次形式 $\\omega$ に対し\n\\[\n\\int_M d\\omega=\\int_{\\partial M}j^*\\omega\n\\]\nが成立する．ただし $j:\\partial M\\hookrightarrow M$ は包含写像である．",
+      "assumptions": [],
+      "position": [
+        238,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002539",
+        "K-002200",
+        "K-002195",
+        "K-002438"
+      ],
+      "status": "draft",
+      "source": "volumes/N-238/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002541",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "境界のない多様体上の完全形式の積分",
+      "statement": "$M$ を境界のない向き付き $n$ 次元滑らかな多様体とする．コンパクト台の $(n-1)$ 次形式 $\\eta$ に対して $\\int_Md\\eta=0$ である．特に $M$ がコンパクトなら任意の $(n-1)$ 次形式について成立する．",
+      "assumptions": [],
+      "position": [
+        238,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002540"
+      ],
+      "status": "draft",
+      "source": "volumes/N-238/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002542",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "平面のGreenの公式",
+      "statement": "平面内のコンパクトな滑らかな境界を持つ二次元領域 $D$ に標準の向きを入れる．その近傍で滑らかな函数 $P,Q$ に対し\n\\[\n\\int_{\\partial D}(P\\,dx+Q\\,dy)=\\int_D(\\partial_x Q-\\partial_y P)\\,dx\\,dy\n\\]\nが成立する．境界の向きは領域を左に見る向きである．",
+      "assumptions": [],
+      "position": [
+        238,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002540",
+        "K-002202",
+        "K-002537"
+      ],
+      "status": "draft",
+      "source": "volumes/N-238/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002543",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "球面上の面積形式は完全でない",
+      "statement": "標準の向きを持つ単位球面 $S^2$ の向き形式 $\\sigma_p(v,w)=\\det(p,v,w)$ は閉形式であるが完全形式ではない．",
+      "assumptions": [],
+      "position": [
+        238,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002205",
+        "K-002440",
+        "K-002364",
+        "K-002541"
+      ],
+      "status": "draft",
+      "source": "volumes/N-238/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002544",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "曲線に沿う共変微分",
+      "statement": "線形接続 $\\nabla$ を備える多様体 $M$ の滑らかな曲線 $\\gamma:I\\to M$ に沿う滑らかなベクトル場 $V(t)\\in T_{\\gamma(t)}M$ に対し，座標内で\n\\[\n\\frac{DV}{dt}=\\sum_k\\left(\\frac{dV^k}{dt}+\\sum_{i,j}\\Gamma^k_{ij}(\\gamma)\\dot x^i V^j\\right)\\partial_k\n\\]\nと置くと，これは座標に依存しない曲線に沿うベクトル場を定める．",
+      "assumptions": [],
+      "position": [
+        242,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002293",
+        "K-002296",
+        "K-002297"
+      ],
+      "status": "draft",
+      "source": "volumes/N-242/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002545",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "測地線",
+      "statement": "Riemann 多様体 $(M,g)$ の Levi-Civita 接続に関して $\\frac{D\\dot\\gamma}{dt}=0$ を満たす滑らかな曲線 $\\gamma:I\\to M$ を測地線という．",
+      "assumptions": [],
+      "position": [
+        242,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002543",
+        "K-002452"
+      ],
+      "status": "draft",
+      "source": "volumes/N-242/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002546",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "測地線方程式",
+      "statement": "測地線であることは各座標近傍において\n\\[\n\\ddot x^k+\\sum_{i,j}\\Gamma^k_{ij}(x)\\dot x^i\\dot x^j=0\n\\quad(1\\leq k\\leq n)\n\\]\nを満たすことと同値である．",
+      "assumptions": [],
+      "position": [
+        242,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002543",
+        "K-002544"
+      ],
+      "status": "draft",
+      "source": "volumes/N-242/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002547",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "測地線の存在と一意性",
+      "statement": "任意の $p\\in M$ と $v\\in T_pM$ に対して，$\\gamma(0)=p$，$\\dot\\gamma(0)=v$ を満たす測地線は $0$ を含む開区間上で局所的にただ一つ存在する．その最大延長 $\\gamma_v:I_v\\to M$ もただ一つ存在する．",
+      "assumptions": [],
+      "position": [
+        242,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002545",
+        "K-001963",
+        "K-001964"
+      ],
+      "status": "draft",
+      "source": "volumes/N-242/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002548",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "測地線の速度一定性",
+      "statement": "測地線 $\\gamma$ に沿う函数 $g(\\dot\\gamma,\\dot\\gamma)$ は一定である．また $a\\ne0$ に対する $\\gamma(at+b)$ は定義域の範囲で測地線である．",
+      "assumptions": [],
+      "position": [
+        242,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002450",
+        "K-002543",
+        "K-002545"
+      ],
+      "status": "draft",
+      "source": "volumes/N-242/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002549",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Riemann指数写像",
+      "statement": "$p\\in M$ に対し，初期速度 $v\\in T_pM$ の最大測地線 $\\gamma_v$ が時刻 $1$ で定義されるとき $\\exp_p(v)=\\gamma_v(1)$ と置く．その定義域を $\\mathcal D_p=\\{v\\in T_pM:1\\in I_v\\}$ とする．",
+      "assumptions": [],
+      "position": [
+        242,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002546"
+      ],
+      "status": "draft",
+      "source": "volumes/N-242/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002550",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "指数写像の局所微分同相性",
+      "statement": "$\\mathcal D_p$ は零ベクトルを含む開集合であり，$\\exp_p$ は滑らかである．$T_0(T_pM)$ を $T_pM$ と自然に同一視すると $T_0\\exp_p=\\operatorname{id}_{T_pM}$ である．従って $\\exp_p$ は零のある開近傍と $p$ のある開近傍の間の微分同相を定める．",
+      "assumptions": [],
+      "position": [
+        242,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002548",
+        "K-002547",
+        "K-002226",
+        "K-002230",
+        "K-000978"
+      ],
+      "status": "draft",
+      "source": "volumes/N-242/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002551",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "Euclid空間の測地線",
+      "statement": "標準計量を持つ $\\mathbb R^n$ の測地線は $\\gamma(t)=p+tv$ の形に限られ，$\\exp_p(v)=p+v$ である．",
+      "assumptions": [],
+      "position": [
+        242,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002454",
+        "K-002545",
+        "K-002548"
+      ],
+      "status": "draft",
+      "source": "volumes/N-242/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002552",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Riemann曲率テンソル",
+      "statement": "Riemann 多様体の Levi-Civita 接続の曲率 $R$ に対して\n\\[\n\\mathcal R(X,Y,Z,W)=g(R(X,Y)Z,W)\n\\]\nと定める．これを共変 Riemann 曲率テンソルという．曲率の符号は $R(X,Y)=\\nabla_X\\nabla_Y-\\nabla_Y\\nabla_X-\\nabla_{[X,Y]}$ とする．",
+      "assumptions": [],
+      "position": [
+        243,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002442",
+        "K-002443",
+        "K-002452"
+      ],
+      "status": "draft",
+      "source": "volumes/N-243/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002553",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "曲率テンソルの対称性",
+      "statement": "任意の接ベクトル $X,Y,Z,W$ に対して\n\\[\n\\begin{aligned}\n\\mathcal R(X,Y,Z,W)&=-\\mathcal R(Y,X,Z,W),\\\\\n\\mathcal R(X,Y,Z,W)&=-\\mathcal R(X,Y,W,Z),\\\\\n\\mathcal R(X,Y,Z,W)&=\\mathcal R(Z,W,X,Y),\\\\\n\\mathcal R(X,Y,Z,W)+\\mathcal R(Y,Z,X,W)+\\mathcal R(Z,X,Y,W)&=0\n\\end{aligned}\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        243,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002551",
+        "K-002443",
+        "K-002448",
+        "K-002450"
+      ],
+      "status": "draft",
+      "source": "volumes/N-243/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002554",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "断面曲率",
+      "statement": "$p\\in M$ における二次元部分空間 $\\Pi\\subset T_pM$ とその基底 $u,v$ に対して\n\\[\nK_p(\\Pi)=\\frac{g(R(u,v)v,u)}{g(u,u)g(v,v)-g(u,v)^2}\n\\]\nと置く．この値を $\\Pi$ の断面曲率という．",
+      "assumptions": [],
+      "position": [
+        243,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002551",
+        "K-002212"
+      ],
+      "status": "draft",
+      "source": "volumes/N-243/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002555",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "断面曲率の基底独立性",
+      "statement": "断面曲率は $\\Pi$ の基底の選択に依存せず，正規直交基底 $u,v$ について $K_p(\\Pi)=g(R(u,v)v,u)$ となる．",
+      "assumptions": [],
+      "position": [
+        243,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002552",
+        "K-002553"
+      ],
+      "status": "draft",
+      "source": "volumes/N-243/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002556",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Ricci曲率とスカラー曲率",
+      "statement": "$p$ における Ricci 曲率を\n\\[\n\\operatorname{Ric}(u,v)=\\operatorname{tr}(w\\mapsto R(w,u)v)\n\\]\nと定める．正規直交基底 $(e_i)$ に対し $\\operatorname{Ric}(u,v)=\\sum_i g(R(e_i,u)v,e_i)$ である．さらに $\\mathrm{Scal}=\\sum_i\\operatorname{Ric}(e_i,e_i)$ をスカラー曲率という．",
+      "assumptions": [],
+      "position": [
+        243,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002551",
+        "K-002552"
+      ],
+      "status": "draft",
+      "source": "volumes/N-243/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002557",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Ricci曲率の対称性と断面曲率との関係",
+      "statement": "Ricci 曲率は滑らかな対称共変二階テンソルであり，スカラー曲率は基底に依存しない滑らかな函数である．正規直交基底 $(e_i)$ について\n\\[\n\\mathrm{Scal}=2\\sum_{i<j}K_p(\\operatorname{span}(e_i,e_j))\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        243,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002552",
+        "K-002554",
+        "K-002555"
+      ],
+      "status": "draft",
+      "source": "volumes/N-243/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002558",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "Euclid空間の平坦性",
+      "statement": "標準 Euclid 計量に対して $R=0$，$\\operatorname{Ric}=0$，$\\mathrm{Scal}=0$ である．",
+      "assumptions": [],
+      "position": [
+        243,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002454",
+        "K-002443",
+        "K-002555"
+      ],
+      "status": "draft",
+      "source": "volumes/N-243/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002559",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "単位球面の一定断面曲率",
+      "statement": "標準誘導計量を持つ単位球面 $S^n$（$n\\geq2$）の曲率は\n\\[\nR(X,Y)Z=g(Y,Z)X-g(X,Z)Y\n\\]\nであり，$K=1$，$\\operatorname{Ric}=(n-1)g$，$\\mathrm{Scal}=n(n-1)$ である．",
+      "assumptions": [],
+      "position": [
+        243,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002220",
+        "K-002452",
+        "K-002551",
+        "K-002554",
+        "K-002555"
+      ],
+      "status": "draft",
+      "source": "volumes/N-243/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
     }
   ],
   "notes": [
@@ -81867,7 +82535,7 @@
       "number": 238,
       "title": "Stokesの定理",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         237,
         235
@@ -81876,7 +82544,9 @@
         "境界上の積分と外微分"
       ],
       "treatise": "T-33",
-      "display_index": 11
+      "display_index": 11,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 239,
@@ -81936,31 +82606,38 @@
       "number": 242,
       "title": "測地線",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         241,
-        272
+        272,
+        238,
+        276
       ],
       "goals": [
         "測地線方程式・指数写像"
       ],
       "treatise": "T-34",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 243,
       "title": "Riemann曲率",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         239,
-        241
+        241,
+        242
       ],
       "goals": [
         "曲率テンソル・断面曲率・Ricci曲率"
       ],
       "treatise": "T-34",
-      "display_index": 6
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 244,
