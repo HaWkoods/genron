@@ -90,3 +90,45 @@ $S^n$ の半球 $\{\pm x_i>0\}$ に第 $i$ 座標を除く座標を入れると 
 \end{proof}
 % genron:end K-001883
 
+
+% genron:begin K-002163
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001879
+% genron:use K-001881
+% genron:use K-000893
+% genron:use K-000897
+\begin{defn}[滑らかな微分構造と滑らかな写像]
+有限次元実線形空間の開集合間の写像について，$C^0$ 級を連続とし，再帰的に，微分可能でその微分が $C^{r-1}$ 級である写像を $C^r$ 級とする（$r\geq1$）．全ての $r$ について $C^r$ 級であることを $C^\infty$ 級又は滑らかであるという．座標変換とその逆が滑らかである座標系の極大なものを滑らかな微分構造といい，それを備えた位相多様体を滑らかな多様体という．滑らかな多様体間の写像が全ての局所座標で $C^\infty$ 級であるとき滑らかという．実滑らかな函数の環を $C^\infty(M)$ と書く．
+\end{defn}
+% genron:end K-002163
+
+% genron:begin K-002164
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002163
+% genron:use K-001880
+% genron:use K-001882
+% genron:use K-000895
+% genron:use K-000896
+% genron:use K-000898
+\begin{prop}[滑らかな座標系と写像の両立性]
+滑らかな写像の合成は滑らかであり，実滑らかな函数の和と積も滑らかである．滑らかな座標系は一意の極大な滑らかな座標系に含まれ，写像の滑らかさは一組の局所座標によって判定できる．
+\end{prop}
+\begin{proof}
+有限次元空間では写像の微分は有限個の成分を持つ行列函数である．行列の積は連続双線形写像であり，その微分は \GenronRef{K-000898} の式で与えられる．$C^1$ 級の合成及び積についての結論を起点として帰納する．$C^r$ 級の写像の合成の微分は連鎖律により $(Dg\circ f)Df$ であり，$r-1$ 次についての帰納仮定から $C^{r-1}$ 級である．双線形写像による積の微分についても積の微分公式と同じ帰納法を適用する．和は微分の線形性から従う．従って任意の有限次数，ひいては $C^\infty$ 級について成立する．あとは \GenronRef{K-001880} と \GenronRef{K-001882} の論証を，滑らかな合成について適用すればよい．
+\end{proof}
+% genron:end K-002164
+

@@ -62270,6 +62270,8 @@
         1
       ],
       "depends_on": [
+        "K-002163",
+        "K-002164",
         "K-000001",
         "K-000002",
         "K-000003",
@@ -62302,6 +62304,8 @@
         2
       ],
       "depends_on": [
+        "K-002163",
+        "K-002164",
         "K-000001",
         "K-000002",
         "K-000003",
@@ -62332,6 +62336,8 @@
         3
       ],
       "depends_on": [
+        "K-002163",
+        "K-002164",
         "K-000001",
         "K-000002",
         "K-000003",
@@ -62364,6 +62370,8 @@
         4
       ],
       "depends_on": [
+        "K-002163",
+        "K-002164",
         "K-000001",
         "K-000002",
         "K-000003",
@@ -62395,6 +62403,8 @@
         5
       ],
       "depends_on": [
+        "K-002163",
+        "K-002164",
         "K-000001",
         "K-000002",
         "K-000003",
@@ -62428,6 +62438,8 @@
         6
       ],
       "depends_on": [
+        "K-002163",
+        "K-002164",
         "K-000001",
         "K-000002",
         "K-000003",
@@ -62458,6 +62470,8 @@
         7
       ],
       "depends_on": [
+        "K-002163",
+        "K-002164",
         "K-000001",
         "K-000002",
         "K-000003",
@@ -62488,6 +62502,8 @@
         8
       ],
       "depends_on": [
+        "K-002163",
+        "K-002164",
         "K-000001",
         "K-000002",
         "K-000003",
@@ -62519,6 +62535,8 @@
         9
       ],
       "depends_on": [
+        "K-002163",
+        "K-002164",
         "K-000001",
         "K-000002",
         "K-000003",
@@ -66585,6 +66603,511 @@
       "status": "draft",
       "source": "volumes/N-227/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．Bredon, Topology and Geometry, Ch. VI §7, pp. 343–347 の局所検出・コンパクト集合の議論及び §9 の基本類の記述を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002163",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "滑らかな微分構造と滑らかな写像",
+      "statement": "有限次元実線形空間の開集合間の写像について，$C^0$ 級を連続とし，再帰的に，微分可能でその微分が $C^{r-1}$ 級である写像を $C^r$ 級とする（$r\\geq1$）．全ての $r$ について $C^r$ 級であることを $C^\\infty$ 級又は滑らかであるという．座標変換とその逆が滑らかである座標系の極大なものを滑らかな微分構造といい，それを備えた位相多様体を滑らかな多様体という．滑らかな多様体間の写像が全ての局所座標で $C^\\infty$ 級であるとき滑らかという．実滑らかな函数の環を $C^\\infty(M)$ と書く．",
+      "assumptions": [],
+      "position": [
+        33,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001879",
+        "K-001881",
+        "K-000893",
+        "K-000897"
+      ],
+      "status": "draft",
+      "source": "volumes/N-33/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002164",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "滑らかな座標系と写像の両立性",
+      "statement": "滑らかな写像の合成は滑らかであり，実滑らかな函数の和と積も滑らかである．滑らかな座標系は一意の極大な滑らかな座標系に含まれ，写像の滑らかさは一組の局所座標によって判定できる．",
+      "assumptions": [],
+      "position": [
+        33,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002163",
+        "K-001880",
+        "K-001882",
+        "K-000895",
+        "K-000896",
+        "K-000898"
+      ],
+      "status": "draft",
+      "source": "volumes/N-33/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002165",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "ベクトル場の函数への作用",
+      "statement": "滑らかな多様体 $M$ 上の滑らかなベクトル場全体を $\\mathfrak X(M)=\\Gamma(TM)$ と書く．$X\\in\\mathfrak X(M)$ と開集合 $U\\subset M$ 上の滑らかな実函数 $f$ に対して\n\\[\n (Xf)(p)=T_pf(X_p)\\quad(p\\in U)\n\\]\nと定める．右辺では $T_{f(p)}\\mathbb R$ を $\\mathbb R$ と同一視する．局所座標 $(x^1,\\ldots,x^n)$ における標準基底の接ベクトル場を $\\partial_i=\\partial/\\partial x^i$ と書く．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002163",
+        "K-002029",
+        "K-002031",
+        "K-001956"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002166",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "ベクトル場の座標表示と導分性",
+      "statement": "局所座標 $U$ 上で $X$ は一意に\n\\[\n X|_U=\\sum_{i=1}^n X^i\\partial_i,\\qquad X^i\\in C^\\infty(U)\n\\]\nと表され，$X^i=Xx^i$ である．任意の $f\\in C^\\infty(U)$ に対し $Xf=\\sum_iX^i\\partial_i f$ は滑らかである．$f\\mapsto Xf$ は実線形であり，$X(fg)=fXg+gXf$ を満たす．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002165",
+        "K-002029",
+        "K-002032",
+        "K-002033",
+        "K-001954",
+        "K-001956",
+        "K-002164"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002167",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "滑らかな局所切断函数",
+      "statement": "滑らかな多様体 $M$ の点 $p$ とその開近傍 $U$ に対して，$0\\leq\\chi\\leq1$，$\\chi=1$ が $p$ のある開近傍で成立し，$\\operatorname{supp}\\chi\\subset U$ がコンパクトである滑らかな実函数 $\\chi$ が存在する．ここで台は非零点集合の閉包である．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000850",
+        "K-001935",
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002163",
+        "K-002164",
+        "K-001936",
+        "K-000377",
+        "K-000725"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002168",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "滑らかな函数の一次分解",
+      "statement": "$\\Omega\\subset\\mathbb R^n$ を開集合，$a\\in\\Omega$，$f\\in C^\\infty(\\Omega)$ とする．$a$ を中心とする $\\Omega$ 内の開球 $B$ 上に滑らかな函数 $g_i$ が存在して\n\\[\n f(x)-f(a)=\\sum_{i=1}^n(x^i-a^i)g_i(x),\n \\qquad g_i(a)=\\partial_i f(a)\n\\]\nとなる．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000898",
+        "K-000850",
+        "K-000380",
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002163",
+        "K-001006",
+        "K-001009",
+        "K-001077",
+        "K-000896"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002169",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "滑らかな函数環の導分",
+      "statement": "実線形写像 $D:C^\\infty(M)\\to C^\\infty(M)$ が任意の $f,g$ について $D(fg)=fDg+gDf$ を満たすとき導分という．その全体を $\\operatorname{Der}_{\\mathbb R}(C^\\infty(M))$ と書く．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002163",
+        "K-002166"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002170",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "導分とベクトル場の一対一対応",
+      "statement": "写像 $X\\mapsto(f\\mapsto Xf)$ は $C^\\infty(M)$ 加群の同型\n\\[\n \\mathfrak X(M)\\simeq\n \\operatorname{Der}_{\\mathbb R}(C^\\infty(M))\n\\]\nを定める．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002165",
+        "K-002166",
+        "K-002167",
+        "K-002168",
+        "K-002169",
+        "K-002032",
+        "K-002033"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002171",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lie括弧の存在と定義",
+      "statement": "$X,Y\\in\\mathfrak X(M)$ に対し，すべての $f\\in C^\\infty(M)$ について\n\\[\n [X,Y]f=X(Yf)-Y(Xf)\n\\]\nを満たす滑らかなベクトル場 $[X,Y]$ がただ一つ存在する．これを $X,Y$ の Lie 括弧という．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002169",
+        "K-002170"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002172",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lie括弧の局所座標公式",
+      "statement": "座標上で $X=\\sum_iX^i\\partial_i$，$Y=\\sum_iY^i\\partial_i$ と表せば\n\\[\n [X,Y]=\\sum_{j=1}^n\\left(\n \\sum_{i=1}^n(X^i\\partial_iY^j-Y^i\\partial_iX^j)\n \\right)\\partial_j.\n\\]\n特に $[\\partial_i,\\partial_j]=0$ である．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002166",
+        "K-002170",
+        "K-002171",
+        "K-001079"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002173",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lie括弧の基本恒等式",
+      "statement": "Lie括弧は実双線形で交代的であり，Jacobiの恒等式\n\\[\n [X,[Y,Z]]+[Y,[Z,X]]+[Z,[X,Y]]=0\n\\]\nを満たす．さらに $f,g\\in C^\\infty(M)$ に対して\n\\[\n [fX,gY]=fg[X,Y]+f(Xg)Y-g(Yf)X\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002170",
+        "K-002171",
+        "K-002166"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002174",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "写像に関係するベクトル場とLie括弧",
+      "statement": "滑らかな写像 $F:M\\to N$ に対し，$X\\in\\mathfrak X(M)$ と $Y\\in\\mathfrak X(N)$ が $T_pF(X_p)=Y_{F(p)}$ を全ての $p$ で満たすとき $F$ に関係するという．この条件は任意の $u\\in C^\\infty(N)$ について\n\\[\n X(u\\circ F)=(Yu)\\circ F\n\\]\nとなることと同値である．$X_1,Y_1$ 及び $X_2,Y_2$ がそれぞれ $F$ に関係するならば $[X_1,X_2]$ と $[Y_1,Y_2]$ も $F$ に関係する．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001955",
+        "K-001956",
+        "K-002165",
+        "K-002167",
+        "K-002170",
+        "K-002171"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002175",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "微分同相によるベクトル場の移送",
+      "statement": "微分同相 $F:M\\to N$ に対し\n\\[\n (F_*X)_q=T_{F^{-1}(q)}F(X_{F^{-1}(q)})\n\\]\nは滑らかなベクトル場を定める．$F_*:\\mathfrak X(M)\\to\\mathfrak X(N)$ は実線形同型であり，$F_*[X,Y]=[F_*X,F_*Y]$ が成立する．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002174",
+        "K-002029",
+        "K-002164",
+        "K-001955"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002176",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "Lie括弧は点ごとの演算ではない",
+      "statement": "$\\mathbb R^2$ において $X=\\partial_x$，$Y=x\\partial_y$ とすれば $[X,Y]=\\partial_y$ である．原点で $Y$ が零であるにもかかわらず $[X,Y]$ は零でない．特に Lie 括弧は各点の接空間における二つのベクトルのみによって定まる演算ではない．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002172",
+        "K-002173"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002177",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "ベクトル場の積分曲線",
+      "statement": "$X\\in\\mathfrak X(M)$ に対し，実開区間 $I$ 上の滑らかな曲線 $\\gamma:I\\to M$ が\n\\[\n \\dot\\gamma(t)=X_{\\gamma(t)}\\quad(t\\in I)\n\\]\nを満たすとき $X$ の積分曲線という．ここで $\\dot\\gamma(t)=T_t\\gamma(1)$ である．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        13
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002165",
+        "K-001955",
+        "K-002163"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002178",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "積分曲線の局所微分方程式",
+      "statement": "座標 $U$ 上の $X=\\sum_i X^i\\partial_i$ と，像が $U$ に含まれる滑らかな曲線 $\\gamma$ を取る．座標表示 $z(t)=\\varphi(\\gamma(t))$ について，$\\gamma$ が積分曲線であることは\n\\[\n \\frac{dz^i}{dt}=X^i(\\varphi^{-1}(z(t)))\\quad(1\\leq i\\leq n)\n\\]\nと同値である．また任意の局所滑らかな函数 $f$ について積分曲線上で $(f\\circ\\gamma)'(t)=(Xf)(\\gamma(t))$ が成立する．",
+      "assumptions": [],
+      "position": [
+        232,
+        1,
+        1,
+        14
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002177",
+        "K-002166",
+        "K-001955",
+        "K-002165"
+      ],
+      "status": "draft",
+      "source": "volumes/N-232/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
     }
   ],
   "notes": [
@@ -70370,16 +70893,20 @@
       "number": 232,
       "title": "ベクトル場とLie括弧",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         231,
-        156
+        156,
+        150,
+        152
       ],
       "goals": [
         "導分・Lie括弧・流れの準備"
       ],
       "treatise": "T-33",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 233,
