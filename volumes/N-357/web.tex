@@ -1,6 +1,8 @@
 % Web専用初稿．独立査読・文献該当箇所照合未了．
 \section{局所から大域への障害}
 % genron:begin K-001720
+% genron:use K-000045
+% genron:use K-000044
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -16,7 +18,11 @@
 Abel群の層の短完全列 $0\to A\xrightarrow{i}B\xrightarrow{p}C\to0$ と $s\in C(X)$ に対し，開被覆 $(U_j)$ と切断 $b_j\in B(U_j)$ を選んで $p(b_j)=s|_{U_j}$ とできる．
 \end{prop}
 \begin{proof}
-各点 $x$ で茎写像 $p_x$ は全射である．$s_x$ の原像を一つ選び，それを近傍上の切断で表す．茎における等号の定義により近傍を縮小すれば切断としての等号が成立する．各点のそのような近傍を集めれば開被覆を得る．
+各点 $x$ で茎写像 $p_x$ は全射である．$s_x$ の原像を近傍上の切断で表し，茎における等号の定義によって近傍を縮小すれば，$x$ を含む開集合 $U$ と $b\in B(U)$ で $p_U(b)=s|_U$ となるものが存在する．開集合 $U$ と $b\in B(U)$ のそのような組全体
+\[
+ I=\{(U,b)\mid U\subseteq X\text{ は開},\ b\in B(U),\ p_U(b)=s|_U\}
+\]
+は集合である（開集合族上の値の集合族とその合併から分出する）．$j=(U,b)\in I$ に対し $U_j=U,\ b_j=b$ と定めると，先の点ごとの存在によって $(U_j)_{j\in I}$ は開被覆である．任意の点ごとに一つの組を同時選択する必要はない．
 \end{proof}
 % genron:end K-001720
 % genron:begin K-001721

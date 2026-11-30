@@ -1,0 +1,124 @@
+% Web専用草稿．文献本文照合・独立査読未了．
+\section{普遍被覆}
+
+% genron:begin K-001991
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001854
+% genron:use K-000940
+% genron:use K-000943
+\begin{defn}[単連結性と半局所単連結性]
+道連結空間 $X$ の基本群が各基点で自明であるとき単連結という．各 $x\in X$ が開近傍 $U$ を持ち，$U$ 内の $x$ を基点とする全ての閉道が $X$ 内で端点固定のもと定値道にホモトピックであるとき半局所単連結という．各点の任意の開近傍が道連結な開近傍を含むとき局所道連結という．
+\end{defn}
+% genron:end K-001991
+
+% genron:begin K-001992
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001902
+% genron:use K-001991
+\begin{defn}[普遍被覆]
+被覆写像 $p:E\to X$ の全空間 $E$ が単連結であるとき，これを普遍被覆という．
+\end{defn}
+% genron:end K-001992
+
+% genron:begin K-001993
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000941
+% genron:use K-000943
+% genron:use K-001855
+% genron:use K-001856
+% genron:use K-001902
+% genron:use K-001903
+% genron:use K-001944
+% genron:use K-001991
+% genron:use K-001992
+\begin{prop}[普遍被覆の構成]
+道連結かつ局所道連結かつ半局所単連結な空間 $X$ は普遍被覆を持つ．
+\end{prop}
+\begin{proof}
+基点 $x_0$ を固定し，$x_0$ から出る道を終点固定ホモトピーによって同一視した集合 $E$ を取る．$p([\alpha])=\alpha(1)$ と置く．$U$ を道連結な開集合で，その全ての閉道が $X$ 内で零ホモトピックとなるものとする．このような $U$ は各点の近傍基をなす．実際，半局所単連結近傍を局所道連結性で縮小し，基点の変更は道による共役で処理できる．$p([\alpha])\in U$ に対し
+\[
+B([\alpha],U)=\{[\alpha*\beta]:\beta\text{ は }U\text{ 内で }\alpha(1)\text{ から出る道}\}
+\]
+と置く．同じ終点への二道は逆向きの道との合成が $X$ 内で零ホモトピックであるため同じ類を与える．従って $p$ はこの集合から $U$ へ全単射である．二つのこのような集合の共通元に対し，その終点の共通開近傍内で同様の集合を取れば両方に含まれる．よってこれらは位相の基をなす．制限写像とその逆が連続であることもこの基の性質から従う．固定した $U$ 上では異なる集合は交わらない．実際，共通元から $U$ 内の道を延長すれば双方の全ての元を得る．従って $p$ は被覆写像である．$[\alpha]$ へは $\alpha$ の初期部分の類をたどる道で到達できる．この道の連続性は，短い時間区間の像を上記の $U$ に入れれば従う．ゆえに $E$ は道連結である．定値道の類を基点とする $E$ の閉道 $\lambda$ の射影を $\gamma$ とする．道の持上げの一意性により $\lambda(t)$ は $\gamma$ の初期部分の類である．閉道であるから $[\gamma]$ は定値道の類に等しい．その端点固定ホモトピーを持ち上げれば $\lambda$ は定値道にホモトピックとなる．他の基点についても道による基点変更で従う．
+\end{proof}
+% genron:end K-001993
+
+% genron:begin K-001994
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001946
+% genron:use K-001904
+% genron:use K-001902
+% genron:use K-001992
+\begin{prop}[普遍被覆の基点付き普遍性]
+普遍被覆 $p:E\to X$ と任意の被覆 $q:Y\to X$ を取る．$e_0\in E$，$y_0\in Y$ が $p(e_0)=q(y_0)$ を満たし，$X$ は局所道連結とする．このとき $q\circ h=p$，$h(e_0)=y_0$ を満たす連続写像 $h:E\to Y$ がただ一つ存在する．
+\end{prop}
+\begin{proof}
+被覆の局所同相性により $E$ は局所道連結である．また単連結性より $p_*\pi_1(E,e_0)$ は自明群であるから $q_*\pi_1(Y,y_0)$ に含まれる．\GenronRef{K-001946} により持上げが存在し，\GenronRef{K-001904} により一意である．
+\end{proof}
+% genron:end K-001994
+
+% genron:begin K-001995
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001994
+\begin{prop}[普遍被覆の一意性]
+局所道連結空間 $X$ の二つの普遍被覆は基点を指定すると $X$ 上の一意な同相写像によって同一視される．
+\end{prop}
+\begin{proof}
+前命題を双方の向きに適用して基点を保つ持上げ $h,k$ を得る．合成 $kh,hk$ はそれぞれ対応する被覆写像の基点を保つ自己持上げである．恒等写像も同じ条件を満たすから一意性より両合成は恒等写像に等しい．従って $h$ は同相写像である．
+\end{proof}
+% genron:end K-001995
+
+% genron:begin K-001996
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001905
+% genron:use K-001858
+% genron:use K-001992
+\begin{example}[円周の普遍被覆]
+$p:\mathbb R\to S^1$，$p(t)=(\cos2\pi t,\sin2\pi t)$ は普遍被覆である．
+\end{example}
+\begin{proof}
+\GenronRef{K-001905} により被覆である．実直線は任意の点を中心とする星形集合であり，\GenronRef{K-001858} により単連結である．
+\end{proof}
+% genron:end K-001996

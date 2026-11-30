@@ -114,6 +114,9 @@ function validate(ledger,sources={}){
  }
  for(const e of entries.values())if(e.source&&e.status!=="retired"&&!parsed.blocks.has(e.id))report("MISSING_BLOCK",`${e.id} in ${e.source}`);
  const p=validatePlan(ledger);errors.push(...p.errors);warnings.push(...p.warnings);
+ const metadata=ledger.dependency_metadata;
+ if(metadata!==undefined){if(metadata?.version!==1||!Array.isArray(metadata.background_ids)||new Set(metadata.background_ids).size!==metadata.background_ids.length||!metadata.background_ids.every(id=>entries.has(id)&&["convention","background"].includes(entries.get(id).kind))||!text(metadata.policy))report("DEPENDENCY_METADATA","invalid background IDs or policy");}
+ if(ledger.knowledge_relations!==undefined){const kinds=new Set(["extends_structure","analogous","same_name_distinct","comparison","generalizes","special_case_with_strengthening"]),seen=new Set();if(!Array.isArray(ledger.knowledge_relations))report("KNOWLEDGE_RELATION","array required");else for(const r of ledger.knowledge_relations){const key=r?.from+":"+r?.to+":"+r?.kind;if(!r||!entries.has(r.from)||!entries.has(r.to)||r.from===r.to||!kinds.has(r.kind)||!text(r.description)||seen.has(key))report("KNOWLEDGE_RELATION",key);seen.add(key);}}
  return {errors,warnings};
 }
 
@@ -161,6 +164,17 @@ function graph(ledger,mode="knowledge"){
   queue=next.sort();
  }
  return {nodes:[...nodes.values()],edges:[...edges].flatMap(([from,targets])=>[...targets].map(to=>({from,to}))),layers,unordered:[...nodes.keys()].filter(id=>!visited.has(id)).sort()};
+}
+// Transitive reduction of a DAG for learning/display only; original proof edges remain intact.
+function reduceGraph(g){
+ if(g.unordered.length)throw Error("Cannot reduce a cyclic graph");
+ const successors=new Map(g.nodes.map(n=>[n.id,new Set()]));
+ for(const {from,to} of g.edges)successors.get(from).add(to);
+ const reach=new Map();
+ for(const id of g.layers.flat().reverse()){
+  const s=new Set();for(const to of successors.get(id)){s.add(to);for(const p of reach.get(to))s.add(p)}reach.set(id,s);
+ }
+ return {...g,edges:g.edges.filter(({from,to})=>![...successors.get(from)].some(v=>v!==to&&reach.get(v).has(to)))};
 }
 function prerequisites(ledger,id){
  const byId=new Map(ledger.entries.map(e=>[e.id,e]));
@@ -345,4 +359,4 @@ function statementsMarkdown(ledger){
  return lines.join("\n").trimEnd()+"\n";
 }
 
-export {headingKind, isExample, noteDisplayNumber, entryDisplayNumber, validate, affected, changedEntries, available, validPosition, graph, prerequisites, validatePlan, planGraph, planPrerequisites, planMermaid, planMarkdown, statementsMarkdown, validateHierarchy};
+export {headingKind, isExample, noteDisplayNumber, entryDisplayNumber, validate, affected, changedEntries, available, validPosition, graph, reduceGraph, prerequisites, validatePlan, planGraph, planPrerequisites, planMermaid, planMarkdown, statementsMarkdown, validateHierarchy};

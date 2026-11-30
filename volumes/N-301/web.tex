@@ -1,0 +1,222 @@
+% Web専用草稿．独立査読・正式CLI検証未了．
+% 参考：J. Nocedal and S. J. Wright, Numerical Optimization, 2nd ed., Ch.12, §12.2, pp.327–329（LICQ・KKTの定式化を照合．不等式の符号規約は本稿に合わせる）．
+\section{制約付き最適化}
+
+% genron:begin K-002078
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001966
+% genron:use K-001012
+\begin{defn}[制約付き最小化問題とLagrange函数]
+開集合 $U\subset\mathbb R^n$ 上の $C^1$ 級函数 $f,g_1,\ldots,g_m,h_1,\ldots,h_q$ を取る．実行可能集合を
+\[
+C=\{x\in U:g_i(x)\leq0\ (1\leq i\leq m),\ h_j(x)=0\ (1\leq j\leq q)\}
+\]
+とする．$C$ 上で $f$ を最小化する問題を制約付き最小化問題という．$x\in C$ に対し $I(x)=\{i:g_i(x)=0\}$ を活性不等式の添字集合とする．Lagrange函数を
+\[
+L(x,\lambda,\nu)=f(x)+\sum_{i=1}^m\lambda_i g_i(x)+\sum_{j=1}^q\nu_j h_j(x)
+\]
+と定める．局所最小点は相対位相に関して定義する．
+\end{defn}
+% genron:end K-002078
+
+% genron:begin K-002079
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001013
+% genron:use K-001014
+% genron:use K-000633
+% genron:use K-000637
+\begin{prop}[正則な等式制約の局所座標]
+$H:U\to\mathbb R^k$ を $C^1$ 級とし $DH(a)$ が全射であるとする．$a$ の近傍には $C^1$ 級座標 $(z,w)\in\mathbb R^{n-k}\times\mathbb R^k$ が存在し，$a$ は原点に対応し，$w=H(x)-H(a)$ が成立する．従って $H(x)=H(a)$ 上を通る $C^1$ 級曲線の $a$ における速度全体は $\ker DH(a)$ に等しい．
+\end{prop}
+\begin{proof}
+$E=\ker DH(a)$ とし，補空間 $F$ を選ぶ．$DH(a)|_F:F\to\mathbb R^k$ は線形同型である．$x=a+z+y$ と書き，方程式 $H(a+z+y)-H(a)=w$ に \GenronRef{K-001013} を適用すると $y=\psi(z,w)$ が局所的に一意かつ $C^1$ 級に定まる．写像 $(z,w)\mapsto a+z+\psi(z,w)$ と $x\mapsto(\operatorname{pr}_E(x-a),H(x)-H(a))$ は十分小さい近傍で互いに逆となる．$E,F$ は基底を選んで Euclid 空間と同一視する．曲線の速度が核に属することは連鎖律から従う．逆に $v\in E$ に対し $x(t)=a+tv+\psi(tv,0)$ と置くと $D_z\psi(0,0)=0$ なので $x'(0)=v$ である．$k=0$ の場合は座標の平行移動だけでよい．
+\end{proof}
+% genron:end K-002079
+
+% genron:begin K-002080
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002079
+% genron:use K-001966
+% genron:use K-000631
+% genron:use K-000633
+\begin{prop}[Lagrangeの未定乗数法]
+等式制約 $h=(h_1,\ldots,h_q)=0$ のもとで $a$ が $f$ の局所最小点又は局所最大点であり，$Dh(a)$ が全射なら，一意の $\nu\in\mathbb R^q$ が存在して
+\[
+Df(a)+\sum_{j=1}^q\nu_j Dh_j(a)=0
+\]
+となる．
+\end{prop}
+\begin{proof}
+\GenronRef{K-002079} により任意の $v\in\ker Dh(a)$ は制約集合内の曲線の速度として実現できる．極値条件と連鎖律から $Df(a)v=0$ となる．従って $Df(a)$ は $Dh(a)$ を通じて $\mathbb R^q$ 上の線形汎函数に一意に分解する．具体的には $Dh(a)v=y$ を満たす $v$ を選び $\ell(y)=Df(a)v$ と置くと，核上で消えるため良定義である．$\ell$ の標準座標表示の係数の負を $\nu_j$ とすればよい．
+\end{proof}
+% genron:end K-002080
+
+% genron:begin K-002081
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002078
+\begin{defn}[一次独立制約想定とKKT条件]
+実行可能点 $a$ において $(Dh_j(a))_{j=1}^q$ と $(Dg_i(a))_{i\in I(a)}$ が合わせて一次独立であるとき，一次独立制約想定（LICQ）が成立するという．$(a,\lambda,\nu)$ が Karush--Kuhn--Tucker 条件（KKT条件）を満たすとは，
+\[
+a\in C,\quad D_xL(a,\lambda,\nu)=0,\quad
+\lambda_i\geq0,\quad \lambda_i g_i(a)=0
+\]
+が全ての $i$ について成立することをいう．等式制約の乗数 $\nu_j$ に符号制限はない．
+\end{defn}
+% genron:end K-002081
+
+% genron:begin K-002082
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002079
+% genron:use K-002081
+% genron:use K-001966
+\begin{prop}[KKT条件の必要性（LICQ）]
+$a$ が制約付き最小化問題の局所最小点であり，$a$ において LICQ が成立するならば，一意の乗数 $(\lambda,\nu)$ が存在して KKT条件を満たす．
+\end{prop}
+\begin{proof}
+活性不等式の添字を $i_1,\ldots,i_r$ とし，
+$H=(h_1,\ldots,h_q,g_{i_1},\ldots,g_{i_r})$ と置く．LICQ により $DH(a)$ は全射である．\GenronRef{K-002079} の局所座標を $(z,u,v)$ とし，$u=h(x)$，$v=(g_{i_1}(x),\ldots,g_{i_r}(x))$ と書く．非活性不等式は連続性により近傍で厳密に負であるから，実行可能集合はこの座標において $u=0,\ v_i\leq0$ に一致する．座標の逆写像を $\chi$ とし $\tilde f=f\circ\chi$ と置く．原点での局所最小性より $D_z\tilde f(0)=0$，かつ各 $v_i$ の負方向への片側微分から $\partial_{v_i}\tilde f(0)\leq0$ である．
+$\nu_j=-\partial_{u_j}\tilde f(0)$，$\lambda_{i_l}=-\partial_{v_l}\tilde f(0)$ とし，非活性添字では $\lambda_i=0$ とする．座標変換の微分が可逆であることと連鎖律から $D_xL=0$ が従い，残りの条件も定義から成立する．一意性は非活性乗数が零であることと LICQ による．
+\end{proof}
+% genron:end K-002082
+
+% genron:begin K-002083
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002081
+% genron:use K-001967
+% genron:use K-001790
+\begin{prop}[凸問題におけるKKT条件の十分性]
+$U$ が凸であり，$f,g_i$ が凸函数，$h_j$ がアフィン函数であるとする．実行可能点 $a$ と乗数が KKT条件を満たせば $a$ は $C$ 上の大域的最小点である．さらに $f$ が狭義凸なら最小点は一意である．
+\end{prop}
+\begin{proof}
+$\lambda_i\geq0$ なので $x\mapsto L(x,\lambda,\nu)$ は凸である．停留条件と \GenronRef{K-001967} により任意の $x\in U$ に対して $L(x,\lambda,\nu)\geq L(a,\lambda,\nu)$ である．相補性及び等式制約により $L(a,\lambda,\nu)=f(a)$ であり，実行可能な $x$ では $L(x,\lambda,\nu)\leq f(x)$ である．従って $f(x)\geq f(a)$ となる．$C$ は凸集合であるから，異なる二つの最小点があればその中点での狭義凸性に反する．
+\end{proof}
+% genron:end K-002083
+
+% genron:begin K-002084
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002081
+% genron:use K-001871
+% genron:use K-001790
+% genron:use K-000634
+% genron:use K-001966
+\begin{prop}[Slater条件のもとでの凸KKT必要性]
+$U\subset\mathbb R^n$ は開凸集合，$f,g_i$ は $C^1$ 級凸函数，$h(x)=Ax-b$ はアフィン写像とする．ある $\bar x\in U$ が $h(\bar x)=0$ かつ全ての $g_i(\bar x)<0$ を満たすとする（Slater条件）．このとき大域的最小点 $a\in C$ が存在すれば，KKT乗数が存在する．
+\end{prop}
+\begin{proof}
+まず $V=U\cap\{h=0\}$ とし，$\mathbb R^{m+1}$ の開凸集合
+\[
+D=\{(r,t):\exists x\in V,\ g_i(x)<r_i\ (\forall i),\ f(x)-f(a)<t\}
+\]
+を考える．これは開直方体状の上方集合の和集合なので開であり，凸性は $f,g_i$ の凸性から従う．最小性により $0\notin D$ である．\GenronRef{K-001871} により非零線形汎函数 $(\lambda,\alpha)$ が存在し，$\lambda\cdot r+\alpha t\geq0$ が全ての $(r,t)\in D$ で成立する．各座標を任意に増やせることから $\lambda_i,\alpha\geq0$ である．$r\downarrow g(x),t\downarrow f(x)-f(a)$ として
+$\lambda\cdot g(x)+\alpha(f(x)-f(a))\geq0$ を得る．$\alpha=0$ なら非零 $\lambda\geq0$ と Slater点 $\bar x$ によって矛盾するので $\alpha>0$ であり，$\alpha=1$ となるよう規格化する．$x=a$ を代入すると $\lambda\cdot g(a)=0$ で，各項が非正なので相補性を得る．従って $a$ は $V$ 上で $f+\sum_i\lambda_i g_i$ の最小点である．任意の $v\in\ker A$ に対して $a+tv\in V$ が小さい両符号の $t$ で成立するので，その微分は核上で零である．この線形汎函数は $\operatorname{im}A$ 上の線形汎函数に分解し，基底の延長により $\mathbb R^q$ 上へ延長できる．その係数の負を $\nu$ とすれば停留条件が得られる．$A$ の全射性は必要ない．
+\end{proof}
+% genron:end K-002084
+
+% genron:begin K-002085
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002080
+% genron:use K-000850
+% genron:use K-000889
+\begin{example}[球面上の線形函数の極値]
+$c\in\mathbb R^n\setminus\{0\}$，$R>0$ とする．$\|x\|^2=R^2$ のもとで $c\cdot x$ の最大値と最小値を求めよ．
+\end{example}
+\begin{proof}
+球面はコンパクトであるから極値が存在する．$h(x)=\|x\|^2-R^2$ とすると $Dh(x)=2x^{\mathsf T}$ は球面上で非零である．\GenronRef{K-002080} より $c+2\nu x=0$ であり，制約を代入すると候補は $x=\pm Rc/\|c\|$ の二点だけである．その函数値は $\pm R\|c\|$ であるから，最大値は $R\|c\|$，最小値は $-R\|c\|$ となる．
+\end{proof}
+% genron:end K-002085
+
+% genron:begin K-002086
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002081
+% genron:use K-002083
+\begin{example}[非負制約下の二次最小化]
+$x,y\geq0,\ x+y\geq1$ のもとで $x^2+2y^2$ を最小化せよ．
+\end{example}
+\begin{proof}
+$g_1=-x,\ g_2=-y,\ g_3=1-x-y$ と置く．候補 $(x,y)=(2/3,1/3)$ では $g_1,g_2<0,\ g_3=0$ であり，$\lambda_1=\lambda_2=0,\lambda_3=4/3$ と取ると停留条件 $(2x,4y)-\lambda_3(1,1)=0$ を満たす．実行可能性，乗数の非負性，相補性も成立する．目的函数は狭義凸，制約函数はアフィンなので \GenronRef{K-002083} によりこれは唯一の大域的最小点であり，最小値は $2/3$ である．
+\end{proof}
+% genron:end K-002086
+
+% genron:begin K-002087
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002080
+% genron:use K-002081
+% genron:use K-002084
+\begin{example}[制約想定を欠くときの乗数の不存在]
+実直線上で $f(x)=x$ を $h(x)=x^2=0$ のもとで最小化する問題は唯一の実行可能点 $0$ を最小点に持つが，Lagrange乗数は存在しない．同じことは不等式 $g(x)=x^2\leq0$ に置き換えても成立する．
+\end{example}
+\begin{proof}
+いずれの場合も実行可能集合は $\{0\}$ である．$Df(0)=1$，$Dh(0)=Dg(0)=0$ なので，停留条件は乗数の値によらず $1=0$ を要求する．等式の場合は全射性が，不等式の場合は LICQ と Slater条件が成立しない．この例は凸問題であっても KKT条件の必要性には追加仮定が必要であることを示す．
+\end{proof}
+% genron:end K-002087
+

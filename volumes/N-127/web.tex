@@ -1,6 +1,9 @@
 % Web専用初稿．独立査読・文献該当箇所照合未了．
 \section{指標と直交関係}
 % genron:begin K-001656
+% genron:use K-000701
+% genron:use K-001775
+% genron:use K-001305
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -11,11 +14,11 @@
 % genron:use K-000024
 % genron:use K-001304
 % genron:use K-000716
-\begin{prop}[Schurの補題]
+\begin{prop}[Schurの補題（複素有限次元版）]
 複素数体上の有限次元既約表現 $V,W$ の間の非零表現準同型は同型である．また $\operatorname{End}_G(V)=\mathbb C\,1_V$ である．
 \end{prop}
 \begin{proof}
-準同型の核と像は不変部分空間であるから，非零なら核は零，像は全体である．自己準同型 $T$ は複素数体上で固有値 $\lambda$ を持つ．$T-\lambda 1$ は非自明な核を持つ表現準同型であるから零である．
+前半は \GenronRef{K-001305} による．既約表現 $V$ は零でないから，自己準同型 $T$ の特性多項式は正次数である．\GenronRef{K-001775} により複素数の根 $\lambda$ が存在し，\GenronRef{K-000701} により $\lambda$ は固有値である．$T-\lambda 1$ は非自明な核を持つ表現準同型なので，前半から零である．逆にスカラー倍の恒等写像は表現自己準同型である．
 \end{proof}
 % genron:end K-001656
 % genron:begin K-001657
