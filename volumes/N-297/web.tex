@@ -1,0 +1,145 @@
+% Web専用初稿．独立査読・文献本文照合・正式CLI検査未了．
+\section{確率測度の変換}
+有限時間区間における同値な測度の変換を論じる．一般の局所可積分係数に対する指数過程は真のマルチンゲールとは限らないため，以下では有界連続適合係数に限定する．複素確率変数の期待値は実部と虚部に分けて定義する．
+
+% genron:begin K-002699
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000917
+\begin{defn}[確率測度の密度変換]
+確率空間 $(\Omega,\mathcal F,P)$ 上の非負可測函数 $Z$ が $\mathbb E_P Z=1$ を満たすとき，$Q(A)=\int_A Z\,dP$ により確率測度 $Q$ を定める．このとき $Q\ll P$ であり，$Z=dQ/dP$ である．さらに $Z>0$ が $P$ ほとんど確実に成立するとき $P,Q$ は互いに絶対連続である．
+\end{defn}
+% genron:end K-002699
+
+% genron:begin K-002700
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002699
+% genron:use K-001832
+% genron:use K-001833
+% genron:use K-001834
+% genron:use K-000784
+\begin{prop}[密度変換と条件付き期待値]
+$Z>0$ が前定義を満たし，$\mathcal G\subseteq\mathcal F$ を部分 $\sigma$-加法族とする．$X$ が $Q$ 可積分なら
+\[
+\mathbb E_Q[X\mid\mathcal G]=
+\frac{\mathbb E_P[ZX\mid\mathcal G]}{\mathbb E_P[Z\mid\mathcal G]}
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+$D=\mathbb E_P[Z\mid\mathcal G]$ と置く．$\{D=0\}$ 上の $Z$ の積分は零であるから $D>0$ がほとんど確実に成立する．任意の非負 $\mathcal G$ 可測函数 $g$ について $\int gZ\,dP=\int gD\,dP$ が単純函数近似から従う．右辺の商を $Y$ とすると $\mathbb E_Q|Y|=\mathbb E_P|\mathbb E_P[ZX\mid\mathcal G]|\le\mathbb E_P[Z|X|]<\infty$ である．任意の $A\in\mathcal G$ について $\int_A Y\,dQ=\int_A YD\,dP=\int_A ZX\,dP=\int_A X\,dQ$ であるから結論を得る．
+\end{proof}
+% genron:end K-002700
+
+% genron:begin K-002701
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002598
+% genron:use K-002603
+% genron:use K-002604
+% genron:use K-002605
+\begin{defn}[確率指数過程]
+$B$ をフィルトレーションに関する Brown 運動とし，$\theta$ を共通の定数 $C$ により $|\theta_t|\le C$ と評価される連続適合実過程とする．有限区間 $[0,T]$ 上で
+\[
+Z_t=\exp\left(-\int_0^t\theta_r\,dB_r-\frac12\int_0^t\theta_r^2\,dr\right)
+\]
+と定める．確率積分には連続修正を用いる．この過程をここでは確率指数過程という．
+\end{defn}
+% genron:end K-002701
+
+% genron:begin K-002702
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002701
+% genron:use K-002600
+% genron:use K-001837
+% genron:use K-002536
+% genron:use K-002668
+\begin{prop}[有界係数の指数マルチンゲール]
+前定義の $Z$ は正の二乗可積分マルチンゲールであり，$\mathbb E_P Z_t=1$，$\mathbb E_P Z_t^2\le e^{C^2t}$ が成立する．
+\end{prop}
+\begin{proof}
+まず決定的分割上の単純適合係数 $\theta_r=\xi_i$ ($t_i<r\le t_{i+1}$) について考える．$\xi_i$ は $\mathcal F_{t_i}$ 可測で $|\xi_i|\le C$ とする．Brown 増分の独立性と正規分布の指数積率から
+\[
+\mathbb E_P[e^{-\xi_i\Delta B_i-\xi_i^2h_i/2}\mid\mathcal F_{t_i}]=1
+\]
+である．ここで $h_i=t_{i+1}-t_i$ である．二乗の条件付き期待値は $e^{\xi_i^2h_i}\le e^{C^2h_i}$ となる．時刻 $s,t$ を分割に追加し，塔の性質を繰り返せばマルチンゲール性と二乗評価を得る．連続適合係数について左端値で近似した単純過程 $\theta^{(n)}$ は直積測度に関して二乗平均収束する．Itô等距離により積分は各時刻で二乗平均収束し，二乗の時間積分も支配収束により収束する．従って $Z_t^{(n)}\to Z_t$ は確率収束であり，一様な二乗評価から一乗平均収束する（尾部を $R^{-1}\sup_n\mathbb E|Z_t^{(n)}|^2$ で評価し，有界部分で確率収束を用いる）．Fatouの補題により二乗評価が残り，条件付き期待値の一乗連続性によりマルチンゲール性も残る．
+\end{proof}
+% genron:end K-002702
+
+% genron:begin K-002703
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002702
+% genron:use K-002700
+% genron:use K-002598
+% genron:use K-002393
+% genron:use K-002395
+\begin{prop}[Girsanovの定理（有界連続係数の場合）]
+前定義の $\theta,Z$ に対し $dQ=Z_T\,dP$ を $\mathcal F_T$ 上で定める．このとき $Q$ は $P$ と同値であり，
+\[
+W_t=B_t+\int_0^t\theta_r\,dr
+\]
+は $Q$ の下で同じフィルトレーションに関する標準 Brown 運動である．
+\end{prop}
+\begin{proof}
+前命題より密度は正で期待値は $1$ である．任意の $s<t$ と $\lambda\in\mathbb R$ について
+\[
+\mathbb E_P[Z_t e^{i\lambda(W_t-W_s)}\mid\mathcal F_s]
+=Z_s e^{-\lambda^2(t-s)/2}
+\]
+を示す．まず単純適合係数とし，分割に $s,t$ を加える．各小区間において正規増分 $G$（分散 $h$）と左端可測な係数 $a$ に対して
+\[
+\mathbb E_P[e^{-aG-a^2h/2+i\lambda(G+ah)}\mid\mathcal F_{\rm left}]
+=e^{-\lambda^2h/2}
+\]
+である．これは正規密度の平方完成で，指数重み付きの $G+ah$ が中心正規分布になることから従う．塔の性質により全区間の式を得る．一般の連続係数では前命題の近似によって $Z_t^{(n)}\to Z_t$ は一乗平均収束し，$W_t^{(n)}-W_s^{(n)}$ は確率収束する．指数因子は絶対値 $1$ であるため，積も一乗平均収束する（固定した可積分函数 $Z_t$ を切断して評価する）．従って等式は極限でも成立する．$A\in\mathcal F_s$ についてこの等式を積分し，密度のマルチンゲール性を用いると
+\[
+\mathbb E_Q[\mathbf1_A e^{i\lambda(W_t-W_s)}]=Q(A)e^{-\lambda^2(t-s)/2}.
+\]
+$Q(A)>0$ なら $A$ に制限して正規化した確率測度の下での増分の特性函数が中心正規分布のものに一致する．特性函数の一意性により増分は $N(0,t-s)$ に従い $\mathcal F_s$ と独立である．$Q(A)=0$ の場合の独立性は自明である．経路の連続性，適合性，初期値零は保たれるので結論を得る．
+\end{proof}
+% genron:end K-002703
+
+% genron:begin K-002704
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002703
+\begin{prop}[一定の漂移の除去]
+$X_t=x+\mu t+\sigma B_t$ ($\sigma\ne0$) とし，$\theta=\mu/\sigma$ と置く．$dQ=\exp(-\theta B_T-\theta^2T/2)dP$ の下では $X_t=x+\sigma W_t$ となる．
+\end{prop}
+\begin{proof}
+前命題により $W_t=B_t+\theta t$ は $Q$ に関する Brown 運動である．代入すれば表示を得る．特に $X$ は $Q$ の下でマルチンゲールとなるが，$\mu\ne0$ なら $P$ の下ではそうではない．測度を変えることと経路そのものを変更することは区別される．
+\end{proof}
+% genron:end K-002704
