@@ -1,0 +1,185 @@
+% 2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．
+% 接続形式と外微分による曲率の記述．Bianchi恒等式は計算により証明する．
+\section{曲率と捩率}
+
+% genron:begin K-002442
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002289
+% genron:use K-002171
+\begin{defn}[接続の曲率]
+ベクトル束 $E\to M$ の接続 $\nabla$ に対し
+\[
+R(X,Y)s=\nabla_X\nabla_Ys-\nabla_Y\nabla_Xs-\nabla_{[X,Y]}s
+\]
+を曲率と呼ぶ．ここで $X,Y$ は滑らかなベクトル場，$s$ は滑らかな切断である．
+\end{defn}
+% genron:end K-002442
+
+% genron:begin K-002443
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002442
+% genron:use K-002289
+% genron:use K-002173
+% genron:use K-002290
+\begin{prop}[曲率のテンソル性]
+$R(X,Y)s$ は $X,Y,s$ に関し $C^\infty(M)$ 線形であり，$R(Y,X)=-R(X,Y)$ である．従って曲率は各点で $T_pM\times T_pM\to\operatorname{End}(E_p)$ なる交代双線形写像を定める滑らかな束値二形式である．
+\end{prop}
+\begin{proof}
+$[fX,Y]=f[X,Y]-(Yf)X$ と接続の積の法則を代入すれば，$R(fX,Y)s=fR(X,Y)s$ となる．交代性から第二変数も同様である．$R(X,Y)(fs)$ を展開すると $Xs,Ys$ に由来する混合項が相殺し，函数の二階微分に関する項は $(X(Yf)-Y(Xf)-[X,Y]f)s=0$ となる．従って第三変数も線形である．局所枠における係数の滑らかさと，局所切断の係数表示から点ごとの主張を得る．
+\end{proof}
+% genron:end K-002443
+
+% genron:begin K-002444
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002442
+% genron:use K-002443
+% genron:use K-002291
+% genron:use K-002292
+% genron:use K-002363
+% genron:use K-002181
+\begin{prop}[曲率形式の局所表示]
+局所枠における接続形式を $A$ とし，行列値形式の積を $(A\wedge B)_{ij}=\sum_k A_{ik}\wedge B_{kj}$ と定める．曲率形式 $F$ は
+\[
+F=dA+A\wedge A
+\]
+である．すなわち $s=eu$ に対して $R(X,Y)s=eF(X,Y)u$ が成立する．
+\end{prop}
+\begin{proof}
+$\nabla_Xs=e(Xu+A(X)u)$ を二度適用して反対称化する．$u$ の二階微分項は括弧の定義により相殺し，一階微分項も相殺する．残る係数は
+\[
+X(A(Y))-Y(A(X))-A([X,Y])+A(X)A(Y)-A(Y)A(X).
+\]
+前半は \GenronRef{K-002363} から $dA(X,Y)$，後半は外積の定義から $(A\wedge A)(X,Y)$ である．
+\end{proof}
+% genron:end K-002444
+
+% genron:begin K-002445
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002444
+% genron:use K-002362
+\begin{prop}[第二Bianchi恒等式]
+任意の局所枠における曲率形式 $F$ と接続形式 $A$ に対して
+\[
+dF+A\wedge F-F\wedge A=0
+\]
+が成り立つ．
+\end{prop}
+\begin{proof}
+外微分を行列の各成分に施す．次数付き積の法則と $d^2=0$ によって $dF=dA\wedge A-A\wedge dA$ となる．一方，$A\wedge F-F\wedge A=A\wedge dA-dA\wedge A$ であり，三重積は結合則によって相殺する．両式を加えればよい．
+\end{proof}
+% genron:end K-002445
+
+% genron:begin K-002446
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002289
+% genron:use K-002171
+\begin{defn}[線形接続の捩率]
+$E=TM$ の線形接続に対し
+\[
+T(X,Y)=\nabla_XY-\nabla_YX-[X,Y]
+\]
+を捩率という．
+\end{defn}
+% genron:end K-002446
+
+% genron:begin K-002447
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002446
+% genron:use K-002173
+% genron:use K-002172
+% genron:use K-002296
+\begin{prop}[捩率のテンソル性と座標表示]
+捩率は $C^\infty(M)$ 双線形かつ交代的である．座標枠に対して
+\[
+T(\partial_i,\partial_j)=\sum_k(\Gamma^k_{ij}-\Gamma^k_{ji})\partial_k
+\]
+となる．従って捩率が零であることと全ての座標で $\Gamma^k_{ij}=\Gamma^k_{ji}$ であることは同値である．
+\end{prop}
+\begin{proof}
+接続の二つの積の法則と Lie 括弧の積の法則を代入すると $T(fX,Y)=fT(X,Y)$ となる．交代性から第二変数も線形である．座標枠では $[\partial_i,\partial_j]=0$ であるから Christoffel 記号の定義を代入すれば表示を得る．点ごとの双線形性から最後の同値が従う．
+\end{proof}
+% genron:end K-002447
+
+% genron:begin K-002448
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002442
+% genron:use K-002446
+% genron:use K-002173
+\begin{prop}[捩率零の接続に対する第一Bianchi恒等式]
+線形接続の捩率が零ならば
+\[
+R(X,Y)Z+R(Y,Z)X+R(Z,X)Y=0
+\]
+である．
+\end{prop}
+\begin{proof}
+左辺を展開して循環和を $\sum_{\mathrm{cyc}}$ と記すと
+\[
+\sum_{\mathrm{cyc}}\{\nabla_X(\nabla_YZ-\nabla_ZY)-\nabla_{[X,Y]}Z\}
+=\sum_{\mathrm{cyc}}\{\nabla_X[Y,Z]-\nabla_{[Y,Z]}X\}.
+\]
+捩率零の等式を再び適用すれば右辺は $\sum_{\mathrm{cyc}}[X,[Y,Z]]$ であり，Jacobi の恒等式から零である．
+\end{proof}
+% genron:end K-002448
+
+% genron:begin K-002449
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002444
+% genron:use K-002447
+% genron:use K-002292
+\begin{example}[平坦だが捩率を持つ接続]
+$\mathbb R^2$ の座標枠に対し $\nabla_{\partial_x}\partial_y=\partial_y$ とし，他の三つの座標枠の共変微分を零とする線形接続は $R=0$ であるが $T(\partial_x,\partial_y)=\partial_y$ である．
+\end{example}
+\begin{proof}
+接続形式は $A=\operatorname{diag}(0,dx)$ となる．$dA=0$ かつ $A\wedge A=0$ なので曲率は零である．捩率は座標枠での表示から直ちに得られる．従って曲率零と捩率零は異なる条件である．
+\end{proof}
+% genron:end K-002449
+
