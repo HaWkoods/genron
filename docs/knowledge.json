@@ -82262,6 +82262,201 @@
       "status": "draft",
       "source": "volumes/N-313/web.tex",
       "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002686",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "社会システムの状態と政策",
+      "statement": "有限個の主体の状態を $x_t\\in X\\subseteq\\mathbb R^n$，政策を $u_t\\in U$，外生変数を $w_t\\in W$ とする．状態更新 $x_{t+1}=F(x_t,u_t,w_t)$ と観測 $y_t=H(x_t)$ を指定する．ここで $F:X\\times U\\times W\\to X$，$H:X\\to Y$ である．政策とは利用可能な観測履歴から許容される $u_t$ を選ぶ規則である．",
+      "assumptions": [],
+      "position": [
+        344,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002624",
+        "K-002414"
+      ],
+      "status": "draft",
+      "source": "volumes/N-344/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002687",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "社会的相互作用と平均の保存",
+      "statement": "$n\\ge1$ とし，非負の $n$ 次正方行列 $P=(p_{ij})$ の各行和が $1$ であるとする．$x_{t+1}=Px_t$ において最小成分は非減少，最大成分は非増加である．さらに各列和も $1$ なら算術平均は保存される．",
+      "assumptions": [],
+      "position": [
+        344,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001877"
+      ],
+      "status": "draft",
+      "source": "volumes/N-344/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002688",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正の相互作用による合意",
+      "statement": "上の行確率行列 $P$ の全成分が $\\alpha>0$ 以上なら，任意の初期状態について $x_t$ の全成分は同一の実数に収束する．列和も $1$ なら極限は初期平均である．",
+      "assumptions": [],
+      "position": [
+        344,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002687",
+        "K-001877"
+      ],
+      "status": "draft",
+      "source": "volumes/N-344/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002689",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "合意と平均保存の相違",
+      "statement": "$P=\\begin{pmatrix}3/4&1/4\\\\3/4&1/4\\end{pmatrix}$，$x_0=(0,1)^{\\mathsf T}$ とすると $x_t=(1/4,1/4)^{\\mathsf T}$ ($t\\ge1$) である．合意は初期平均 $1/2$ の保存を意味しない．",
+      "assumptions": [],
+      "position": [
+        344,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002688"
+      ],
+      "status": "draft",
+      "source": "volumes/N-344/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002690",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "資源配分と社会的評価",
+      "statement": "$B>0$，$a,b>0$ とする．$0\\le x\\le B$ の下で損失 $L(x)=ax^2+b(B-x)^2$ を最小化する配分は $x=bB/(a+b)$ である．一方，最大負担 $\\max\\{x,B-x\\}$ を最小化する配分は $B/2$ である．",
+      "assumptions": [],
+      "position": [
+        344,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002414",
+        "K-002417"
+      ],
+      "status": "draft",
+      "source": "volumes/N-344/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002691",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "政策効果の観測による非識別性",
+      "statement": "政策 $u\\in\\{0,1\\}$ と観測値 $y$ の二つの模型 $y=u$ および $y=z$ を考える．観測時には外生変数 $z\\in\\{0,1\\}$ に従って $u=z$ が選ばれるとする．両模型は同一の観測分布を与えるが，$z$ を固定して政策のみを変更したときの効果は異なる．",
+      "assumptions": [],
+      "position": [
+        344,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002274",
+        "K-002288",
+        "K-002629"
+      ],
+      "status": "draft",
+      "source": "volumes/N-344/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002692",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "政策評価の模型誤差",
+      "statement": "非空の有限政策集合 $C$ 上で真の期待損失 $L$ と模型による期待損失 $\\widehat L$ が有限であり，$|L(u)-\\widehat L(u)|\\le\\epsilon$ ($u\\in C$) とする．模型の最適政策 $\\widehat u$ の真の損失は $\\min_C L+2\\epsilon$ 以下である．",
+      "assumptions": [],
+      "position": [
+        344,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002416",
+        "K-002691"
+      ],
+      "status": "draft",
+      "source": "volumes/N-344/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
     }
   ],
   "notes": [
@@ -88017,7 +88212,7 @@
       "number": 344,
       "title": "社会システムの数理",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         340,
         341,
@@ -88028,7 +88223,9 @@
         "社会現象のモデル化・評価・限界"
       ],
       "treatise": "T-50",
-      "display_index": 6
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 345,
