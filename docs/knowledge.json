@@ -81036,6 +81036,268 @@
       "status": "draft",
       "source": "volumes/N-244/web.tex",
       "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002644",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "一様楕円型の発散形作用素",
+      "statement": "有界開集合 $\\Omega\\subset\\mathbb R^n$ 上で実係数行列 $A=(a_{ij})\\in L^\\infty(\\Omega;\\mathbb R^{n\\times n})$ と $c\\in L^\\infty(\\Omega)$ を取り，ある $\\lambda>0$ に対してほとんど至る所で全ての $\\xi\\in\\mathbb R^n$ について $\\xi^{\\mathsf T}A(x)\\xi\\ge\\lambda|\\xi|^2$ とする．このとき\n\\[\nLu=-\\operatorname{div}(A\\nabla u)+cu\n\\]\nを一様楕円型の発散形作用素という．$u\\in H^1(\\Omega)$ に対して右辺は分布として定義する．",
+      "assumptions": [],
+      "position": [
+        282,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002507",
+        "K-002508",
+        "K-002596"
+      ],
+      "status": "draft",
+      "source": "volumes/N-282/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002645",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "楕円型Dirichlet問題の弱解",
+      "statement": "前定義の係数と $f\\in L^2(\\Omega)$ に対し，\n\\[\na(u,v)=\\int_\\Omega ((A\\nabla u)\\cdot\\nabla v+cuv)\\,dx\n\\]\nと置く．$u\\in H_0^1(\\Omega)$ が全ての $v\\in H_0^1(\\Omega)$ に対して $a(u,v)=\\int_\\Omega fv\\,dx$ を満たすとき，零境界値Dirichlet問題 $Lu=f$ の弱解という．",
+      "assumptions": [],
+      "position": [
+        282,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002644",
+        "K-002512",
+        "K-002594"
+      ],
+      "status": "draft",
+      "source": "volumes/N-282/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002646",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "楕円型Dirichlet問題の存在一意性",
+      "statement": "前定義の条件に加えて $c\\ge0$ がほとんど至る所で成立するならば，弱解はただ一つ存在する．さらに\n\\[\n\\|\\nabla u\\|_2\\le \\lambda^{-1}C_\\Omega\\|f\\|_2\n\\]\nが成立する．ここで $C_\\Omega$ は零境界値空間のPoincaré不等式の定数である．",
+      "assumptions": [],
+      "position": [
+        282,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002645",
+        "K-002591",
+        "K-002593",
+        "K-002509"
+      ],
+      "status": "draft",
+      "source": "volumes/N-282/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002647",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "非斉次Dirichlet問題",
+      "statement": "同じ仮定の下で $g\\in H^1(\\Omega)$ を指定すると，$u-g\\in H_0^1(\\Omega)$ かつ $a(u,v)=\\int_\\Omega fv$（全ての $v\\in H_0^1(\\Omega)$）を満たす $u\\in H^1(\\Omega)$ がただ一つ存在する．解は $g$ の剰余類 $g+H_0^1(\\Omega)$ のみに依存する．",
+      "assumptions": [],
+      "position": [
+        282,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002646",
+        "K-002591",
+        "K-002512"
+      ],
+      "status": "draft",
+      "source": "volumes/N-282/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002648",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "対称楕円型作用素のDirichlet原理",
+      "statement": "さらに $A=A^{\\mathsf T}$ がほとんど至る所で成り立つならば，非斉次Dirichlet問題の解 $u$ は\n\\[\n\\mathcal E(z)=\\tfrac12a(z,z)-\\int_\\Omega fz\\,dx\n\\]\nを剰余類 $g+H_0^1(\\Omega)$ 上で最小にする唯一の元である．",
+      "assumptions": [],
+      "position": [
+        282,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002647",
+        "K-002593",
+        "K-002592"
+      ],
+      "status": "draft",
+      "source": "volumes/N-282/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002649",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "弱解の比較のための正部分",
+      "statement": "$v\\in H_0^1(\\Omega)$ ならば $v^+=\\max(v,0)\\in H_0^1(\\Omega)$ であり，$\\nabla v^+=\\mathbf1_{\\{v>0\\}}\\nabla v$ がほとんど至る所で成立する．",
+      "assumptions": [],
+      "position": [
+        282,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002512",
+        "K-002509",
+        "K-002507"
+      ],
+      "status": "draft",
+      "source": "volumes/N-282/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002650",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "零境界値問題の弱比較原理",
+      "statement": "$c\\ge0$ とし，同じ係数に対する零境界値問題の弱解 $u_1,u_2$ の右辺を $f_1,f_2\\in L^2(\\Omega)$ とする．$f_1\\le f_2$ がほとんど至る所で成立するならば $u_1\\le u_2$ がほとんど至る所で成立する．特に $f\\ge0$ なら解は非負である．",
+      "assumptions": [],
+      "position": [
+        282,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002649",
+        "K-002646",
+        "K-002593"
+      ],
+      "status": "draft",
+      "source": "volumes/N-282/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002651",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "楕円型解作用素のコンパクト性",
+      "statement": "$c\\ge0$ の仮定の下で，零境界値問題の解作用素 $S:L^2(\\Omega)\\to L^2(\\Omega)$，$Sf=u$ はコンパクトな線形作用素である．さらに $A$ が対称なら $S$ は自己共役かつ正である．",
+      "assumptions": [],
+      "position": [
+        282,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002646",
+        "K-002587",
+        "K-002593"
+      ],
+      "status": "draft",
+      "source": "volumes/N-282/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002652",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "球上のPoisson問題",
+      "statement": "半径 $r>0$ の原点中心の開球 $B_r\\subset\\mathbb R^n$ 上の零境界値問題 $-\\Delta u=1$ の弱解は\n\\[\nu(x)=\\frac{r^2-|x|^2}{2n}\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        282,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002512",
+        "K-002596",
+        "K-002595"
+      ],
+      "status": "draft",
+      "source": "volumes/N-282/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
     }
   ],
   "notes": [
@@ -85737,7 +85999,7 @@
       "number": 282,
       "title": "楕円型方程式",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         281,
         280
@@ -85746,7 +86008,9 @@
         "Poisson方程式・境界値・弱解"
       ],
       "treatise": "T-40",
-      "display_index": 6
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 283,

@@ -1,0 +1,198 @@
+% 2026-12-01 Web専用初稿．所蔵文献検索実施，本文照合・独立査読未了．
+\section{楕円型境界値問題}
+
+% genron:begin K-002644
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002507
+% genron:use K-002508
+% genron:use K-002596
+\begin{defn}[一様楕円型の発散形作用素]
+有界開集合 $\Omega\subset\mathbb R^n$ 上で実係数行列 $A=(a_{ij})\in L^\infty(\Omega;\mathbb R^{n\times n})$ と $c\in L^\infty(\Omega)$ を取り，ある $\lambda>0$ に対してほとんど至る所で全ての $\xi\in\mathbb R^n$ について $\xi^{\mathsf T}A(x)\xi\ge\lambda|\xi|^2$ とする．このとき
+\[
+Lu=-\operatorname{div}(A\nabla u)+cu
+\]
+を一様楕円型の発散形作用素という．$u\in H^1(\Omega)$ に対して右辺は分布として定義する．
+\end{defn}
+% genron:end K-002644
+
+% genron:begin K-002645
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002644
+% genron:use K-002512
+% genron:use K-002594
+\begin{defn}[楕円型Dirichlet問題の弱解]
+前定義の係数と $f\in L^2(\Omega)$ に対し，
+\[
+a(u,v)=\int_\Omega ((A\nabla u)\cdot\nabla v+cuv)\,dx
+\]
+と置く．$u\in H_0^1(\Omega)$ が全ての $v\in H_0^1(\Omega)$ に対して $a(u,v)=\int_\Omega fv\,dx$ を満たすとき，零境界値Dirichlet問題 $Lu=f$ の弱解という．
+\end{defn}
+% genron:end K-002645
+
+% genron:begin K-002646
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002645
+% genron:use K-002591
+% genron:use K-002593
+% genron:use K-002509
+\begin{prop}[楕円型Dirichlet問題の存在一意性]
+前定義の条件に加えて $c\ge0$ がほとんど至る所で成立するならば，弱解はただ一つ存在する．さらに
+\[
+\|\nabla u\|_2\le \lambda^{-1}C_\Omega\|f\|_2
+\]
+が成立する．ここで $C_\Omega$ は零境界値空間のPoincaré不等式の定数である．
+\end{prop}
+\begin{proof}
+Poincaré不等式により $H_0^1$ 上の勾配ノルムは通常の $H^1$ ノルムと同値であり，勾配の内積に関して実 Hilbert 空間となる．$M=\operatorname*{ess\,sup}_{x\in\Omega}\|A(x)\|_{\mathrm{op}}$ とすれば
+\[
+|a(u,v)|\le(M+C_\Omega^2\|c\|_\infty)\|\nabla u\|_2\|\nabla v\|_2,\qquad
+a(u,u)\ge\lambda\|\nabla u\|_2^2 .
+\]
+また $\ell(v)=\int fv$ は $|\ell(v)|\le C_\Omega\|f\|_2\|\nabla v\|_2$ を満たす．従って \GenronRef{K-002591} を適用できる．その評価から主張を得る．行列 $A$ の対称性は必要ない．
+\end{proof}
+% genron:end K-002646
+
+% genron:begin K-002647
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002646
+% genron:use K-002591
+% genron:use K-002512
+\begin{prop}[非斉次Dirichlet問題]
+同じ仮定の下で $g\in H^1(\Omega)$ を指定すると，$u-g\in H_0^1(\Omega)$ かつ $a(u,v)=\int_\Omega fv$（全ての $v\in H_0^1(\Omega)$）を満たす $u\in H^1(\Omega)$ がただ一つ存在する．解は $g$ の剰余類 $g+H_0^1(\Omega)$ のみに依存する．
+\end{prop}
+\begin{proof}
+$w=u-g$ と置くと $a(w,v)=\ell(v)-a(g,v)$ となる．右辺は勾配ノルムに関して連続線形汎函数である．実際 $|a(g,v)|\le(M\|\nabla g\|_2+C_\Omega\|c\|_\infty\|g\|_2)\|\nabla v\|_2$ である．Lax--Milgram の定理により $w$ が一意に定まる．$g$ を同じ剰余類の別の元に置き換えても $u$ が満たす条件は変化しない．この境界条件は剰余空間による定式化であって，一般の開集合上で点ごとの境界値を主張するものではない．
+\end{proof}
+% genron:end K-002647
+
+% genron:begin K-002648
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002647
+% genron:use K-002593
+% genron:use K-002592
+\begin{prop}[対称楕円型作用素のDirichlet原理]
+さらに $A=A^{\mathsf T}$ がほとんど至る所で成り立つならば，非斉次Dirichlet問題の解 $u$ は
+\[
+\mathcal E(z)=\tfrac12a(z,z)-\int_\Omega fz\,dx
+\]
+を剰余類 $g+H_0^1(\Omega)$ 上で最小にする唯一の元である．
+\end{prop}
+\begin{proof}
+任意の $v\in H_0^1$ に対し対称性と弱形式から $\mathcal E(u+v)-\mathcal E(u)=a(v,v)/2\ge\lambda\|\nabla v\|_2^2/2$ である．等号は Poincaré不等式により $v=0$ の場合に限る．逆に極小元において任意の $v$ に対する実変数函数 $t\mapsto\mathcal E(u+tv)$ の導函数が $t=0$ で零となるため，弱形式が従う．
+\end{proof}
+% genron:end K-002648
+
+% genron:begin K-002649
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002512
+% genron:use K-002509
+% genron:use K-002507
+\begin{prop}[弱解の比較のための正部分]
+$v\in H_0^1(\Omega)$ ならば $v^+=\max(v,0)\in H_0^1(\Omega)$ であり，$\nabla v^+=\mathbf1_{\{v>0\}}\nabla v$ がほとんど至る所で成立する．
+\end{prop}
+\begin{proof}
+滑らかな函数 $\rho_\epsilon:\mathbb R\to\mathbb R$ を $\rho_\epsilon(0)=0$，$0\le\rho_\epsilon'\le1$，$\rho_\epsilon'=0$ on $(-\infty,0]$，$\rho_\epsilon'=1$ on $[\epsilon,\infty)$ となるように取る．$v_j\in C_c^\infty(\Omega)$ を $H^1$ で $v$ に収束させる．固定した $\epsilon$ に対し $\rho_\epsilon(v_j)$ は滑らかでコンパクトな台を持つ．Lipschitz評価で函数は $L^2$ 収束し，部分列を取って $v_j\to v$ ほとんど至る所とすれば，勾配 $\rho_\epsilon'(v_j)\nabla v_j$ は $\rho_\epsilon'(v)\nabla v$ に $L^2$ 収束する（勾配差の項は一様有界性，残りは優収束による）．従って $\rho_\epsilon(v)\in H_0^1$ でこの勾配を持つ．$\epsilon\downarrow0$ とすると函数は $v^+$ へ，勾配は表示した勾配へそれぞれ優収束により $L^2$ 収束する．閉性から結論が従う．
+\end{proof}
+% genron:end K-002649
+
+% genron:begin K-002650
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002649
+% genron:use K-002646
+% genron:use K-002593
+\begin{prop}[零境界値問題の弱比較原理]
+$c\ge0$ とし，同じ係数に対する零境界値問題の弱解 $u_1,u_2$ の右辺を $f_1,f_2\in L^2(\Omega)$ とする．$f_1\le f_2$ がほとんど至る所で成立するならば $u_1\le u_2$ がほとんど至る所で成立する．特に $f\ge0$ なら解は非負である．
+\end{prop}
+\begin{proof}
+$w=u_1-u_2$ と置いて弱形式の差に試験函数 $w^+$ を代入する．正部分の勾配公式と $ww^+=(w^+)^2$ から
+\[
+\lambda\|\nabla w^+\|_2^2\le a(w,w^+)=\int_\Omega(f_1-f_2)w^+\,dx\le0 .
+\]
+Poincaré不等式により $w^+=0$ である．最後の主張は右辺零に対する解が零であることから従う．
+\end{proof}
+% genron:end K-002650
+
+% genron:begin K-002651
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002646
+% genron:use K-002587
+% genron:use K-002593
+\begin{prop}[楕円型解作用素のコンパクト性]
+$c\ge0$ の仮定の下で，零境界値問題の解作用素 $S:L^2(\Omega)\to L^2(\Omega)$，$Sf=u$ はコンパクトな線形作用素である．さらに $A$ が対称なら $S$ は自己共役かつ正である．
+\end{prop}
+\begin{proof}
+一意性から線形性が従う．存在一意性の評価と Poincaré不等式から $S$ は $L^2$ から $H_0^1$ への連続作用素である．\GenronRef{K-002587} により後者から $L^2$ への包含はコンパクトなので結論を得る．対称の場合，$u=Sf$，$v=Sh$ と置けば $(f,Sh)=a(u,v)=a(v,u)=(Sf,h)$ である．また $(f,Sf)=a(u,u)\ge0$ である．
+\end{proof}
+% genron:end K-002651
+
+% genron:begin K-002652
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002512
+% genron:use K-002596
+% genron:use K-002595
+\begin{example}[球上のPoisson問題]
+半径 $r>0$ の原点中心の開球 $B_r\subset\mathbb R^n$ 上の零境界値問題 $-\Delta u=1$ の弱解は
+\[
+u(x)=\frac{r^2-|x|^2}{2n}
+\]
+である．
+\end{example}
+\begin{proof}
+直接微分すれば $-\Delta u=1$ である．$u\in H_0^1(B_r)$ を確認するため，境界からの距離が $\epsilon$ 以下で零，$2\epsilon$ 以上で一となり勾配が $C/\epsilon$ 以下の滑らかな放射状切断函数 $\eta_\epsilon$ を取る（原点近傍では一定とする）．$u\eta_\epsilon\in C_c^\infty(B_r)$ であり，境界層上 $|u|\le C'\epsilon$，$|\nabla u|\le C'$ であるため $u-u\eta_\epsilon$ とその勾配の $L^2$ ノルムは境界層の測度が零に収束することから零に収束する．従って零境界値空間に属する．分布方程式と弱形式の同値性及び一意性から主張を得る．
+\end{proof}
+% genron:end K-002652
+
