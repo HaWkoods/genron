@@ -61988,6 +61988,268 @@
       "status": "draft",
       "source": "volumes/N-226/web.tex",
       "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002017",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "はめ込みと沈め込み",
+      "statement": "滑らかな写像 $f:M\\to N$ が各点 $p$ で単射な接写像 $df_p$ を持つとき，はめ込みという．各点で $df_p$ が全射であるとき，沈め込みという．",
+      "assumptions": [],
+      "position": [
+        230,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001955"
+      ],
+      "status": "draft",
+      "source": "volumes/N-230/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002018",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "はめ込みと沈め込みの局所標準形",
+      "statement": "$\\dim M=m,\\ \\dim N=n$ とする．はめ込みは適当な局所座標で $x\\mapsto(x,0)$，沈め込みは $x\\mapsto(x_1,\\ldots,x_n)$ と表される．",
+      "assumptions": [],
+      "position": [
+        230,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002017",
+        "K-001054"
+      ],
+      "status": "draft",
+      "source": "volumes/N-230/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002019",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "埋込みと部分多様体",
+      "statement": "はめ込み $i:M\\to N$ が像への同相写像であるとき，埋込みという．$n$ 次元多様体 $N$ の部分集合 $S$ が $d$ 次元埋込み部分多様体であるとは，各 $p\\in S$ において座標近傍 $(U,\\varphi)$ が存在し，$\\varphi(U\\cap S)=\\varphi(U)\\cap(\\mathbb R^d\\times\\{0\\})$ となることをいう．",
+      "assumptions": [],
+      "position": [
+        230,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002017",
+        "K-001879"
+      ],
+      "status": "draft",
+      "source": "volumes/N-230/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002020",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "部分多様体の誘導微分構造",
+      "statement": "埋込み部分多様体 $S$ は相対位相に関して自然な $d$ 次元微分構造を持ち，包含写像 $S\\hookrightarrow N$ は埋込みである．",
+      "assumptions": [],
+      "position": [
+        230,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002019",
+        "K-001879",
+        "K-001955"
+      ],
+      "status": "draft",
+      "source": "volumes/N-230/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002021",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "埋込みの像",
+      "statement": "埋込み $i:M\\to N$ の像は埋込み部分多様体であり，$i$ は誘導微分構造に関して微分同相である．",
+      "assumptions": [],
+      "position": [
+        230,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002018",
+        "K-002019",
+        "K-002020"
+      ],
+      "status": "draft",
+      "source": "volumes/N-230/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002022",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "正則値",
+      "statement": "滑らかな写像 $f:M\\to N$ と点 $q\\in N$ に対し，すべての $p\\in f^{-1}(q)$ で $df_p:T_pM\\to T_qN$ が全射であるとき，$q$ を正則値という．逆像が空である場合も正則値とする．",
+      "assumptions": [],
+      "position": [
+        230,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001955"
+      ],
+      "status": "draft",
+      "source": "volumes/N-230/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002023",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則値定理",
+      "statement": "$m$ 次元多様体 $M$ から $n$ 次元多様体 $N$ への滑らかな写像 $f$ の正則値 $q$ に対し，$S=f^{-1}(q)$ が空でなければ $m\\ge n$ であり，$S$ は次元 $m-n$ の埋込み部分多様体となる．包含によって $T_pS$ を $T_pM$ の部分空間と同一視すれば $T_pS=\\ker df_p$ である．",
+      "assumptions": [],
+      "position": [
+        230,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002022",
+        "K-002020",
+        "K-001054",
+        "K-001955"
+      ],
+      "status": "draft",
+      "source": "volumes/N-230/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002024",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "球面の接空間",
+      "statement": "$r>0$ とし，$S=\\{x\\in\\mathbb R^{n+1}:\\sum_{j=1}^{n+1}x_j^2=r^2\\}$ とする．$S$ は $n$ 次元部分多様体であり，$T_xS=\\{v:x\\cdot v=0\\}$ である．",
+      "assumptions": [],
+      "position": [
+        230,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002023"
+      ],
+      "status": "draft",
+      "source": "volumes/N-230/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002025",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "正則値条件を欠く等位集合",
+      "statement": "$F:\\mathbb R^2\\to\\mathbb R,\\ F(x,y)=xy$ の零点集合は原点の近傍で一次元埋込み部分多様体ではない．",
+      "assumptions": [],
+      "position": [
+        230,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002020",
+        "K-002023"
+      ],
+      "status": "draft",
+      "source": "volumes/N-230/web.tex",
+      "review": "2026-11-30 初稿・自己点検．文献本文照合・独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -65836,7 +66098,7 @@
       "number": 230,
       "title": "部分多様体",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         229,
         159
@@ -65845,7 +66107,8 @@
         "はめ込み・埋込み・正則値定理"
       ],
       "treatise": "T-33",
-      "display_index": 3
+      "display_index": 3,
+      "web_only": true
     },
     {
       "number": 231,

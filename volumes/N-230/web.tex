@@ -1,0 +1,166 @@
+% Web専用草稿．独立査読・文献本文照合・正式CLI検証未了．
+\section{部分多様体}
+
+% genron:begin K-002017
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001955
+\begin{defn}[はめ込みと沈め込み]
+滑らかな写像 $f:M\to N$ が各点 $p$ で単射な接写像 $df_p$ を持つとき，はめ込みという．各点で $df_p$ が全射であるとき，沈め込みという．
+\end{defn}
+% genron:end K-002017
+
+% genron:begin K-002018
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002017
+% genron:use K-001054
+\begin{prop}[はめ込みと沈め込みの局所標準形]
+$\dim M=m,\ \dim N=n$ とする．はめ込みは適当な局所座標で $x\mapsto(x,0)$，沈め込みは $x\mapsto(x_1,\ldots,x_n)$ と表される．
+\end{prop}
+\begin{proof}
+接写像の階数は座標表示の微分の階数に等しい．はめ込みでは階数は常に $m$，沈め込みでは常に $n$ である．従って \GenronRef{K-001054} を座標表示に適用すればよい．
+\end{proof}
+% genron:end K-002018
+
+% genron:begin K-002019
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002017
+% genron:use K-001879
+\begin{defn}[埋込みと部分多様体]
+はめ込み $i:M\to N$ が像への同相写像であるとき，埋込みという．$n$ 次元多様体 $N$ の部分集合 $S$ が $d$ 次元埋込み部分多様体であるとは，各 $p\in S$ において座標近傍 $(U,\varphi)$ が存在し，$\varphi(U\cap S)=\varphi(U)\cap(\mathbb R^d\times\{0\})$ となることをいう．
+\end{defn}
+% genron:end K-002019
+
+% genron:begin K-002020
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002019
+% genron:use K-001879
+% genron:use K-001955
+\begin{prop}[部分多様体の誘導微分構造]
+埋込み部分多様体 $S$ は相対位相に関して自然な $d$ 次元微分構造を持ち，包含写像 $S\hookrightarrow N$ は埋込みである．
+\end{prop}
+\begin{proof}
+適合座標を最初の $d$ 成分に制限すれば，相対開集合から $\mathbb R^d$ の開集合への同相写像を得る．座標変換は周囲の滑らかな座標変換に $x\mapsto(x,0)$ を合成し，最初の $d$ 成分を取ったものであり，逆も滑らかである．相対位相は Hausdorff 性と第二可算性を継承する．包含の座標表示は $x\mapsto(x,0)$ である．
+\end{proof}
+% genron:end K-002020
+
+% genron:begin K-002021
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002018
+% genron:use K-002019
+% genron:use K-002020
+\begin{prop}[埋込みの像]
+埋込み $i:M\to N$ の像は埋込み部分多様体であり，$i$ は誘導微分構造に関して微分同相である．
+\end{prop}
+\begin{proof}
+局所標準形を与える近傍 $V$ と $W$ を取る．$i(V)$ は像の相対開集合であるから，$i(M)\cap W'$ が $i(V)$ に含まれるように $W$ を開近傍 $W'$ へ縮小できる．さらに標準形の座標域を縮めれば，$i(M)\cap W'$ は座標平面との共通部分に一致する．この座標において $i$ と逆写像はいずれも恒等写像で表される．
+\end{proof}
+% genron:end K-002021
+
+% genron:begin K-002022
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001955
+\begin{defn}[正則値]
+滑らかな写像 $f:M\to N$ と点 $q\in N$ に対し，すべての $p\in f^{-1}(q)$ で $df_p:T_pM\to T_qN$ が全射であるとき，$q$ を正則値という．逆像が空である場合も正則値とする．
+\end{defn}
+% genron:end K-002022
+
+% genron:begin K-002023
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002022
+% genron:use K-002020
+% genron:use K-001054
+% genron:use K-001955
+\begin{prop}[正則値定理]
+$m$ 次元多様体 $M$ から $n$ 次元多様体 $N$ への滑らかな写像 $f$ の正則値 $q$ に対し，$S=f^{-1}(q)$ が空でなければ $m\ge n$ であり，$S$ は次元 $m-n$ の埋込み部分多様体となる．包含によって $T_pS$ を $T_pM$ の部分空間と同一視すれば $T_pS=\ker df_p$ である．
+\end{prop}
+\begin{proof}
+各 $p\in S$ で全射性を表す $n$ 次小行列式が非零であるから，近傍でも階数は $n$ である．\GenronRef{K-001054} によって $f$ は局所座標で射影となる．値 $q$ を原点とすれば逆像は最初の $n$ 座標が零の平面であり，残りの $m-n$ 座標を先に並べれば部分多様体の条件を満たす．同じ座標において接空間は射影の核である．
+\end{proof}
+% genron:end K-002023
+
+% genron:begin K-002024
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002023
+\begin{example}[球面の接空間]
+$r>0$ とし，$S=\{x\in\mathbb R^{n+1}:\sum_{j=1}^{n+1}x_j^2=r^2\}$ とする．$S$ は $n$ 次元部分多様体であり，$T_xS=\{v:x\cdot v=0\}$ である．
+\end{example}
+\begin{proof}
+$F(x)=\sum_j x_j^2$ と置くと $dF_x(v)=2\sum_j x_jv_j$ である．$x\in S$ なら $x\ne0$ なので $dF_x(x)=2r^2\ne0$ である．従って $r^2$ は正則値であり，\GenronRef{K-002023} を適用する．
+\end{proof}
+% genron:end K-002024
+
+% genron:begin K-002025
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002020
+% genron:use K-002023
+\begin{example}[正則値条件を欠く等位集合]
+$F:\mathbb R^2\to\mathbb R,\ F(x,y)=xy$ の零点集合は原点の近傍で一次元埋込み部分多様体ではない．
+\end{example}
+\begin{proof}
+零点集合は二座標軸の和集合である．もし原点を含む一次元適合座標近傍が存在すれば，原点を通る両座標軸の曲線の速度は同一の一次元接空間に属するはずである．しかし速度 $(1,0),(0,1)$ は線形独立である．実際 $dF_{(0,0)}=0$ であり，零は正則値でない．
+\end{proof}
+% genron:end K-002025
+
