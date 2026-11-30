@@ -17,8 +17,9 @@
 % genron:use K-001738
 % genron:use K-001744
 % genron:use K-001824
+% genron:use K-000758
 \begin{defn}[統計モデルと推定量]
-可測空間 $(Y,\mathcal Y)$，空でないパラメータ集合 $\Theta\subset\mathbb R^d$，確率測度の族 $(P_\theta)_{\theta\in\Theta}$ を取る．この族を統計モデルという．各 $\theta$ に対し観測列 $(X_i)_{i\ge1}$ は共通の分布 $P_\theta$ を持つ独立な確率変数列であると仮定する（その確率空間を $\theta$ ごとに指定してよい）．Borel可測写像 $T_n:Y^n\to\mathbb R^q$ を推定規則，確率変数 $\widehat t_n=T_n(X_1,\ldots,X_n)$ を推定量という（$Y^n$ には積加法族を入れる）．推定対象は予め指定した写像 $t:\Theta\to\mathbb R^q$ の値 $t(\theta)$ である．以下 $\mathbb P_\theta,\mathbb E_\theta$ は観測列の確率・期待値を表す．
+可測空間 $(Y,\mathcal Y)$，空でないパラメータ集合 $\Theta\subset\mathbb R^d$，確率測度の族 $(P_\theta)_{\theta\in\Theta}$ を取る．この族を統計モデルという．各 $\theta$ に対し観測列 $(X_i)_{i\ge1}$ は共通の分布 $P_\theta$ を持つ独立な確率変数列であると仮定する（その確率空間を $\theta$ ごとに指定してよい）．可測写像 $T_n:Y^n\to\mathbb R^q$ を推定規則，確率変数 $\widehat t_n=T_n(X_1,\ldots,X_n)$ を推定量という（$Y^n$ には積加法族を入れる）．推定対象は予め指定した写像 $t:\Theta\to\mathbb R^q$ の値 $t(\theta)$ である．以下 $\mathbb P_\theta,\mathbb E_\theta$ は観測列の確率・期待値を表す．
 \end{defn}
 % genron:end K-002273
 
@@ -51,11 +52,13 @@ $P_\theta=P_\eta$ ならば $t(\theta)=t(\eta)$ となるとき，推定対象 $
 % genron:use K-002274
 % genron:use K-001744
 % genron:use K-001738
+% genron:use K-000819
+% genron:use K-000820
 \begin{prop}[一致推定の識別可能性]
 一致性を持つ推定量列が存在するならば，推定対象は統計的に識別可能である．
 \end{prop}
 \begin{proof}
-$P_\theta=P_\eta$ とする．独立性から各有限観測列の分布は同じ積測度であり，従って $\widehat t_n$ の分布は両モデルのもとで等しい．もし $a=t(\theta)\ne b=t(\eta)$ なら $\varepsilon=\|a-b\|/3$ と置くと $a,b$ を中心とする半径 $\varepsilon$ の開球は互いに素である．一致性により同じ分布が両方の球に割り当てる確率がともに $1$ に収束することになるが，その和は $1$ 以下である．矛盾である．
+$P_\theta=P_\eta$ とする．独立性から各有限観測列の分布は全ての可測長方形上で一致する．可測長方形は有限交叉に閉じ，積加法族を生成する．二つの確率測度が一致する集合族はDynkin族であるから \GenronRef{K-000820} により有限観測列の分布は等しい．従って $\widehat t_n$ の分布も両モデルのもとで等しい．もし $a=t(\theta)\ne b=t(\eta)$ なら $\varepsilon=\|a-b\|/3$ と置くと $a,b$ を中心とする半径 $\varepsilon$ の開球は互いに素である．一致性により同じ分布が両方の球に割り当てる確率がともに $1$ に収束することになるが，その和は $1$ 以下である．矛盾である．
 \end{proof}
 % genron:end K-002275
 
@@ -227,6 +230,9 @@ $A$ は有限集合，$X_i$ は独立同分布で，各 $a\in A$ について $\
 % genron:use K-001863
 % genron:use K-001765
 % genron:use K-001736
+% genron:use K-000741
+% genron:use K-000144
+% genron:use K-000758
 \begin{prop}[コンパクトな決定集合における一様大数法則]
 $A\subset\mathbb R^d$ は空でないコンパクト集合，$X_i$ は独立同分布とする．ある $K\ge0$ について全ての $a,b\in A$ と $y\in Y$ に対し $|\ell(a,y)-\ell(b,y)|\le K\|a-b\|$ とし，各 $a$ で $\ell(a,X_1)$ は二次可積分とする．このとき
 \[
@@ -339,6 +345,8 @@ $\langle\nabla R_n(a)-\nabla R_n(b),a-b\rangle\ge\mu\|a-b\|^2$
 % genron:use K-001771
 % genron:use K-001773
 % genron:use K-001772
+% genron:use K-001746
+% genron:use K-000758
 \begin{prop}[独立検証の不偏性と誤差]
 有限集合 $A$ に値を取る確率変数 $\widehat a$ と独立同分布な検証標本 $(Z_j)_{j=1}^m$ が独立であるとする．各 $a\in A$ について $R(a)=\mathbb E\ell(a,Z_1)$，$\operatorname{Var}(\ell(a,Z_1))\le C$ とする．$V_m=m^{-1}\sum_j\ell(\widehat a,Z_j)$ について
 \[
