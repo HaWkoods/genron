@@ -1,0 +1,96 @@
+% Web専用草稿．独立査読・文献照合未了．
+\section{函数空間と汎函数}
+
+% genron:begin K-001845
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000893
+\begin{defn}[汎函数と許容変分]
+実ノルム空間 $E$ の部分集合 $A$ 上の実数値函数 $J:A\to\mathbb R$ を汎函数という．$u\in A$ に対し，ある $\varepsilon>0$ について $u+th\in A$ ($|t|<\varepsilon$) となる $h\in E$ を両側許容方向という．極限 $\delta J(u;h)=\lim_{t\to0}(J(u+th)-J(u))/t$ が存在するとき第一変分という．
+\end{defn}
+% genron:end K-001845
+
+% genron:begin K-001846
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001845
+% genron:use K-000893
+\begin{prop}[第一変分とFréchet微分]
+$A$ が開集合で $J$ が $u$ でFréchet微分可能なら，任意の $h\in E$ について $\delta J(u;h)=DJ(u)h$ である．
+\end{prop}
+\begin{proof}
+微分の定義より $J(u+th)-J(u)=tDJ(u)h+o(|t|\|h\|)$ である．$t$ で除し極限を取る．$h=0$ の場合も直接成立する．
+\end{proof}
+% genron:end K-001846
+
+% genron:begin K-001847
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001845
+\begin{prop}[局所極値の必要条件]
+$u$ が $J$ の局所極値であり，両側許容方向 $h$ について第一変分が存在するなら $\delta J(u;h)=0$ である．
+\end{prop}
+\begin{proof}
+実函数 $t\mapsto J(u+th)$ は $t=0$ で局所極値を持つ．差商の左右の符号が逆になるため，共通の極限は零である．
+\end{proof}
+% genron:end K-001847
+
+% genron:begin K-001848
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001846
+% genron:use K-000932
+% genron:use K-000933
+% genron:use K-000935
+\begin{prop}[二乗積分汎函数の微分]
+有限又は無限測度空間の実 $L^2$ 空間上で $J(u)=\int u^2\,d\mu$ とする．$J$ はFréchet微分可能であり $DJ(u)h=2\int uh\,d\mu$ である．
+\end{prop}
+\begin{proof}
+Hölderの不等式により右辺は $h$ の連続線形汎函数である．差 $J(u+h)-J(u)-2\int uh\,d\mu=\|h\|_2^2$ は $\|h\|_2$ に比して高次である．
+\end{proof}
+% genron:end K-001848
+
+% genron:begin K-001849
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001848
+% genron:use K-000786
+% genron:use K-000933
+\begin{example}[積分制約下の二乗汎函数]
+$L^2([0,1])$ において $\int_0^1u=s$ のもとで $\int_0^1u^2$ の最小値は $s^2$ であり，最小元は定数函数 $s$ の同値類に限る．
+\end{example}
+\begin{proof}
+$\int_0^1(u-s)^2=\int_0^1u^2-s^2\geq0$ であり，等号は $u=s$ がほとんど至る所成立することと同値である．
+\end{proof}
+% genron:end K-001849
+
