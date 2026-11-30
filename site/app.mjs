@@ -540,19 +540,21 @@ function showWeb(info,restore){
  const group=part?data.treatises.filter(t=>t.part===part.id):[];
  const plan=data.plan??data.notes;
  const members=(group.length?group.flatMap(t=>plan.filter(n=>n.treatise===t.id)):[selected]).filter(n=>notes.has(n.number));
- const current=members.findIndex(n=>n.number===selected.number);
- const navigation=()=>{const nav=node("nav","web-page-nav");nav.setAttribute("aria-label","ノート間の移動");if(current>0)nav.append(anchor("← 前のノート",webUrl("note",members[current-1].number)));nav.append(node("span","meta",(current+1)+" / "+members.length));if(current+1<members.length)nav.append(anchor("次のノート →",webUrl("note",members[current+1].number)));return nav};
+ const pageGroups=[...new Set(members.map(n=>n.treatise))];
+ const current=pageGroups.indexOf(selected.treatise);
+ const navigation=()=>{const nav=node("nav","web-page-nav");nav.setAttribute("aria-label","ノート間の移動");if(current>0)nav.append(anchor("← 前の篇",webUrl("note",members.find(n=>n.treatise===pageGroups[current-1]).number)));nav.append(node("span","meta",(current+1)+" / "+pageGroups.length));if(current+1<pageGroups.length)nav.append(anchor("次の篇 →",webUrl("note",members.find(n=>n.treatise===pageGroups[current+1]).number)));return nav};
  const layout=node("div","reader web-reader"),side=node("aside","sidebar web-toc"),article=node("article","web-article");
  side.append(node("h2","","部内目次"),anchor("← 検索・総目次",root.href));
- article.append(node("p","web-running","数学原論　｜　"+(part?.id??"")),node("h1","web-part-title",part?.title??selected.title),node("p","muted","ノートごとに分割表示"),navigation());
+ article.append(node("p","web-running","数学原論　｜　"+(part?.id??"")),node("h1","web-part-title",part?.title??selected.title),node("p","muted","篇（分類 T）ごとに分割表示"),navigation());
  const order=compareEntryPosition;
  let previous=null;
  for(const n of members){
   const t=data.treatises.find(t=>t.id===n.treatise);
   if(t?.id!==previous){previous=t?.id;side.append(node("h3","web-toc-group",t?t.id+"　"+t.title:""))}
   const noteLink=anchor(noteNumber(n)+"　"+n.title,webUrl("note",n.number),"web-toc-note");side.append(noteLink);
-  if(n.number!==selected.number)continue;
-  noteLink.setAttribute("aria-current","page");article.append(node("h2","web-treatise",t?t.id+"　"+t.title:""));
+  if(n.treatise!==selected.treatise)continue;
+  if(n.number===selected.number)noteLink.setAttribute("aria-current","page");
+  if(!article.querySelector(".web-treatise"))article.append(node("h2","web-treatise",t?t.id+"　"+t.title:""));
   const chapter=node("section","web-chapter");chapter.id="N-"+n.number;
 
   chapter.append(node("h3","web-note-title",noteNumber(n)+"　"+n.title));
