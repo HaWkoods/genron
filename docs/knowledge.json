@@ -83073,6 +83073,269 @@
       "status": "draft",
       "source": "volumes/N-314/web.tex",
       "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002714",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "連続時間の二資産市場",
+      "statement": "有限時間区間 $[0,T]$ 上のフィルトレーション付き確率空間を取り，$B$ をこのフィルトレーションに関する Brown 運動とする．無リスク資産の価格を $A_t=e^{rt}$ ($r\\in\\mathbb R$)，危険資産の価格を連続適合過程\n\\[\nS_t=S_0+\\int_0^t a_s\\,ds+\\int_0^t c_s\\,dB_s\n\\]\nとする．$S_0>0$ は定数，$S_t>0$ は全時刻についてほとんど確実に成立すると仮定する．$a,c$ は連続適合過程，$\\mathbb E_P\\sup_{s\\le T}|c_s|^2<\\infty$ とする．$\\bar S_t=S_t/A_t$ を割引価格という．以下では取引費用及び配当を考えない．",
+      "assumptions": [],
+      "position": [
+        316,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002598",
+        "K-002603",
+        "K-002605",
+        "K-002693",
+        "K-001974"
+      ],
+      "status": "draft",
+      "source": "volumes/N-316/web.tex",
+      "review": "2026-12-01 初稿・ID照合．所蔵文献検索済み，本文照合・独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002715",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "連続適合な保有量に対する取引利得",
+      "statement": "連続適合過程 $h$ が $\\mathbb E_P[(\\sup_{s\\le T}|h_s|^2)(\\sup_{s\\le T}|c_s|^2)]<\\infty$ を満たすとする．このとき\n\\[\n\\int_0^t h_s\\,dS_s=\\int_0^t h_sa_s\\,ds+\\int_0^t h_sc_s\\,dB_s\n\\]\nは定義され，任意の確定的分割の幅を零にすると左端取引和 $\\sum_i h_{t_i}(S_{t_{i+1}}-S_{t_i})$ はこの値に確率収束する．",
+      "assumptions": [],
+      "position": [
+        316,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002714",
+        "K-002600",
+        "K-002602",
+        "K-002603",
+        "K-002605"
+      ],
+      "status": "draft",
+      "source": "volumes/N-316/web.tex",
+      "review": "2026-12-01 初稿・ID照合．所蔵文献検索済み，本文照合・独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002716",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "自己金融戦略",
+      "statement": "連続適合な保有量 $(\\beta_t,h_t)$ を考え，$\\beta_t$ は無リスク資産，$h_t$ は危険資産の保有単位数とする．$h$ は前命題の積分可能性条件を満たすとする．資産価値 $V_t=\\beta_t A_t+h_tS_t$ の初期値 $V_0=v$ が定数であり，\n\\[\nV_t=v+\\int_0^t\\beta_s\\,dA_s+\\int_0^t h_s\\,dS_s\n\\]\nが全時刻についてほとんど確実に成立するとき，自己金融戦略という．ここで $dA_s=rA_sds$ である．",
+      "assumptions": [],
+      "position": [
+        316,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002715"
+      ],
+      "status": "draft",
+      "source": "volumes/N-316/web.tex",
+      "review": "2026-12-01 初稿・ID照合．所蔵文献検索済み，本文照合・独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002717",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "割引価格と自己金融条件",
+      "statement": "前定義の保有量について，$\\bar V_t=V_t/A_t$ と置くと，自己金融条件は\n\\[\n\\bar V_t=v+\\int_0^t h_s\\,d\\bar S_s\n\\]\nと同値である．また\n\\[\nd\\bar S_t=A_t^{-1}(a_t-rS_t)\\,dt+A_t^{-1}c_t\\,dB_t\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        316,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002714",
+        "K-002715",
+        "K-002716"
+      ],
+      "status": "draft",
+      "source": "volumes/N-316/web.tex",
+      "review": "2026-12-01 初稿・ID照合．所蔵文献検索済み，本文照合・独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002718",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "割引利得の同値測度に関する不変性",
+      "statement": "$Q$ を $\\mathcal F_T$ 上で $P$ と同値な確率測度とする．$\\bar S$ が $Q$ の下でも Brown 運動 $W$ による連続係数の積分表示を持ち，その拡散係数を $k$ とする．$h$ が $P$ の取引利得の条件に加え $\\mathbb E_Q[(\\sup|h|^2)(\\sup|k|^2)]<\\infty$ を満たすなら，$P$ と $Q$ のそれぞれの積分表示から得られる $\\int h\\,d\\bar S$ は識別不能である．",
+      "assumptions": [],
+      "position": [
+        316,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002715",
+        "K-002717",
+        "K-000917"
+      ],
+      "status": "draft",
+      "source": "volumes/N-316/web.tex",
+      "review": "2026-12-01 初稿・ID照合．所蔵文献検索済み，本文照合・独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002719",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "リスク中立測度と取引の許容条件",
+      "statement": "$P$ と同値な確率測度 $Q$ の下で割引価格が\n\\[\n\\bar S_t=S_0+\\int_0^t k_s\\,dW_s\n\\]\nと表されるとする．ここで $W$ は $Q$ に関する Brown 運動，$k$ は連続適合過程で $\\mathbb E_Q\\sup|k|^2<\\infty$ とする．このような $Q$ を本稿のリスク中立測度という．取引を前述の自己金融戦略で $\\mathbb E_Q[(\\sup|h|^2)(\\sup|k|^2)]<\\infty$ を満たすものに限る．初期価値が零，$V_T\\ge0$ がほとんど確実，かつ $P(V_T>0)>0$ である戦略を裁定戦略という．",
+      "assumptions": [],
+      "position": [
+        316,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002604",
+        "K-002716",
+        "K-002718",
+        "K-001974"
+      ],
+      "status": "draft",
+      "source": "volumes/N-316/web.tex",
+      "review": "2026-12-01 初稿・ID照合．所蔵文献検索済み，本文照合・独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002720",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "リスク中立測度による無裁定性",
+      "statement": "前定義のリスク中立測度が存在すれば，指定した取引のクラスには裁定戦略が存在しない．各自己金融戦略について\n\\[\n\\bar V_t=\\mathbb E_Q[\\bar V_T\\mid\\mathcal F_t]\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        316,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002717",
+        "K-002718",
+        "K-002719",
+        "K-002604"
+      ],
+      "status": "draft",
+      "source": "volumes/N-316/web.tex",
+      "review": "2026-12-01 初稿・ID照合．所蔵文献検索済み，本文照合・独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002721",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "複製請求権の割引期待値表示",
+      "statement": "終端請求権 $H$ を許容された自己金融戦略が複製する，すなわち $V_T=H$ がほとんど確実に成立するとする．その戦略の価値は\n\\[\nV_t=A_t\\mathbb E_Q[A_T^{-1}H\\mid\\mathcal F_t]\n\\]\nである．従って複製戦略が複数あっても価値過程は同じであり，初期価格は $v=\\mathbb E_Q[A_T^{-1}H]$ である．別の価格で請求権を売買でき，満期に履行でき，複製戦略と無リスク資産との線形結合も許されるなら裁定が生じる．",
+      "assumptions": [],
+      "position": [
+        316,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002720",
+        "K-001975"
+      ],
+      "status": "draft",
+      "source": "volumes/N-316/web.tex",
+      "review": "2026-12-01 初稿・ID照合．所蔵文献検索済み，本文照合・独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002722",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "無リスク資産による確定請求権の複製",
+      "statement": "満期 $T$ の確定請求権 $H=K$ ($K\\in\\mathbb R$) は $\\beta_t=Ke^{-rT}$，$h_t=0$ によって複製でき，時刻 $t$ の価値は $Ke^{-r(T-t)}$ となる．",
+      "assumptions": [],
+      "position": [
+        316,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002716",
+        "K-002721"
+      ],
+      "status": "draft",
+      "source": "volumes/N-316/web.tex",
+      "review": "2026-12-01 初稿・ID照合．所蔵文献検索済み，本文照合・独立査読・正式CLI検査未了．"
     }
   ],
   "notes": [
@@ -88366,7 +88629,7 @@
       "number": 316,
       "title": "連続時間市場",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         296,
         315
@@ -88375,7 +88638,9 @@
         "自己金融戦略・割引価格"
       ],
       "treatise": "T-46",
-      "display_index": 3
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 317,
