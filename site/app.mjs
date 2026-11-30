@@ -660,38 +660,63 @@ function showCatalogue(info,restore){
 
 
 function showTheoryProblems(restore){
- const params=new URL(location.href).searchParams;
+ const params=new URL(location.href).searchParams, all=data.problems??[], parts=data.parts??[], ts=(data.treatises??[]).filter(t=>Number(t.id.slice(2))<=52), byT=new Map(ts.map(t=>[t.id,t])), byP=new Map(parts.map(p=>[p.id,p]));
  const article=node("section","web-article theory-problems");
- article.append(node("h1","web-part-title","理論の目的と応用"),node("p","muted","問題文は対象理論の前提知識のみで理解できるように記述する．解答の後に一般の理論への接続とその位置付けを述べる．"));
+ article.append(node("h1","web-part-title","演習問題"),node("p","muted","各部・篇に対応する演習問題を収録する．問題文を先に示し，参照知識と解答・考察は必要に応じて開く．"));
  const tools=node("div","path-tools"),search=node("input","search theory-search"),area=node("select","theory-area"),treatise=node("select","theory-area"),count=node("p","meta"),list=node("div","theory-list");
- search.type="search";search.placeholder="問題文・理論名・知識名を検索";search.setAttribute("aria-label","理論の問題を検索");search.value=params.get("q")??"";
- area.setAttribute("aria-label","分野");const opt=(v,t)=>{const o=node("option","",t);o.value=v;return o};
- area.append(opt("","全分野"));for(const a of new Set((data.problems??[]).map(p=>p.area)))area.append(opt(a,a));area.value=params.get("area")??"";
- treatise.setAttribute("aria-label","篇");treatise.append(opt("","全篇"));for(const t of data.treatises??[])if((data.problems??[]).some(p=>p.treatise===t.id))treatise.append(opt(t.id,t.id+"　"+t.title));treatise.append(opt("unclassified","篇未分類"));treatise.value=params.get("treatise")??"";
+ search.type="search";search.placeholder="問題文・定理名・篇名を検索";search.setAttribute("aria-label","演習問題を検索");search.value=params.get("q")??"";
+ const opt=(v,t)=>{const o=node("option","",t);o.value=v;return o};
+ area.setAttribute("aria-label","分野");area.append(opt("","全分野"));for(const part of parts)area.append(opt(part.id,part.title));
+ const oldArea=params.get("area")??"";area.value=parts.find(part=>part.id===oldArea||part.title===oldArea)?.id??(oldArea==="応用"?"P-09":"");
+ treatise.setAttribute("aria-label","篇");
+ function setTreatises(selected=""){
+  treatise.replaceChildren(opt("","全篇"));
+  for(const t of ts)if((!area.value||t.part===area.value)&&all.some(p=>p.treatise===t.id))treatise.append(opt(t.id,t.id+"　"+t.title));
+  treatise.value=[...treatise.options].some(o=>o.value===selected)?selected:"";
+ }
+ setTreatises(params.get("treatise")??"");
  tools.append(search,area,treatise);article.append(tools,count,list);main.replaceChildren(article);
- const norm=s=>String(s).normalize("NFKC").toLowerCase();
+ const norm=s=>String(s).normalize("NFKC").toLowerCase(), numbers=new Map(all.map((p,i)=>[p.id,i+1]));
+ const target=location.hash.startsWith("#problem-")?location.hash.slice(9):"";
+ let first=true;
+ function makeCard(p){
+  const card=node("section","theory-problem");card.id="problem-"+p.id;
+  card.append(node("p","meta","問題 "+numbers.get(p.id)+"（初稿）"));
+  const question=node("div","theory-question");renderBookText(question,p.question,{});card.append(question);
+  const hint=node("details","theory-hint");hint.append(node("summary","","参照する知識"));const refs=node("ul");
+  for(const id of p.refs){const e=entries.get(id);if(!e)continue;const li=node("li"),a=anchor(e.title,webUrl("id",id),"web-citation");bindPreview(a,e);li.append(a);if(notes.get(e.position[0])?.review_status==="draft")li.append(node("span","meta","（草稿）"));refs.append(li)}hint.append(refs);card.append(hint);
+  const ans=node("details","web-proof theory-answer");ans.append(node("summary","","解答・考察"));const body=node("div","proof-body");ans.append(body);card.append(ans);
+  let rendered=false;ans.addEventListener("toggle",()=>{if(!ans.open)return;if(!rendered){rendered=true;renderBookText(body,p.solution,{});body.append(node("h4","web-section-title","理論の位置付け・発展"));renderBookText(body,p.purpose,{})}fitMath(body)});
+  return card;
+ }
  function update(){
   hidePreview();list.replaceChildren();
-  const u=new URL(url("note","problems"));if(search.value)u.searchParams.set("q",search.value);if(area.value)u.searchParams.set("area",area.value);if(treatise.value)u.searchParams.set("treatise",treatise.value);history.replaceState(history.state,"",u);
+  const u=new URL(url("note","problems"));if(search.value)u.searchParams.set("q",search.value);if(area.value)u.searchParams.set("area",area.value);if(treatise.value)u.searchParams.set("treatise",treatise.value);if(first&&target)u.hash="problem-"+target;history.replaceState(history.state,"",u);
   const terms=norm(search.value).trim().split(/\s+/).filter(Boolean);
-  const matches=(data.problems??[]).filter(p=>(!area.value||p.area===area.value)&&(!treatise.value||(treatise.value==="unclassified"?!p.treatise:p.treatise===treatise.value))&&terms.every(t=>norm([p.title,p.area,p.treatise??"",p.background,p.question,p.purpose,...p.refs.map(id=>entries.get(id)?.title)].join(" ")).includes(t)));
-  count.textContent=matches.length+"題";
-  for(const p of matches){
-   const card=node("section","theory-problem");card.id="problem-"+p.id;
-   card.append(node("p","meta","問題 "+((data.problems??[]).indexOf(p)+1)+"　｜　"+p.area+(p.treatise?"　"+p.treatise:"")+"（初稿）"));
-   const question=node("div","theory-question");renderBookText(question,p.question,{});card.append(question);
-   const hint=node("details","theory-hint");hint.append(node("summary","","参照する知識"));const refs=node("ul");
-   for(const id of p.refs){const e=entries.get(id),li=node("li"),a=anchor(e.title,webUrl("id",id),"web-citation");bindPreview(a,e);li.append(a);if(notes.get(e.position[0])?.review_status==="draft")li.append(node("span","meta","（草稿）"));refs.append(li)}hint.append(refs);card.append(hint);
-   const ans=node("details","web-proof theory-answer");ans.append(node("summary","","解答・考察"));const body=node("div","proof-body");ans.append(body);card.append(ans);
-   let rendered=false;ans.addEventListener("toggle",()=>{if(!ans.open)return;if(!rendered){rendered=true;
-    renderBookText(body,p.solution,{});
-    body.append(node("h4","web-section-title","理論の位置付け・発展"));renderBookText(body,p.purpose,{});
-   }fitMath(body)});
-   list.append(card);fitMath(question);
+  const matches=all.filter(p=>{const t=byT.get(p.treatise),part=byP.get(t?.part);return (!area.value||t?.part===area.value)&&(!treatise.value||p.treatise===treatise.value)&&terms.every(s=>norm([p.title,p.area,p.treatise,t?.title,part?.title,p.background,p.question,p.purpose,...p.refs.map(id=>entries.get(id)?.title)].join(" ")).includes(s))});
+  count.textContent=matches.length+"題 ／ "+all.length+"題";
+  for(const part of parts){
+   const inPart=matches.filter(p=>byT.get(p.treatise)?.part===part.id);if(!inPart.length)continue;
+   const section=node("details","exercise-part");section.id="exercises-"+part.id;
+   section.append(node("summary","web-treatise",part.title+"　"+inPart.length+"題"));
+   for(const t of ts.filter(t=>t.part===part.id)){
+    const group=inPart.filter(p=>p.treatise===t.id);if(!group.length)continue;
+    const chapter=node("details","exercise-treatise");chapter.id="exercises-"+t.id;
+    chapter.append(node("summary","",t.title+"　"+group.length+"題"));
+    const contents=node("div","exercise-content");chapter.append(contents);
+    let rendered=false;function render(){if(rendered)return;rendered=true;for(const p of group)contents.append(makeCard(p));fitMath(contents)}
+    chapter.addEventListener("toggle",()=>{if(chapter.open){render();fitMath(contents)}});
+    if(terms.length||treatise.value||(first&&group.some(p=>p.id===target))){chapter.open=true;section.open=true;render()}
+    section.append(chapter);
+   }
+   if(area.value||terms.length)section.open=true;
+   list.append(section);
   }
   if(!matches.length)list.append(node("p","muted","一致する問題がありません．"));
+  if(first&&target)requestAnimationFrame(()=>document.getElementById("problem-"+target)?.scrollIntoView());
+  first=false;
  }
- search.oninput=area.onchange=treatise.onchange=update;update();if(restore!==null)requestAnimationFrame(()=>window.scrollTo(0,restore));
+ search.oninput=update;treatise.onchange=update;area.onchange=()=>{setTreatises(treatise.value);update()};update();if(restore!==null&&!target)requestAnimationFrame(()=>window.scrollTo(0,restore));
 }
 
 function showFigureCatalogue(restore){
