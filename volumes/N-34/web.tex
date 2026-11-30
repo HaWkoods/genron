@@ -19,7 +19,7 @@ $M$ を滑らかな多様体，$E\to M$ を階数 $r$ の実滑らかなベク�
 \[
 \nabla:\mathfrak X(M)\times\Gamma(E)\to\Gamma(E)
 \]
-が，任意の $X,Y,s,t,f\in C^\infty(M)$（ただし $X,Y$ はベクトル場，$s,t$ は切断，$f$ は函数）について
+が，任意の $X\in\mathfrak X(M)$，$s\in\Gamma(E)$，$f\in C^\infty(M)$ について
 \[
 \nabla_{fX}s=f\nabla_Xs,\qquad
 \nabla_X(fs)=X(f)s+f\nabla_Xs
@@ -147,13 +147,13 @@ Leibniz 則の $X(f)s$ の項が相殺される．局所座標及び局所枠で
 % genron:use K-000017
 % genron:use K-002289
 % genron:use K-002292
-% genron:use K-001959
 % genron:use K-002026
+% genron:use K-002167
 \begin{prop}[コンパクトな底空間上の接続の存在]
 $M$ がコンパクトであるとき，任意の実滑らかなベクトル束 $E\to M$ は接続を持つ．
 \end{prop}
 \begin{proof}
-有限個の自明化開集合 $U_i$ とそれに従属する滑らかな分割の一 $\rho_i$ を取る．各 $U_i$ で局所枠を固定し，係数の通常の微分を接続 $\nabla^{(i)}$ とする．
+各点で自明化開集合内に台を持ち，その点の近傍で $1$ となる非負滑らかな切断函数を取る．コンパクト性によってこのような函数 $\chi_1,\ldots,\chi_l$ を有限個選び，その和 $h$ が至る所正となるようにする．$\rho_i=\chi_i/h$ とすれば，対応する自明化開集合 $U_i$ に従属する滑らかな分割の一である．各 $U_i$ で局所枠を固定し，係数の通常の微分を接続 $\nabla^{(i)}$ とする．
 \[
 \nabla_Xs=\sum_i\rho_i\nabla^{(i)}_Xs
 \]

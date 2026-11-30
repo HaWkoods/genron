@@ -70654,7 +70654,7 @@
       "kind": "definition",
       "heading_kind": "definition",
       "title": "ベクトル束の接続",
-      "statement": "$M$ を滑らかな多様体，$E\\to M$ を階数 $r$ の実滑らかなベクトル束とする．$\\Gamma(E)$ を滑らかな切断の空間，$\\mathfrak X(M)$ を滑らかなベクトル場の空間とする．実双線形写像\n\\[\n\\nabla:\\mathfrak X(M)\\times\\Gamma(E)\\to\\Gamma(E)\n\\]\nが，任意の $X,Y,s,t,f\\in C^\\infty(M)$（ただし $X,Y$ はベクトル場，$s,t$ は切断，$f$ は函数）について\n\\[\n\\nabla_{fX}s=f\\nabla_Xs,\\qquad\n\\nabla_X(fs)=X(f)s+f\\nabla_Xs\n\\]\nを満たすとき，$E$ の接続という．特に $E=TM$ の場合を線形接続と呼ぶ．",
+      "statement": "$M$ を滑らかな多様体，$E\\to M$ を階数 $r$ の実滑らかなベクトル束とする．$\\Gamma(E)$ を滑らかな切断の空間，$\\mathfrak X(M)$ を滑らかなベクトル場の空間とする．実双線形写像\n\\[\n\\nabla:\\mathfrak X(M)\\times\\Gamma(E)\\to\\Gamma(E)\n\\]\nが，任意の $X\\in\\mathfrak X(M)$，$s\\in\\Gamma(E)$，$f\\in C^\\infty(M)$ について\n\\[\n\\nabla_{fX}s=f\\nabla_Xs,\\qquad\n\\nabla_X(fs)=X(f)s+f\\nabla_Xs\n\\]\nを満たすとき，$E$ の接続という．特に $E=TM$ の場合を線形接続と呼ぶ．",
       "assumptions": [],
       "position": [
         34,
@@ -70849,8 +70849,8 @@
         "K-000017",
         "K-002289",
         "K-002292",
-        "K-001959",
-        "K-002026"
+        "K-002026",
+        "K-002167"
       ],
       "status": "draft",
       "source": "volumes/N-34/web.tex",
@@ -71107,8 +71107,9 @@
         "K-000017",
         "K-002302",
         "K-002303",
-        "K-001958",
-        "K-002122"
+        "K-002167",
+        "K-000858",
+        "K-001021"
       ],
       "status": "draft",
       "source": "volumes/N-40/web.tex",
@@ -71165,9 +71166,9 @@
         "K-000017",
         "K-002302",
         "K-002305",
-        "K-001958",
-        "K-001959",
-        "K-002122"
+        "K-002167",
+        "K-000901",
+        "K-001008"
       ],
       "status": "draft",
       "source": "volumes/N-40/web.tex",
@@ -71194,7 +71195,8 @@
         "K-000005",
         "K-000007",
         "K-000017",
-        "K-002305"
+        "K-002305",
+        "K-001079"
       ],
       "status": "draft",
       "source": "volumes/N-40/web.tex",
@@ -71252,7 +71254,8 @@
         "K-002302",
         "K-002303",
         "K-002305",
-        "K-002306"
+        "K-002306",
+        "K-001008"
       ],
       "status": "draft",
       "source": "volumes/N-40/web.tex",
@@ -71313,6 +71316,329 @@
       "status": "draft",
       "source": "volumes/N-40/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．NIST DLMF §1.16(i),(ii),(iii),(iv),(vi) の定義・標準例を照合．所蔵文献の検索は実施したが本文照合なし．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002312",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "配置空間とLagrange函数",
+      "statement": "滑らかな有限次元多様体 $Q$ を配置空間とし，その接束を $TQ$ とする．開区間 $I\\subseteq\\mathbb R$ に対する滑らかな実函数 $L:I\\times TQ\\to\\mathbb R$ を Lagrange 函数という．$[a,b]\\subset I$ 上の $C^1$ 級曲線 $q$ に対し\n\\[\nS(q)=\\int_a^b L(t,q(t),\\dot q(t))\\,dt\n\\]\nを作用という．局所座標では $(q^1,\\ldots,q^d,v^1,\\ldots,v^d)$ を接束の座標とし，曲線に沿って $v^i=\\dot q^i$ とする．",
+      "assumptions": [],
+      "position": [
+        45,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002029",
+        "K-001926",
+        "K-002206"
+      ],
+      "status": "draft",
+      "source": "volumes/N-45/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002313",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "固定端点変分と停留曲線",
+      "statement": "$C^2$ 級曲線 $q:[a,b]\\to Q$ に対し，$(-\\varepsilon,\\varepsilon)\\times[a,b]$ 上の $C^2$ 級写像 $c$ で\n\\[\nc(0,t)=q(t),\\qquad c(s,a)=q(a),\\quad c(s,b)=q(b)\n\\]\nを満たすものを固定端点変分という．全てのそのような変分について $\\left.\\frac{d}{ds}S(c(s,\\cdot))\\right|_{s=0}=0$ が成立するとき $q$ を停留曲線という．",
+      "assumptions": [],
+      "position": [
+        45,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002312"
+      ],
+      "status": "draft",
+      "source": "volumes/N-45/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002314",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "作用の第一変分",
+      "statement": "曲線と変分が一つの座標近傍に含まれるとし，$h^i(t)=\\partial_s c^i(0,t)$ と置く．このとき\n\\[\n\\left.\\frac{d}{ds}S(c(s,\\cdot))\\right|_{s=0}\n=\\int_a^b\\sum_i(L_{q^i}h^i+L_{v^i}\\dot h^i)\\,dt\n=\\int_a^b\\sum_i\\left(L_{q^i}-\\frac{d}{dt}L_{v^i}\\right)h^i\\,dt.\n\\]\n各偏導函数は $(t,q(t),\\dot q(t))$ で評価する．",
+      "assumptions": [],
+      "position": [
+        45,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002312",
+        "K-002313",
+        "K-001927",
+        "K-001008",
+        "K-000896",
+        "K-001079"
+      ],
+      "status": "draft",
+      "source": "volumes/N-45/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002315",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Euler–Lagrange方程式",
+      "statement": "$C^2$ 級曲線 $q$ が作用の停留曲線であるための必要十分条件は，各局所座標において\n\\[\n\\frac{d}{dt}L_{v^i}(t,q,\\dot q)=L_{q^i}(t,q,\\dot q)\n\\qquad (1\\le i\\le d)\n\\]\nを満たすことである．",
+      "assumptions": [],
+      "position": [
+        45,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002313",
+        "K-002314",
+        "K-001928",
+        "K-002167",
+        "K-001955"
+      ],
+      "status": "draft",
+      "source": "volumes/N-45/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002316",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Euler–Lagrange残差の座標変換",
+      "statement": "座標変換 $q^i=q^i(y)$ のもとで $\\widetilde L(t,y,w)=L(t,q(y),Dq(y)w)$ とする．曲線に沿う残差を $E_i=L_{q^i}-\\frac d{dt}L_{v^i}$，$\\widetilde E_j=\\widetilde L_{y^j}-\\frac d{dt}\\widetilde L_{w^j}$ とすると\n\\[\n\\widetilde E_j=\\sum_i E_i\\,\\frac{\\partial q^i}{\\partial y^j}.\n\\]",
+      "assumptions": [],
+      "position": [
+        45,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002312",
+        "K-002315",
+        "K-001079",
+        "K-000896"
+      ],
+      "status": "draft",
+      "source": "volumes/N-45/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002317",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則Lagrange函数の運動方程式",
+      "statement": "速度に関する Hess 行列 $W=(L_{v^iv^j})$ が可逆な点の近傍では Euler–Lagrange 方程式を二階の常微分方程式\n\\[\n\\ddot q=W^{-1}b,\\qquad b_i=L_{q^i}-L_{v^it}-\\sum_j L_{v^iq^j}\\dot q^j\n\\]\nと書ける．",
+      "assumptions": [],
+      "position": [
+        45,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002315",
+        "K-000896"
+      ],
+      "status": "draft",
+      "source": "volumes/N-45/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002318",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "一般化運動量とエネルギー",
+      "statement": "局所座標で $p_i=L_{v^i}$ を一般化運動量の成分とする．\n\\[\n\\mathcal E(t,q,v)=\\sum_i v^ip_i-L(t,q,v)\n\\]\nをエネルギー函数という．速度方向の微分 $p$ は余接ベクトルであり，$\\sum_i v^ip_i=p(v)$ であるから $\\mathcal E$ は座標に依らない．",
+      "assumptions": [],
+      "position": [
+        45,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002312",
+        "K-002316",
+        "K-002030"
+      ],
+      "status": "draft",
+      "source": "volumes/N-45/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002319",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "循環座標とエネルギーの保存",
+      "statement": "Euler–Lagrange 方程式の解に沿って $\\dot p_i=L_{q^i}$ であり，\n\\[\n\\frac d{dt}\\mathcal E(t,q,\\dot q)=-L_t(t,q,\\dot q)\n\\]\nが成立する．特に $L$ が $q^i$ に陽に依存しなければ $p_i$ はその座標近傍内で保存され，$L$ が時刻に陽に依存しなければ $\\mathcal E$ は保存される．",
+      "assumptions": [],
+      "position": [
+        45,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002315",
+        "K-002318",
+        "K-000896"
+      ],
+      "status": "draft",
+      "source": "volumes/N-45/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002320",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "自然なLagrange函数",
+      "statement": "Riemann多様体 $(Q,g)$ と滑らかなポテンシャル $V:Q\\to\\mathbb R$ に対し\n\\[\nL(q,v)=\\tfrac12 g_q(v,v)-V(q)\n\\]\nとする．この函数は速度に関して正則であり，停留曲線のエネルギーは $\\tfrac12 g_q(\\dot q,\\dot q)+V(q)$ である．座標での運動方程式は\n\\[\n\\sum_j g_{ij}\\ddot q^j+\n\\tfrac12\\sum_{j,k}(\\partial_jg_{ik}+\\partial_kg_{ij}-\\partial_i g_{jk})\\dot q^j\\dot q^k\n=-\\partial_i V\n\\]\nとなる．",
+      "assumptions": [],
+      "position": [
+        45,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002315",
+        "K-002317",
+        "K-002318",
+        "K-002319",
+        "K-002206",
+        "K-002208"
+      ],
+      "status": "draft",
+      "source": "volumes/N-45/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002321",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "Euclid空間の保存力とNewton方程式",
+      "statement": "$Q=\\mathbb R^d$，$g=m\\langle\\cdot,\\cdot\\rangle$ ($m>0$) とする．自然な Lagrange 函数の運動方程式は $m\\ddot q=-\\nabla V(q)$ であり，$\\frac m2\\|\\dot q\\|^2+V(q)$ は保存される．",
+      "assumptions": [],
+      "position": [
+        45,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002320"
+      ],
+      "status": "draft",
+      "source": "volumes/N-45/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002322",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "単振子の方程式",
+      "statement": "質量 $m>0$，長さ $\\ell>0$，重力加速度 $g_0>0$ の平面単振子を，下向き鉛直線からの角度 $\\theta$ で表す．Lagrange 函数\n\\[\nL(\\theta,\\dot\\theta)=\\tfrac12m\\ell^2\\dot\\theta^2-mg_0\\ell(1-\\cos\\theta)\n\\]\nの運動方程式は $\\ddot\\theta+(g_0/\\ell)\\sin\\theta=0$ であり，$\\frac12m\\ell^2\\dot\\theta^2+mg_0\\ell(1-\\cos\\theta)$ は保存される．",
+      "assumptions": [],
+      "position": [
+        45,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002315",
+        "K-002319",
+        "K-002320"
+      ],
+      "status": "draft",
+      "source": "volumes/N-45/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Sussman and Wisdom, Structure and Interpretation of Classical Mechanics, 2nd ed., Chapter 1 の公開索引・検索結果を参考に論証を再構成．独立査読・所蔵文献本文照合・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -71854,8 +72180,7 @@
       "area": "幾何",
       "status": "draft",
       "depends_on": [
-        232,
-        233
+        232
       ],
       "goals": [
         "共変微分・接続形式"
@@ -71961,7 +72286,8 @@
       "depends_on": [
         233,
         205,
-        178
+        178,
+        232
       ],
       "goals": [
         "試験函数・分布・分布微分"
@@ -72043,16 +72369,20 @@
       "number": 45,
       "title": "Lagrange力学",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         305,
-        240
+        240,
+        156,
+        232
       ],
       "goals": [
         "配置空間・作用・運動方程式"
       ],
       "treatise": "T-45",
-      "display_index": 1
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 46,
