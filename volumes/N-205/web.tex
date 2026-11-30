@@ -1,0 +1,454 @@
+% Web専用初稿．独立査読・全原稿CLI検証未了．
+% 参考：V. I. Bogachev and O. G. Smolyanov, Real and Functional Analysis, Springer, 2020, §9.1, pp.397–402；V. I. Bogachev, Measure Theory, Vol. I, Springer, 2007, §3.8, 特に3.8.12．所蔵版の該当本文を確認．正規化は2π規約に変更し，反転の証明はGauss近似単位による独自構成とした．
+\section{Fourier変換}
+
+% genron:begin K-002120
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000932
+% genron:use K-000829
+% genron:use K-000825
+% genron:use K-001021
+% genron:use K-001939
+% genron:use K-001983
+% genron:use K-000754
+\begin{defn}[Fourier変換と逆向きのFourier変換]
+$n\geq1$ とし，$\mathbb R^n$ 上のLebesgue測度に関する複素 $L^1$ 空間を $L^1(\mathbb R^n)$ と記す．$f\in L^1(\mathbb R^n)$ に対して
+\[
+ \widehat f(\xi)=\int_{\mathbb R^n} f(x)e^{-2\pi i x\cdot\xi}\,dx,\qquad
+ \check f(\xi)=\int_{\mathbb R^n} f(x)e^{2\pi i x\cdot\xi}\,dx
+\]
+と定める．前者を Fourier 変換，後者を逆向きの Fourier 変換という．ここに $x\cdot\xi=\sum_{j=1}^n x_j\xi_j$，$e^{it}=\cos t+i\sin t$ である．
+\end{defn}
+指数因子の絶対値は $1$ であるから積分は全ての $\xi$ について存在し，代表元の選び方に依らない．$\check f(\xi)=\widehat f(-\xi)$ である．ここでは指数に $2\pi$ を含める規約を採用する．角周波数 $\eta=2\pi\xi$ を用いた対称正規化では変換は $(2\pi)^{-n/2}\widehat f(\eta/(2\pi))$ となる．\GenronRef{K-001983} では周期函数の離散的な周波数を扱ったが，ここでは周波数が $\mathbb R^n$ 全体を動く．逆向きの変換によって元の函数を復元するための条件は後で示す．以下では積測度に関する議論に際し，必要なら各可積分函数をほとんど至る所等しい Borel 可測代表元で置き換える．
+% genron:end K-002120
+
+% genron:begin K-002121
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002120
+% genron:use K-000830
+% genron:use K-000858
+% genron:use K-001939
+\begin{prop}[Fourier変換の有界性と一様連続性]
+Fourier変換は線形であり，任意の $f\in L^1(\mathbb R^n)$ に対し $\widehat f$ は有界一様連続函数で，
+\[
+ \sup_{\xi\in\mathbb R^n}|\widehat f(\xi)|\leq\|f\|_1
+\]
+を満たす．同じ主張は逆向きの変換についても成立する．
+\end{prop}
+\begin{proof}
+線形性と有界性は \GenronRef{K-000830} による．指数の加法公式によって
+\[
+ |\widehat f(\xi+h)-\widehat f(\xi)|
+ \leq\int |f(x)|\,|e^{-2\pi i x\cdot h}-1|\,dx
+\]
+である．右辺の被積分函数は $2|f|$ 以下であり，$h\to0$ のとき各点で零に収束する．\GenronRef{K-000858} によって右辺は零に収束する．評価は $\xi$ に依らないから一様連続性を得る．
+\end{proof}
+% genron:end K-002121
+
+% genron:begin K-002122
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-000932
+% genron:use K-000935
+% genron:use K-001021
+% genron:use K-000754
+% genron:use K-000751
+% genron:use K-000760
+% genron:use K-000858
+% genron:use K-000749
+\begin{prop}[直方体単函数による近似と平行移動の連続性]
+有界半開直方体の指示函数の有限複素線形結合は $L^1(\mathbb R^n)$ において稠密である．$f\in L^1(\mathbb R^n)$ に対し $\tau_h f(x)=f(x-h)$ と置けば
+\[
+ \|\tau_h f-f\|_1\longrightarrow0\qquad(h\to0)
+\]
+である．
+\end{prop}
+\begin{proof}
+まず $Q=[-N,N)^n$（$N$ は正整数）に制限する．$Q$ 内の半開直方体の有限合併全体は集合代数をなし，相対Borel加法族を生成する．$Q$ のBorel部分集合 $A$ のうち任意の $\epsilon>0$ に対してこの代数の元 $B$ で $m(A\mathbin{\triangle}B)<\epsilon$ となるもの全体を $\mathcal D$ とする．$\mathcal D$ は補集合と有限合併で閉じている．$A_j\in\mathcal D$ なら有限測度性と下からの連続性によって $\bigcup_j A_j$ と $\bigcup_{j=1}^k A_j$ の差の測度を小さくできるから，可算合併についても閉じている．従って $\mathcal D$ は全相対Borel集合を含む．完備化された測度に関しては各可測集合を零集合の差を除いてBorel集合で置き換えられる．
+任意の可積分函数は $Q$ への制限と値の切断により $L^1$ で近似できる．これは \GenronRef{K-000858} による．有界函数を実部・虚部の値域の有限分割によって単函数で近似し，各指示函数について上の集合近似を用いると，所要の直方体単函数近似を得る．
+半開直方体 $B=\prod_j[a_j,b_j)$ について $m(B\mathbin{\triangle}(B+h))=2(m(B)-m(B\cap(B+h)))\to0$ である．実際，共通部分の測度は $\prod_j\max(0,b_j-a_j-|h_j|)$ である．従って直方体単函数について平行移動の連続性が成立する．一般の $f$ に対してその近似 $s$ を取ると，測度の平行移動不変性により
+\[
+ \|\tau_h f-f\|_1\leq 2\|f-s\|_1+\|\tau_hs-s\|_1.
+\]
+先に $s$ を選び，次に $h\to0$ とすればよい．
+\end{proof}
+% genron:end K-002122
+
+% genron:begin K-002123
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002120
+% genron:use K-002122
+% genron:use K-001021
+% genron:use K-000830
+% genron:use K-001939
+\begin{prop}[平行移動・変調・反転とFourier変換]
+$f\in L^1(\mathbb R^n)$，$h,\eta\in\mathbb R^n$ とし，$M_\eta f(x)=e^{2\pi i x\cdot\eta}f(x)$，$Rf(x)=f(-x)$ と置く．このとき
+\[
+ \widehat{\tau_h f}(\xi)=e^{-2\pi i h\cdot\xi}\widehat f(\xi),\quad
+ \widehat{M_\eta f}(\xi)=\widehat f(\xi-\eta),\quad
+ \widehat{Rf}(\xi)=\widehat f(-\xi),\quad
+ \widehat{\overline f}(\xi)=\overline{\widehat f(-\xi)}.
+\]
+\end{prop}
+\begin{proof}
+Lebesgue測度は平行移動に関して不変であり，反転についても不変である．後者は半開直方体の測度が反転の前後で同じであること（端面は零集合）と測度の一意性・完備化による．積分において $x=y+h$ 又は $x=-y$ と置換すれば第一式・第三式を得る．第二式は指数の加法公式，第四式は複素積分と共役の交換による．
+\end{proof}
+% genron:end K-002123
+
+% genron:begin K-002124
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002121
+% genron:use K-002122
+% genron:use K-002123
+% genron:use K-001984
+\begin{prop}[Riemann–Lebesgueの補題]
+任意の $f\in L^1(\mathbb R^n)$ に対して
+\[
+ \lim_{|\xi|\to\infty}\widehat f(\xi)=0
+\]
+である．従って Fourier 変換の値域は無限遠で零に収束する連続函数の空間 $C_0(\mathbb R^n)$ に含まれる．
+\end{prop}
+\begin{proof}
+$\xi\ne0$ に対して $h=\xi/(2|\xi|^2)$ と置くと $e^{-2\pi i h\cdot\xi}=-1$ となる．\GenronRef{K-002123} と \GenronRef{K-002121} から
+\[
+ 2|\widehat f(\xi)|=|\widehat{f-\tau_h f}(\xi)|
+ \leq\|f-\tau_h f\|_1
+\]
+を得る．$|\xi|\to\infty$ のとき $h\to0$ であるから \GenronRef{K-002122} によって右辺は零に収束する．
+\end{proof}
+% genron:end K-002124
+
+% genron:begin K-002125
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002120
+% genron:use K-001894
+% genron:use K-001895
+% genron:use K-001021
+% genron:use K-000900
+% genron:use K-000901
+\begin{prop}[畳込みのFourier変換]
+$f,g\in L^1(\mathbb R^n)$ に対し，Lebesgue測度による畳込み $f*g$ は $L^1$ に属し，
+\[
+ \widehat{f*g}(\xi)=\widehat f(\xi)\widehat g(\xi)
+ \qquad(\xi\in\mathbb R^n)
+\]
+である．
+\end{prop}
+\begin{proof}
+\GenronRef{K-001895} により畳込みは $L^1$ に属する．Tonelliの定理と平行移動不変性により
+\[
+ \int\!\!\int |f(y)g(x-y)|\,dy\,dx
+ =\|f\|_1\|g\|_1<\infty.
+\]
+従って指数因子を掛けても Fubini の定理を適用できる．$x-y=z$ と置くことによって
+\[
+ \widehat{f*g}(\xi)=\int\!\!\int f(y)g(z)
+ e^{-2\pi i(y+z)\cdot\xi}\,dz\,dy
+ =\widehat f(\xi)\widehat g(\xi)
+\]
+を得る．
+\end{proof}
+% genron:end K-002125
+
+% genron:begin K-002126
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002120
+% genron:use K-002121
+% genron:use K-000858
+% genron:use K-001005
+% genron:use K-001939
+% genron:use K-000893
+% genron:use K-000897
+% genron:use K-001006
+\begin{prop}[モーメントとFourier変換の微分]
+$f\in L^1(\mathbb R^n)$ とし，整数 $k\geq1$ に対して $|x|^k f(x)$ が可積分であるとする．このとき $\widehat f$ は $C^k$ 級であり，多重指数 $\alpha=(\alpha_1,\ldots,\alpha_n)$，$|\alpha|=\sum_j\alpha_j\leq k$ について
+\[
+ \partial^\alpha\widehat f(\xi)
+ =\int_{\mathbb R^n}(-2\pi i)^{|\alpha|}x^\alpha f(x)e^{-2\pi i x\cdot\xi}\,dx,
+ \qquad x^\alpha=\prod_jx_j^{\alpha_j}
+\]
+となる．
+\end{prop}
+\begin{proof}
+実数 $t$ に対して $|e^{it}-1|\leq |t|$ である．実変数の微分と積分の基本定理からこの評価が従う．従って $\xi_j$ 方向の差商の被積分函数は $2\pi|x_j f(x)|$ 以下である．各点での差商の極限を計算し，\GenronRef{K-000858} を適用すれば第一階の偏微分公式を得る．
+$|\alpha|\leq k$ では $|x^\alpha f(x)|\leq(1+|x|^k)|f(x)|$ であり，右辺は可積分である．同じ議論を反復すれば全ての所要の偏導函数を得る．それらは \GenronRef{K-002121} により連続である．連続な一階偏導函数を持つ函数については，増分を座標方向の増分の和に分け，各増分に一変数の微積分の基本定理を適用すれば，増分と偏導函数による線形写像との差は $o(|h|)$ となる．従って Fréchet 微分可能であり，その微分も連続である．これを各偏導函数について反復して $C^k$ 級であることを得る．
+\end{proof}
+% genron:end K-002126
+
+% genron:begin K-002127
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002120
+% genron:use K-002126
+% genron:use K-000784
+% genron:use K-000900
+% genron:use K-000901
+% genron:use K-001007
+% genron:use K-001008
+% genron:use K-001021
+% genron:use K-001936
+% genron:use K-001939
+% genron:use K-001006
+% genron:use K-000968
+% genron:use K-001984
+\begin{prop}[Gauss函数のFourier変換]
+$G(x)=e^{-\pi|x|^2}$（$x\in\mathbb R^n$）とする．このとき
+\[
+ \int_{\mathbb R^n}G(x)\,dx=1,\qquad \widehat G=G.
+\]
+更に $t>0$ について $G_t(x)=t^{-n/2}e^{-\pi|x|^2/t}$ とすれば
+\[
+ \int G_t=1,\qquad\widehat G_t(\xi)=e^{-\pi t|\xi|^2}.
+\]
+\end{prop}
+\begin{proof}
+一次元の場合から始める．$I=\int_{\mathbb R}e^{-\pi x^2}\,dx$ は有限かつ正である（$|x|\geq1$ では $e^{-\pi x^2}\leq e^{-\pi|x|}$）．Tonelliの定理を用いて第一象限で $y=xu$（$x>0$）と置換すれば
+\[
+ \begin{aligned}
+ I^2&=4\int_0^\infty\int_0^\infty e^{-\pi(x^2+y^2)}\,dy\,dx\\
+ &=4\int_0^\infty\int_0^\infty xe^{-\pi(1+u^2)x^2}\,dx\,du\\
+ &=\frac{2}{\pi}\int_0^\infty\frac{du}{1+u^2}=1.
+ \end{aligned}
+\]
+最後の積分は $u=\tan v$（$0<v<\pi/2$）による一次元の置換積分である．非負連続函数の有限区間上の積分はRiemann和による積分と一致する（上下の階段函数で挟む）から，ここでの無限区間の計算は単調収束によって正当化される．従って $I=1$ である．
+$H(\xi)=\int_{\mathbb R}e^{-\pi x^2}e^{-2\pi i x\xi}\,dx$ と置く．$xe^{-\pi x^2}$ は可積分であるから \GenronRef{K-002126} により微分できる．
+\[
+ H'(\xi)=i\int_{\mathbb R}(e^{-\pi x^2})'e^{-2\pi i x\xi}\,dx
+ =-2\pi\xi H(\xi).
+\]
+最後の等式は有限区間で部分積分し，端点を無限遠に送って得る．端点項は零に収束し，両積分は絶対収束する．従って $(e^{\pi\xi^2}H(\xi))'=0$，$H(0)=1$ より $H(\xi)=e^{-\pi\xi^2}$ である．
+$n$ 次元では $G$ と指数因子が各座標についての積となるから Fubini の定理によって一次元の結果の積を取ればよい．$x=\sqrt t\,y$ と各座標について置換すると $G_t$ の積分と変換の公式を得る．Lebesgue測度の尺度変換は半開直方体の測度の公式と一意性からも従う．
+\end{proof}
+% genron:end K-002127
+
+% genron:begin K-002128
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002127
+% genron:use K-002122
+% genron:use K-001894
+% genron:use K-000900
+% genron:use K-000858
+% genron:use K-001021
+\begin{prop}[Gauss核による近似単位]
+任意の $f\in L^1(\mathbb R^n)$ に対して
+\[
+ \|G_t*f-f\|_1\longrightarrow0\qquad(t\downarrow0)
+\]
+である．畳込みは各 $x$ で積分可能であり，代表元 $f$ が点 $x$ で連続ならば $(G_t*f)(x)\to f(x)$ である．
+\end{prop}
+\begin{proof}
+$G_t$ は有界かつ非負で積分が $1$ であるから，畳込みの積分は各点で絶対収束する．\GenronRef{K-000900} により
+\[
+ \|G_t*f-f\|_1
+ \leq\int G_t(y)\|\tau_y f-f\|_1\,dy.
+\]
+$y=\sqrt t\,u$ と置換して右辺を $\int G(u)\|\tau_{\sqrt t u}f-f\|_1\,du$ と書けば，\GenronRef{K-002122} と優収束定理により零に収束する．優函数は $2\|f\|_1 G$ である．
+次に $f$ が $x$ で連続とする．$\epsilon>0$ に対して $|y|<\delta$ なら $|f(x-y)-f(x)|<\epsilon$ となる $\delta>0$ を取る．この領域の積分は $\epsilon$ 以下である．残りの領域では
+\[
+ \int_{|y|\geq\delta} G_t(y)|f(x-y)-f(x)|\,dy
+ \leq t^{-n/2}e^{-\pi\delta^2/t}\|f\|_1
+ +|f(x)|\int_{|y|\geq\delta}G_t(y)\,dy.
+\]
+第一項は零に収束し，第二項の積分も $\int_{|u|\geq\delta/\sqrt t}G(u)\,du\to0$ である．$\epsilon$ は任意なので主張を得る．
+\end{proof}
+% genron:end K-002128
+
+% genron:begin K-002129
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002127
+% genron:use K-002128
+% genron:use K-002121
+% genron:use K-000901
+% genron:use K-000858
+% genron:use K-000786
+% genron:use K-001021
+\begin{prop}[Fourier反転公式]
+$f\in L^1(\mathbb R^n)$ かつ $\widehat f\in L^1(\mathbb R^n)$ とする．このとき
+\[
+ F(x)=\int_{\mathbb R^n}\widehat f(\xi)e^{2\pi i x\cdot\xi}\,d\xi
+\]
+は連続函数であり，$F=f$ がほとんど至る所成立する．従って $f$ が連続な代表元であれば任意の $x$ で $F(x)=f(x)$ である．一般に
+\[
+ (G_t*f)(x)=\int_{\mathbb R^n}e^{-\pi t|\xi|^2}\widehat f(\xi)e^{2\pi i x\cdot\xi}\,d\xi
+ \qquad(t>0)
+\]
+は $\widehat f$ の可積分性を仮定しなくても成立する．
+\end{prop}
+\begin{proof}
+\GenronRef{K-002127} の公式を尺度変換して
+\[
+ G_t(z)=\int_{\mathbb R^n}e^{-\pi t|\xi|^2}e^{2\pi i z\cdot\xi}\,d\xi
+\]
+を得る．$z=x-y$ として $f(y)$ を掛けて積分する．絶対値の二重積分は $\|f\|_1\int e^{-\pi t|\xi|^2}\,d\xi<\infty$ であるから Fubini の定理を適用でき，最後の公式を得る．
+ここで $\widehat f\in L^1$ と仮定する．\GenronRef{K-002121} によって $F$ は連続である．
+\[
+ \sup_x|(G_t*f)(x)-F(x)|
+ \leq\int |\widehat f(\xi)|\,|e^{-\pi t|\xi|^2}-1|\,d\xi\to0
+\]
+は優収束定理による．一方 \GenronRef{K-002128} によって $G_t*f\to f$ が $L^1$ で成立する．任意の有界直方体 $Q$ 上で
+\[
+ \int_Q|f-F|\leq\|f-G_t*f\|_1+
+ m(Q)\sup_x|G_t*f(x)-F(x)|\to0.
+\]
+従って各 $Q$ 上でほとんど至る所一致する．可算個の $Q$ により全空間を覆えば $f=F$ がほとんど至る所成立する．$f$ の連続点では \GenronRef{K-002128} の点ごとの収束を用いても $f(x)=F(x)$ を得る．
+\end{proof}
+% genron:end K-002129
+
+% genron:begin K-002130
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002129
+% genron:use K-002123
+% genron:use K-002121
+\begin{prop}[Fourier変換の単射性と二重変換]
+Fourier変換は $L^1(\mathbb R^n)$ 上で単射である．また $f,\widehat f\in L^1(\mathbb R^n)$ ならば
+\[
+ \widehat{\widehat f}(x)=f(-x)
+\]
+がほとんど至る所成立する．$f$ が連続ならば等式は各点で成立する．
+\end{prop}
+\begin{proof}
+$\widehat f=\widehat g$ なら $h=f-g$ の変換は恒等的に零であって可積分である．\GenronRef{K-002129} により $h=0$ がほとんど至る所成立する．第二式は同命題の反転公式の $x$ を $-x$ に置換したものである．反転は零集合を零集合に写すから，ほとんど至る所の等式が保存される．
+\end{proof}
+% genron:end K-002130
+
+% genron:begin K-002131
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002120
+% genron:use K-002121
+% genron:use K-002129
+% genron:use K-000901
+\begin{prop}[Fourier積分の双対性]
+$f,g\in L^1(\mathbb R^n)$ に対して
+\[
+ \int_{\mathbb R^n}\widehat f(\xi)g(\xi)\,d\xi
+ =\int_{\mathbb R^n} f(x)\widehat g(x)\,dx
+\]
+が成立する．更に $g,\widehat g\in L^1(\mathbb R^n)$ ならば
+\[
+ \int_{\mathbb R^n}f(x)\overline{g(x)}\,dx
+ =\int_{\mathbb R^n}\widehat f(\xi)\overline{\widehat g(\xi)}\,d\xi .
+\]
+\end{prop}
+\begin{proof}
+第一式は絶対値の二重積分が $\|f\|_1\|g\|_1$ であることから Fubini の定理で積分順序を交換して得る．第二式では \GenronRef{K-002129} により $g$ をその有界連続な代表元で置き換え，
+\[
+ \overline{g(x)}=\int\overline{\widehat g(\xi)}e^{-2\pi i x\cdot\xi}\,d\xi
+\]
+と書く．絶対値の二重積分は $\|f\|_1\|\widehat g\|_1$ であり，再び Fubini の定理によって主張を得る．この等式は二乗可積分函数に対する変換の構成の出発点となるが，この段階では $L^2$ 上の変換を定義しない．
+\end{proof}
+% genron:end K-002131
+
+% genron:begin K-002132
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002120
+% genron:use K-002124
+% genron:use K-001939
+% genron:use K-001005
+% genron:use K-000784
+% genron:use K-001006
+% genron:use K-000747
+\begin{example}[区間の指示函数と反転条件]
+$f=\mathbf1_{[-1/2,1/2]}$ とすると
+\[
+ \widehat f(\xi)=
+ \begin{cases}
+ \dfrac{\sin(\pi\xi)}{\pi\xi}&(\xi\ne0),\\
+ 1&(\xi=0).
+ \end{cases}
+\]
+この函数は $C_0(\mathbb R)$ に属するが $L^1(\mathbb R)$ には属さない．
+\end{example}
+\begin{proof}
+$\xi\ne0$ のとき指数函数を直接積分すれば表示式を得る．$\xi=0$ では区間長が $1$ である．各整数 $k\geq1$ に対し区間 $[k+1/6,k+5/6]$ では $|\sin(\pi\xi)|\geq1/2$ だから，その区間における $|\widehat f|$ の積分は $1/(3\pi(k+1))$ 以上である．これらを加えれば調和級数が発散するため $\widehat f\notin L^1$ である．一方 \GenronRef{K-002124} により $\widehat f\in C_0$ である．この例から $L^1$ の函数の変換に対し無条件に絶対収束する反転積分を適用できるわけではないことが分かる．
+\end{proof}
+% genron:end K-002132
+

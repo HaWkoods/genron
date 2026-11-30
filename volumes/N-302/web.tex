@@ -1,0 +1,370 @@
+% Web専用草稿．2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．
+\section{凸双対性}
+
+主問題の最小値を下から評価する別の最適化問題を導入する．弱双対性には凸性を必要としないが，強双対性には条件が必要である．主問題及び双対問題の値と，それぞれの最適点の存在は区別する．
+
+% genron:begin K-002234
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002078
+% genron:use K-000707
+% genron:use K-000705
+\begin{defn}[主問題とLagrange双対問題]
+空でない集合 $D\subset\mathbb R^n$ 上の実数値函数 $f,g_1,\ldots,g_m,h_1,\ldots,h_q$ を取る．主問題の値及び Lagrange函数を
+\[
+ p^*=\inf\{f(x):x\in D,\ g_i(x)\leq0,\ h_j(x)=0\},\qquad
+ L(x,\lambda,\nu)=f(x)+\lambda^{\mathsf T}g(x)+\nu^{\mathsf T}h(x)
+\]
+とする．双対函数を $\theta(\lambda,\nu)=\inf_{x\in D}L(x,\lambda,\nu)$ と定める．
+\[
+ d^*=\sup_{\lambda\in\mathbb R^m,\ \lambda\geq0,\ \nu\in\mathbb R^q}\theta(\lambda,\nu)
+\]
+を双対問題の値という．不等式は成分ごとに解する．空集合の下限を $+\infty$，下に有界でない集合の下限を $-\infty$ とし，上限についても同様の約束を用いる．$m=0$ 又は $q=0$ のとき対応する項を省く．
+\end{defn}
+% genron:end K-002234
+
+% genron:begin K-002235
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002234
+% genron:use K-001784
+% genron:use K-001790
+% genron:use K-000707
+\begin{prop}[双対函数の凹性]
+双対函数 $\theta$ は値域を $\mathbb R\cup\{-\infty\}$ とする凹函数であり，有限値を取る領域は凸である．ここで凹性とは $0<t<1$ に対し $\theta((1-t)y+tz)\geq (1-t)\theta(y)+t\theta(z)$ が成り立つことをいう．
+\end{prop}
+\begin{proof}
+乗数をまとめて $y=(\lambda,\nu)$ と記す．各 $x\in D$ に対して $L(x,(1-t)y+tz)=(1-t)L(x,y)+tL(x,z)\geq(1-t)\theta(y)+t\theta(z)$ である．$x$ について下限を取る．$D$ は空でなく $L$ は実数値であるから $\theta$ は $+\infty$ を取らない．二つの有限値点の凸結合では下からの有限な評価が得られる．
+\end{proof}
+% genron:end K-002235
+
+% genron:begin K-002236
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002234
+% genron:use K-000707
+\begin{prop}[弱双対性]
+主問題と双対問題について $d^*\leq p^*$ が成立する．特に実行可能点 $x$ と $\lambda\geq0$ なる乗数 $(\lambda,\nu)$ に対し $\theta(\lambda,\nu)\leq p^*\leq f(x)$ である．
+\end{prop}
+\begin{proof}
+実行可能点 $x$ では $\lambda^{\mathsf T}g(x)\leq0$，$\nu^{\mathsf T}h(x)=0$ である．従って $\theta(\lambda,\nu)\leq L(x,\lambda,\nu)\leq f(x)$ である．実行可能点に関する下限を取り，次いで乗数に関する上限を取る．実行可能点がなければ $p^*=+\infty$ であり結論は自明である．
+\end{proof}
+% genron:end K-002236
+
+% genron:begin K-002237
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002234
+% genron:use K-002236
+\begin{defn}[双対性の間隙と強双対性]
+$p^*,d^*$ が有限であるとき，非負数 $p^*-d^*$ を双対性の間隙という．本節で強双対性が成立するとは $p^*=d^*\in\mathbb R$ であることをいう．実行可能点 $x$ と有限な双対値を持つ乗数 $y=(\lambda,\nu)$（$\lambda\geq0$）に対し $f(x)-\theta(y)$ を実行可能な組の間隙という．
+\end{defn}
+% genron:end K-002237
+
+% genron:begin K-002238
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002234
+% genron:use K-002236
+% genron:use K-002237
+\begin{prop}[鞍点と双対最適性]
+$a\in D$ と $y^*=(\lambda^*,\nu^*)$（$\lambda^*\geq0$）について次の三条件は同値である．
+
+(i) $a$ は実行可能であり，$f(a)=\theta(y^*)$ である．
+
+(ii) $a$ は主問題の最小点，$y^*$ は双対問題の最大点であり，強双対性が成立する．
+
+(iii) 任意の $x\in D$ と $y=(\lambda,\nu)$（$\lambda\geq0$）に対して $L(a,y)\leq L(a,y^*)\leq L(x,y^*)$ が成立する．
+
+これらは $a$ の実行可能性，$a$ における $L(\cdot,y^*)$ の最小性，及び $\lambda_i^*g_i(a)=0$ がすべて成立することとも同値である．
+\end{prop}
+\begin{proof}
+(i) なら弱双対性の評価は全て等号となり (ii) を得る．(ii) から (i) は明らかである．(i) のもとで $\theta(y^*)\leq L(a,y^*)\leq f(a)$ は等号であるから $a$ は Lagrange函数を最小化し，相補性が成立する．実行可能性によって $L(a,y)\leq f(a)=L(a,y^*)$ となるので (iii) が従う．
+
+逆に (iii) の左の不等式で $\nu$ の各成分を正負に任意に大きくすれば $h(a)=0$ が必要である．$\lambda$ の各成分を任意に大きくすれば $g(a)\leq0$ が必要である．$y=0$ を代入すると $f(a)\leq L(a,y^*)$ であり，実行可能性から逆の不等式も成り立つ．従って $\lambda_i^*g_i(a)=0$ である．右の不等式は $a$ における最小性を表すので $\theta(y^*)=L(a,y^*)=f(a)$ である．最後の同値性も以上の議論から従う．
+\end{proof}
+% genron:end K-002238
+
+% genron:begin K-002239
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002234
+% genron:use K-002236
+% genron:use K-002084
+% genron:use K-001871
+% genron:use K-001790
+% genron:use K-001794
+% genron:use K-000660
+% genron:use K-000847
+% genron:use K-000707
+% genron:use K-000634
+% genron:use K-001784
+\begin{prop}[Slater条件による強双対性]
+$D\subset\mathbb R^n$ は空でない開凸集合とし，$f,g_i$ は $D$ 上の有限値凸函数，$h(x)=Ax-b$ はアフィン写像とする．ある $\bar x\in D$ で $g_i(\bar x)<0$ が全ての $i$ について成り立ち，$h(\bar x)=0$ であるとする（Slater条件）．主問題の値 $p^*$ が有限ならば強双対性が成立し，双対問題の最大点が存在する．主問題の最小点の存在は仮定しない．
+\end{prop}
+\begin{proof}
+$V=\operatorname{im}A$ とおく．$b=A\bar x$ なので $h(x)\in V$ である．実線形空間 $\mathbb R^m\times V\times\mathbb R$ において
+\[
+ S=\{(u,v,r):\exists x\in D,\ g_i(x)<u_i\ (\forall i),\ h(x)=v,\ f(x)<r\}
+\]
+を考える．凸性とアフィン性から $S$ は凸であり，空でない．また $S$ は開である．実際，$A:\mathbb R^n\to V$ の線形右逆 $B:V\to\mathbb R^n$ を基底の逆像を選んで作る．点 $(u,v,r)\in S$ の証人 $x$ に対し $v'$ が $v$ に十分近ければ $x'=x+B(v'-v)$ は $D$ 内にあり，$h(x')=v'$ である．凸函数の内部における連続性により，$(u',v',r')$ が十分近ければ狭義不等式も維持される．
+
+点 $(0,0,p^*)$ は $S$ に属さない．属すれば実行可能な点で目的値が下限より小さくなるからである．\GenronRef{K-001871} により，符号を選べば零でない $(\lambda,\nu,\alpha)$ が存在して
+\[
+ \lambda^{\mathsf T}u+\nu(v)+\alpha r\geq\alpha p^*
+ \qquad((u,v,r)\in S)
+\]
+となる．ここで $\nu$ は $V$ 上の線形汎函数である．各 $u_i$ と $r$ を独立に任意に増加できるから $\lambda\geq0,\ \alpha\geq0$ でなければならない．$u_i\downarrow g_i(x)$，$r\downarrow f(x)$ とすることで
+\[
+ \lambda^{\mathsf T}g(x)+\nu(h(x))+\alpha f(x)\geq\alpha p^*
+ \qquad(x\in D)
+\]
+を得る．
+
+$\alpha=0$ と仮定する．$\bar x$ を代入すれば Slater条件と $\lambda\geq0$ から $\lambda=0$ となる．すると $\nu(h(x))\geq0$ が全ての $x\in D$ で成り立つ．$\bar x+Bv$ は十分小さな $v\in V$ について $D$ 内にあり $h(\bar x+Bv)=v$ である．従って $\nu$ は原点の近傍で非負であり，線形性から $\nu=0$ となる．これは分離汎函数が零でないことに反する．故に $\alpha>0$ である．
+
+$\nu$ を基底の延長によって $\mathbb R^q$ 上の線形汎函数に延長し，その座標ベクトルを $\tilde\nu$ とする．上の不等式を $\alpha$ で割れば $\theta(\lambda/\alpha,\tilde\nu/\alpha)\geq p^*$ である．弱双対性から逆向きの不等式も成立するので，この乗数は双対最大点であり，$d^*=p^*$ である．
+\end{proof}
+% genron:end K-002239
+
+% genron:begin K-002240
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002238
+% genron:use K-002239
+% genron:use K-002081
+% genron:use K-001967
+% genron:use K-001966
+\begin{prop}[凸微分可能問題のKKT条件と双対性]
+前命題の仮定のもとで $f,g_i$ が $C^1$ 級であり，$a$ が実行可能点であるとする．乗数 $(\lambda,\nu)$ が KKT条件を満たすことと，$a$ と $(\lambda,\nu)$ が鞍点をなすことは同値である．特に主問題の最小点が存在すれば KKT乗数も存在する．
+\end{prop}
+\begin{proof}
+$\lambda\geq0$ なら $L(\cdot,\lambda,\nu)$ は凸函数である．鞍点のとき $a$ は開集合 $D$ 上のその最小点なので停留条件が成立し，相補性は \GenronRef{K-002238} により従う．逆に KKT条件の停留条件と凸函数の接平面不等式により $a$ は $L$ の大域的最小点である．実行可能性と相補性を合わせて鞍点条件を得る．最小点が存在すれば強双対性と双対最大点の存在によって鞍点を構成できる．
+\end{proof}
+% genron:end K-002240
+
+% genron:begin K-002241
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002236
+% genron:use K-002237
+\begin{prop}[実行可能な組による誤差評価]
+$p^*$ が有限であり，$x$ が主実行可能点，$y=(\lambda,\nu)$ が $\lambda\geq0$ かつ $\theta(y)>-\infty$ を満たすとき
+\[
+ 0\leq f(x)-p^*\leq f(x)-\theta(y).
+\]
+更に $d^*$ も有限なら $0\leq d^*-\theta(y)\leq f(x)-\theta(y)$ である．
+\end{prop}
+\begin{proof}
+いずれも \GenronRef{K-002236} の順序関係を差に書き直したものである．従って主問題の真の最適値を知らなくても，有限な間隙によって主実行可能点の目的値の誤差を評価できる．
+\end{proof}
+% genron:end K-002241
+
+% genron:begin K-002242
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002234
+% genron:use K-001790
+\begin{defn}[制約の摂動と値函数]
+主問題の不等式及び等式の右辺を $u\in\mathbb R^m,v\in\mathbb R^q$ に変えた値を
+\[
+ P(u,v)=\inf\{f(x):x\in D,\ g(x)\leq u,\ h(x)=v\}
+\]
+と書き，摂動値函数という．$P(0,0)=p^*$ である．
+\end{defn}
+% genron:end K-002242
+
+% genron:begin K-002243
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002242
+% genron:use K-002234
+% genron:use K-002236
+% genron:use K-002239
+% genron:use K-001790
+% genron:use K-001922
+% genron:use K-000708
+\begin{prop}[双対乗数による値函数の支持不等式]
+凸問題で $P(0,0)$ が有限であり，双対最大点 $(\lambda^*,\nu^*)$ において強双対性が成立するなら
+\[
+ P(u,v)\geq P(0,0)-(\lambda^*)^{\mathsf T}u-(\nu^*)^{\mathsf T}v
+\]
+が任意の $(u,v)$ について成立する．この場合 $P$ は $+\infty$ を許す真凸函数であり，$(-\lambda^*,-\nu^*)$ は原点での劣勾配である．
+\end{prop}
+\begin{proof}
+摂動後の実行可能点 $x$ に対し
+\[
+ P(0,0)=\theta(\lambda^*,\nu^*)\leq L(x,\lambda^*,\nu^*)
+ \leq f(x)+(\lambda^*)^{\mathsf T}u+(\nu^*)^{\mathsf T}v
+\]
+である．下限を取ると主張の不等式が従う．実行可能点がなければ自明である．この不等式により $P$ は $-\infty$ を取らない．有限値を取る二点について下限を任意の精度で近似する実行可能点を選び，それらの凸結合を考える．凸性と等式制約のアフィン性からこの凸結合は右辺の凸結合に対して実行可能であり，目的値は元の二つの目的値の凸結合以下である．近似誤差を零に近付けると $P$ の凸性が従う．少なくとも原点では有限値であり，支持不等式は劣勾配の定義そのものである．
+\end{proof}
+% genron:end K-002243
+
+% genron:begin K-002244
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002239
+% genron:use K-001922
+% genron:use K-001923
+% genron:use K-001794
+% genron:use K-000660
+% genron:use K-002234
+% genron:use K-002236
+\begin{prop}[Fenchel双対性（有限値凸函数）]
+$f:\mathbb R^n\to\mathbb R,\ g:\mathbb R^k\to\mathbb R$ は有限値凸函数，$A:\mathbb R^n\to\mathbb R^k$ は線形写像とする．$\inf_x(f(x)+g(Ax))$ が有限ならば
+\[
+ \inf_x\{f(x)+g(Ax)\}
+ =\max_{z\in\mathbb R^k}\{-f^*(-A^{\mathsf T}z)-g^*(z)\}.
+\]
+主問題の最小点 $a$ が存在するとき，$z$ が双対最大点であるための必要十分条件は $-A^{\mathsf T}z\in\partial f(a)$，$z\in\partial g(Aa)$ である．
+\end{prop}
+\begin{proof}
+主問題を $(x,y)\in\mathbb R^n\times\mathbb R^k$ に関する $f(x)+g(y)$ の最小化で，$Ax-y=0$ という等式制約を課す問題に書き直す．不等式制約がないので任意の $(x,Ax)$ が Slater条件を満たす．\GenronRef{K-002239} により有限な主値と等しい双対最大値が存在する．その Lagrange函数は $f(x)+g(y)+z^{\mathsf T}(Ax-y)$ であり，$x,y$ について独立に下限を取れば $-f^*(-A^{\mathsf T}z)-g^*(z)$ となる．
+
+最小点 $a$ が存在するとき，Fenchelの不等式
+\[
+ f(a)+f^*(-A^{\mathsf T}z)\geq-z^{\mathsf T}Aa,\qquad
+ g(Aa)+g^*(z)\geq z^{\mathsf T}Aa
+\]
+の二つが等号になることと双対最適性が同値である．各等号条件を \GenronRef{K-001923} から得る．
+\end{proof}
+% genron:end K-002244
+
+% genron:begin K-002245
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002234
+% genron:use K-002238
+% genron:use K-001925
+% genron:use K-000875
+\begin{prop}[二次最小化の主双対解]
+$c\in\mathbb R^n\setminus\{0\}$，$b>0$ とする．$\|x\|^2/2$ を $c^{\mathsf T}x\geq b$ のもとで最小化する問題の主最小点は $a=bc/\|c\|^2$，双対最大点は $\lambda^*=b/\|c\|^2$ であり，両最適値は $b^2/(2\|c\|^2)$ である．
+\end{prop}
+\begin{proof}
+不等式を $b-c^{\mathsf T}x\leq0$ と書く．$L=\|x-\lambda c\|^2/2+\lambda b-\lambda^2\|c\|^2/2$ だから $\theta(\lambda)=\lambda b-\lambda^2\|c\|^2/2$ である．平方完成により $\lambda\geq0$ 上の最大点は $\lambda^*=b/\|c\|^2$ であり，対応する Lagrange函数の最小点 $a=\lambda^*c$ は実行可能で相補性を満たす．鞍点の同値条件を適用する．
+\end{proof}
+% genron:end K-002245
+
+% genron:begin K-002246
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002234
+% genron:use K-002236
+% genron:use K-002237
+\begin{prop}[強双対性と双対最大点の不存在]
+実直線上で $f(x)=x$ を $x^2\leq0$ のもとで最小化すると，$p^*=d^*=0$ であるが双対最大点は存在しない．
+\end{prop}
+\begin{proof}
+実行可能点は $0$ のみである．$\lambda=0$ では $\theta(0)=-\infty$，$\lambda>0$ では平方完成により $\theta(\lambda)=-1/(4\lambda)$ である．従って双対値の上限は $0$ であるが，有限の $\lambda$ では実現されない．Slater条件は成立しない．
+\end{proof}
+% genron:end K-002246
+
+% genron:begin K-002247
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002234
+% genron:use K-002237
+% genron:use K-001790
+% genron:use K-000875
+% genron:use K-001935
+% genron:use K-001936
+% genron:use K-001967
+% genron:use K-001793
+% genron:use K-001000
+\begin{prop}[凸問題における正の双対性の間隙]
+開凸集合 $D=\mathbb R\times(0,\infty)$ 上で $f(x,y)=e^{-x}$ を $x^2/y\leq0$ のもとで最小化する凸問題について，$p^*=1$，$d^*=0$ である．
+\end{prop}
+\begin{proof}
+$f$ は指数函数の凸性によって凸である（第二導函数が正であることから導函数は増加し，接線不等式が従う）．制約函数の凸性は $0<t<1$，$y_1,y_2>0$ に対して
+\[
+ \frac{((1-t)x_1+tx_2)^2}{(1-t)y_1+ty_2}
+ \leq (1-t)\frac{x_1^2}{y_1}+t\frac{x_2^2}{y_2}
+\]
+となることから従う．これは二次元の Cauchy--Schwarz 不等式を，成分 $\sqrt{(1-t)y_1},\sqrt{ty_2}$ と $\sqrt{1-t}\,x_1/\sqrt{y_1},\sqrt t\,x_2/\sqrt{y_2}$ に適用したものである．実行可能性は $x=0$ と同値であり，$p^*=1$ である．各 $\lambda\geq0$ に対して $L=e^{-x}+\lambda x^2/y\geq0$ である．$x\to+\infty$ とし $y=x^3$ と取ると $L=e^{-x}+\lambda/x\to0$ だから $\theta(\lambda)=0$ である．従って $d^*=0$ であり，双対性の間隙は $1$ である．Slater条件が成立しない場合には凸性のみでは強双対性が保証されない．
+\end{proof}
+% genron:end K-002247

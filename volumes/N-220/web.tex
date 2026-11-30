@@ -1,0 +1,320 @@
+% Web専用初稿．独立査読・全原稿CLI検証未了．
+% 参考：G. E. Bredon, Topology and Geometry, GTM 139, Springer, Chapter III §§5–8, pp.146–158（特に6.3, 8.1）．所蔵版の該当本文を確認し，部分群による道の同値類の構成を用いて独自に論証した．J. M. Lee, Introduction to Topological Manifolds, 2nd ed., Chapter 12 は目次・概要を確認した．
+\section{被覆の分類}
+
+% genron:begin K-002133
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001902
+% genron:use K-001991
+% genron:use K-000942
+% genron:use K-000365
+\begin{defn}[被覆の射と同型]
+位相空間 $X$ 上の二つの被覆 $p:E\to X$，$q:F\to X$ に対し，連続写像 $u:E\to F$ が $q\circ u=p$ を満たすとき，被覆の射という．射 $u$ が同相写像であるとき被覆の同型という．$p(e_0)=q(f_0)=x_0$ なる基点が指定されている場合，$u(e_0)=f_0$ を更に満たす射を基点付き被覆の射という．
+\end{defn}
+同型の逆写像も被覆の射である．以下，底空間 $X$ は非空で道連結かつ局所道連結とし，全空間が連結な被覆を連結被覆と呼ぶ．被覆の局所同相性により全空間も局所道連結であるから，その道連結成分は開集合である．従って連結被覆の全空間は道連結である．半局所単連結性は存在定理において追加する．
+% genron:end K-002133
+
+% genron:begin K-002134
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001857
+% genron:use K-001903
+% genron:use K-001944
+% genron:use K-001945
+% genron:use K-001856
+\begin{prop}[被覆による基本群の単射と閉道の持上げ判定]
+被覆 $p:E\to X$ と $p(e_0)=x_0$ を取る．誘導準同型 $p_*:\pi_1(E,e_0)\to\pi_1(X,x_0)$ は単射である．$x_0$ における閉道 $\alpha$ の類が $p_*\pi_1(E,e_0)$ に属することと，$e_0$ からの $\alpha$ の持上げが閉道であることは同値である．
+\end{prop}
+\begin{proof}
+$E$ の閉道 $\lambda$ の射影が端点固定のもと零ホモトピックであるとする．射影のホモトピーを下辺 $\lambda$ から \GenronRef{K-001944} によって持ち上げる．左右の辺は定値道の持上げであるから \GenronRef{K-001903} によりともに定値である．上辺も定値道の持上げなので定値であり，$\lambda$ は端点固定のもと零ホモトピックである．これで単射性を得る．
+持上げが閉道ならその射影の類は像に属する．逆に $[\alpha]=[p\circ\lambda]$ なる閉道 $\lambda$ が存在すれば，\GenronRef{K-001945} により $\alpha$ の持上げの終点は $\lambda(1)=e_0$ に等しい．
+\end{proof}
+% genron:end K-002134
+
+% genron:begin K-002135
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001903
+% genron:use K-001945
+% genron:use K-001856
+% genron:use K-000941
+\begin{defn}[モノドロミー作用]
+$G=\pi_1(X,x_0)$，$p:E\to X$ を被覆とし，$F=p^{-1}(x_0)$ をそのファイバーとする．$e\in F$，$g=[\alpha]\in G$ に対して，$e$ から始まる $\alpha$ の持上げの終点を $e\cdot g$ と記す．この写像 $F\times G\to F$ をモノドロミー作用という．
+\end{defn}
+\GenronRef{K-001945} により代表道の選び方に依らない．積の規約は \GenronRef{K-001856} に従い，$gh$ は $g$ の代表道を先に，$h$ の代表道を後にたどるものとする．道の持上げの一意性から $(e\cdot g)\cdot h=e\cdot(gh)$，$e\cdot1=e$ である．従ってこれは右作用である．
+% genron:end K-002135
+
+% genron:begin K-002136
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002133
+% genron:use K-002134
+% genron:use K-002135
+% genron:use K-000263
+% genron:use K-000264
+% genron:use K-001903
+% genron:use K-000941
+\begin{prop}[ファイバーと剰余類集合]
+連結被覆 $p:E\to X$ と $e_0\in p^{-1}(x_0)$ に対し $H=p_*\pi_1(E,e_0)\leq G=\pi_1(X,x_0)$ と置く．モノドロミー作用は推移的であり，$e_0$ の安定化部分群は $H$ である．写像
+\[
+ H\backslash G\longrightarrow p^{-1}(x_0),\qquad Hg\longmapsto e_0\cdot g
+\]
+は右 $G$-集合の全単射である．特に被覆の葉の個数は指数 $[G:H]$ に等しい．
+\end{prop}
+\begin{proof}
+$e\in p^{-1}(x_0)$ を取る．$E$ は道連結なので $e_0$ から $e$ への道 $\lambda$ が存在する．射影 $p\circ\lambda$ は閉道であり，$e_0\cdot[p\circ\lambda]=e$ である．安定化部分群が $H$ であることは \GenronRef{K-002134} による．
+$e_0\cdot g=e_0\cdot h$ と $gh^{-1}\in H$ は同値であり，これは $Hg=Hh$ と同値である．従って表示した写像は良定義かつ単射であり，推移性から全射である．右作用との両立は作用律による．他のファイバーとこのファイバーの間には底空間内の道の持上げで全単射が得られ，逆向きの道がその逆を与える．
+\end{proof}
+% genron:end K-002136
+
+% genron:begin K-002137
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002133
+% genron:use K-001946
+% genron:use K-001904
+% genron:use K-001857
+\begin{prop}[基点付き被覆の射の存在判定]
+基点付き連結被覆 $p:(E,e_0)\to(X,x_0)$，$q:(F,f_0)\to(X,x_0)$ に対し $H=p_*\pi_1(E,e_0)$，$K=q_*\pi_1(F,f_0)$ とする．基点付き被覆の射 $u:E\to F$ が存在するための必要十分条件は $H\subseteq K$ である．存在すれば一意であり，それが同型であるための必要十分条件は $H=K$ である．
+\end{prop}
+\begin{proof}
+全空間 $E$ は道連結かつ局所道連結である．\GenronRef{K-001946} を $p:E\to X$ の $q$ による持上げに適用すれば，存在判定が得られる．一意性は \GenronRef{K-001904} による．$H=K$ なら逆方向の射 $v$ も存在する．$v\circ u$ と $u\circ v$ は基点付き自己射であり，恒等写像と同じ条件を満たすため恒等写像に等しい．逆に同型が存在すれば逆方向の射も存在し，二つの包含から $H=K$ である．
+\end{proof}
+% genron:end K-002137
+
+% genron:begin K-002138
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001991
+% genron:use K-001993
+% genron:use K-000941
+% genron:use K-001855
+% genron:use K-001856
+% genron:use K-001902
+% genron:use K-001903
+% genron:use K-002134
+% genron:use K-000052
+% genron:use K-000054
+% genron:use K-002133
+\begin{prop}[部分群に対応する被覆の構成]
+更に $X$ を半局所単連結とする．任意の部分群 $H\leq\pi_1(X,x_0)$ に対して，基点付き連結被覆 $p_H:(E_H,e_H)\to(X,x_0)$ で $(p_H)_*\pi_1(E_H,e_H)=H$ を満たすものが存在する．
+\end{prop}
+\begin{proof}
+$x_0$ から出る道全体に，同じ終点を持ち $[\alpha*\bar\beta]\in H$ であるとき $\alpha\sim_H\beta$ という関係を定める．道の合成と逆向きの道に関する端点固定ホモトピーの法則によりこれは同値関係である．同値類を $[\alpha]_H$ とし，その全体を $E_H$，終点写像を $p_H$ とする．定値道の類を $e_H$ とする．
+道連結な開集合 $U\subseteq X$ で，$U$ 内の各閉道が $X$ 内で零ホモトピックであるものを取る．\GenronRef{K-001993} の構成と同様に，これらは近傍基をなす．実際，半局所単連結性の近傍を局所道連結性で縮小し，その中の道によって基点を移せばよい．$a=\alpha(1)\in U$ に対して
+\[
+ B_H([\alpha]_H,U)=\{[\alpha*\gamma]_H:\gamma\text{ は }U\text{ 内で }a\text{ から出る道}\}
+\]
+と置く．代表道を取り替えても，$\gamma$ を相殺した閉道の類は $H$ に属するため集合は変わらない．$\gamma,\gamma'$ が同じ終点を持つなら $\gamma*\bar\gamma'$ は $X$ 内で零ホモトピックである．従って各終点に対しちょうど一つの類が得られ，$p_H$ はこの集合から $U$ へ全単射となる．
+共通元を持つ二つの基本集合に対し，その終点の近傍基から両方の底開集合に含まれる $W$ を選べば，共通元を中心とする $B_H$ は両者に含まれる．よってこれらの集合は位相の基をなす．固定した $U$ に対する基本集合が交われば，共通元から $U$ 内の道を延長して双方の全ての元を得られるから等しい．これらは $p_H^{-1}(U)$ を覆い，制限写像とその逆は基の定義から連続である．従って $p_H$ は被覆である．全射性は $X$ の道連結性による．
+任意の道 $\alpha$ に対し，$\alpha_t(s)=\alpha(ts)$ と置くと $t\mapsto[\alpha_t]_H$ は連続な道である．実際，$t_0$ の近くでは $\alpha$ の短い部分が同じ基本開集合 $U$ に入るので，$[\alpha_t]_H$ は $B_H([\alpha_{t_0}]_H,U)$ に入り，そこで終点写像の逆によって連続性が従う．従って $E_H$ は道連結である．閉道 $\alpha$ の $e_H$ からの持上げはこの初期部分の道であり，その終点が $e_H$ となるのは $[\alpha]\in H$ のときに限る．\GenronRef{K-002134} により所要の像部分群は $H$ に等しい．
+\end{proof}
+% genron:end K-002138
+
+% genron:begin K-002139
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002137
+% genron:use K-002138
+% genron:use K-002134
+\begin{prop}[基点付き連結被覆の分類]
+非空道連結・局所道連結・半局所単連結な空間 $X$ と $x_0\in X$ に対して，基点付き連結被覆の同型類と $G=\pi_1(X,x_0)$ の部分群との間には
+\[
+ [(E,e_0,p)]\longmapsto p_*\pi_1(E,e_0)
+\]
+による一対一の対応がある．この対応のもと，基点付き被覆の射の存在は部分群の包含に一致する．
+\end{prop}
+\begin{proof}
+良定義性と単射性は \GenronRef{K-002137} による．任意の部分群が実現されることは \GenronRef{K-002138} による．射の存在についても \GenronRef{K-002137} が主張を与える．厳密には同型類の全体は，部分群ごとに構成した代表 $E_H$ の集合によって代表されるという意味で扱う．
+\end{proof}
+% genron:end K-002139
+
+% genron:begin K-002140
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002134
+% genron:use K-002135
+% genron:use K-002136
+% genron:use K-002137
+% genron:use K-002139
+\begin{prop}[基点の変更と連結被覆の分類]
+連結被覆 $p:E\to X$ において $e_1=e_0\cdot g$（$g\in G$）ならば
+\[
+ p_*\pi_1(E,e_1)=g^{-1}Hg,\qquad H=p_*\pi_1(E,e_0)
+\]
+である．特に $X$ が更に半局所単連結なら，基点を指定しない連結被覆の同型類と $G$ の部分群の共役類は一対一に対応する．
+\end{prop}
+\begin{proof}
+$k\in G$ が $e_1$ を固定することは $(e_0\cdot g)\cdot k=e_0\cdot g$ と同値であり，これは $gkg^{-1}\in H$ と同値である．\GenronRef{K-002134} によって固定する元の全体は $p_*\pi_1(E,e_1)$ なので式を得る．
+被覆の同型はある基点を他方のファイバーの点へ送るから，対応する部分群は上の式によって共役である．逆に二つの部分群が共役であれば，\GenronRef{K-002136} の推移性により他方の基点を適当に移して等しくでき，\GenronRef{K-002137} によって同型を得る．全ての共役類が実現されることは \GenronRef{K-002139} による．
+\end{proof}
+% genron:end K-002140
+
+% genron:begin K-002141
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002133
+% genron:use K-001904
+% genron:use K-000307
+% genron:use K-000309
+\begin{defn}[被覆変換群と正規被覆]
+被覆 $p:E\to X$ の自己同型全体を $\operatorname{Deck}(p)$ と記し，被覆変換群という．連結被覆においてこの群が各ファイバーに推移的に作用するとき，その被覆を正規被覆という．
+\end{defn}
+被覆の自己同型の合成と逆写像は再び自己同型であるから，合成を積として群となる．各自己同型はファイバーを保つ．連結被覆の場合は \GenronRef{K-001904} により一点を固定する被覆変換は恒等写像に限る．従ってその場合の作用は自由である．
+% genron:end K-002141
+
+% genron:begin K-002142
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002136
+% genron:use K-002137
+% genron:use K-002140
+% genron:use K-002141
+% genron:use K-001903
+% genron:use K-000265
+% genron:use K-000267
+% genron:use K-000288
+% genron:use K-000289
+\begin{prop}[被覆変換群と正規化群]
+連結被覆 $p:E\to X$ に対して $G=\pi_1(X,x_0)$，$H=p_*\pi_1(E,e_0)$ とし，
+\[
+ N_G(H)=\{g\in G:gHg^{-1}=H\}
+\]
+を $H$ の正規化群とする．このとき
+\[
+ \operatorname{Deck}(p)\simeq N_G(H)/H
+\]
+である．
+\end{prop}
+\begin{proof}
+$N_G(H)$ は部分群であり $H$ はその正規部分群である（積と逆元について定義を直接確認すればよい）．被覆変換 $T$ は道の持上げの一意性により $T(e\cdot g)=T(e)\cdot g$ を満たす．$T(e_0)=e_0\cdot g$ と書くと，\GenronRef{K-002140} と \GenronRef{K-002137} により $T$ が存在する条件は $g^{-1}Hg=H$ である．存在すれば一意である．従って $g\in N_G(H)$ に対し $T_g$ をこの被覆変換とすれば，$T_g=T_h$ は $Hg=Hh$ と同値である．
+\[
+ (T_g\circ T_h)(e_0)=T_g(e_0\cdot h)
+ =T_g(e_0)\cdot h=e_0\cdot(gh)
+\]
+だから $T_g\circ T_h=T_{gh}$ である．よって $g\mapsto T_g$ は全射準同型で，核は $H$ である．\GenronRef{K-000289} により所要の同型を得る．
+\end{proof}
+% genron:end K-002142
+
+% genron:begin K-002143
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-002136
+% genron:use K-002141
+% genron:use K-002142
+% genron:use K-000265
+% genron:use K-000259
+% genron:use K-001902
+% genron:use K-001903
+\begin{prop}[正規被覆の特徴付け]
+連結被覆 $p:E\to X$ に対し $H=p_*\pi_1(E,e_0)\leq G=\pi_1(X,x_0)$ とする．次の条件は同値である．$p$ は正規被覆である．あるファイバー上で被覆変換群の作用が推移的である．$H$ は $G$ の正規部分群である．正規被覆の場合
+\[
+ \operatorname{Deck}(p)\simeq G/H,\qquad
+ E/\operatorname{Deck}(p)\simeq X
+\]
+が成立する（後者の商には商位相を入れる）．
+\end{prop}
+\begin{proof}
+底空間内の道に沿う持上げの終点対応はファイバー間の全単射で，被覆変換と可換である．従って推移性はファイバーの選択に依らない．\GenronRef{K-002142} の証明から $e_0$ の被覆変換による軌道は $e_0\cdot N_G(H)$ である．\GenronRef{K-002136} によってこれが全ファイバーに等しいことと $N_G(H)=G$ は同値である（$H\subseteq N_G(H)$ に注意）．これは $H$ が正規部分群であることと同値であり，最初の同型も従う．
+正規被覆の場合，群の軌道はちょうど各ファイバーであるから $p$ は商空間から $X$ への全単射を誘導する．商位相によりこの写像は連続である．また被覆写像は局所同相写像なので開写像であり，誘導写像も開写像となる．従って同相写像である．
+\end{proof}
+% genron:end K-002143
+
+% genron:begin K-002144
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000024
+% genron:use K-001996
+% genron:use K-001903
+% genron:use K-001945
+% genron:use K-001856
+% genron:use K-002134
+% genron:use K-002136
+% genron:use K-002140
+% genron:use K-002143
+% genron:use K-001991
+% genron:use K-000596
+% genron:use K-001939
+% genron:use K-001905
+% genron:use K-001857
+\begin{example}[円周の連結被覆の分類]
+円周 $S^1$ を複素平面の単位円周と同一視する．その連結被覆は同型を除けば，普遍被覆 $t\mapsto e^{2\pi it}$（$t\in\mathbb R$）と，正整数 $m$ に対する $p_m:S^1\to S^1$，$p_m(z)=z^m$ に尽きる．有限被覆 $p_m$ は $m$ 葉で被覆変換群は $\mathbb Z/m\mathbb Z$，普遍被覆の被覆変換群は $\mathbb Z$ である．
+\end{example}
+\begin{proof}
+基点を $1$ とする．\GenronRef{K-001996} の普遍被覆の $0$ からの閉道の持上げの終点は整数である．この整数は端点固定ホモトピーに依らず，閉道の合成に対して加法的である．実際，第二の閉道の持上げを第一の持上げの終点だけ整数平行移動すればよい．任意の整数 $k$ は $t\mapsto e^{2\pi ikt}$ によって実現される．終点が零なら持上げは実直線の閉道であり，単連結性により零ホモトピックなので射影も零ホモトピックである．よって $\pi_1(S^1,1)\simeq\mathbb Z$ である．
+整数の部分群は $\{0\}$ 又は $m\mathbb Z$（$m\geq1$）に限る．非零部分群では最小の正元を $m$ とし，\GenronRef{K-000596} により任意の元を $m$ で割れば余りは同じ部分群に属する $0$ 以上 $m$ 未満の整数であるから零である．$p(t)=e^{2\pi it}$ と書く．\GenronRef{K-001939} により $p_m(p(t))=p(mt)$ である．$p$ がある小区間 $(a,b)$（$b-a<1$）から開円弧 $U$ へ同相に写るとき，$p_m^{-1}(U)$ は $p(((a+k)/m,(b+k)/m))$（$k=0,\ldots,m-1$）の互いに素な開円弧の和となり，それぞれから $U$ への制限は同相である．従って $p_m$ は被覆である．円周の閉道 $\alpha$ の $0$ からの実直線への持上げを $\widetilde\alpha$ とすると，$m\widetilde\alpha$ は $p_m\circ\alpha$ の $0$ からの持上げである．従って $p_m$ の誘導準同型は整数を $m$ 倍する．従って像部分群は $m\mathbb Z$ であり，普遍被覆の像は零部分群である．\GenronRef{K-002140} によってこれらが全ての連結被覆を与える．$\mathbb Z$ は可換群なので全て正規被覆であり，葉数と被覆変換群は \GenronRef{K-002136} と \GenronRef{K-002143} から従う．
+\end{proof}
+% genron:end K-002144
+
