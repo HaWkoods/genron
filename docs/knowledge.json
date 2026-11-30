@@ -82635,6 +82635,183 @@
       "status": "draft",
       "source": "volumes/N-296/web.tex",
       "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002699",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "確率測度の密度変換",
+      "statement": "確率空間 $(\\Omega,\\mathcal F,P)$ 上の非負可測函数 $Z$ が $\\mathbb E_P Z=1$ を満たすとき，$Q(A)=\\int_A Z\\,dP$ により確率測度 $Q$ を定める．このとき $Q\\ll P$ であり，$Z=dQ/dP$ である．さらに $Z>0$ が $P$ ほとんど確実に成立するとき $P,Q$ は互いに絶対連続である．",
+      "assumptions": [],
+      "position": [
+        297,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000917"
+      ],
+      "status": "draft",
+      "source": "volumes/N-297/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002700",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "密度変換と条件付き期待値",
+      "statement": "$Z>0$ が前定義を満たし，$\\mathcal G\\subseteq\\mathcal F$ を部分 $\\sigma$-加法族とする．$X$ が $Q$ 可積分なら\n\\[\n\\mathbb E_Q[X\\mid\\mathcal G]=\n\\frac{\\mathbb E_P[ZX\\mid\\mathcal G]}{\\mathbb E_P[Z\\mid\\mathcal G]}\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        297,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002699",
+        "K-001832",
+        "K-001833",
+        "K-001834",
+        "K-000784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-297/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002701",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "確率指数過程",
+      "statement": "$B$ をフィルトレーションに関する Brown 運動とし，$\\theta$ を共通の定数 $C$ により $|\\theta_t|\\le C$ と評価される連続適合実過程とする．有限区間 $[0,T]$ 上で\n\\[\nZ_t=\\exp\\left(-\\int_0^t\\theta_r\\,dB_r-\\frac12\\int_0^t\\theta_r^2\\,dr\\right)\n\\]\nと定める．確率積分には連続修正を用いる．この過程をここでは確率指数過程という．",
+      "assumptions": [],
+      "position": [
+        297,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002598",
+        "K-002603",
+        "K-002604",
+        "K-002605"
+      ],
+      "status": "draft",
+      "source": "volumes/N-297/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002702",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有界係数の指数マルチンゲール",
+      "statement": "前定義の $Z$ は正の二乗可積分マルチンゲールであり，$\\mathbb E_P Z_t=1$，$\\mathbb E_P Z_t^2\\le e^{C^2t}$ が成立する．",
+      "assumptions": [],
+      "position": [
+        297,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002701",
+        "K-002600",
+        "K-001837",
+        "K-002536",
+        "K-002668"
+      ],
+      "status": "draft",
+      "source": "volumes/N-297/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002703",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Girsanovの定理（有界連続係数の場合）",
+      "statement": "前定義の $\\theta,Z$ に対し $dQ=Z_T\\,dP$ を $\\mathcal F_T$ 上で定める．このとき $Q$ は $P$ と同値であり，\n\\[\nW_t=B_t+\\int_0^t\\theta_r\\,dr\n\\]\nは $Q$ の下で同じフィルトレーションに関する標準 Brown 運動である．",
+      "assumptions": [],
+      "position": [
+        297,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002702",
+        "K-002700",
+        "K-002598",
+        "K-002393",
+        "K-002395"
+      ],
+      "status": "draft",
+      "source": "volumes/N-297/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002704",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "一定の漂移の除去",
+      "statement": "$X_t=x+\\mu t+\\sigma B_t$ ($\\sigma\\ne0$) とし，$\\theta=\\mu/\\sigma$ と置く．$dQ=\\exp(-\\theta B_T-\\theta^2T/2)dP$ の下では $X_t=x+\\sigma W_t$ となる．",
+      "assumptions": [],
+      "position": [
+        297,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002703"
+      ],
+      "status": "draft",
+      "source": "volumes/N-297/web.tex",
+      "review": "2026-12-01 初稿・ID照合．独立査読・文献本文照合・正式CLI検査未了．"
     }
   ],
   "notes": [
@@ -87598,7 +87775,7 @@
       "number": 297,
       "title": "確率測度の変換",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         295
       ],
@@ -87606,7 +87783,9 @@
         "指数マルチンゲール・Girsanovの定理"
       ],
       "treatise": "T-42",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 298,
