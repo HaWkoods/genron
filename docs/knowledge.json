@@ -51238,7 +51238,7 @@
       "id": "K-001656",
       "kind": "proposition",
       "heading_kind": "proposition",
-      "title": "Schurの補題",
+      "title": "Schurの補題（複素有限次元版）",
       "statement": "複素数体上の有限次元既約表現 $V,W$ の間の非零表現準同型は同型である．また $\\operatorname{End}_G(V)=\\mathbb C\\,1_V$ である．",
       "assumptions": [],
       "position": [
@@ -51257,11 +51257,14 @@
         "K-000017",
         "K-000024",
         "K-001304",
-        "K-000716"
+        "K-000716",
+        "K-001305",
+        "K-001775",
+        "K-000701"
       ],
       "status": "draft",
       "source": "volumes/N-127/web.tex",
-      "review": "2026-11-28 初稿．独立査読・文献該当箇所照合未了．"
+      "review": "2026-11-28 初稿．独立査読・文献該当箇所照合未了． 2026-11-30：一般形のSchurの補題，代数学の基本定理，特性多項式への実依存を追加した。"
     },
     {
       "id": "K-001657",
@@ -53138,11 +53141,13 @@
         "K-000024",
         "K-001386",
         "K-001185",
-        "K-000526"
+        "K-000526",
+        "K-000044",
+        "K-000045"
       ],
       "status": "draft",
       "source": "volumes/N-357/web.tex",
-      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了．"
+      "review": "2026-11-29 初稿．独立査読・文献該当箇所照合未了． 2026-11-30：局所持上げを全許容組で添字付けし，選択公理を不要にした。"
     },
     {
       "id": "K-001721",
@@ -64238,7 +64243,7 @@
       "kind": "definition",
       "heading_kind": "definition",
       "title": "勾配法",
-      "statement": "初期点 $x_0\\in\\mathbb R^d$ と正数列 $(\\alpha_k)_{k\\ge0}$ に対し，$x_{k+1}=x_k-\\alpha_k\\nabla f(x_k)$ と定める反復を勾配法という．$\\alpha_k$ を歩幅という．",
+      "statement": "$f:\\mathbb R^d\\to\\mathbb R$ を $C^1$ 級とする．初期点 $x_0\\in\\mathbb R^d$ と正数列 $(\\alpha_k)_{k\\ge0}$ に対し，$x_{k+1}=x_k-\\alpha_k\\nabla f(x_k)$ と定める反復を勾配法という．$\\alpha_k$ を歩幅という．この定義には勾配のLipschitz連続性を仮定しない．",
       "assumptions": [],
       "position": [
         303,
@@ -64259,7 +64264,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-303/web.tex",
-      "review": "2026-11-30 再査読（同一AI）・文献照合：Nesterov §§2.1.1, 2.1.3, 2.1.5；Nocedal–Wright §§2.2, 3.2．正式CLI・第三者査読未了．"
+      "review": "2026-11-30 再査読（同一AI）・文献照合：Nesterov §§2.1.1, 2.1.3, 2.1.5；Nocedal–Wright §§2.2, 3.2．正式CLI・第三者査読未了． 2026-11-30：勾配法の定義と降下・収束命題のLipschitz仮定を区別した。"
     },
     {
       "id": "K-002091",
@@ -64516,7 +64521,6 @@
       "area": "基礎",
       "status": "verified",
       "depends_on": [
-        2,
         4
       ],
       "goals": [
@@ -64534,7 +64538,6 @@
       "status": "verified",
       "depends_on": [
         3,
-        4,
         5
       ],
       "goals": [
@@ -64567,8 +64570,6 @@
       "area": "位相",
       "status": "verified",
       "depends_on": [
-        2,
-        4,
         5
       ],
       "goals": [
@@ -64583,7 +64584,6 @@
       "area": "代数",
       "status": "verified",
       "depends_on": [
-        2,
         5
       ],
       "goals": [
@@ -64612,7 +64612,6 @@
       "area": "数体系",
       "status": "verified",
       "depends_on": [
-        5,
         10
       ],
       "goals": [
@@ -64628,8 +64627,7 @@
       "area": "数体系",
       "status": "draft",
       "depends_on": [
-        79,
-        4
+        79
       ],
       "goals": [
         "切断の集合・順序・上限性"
@@ -64645,7 +64643,6 @@
       "area": "位相",
       "status": "draft",
       "depends_on": [
-        54,
         81,
         56
       ],
@@ -64663,8 +64660,7 @@
       "area": "位相",
       "status": "verified",
       "depends_on": [
-        53,
-        4
+        53
       ],
       "goals": [
         "フィルター基・収束・集積",
@@ -64726,8 +64722,7 @@
       "area": "構造",
       "status": "verified",
       "depends_on": [
-        9,
-        2
+        9
       ],
       "goals": [
         "小圏と大圏の約束・合成・函手",
@@ -64742,8 +64737,7 @@
       "area": "代数",
       "status": "verified",
       "depends_on": [
-        62,
-        5
+        62
       ],
       "goals": [
         "Lagrange定理・元の位数・巡回群"
@@ -64758,7 +64752,6 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        70,
         96
       ],
       "goals": [
@@ -64775,10 +64768,6 @@
       "area": "代数",
       "status": "verified",
       "depends_on": [
-        16,
-        69,
-        4,
-        6,
         104,
         70
       ],
@@ -64830,9 +64819,7 @@
       "area": "解析",
       "status": "verified",
       "depends_on": [
-        2,
-        7,
-        4
+        7
       ],
       "goals": [
         "集合環・代数・σ-加法族・生成"
@@ -64846,10 +64833,10 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        168,
         23,
         145,
-        144
+        144,
+        167
       ],
       "goals": [
         "Hölder・Minkowski・完備性"
@@ -64865,7 +64852,6 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        83,
         155,
         153
       ],
@@ -64883,7 +64869,6 @@
       "area": "構造",
       "status": "verified",
       "depends_on": [
-        62,
         56,
         64
       ],
@@ -64917,10 +64902,10 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        195,
-        172,
         23,
-        145
+        145,
+        61,
+        167
       ],
       "goals": [
         "正則測度・コンパクト台連続函数"
@@ -64936,8 +64921,6 @@
       "area": "代数",
       "status": "verified",
       "depends_on": [
-        16,
-        18,
         11,
         104
       ],
@@ -64954,13 +64937,8 @@
       "area": "幾何",
       "status": "draft",
       "depends_on": [
-        58,
         61,
-        13,
-        96,
-        23,
         153,
-        59,
         215
       ],
       "goals": [
@@ -65011,7 +64989,6 @@
       "area": "幾何",
       "status": "planned",
       "depends_on": [
-        231,
         232
       ],
       "goals": [
@@ -65080,7 +65057,6 @@
       "area": "離散",
       "status": "draft",
       "depends_on": [
-        5,
         75
       ],
       "goals": [
@@ -65165,7 +65141,6 @@
       "status": "draft",
       "depends_on": [
         153,
-        81,
         97
       ],
       "goals": [
@@ -65229,8 +65204,7 @@
       "area": "数学の研究",
       "status": "verified",
       "depends_on": [
-        66,
-        5
+        66
       ],
       "goals": [
         "アルファベット・語・言語演算"
@@ -65245,8 +65219,7 @@
       "area": "数学の研究",
       "status": "draft",
       "depends_on": [
-        47,
-        1
+        47
       ],
       "goals": [
         "形式的命題・真理値・充足"
@@ -65262,8 +65235,7 @@
       "area": "数学の研究",
       "status": "draft",
       "depends_on": [
-        328,
-        6
+        328
       ],
       "goals": [
         "集合論の形式言語・公理・初期体系との区別"
@@ -65296,10 +65268,7 @@
       "area": "構造",
       "status": "verified",
       "depends_on": [
-        18,
-        8,
         117,
-        55,
         56
       ],
       "goals": [
@@ -65433,7 +65402,6 @@
       "area": "位相",
       "status": "verified",
       "depends_on": [
-        56,
         58
       ],
       "goals": [
@@ -65449,7 +65417,6 @@
       "area": "位相",
       "status": "verified",
       "depends_on": [
-        54,
         60,
         7,
         3,
@@ -65511,7 +65478,6 @@
       "area": "代数",
       "status": "verified",
       "depends_on": [
-        62,
         64
       ],
       "goals": [
@@ -65527,8 +65493,7 @@
       "area": "代数",
       "status": "verified",
       "depends_on": [
-        64,
-        5
+        64
       ],
       "goals": [
         "語・簡約・自由構成・普遍性"
@@ -65607,7 +65572,6 @@
       "area": "代数",
       "status": "verified",
       "depends_on": [
-        70,
         74
       ],
       "goals": [
@@ -65623,8 +65587,7 @@
       "area": "代数",
       "status": "verified",
       "depends_on": [
-        10,
-        5
+        10
       ],
       "goals": [
         "形式多項式・評価準同型・普遍性"
@@ -65654,7 +65617,6 @@
       "area": "代数",
       "status": "verified",
       "depends_on": [
-        69,
         70
       ],
       "goals": [
@@ -65670,8 +65632,6 @@
       "area": "数体系",
       "status": "verified",
       "depends_on": [
-        11,
-        4,
         73
       ],
       "goals": [
@@ -65703,8 +65663,7 @@
       "area": "数体系",
       "status": "draft",
       "depends_on": [
-        76,
-        69
+        76
       ],
       "goals": [
         "合同式・中国剰余定理"
@@ -65799,8 +65758,7 @@
       "area": "数体系",
       "status": "draft",
       "depends_on": [
-        81,
-        70
+        81
       ],
       "goals": [
         "複素数の構成・共役・絶対値"
@@ -65817,8 +65775,7 @@
       "status": "draft",
       "depends_on": [
         13,
-        7,
-        55
+        7
       ],
       "goals": [
         "収束・連続性の点列判定・Cauchy列"
@@ -65868,8 +65825,7 @@
       "status": "draft",
       "depends_on": [
         85,
-        86,
-        3
+        86
       ],
       "goals": [
         "点列コンパクト性との同値・選択の明示"
@@ -65885,7 +65841,6 @@
       "area": "位相",
       "status": "draft",
       "depends_on": [
-        84,
         87
       ],
       "goals": [
@@ -65950,7 +65905,6 @@
       "status": "verified",
       "depends_on": [
         14,
-        56,
         58
       ],
       "goals": [
@@ -65967,7 +65921,6 @@
       "status": "verified",
       "depends_on": [
         92,
-        90,
         91
       ],
       "goals": [
@@ -66012,8 +65965,7 @@
       "area": "代数",
       "status": "verified",
       "depends_on": [
-        15,
-        5
+        15
       ],
       "goals": [
         "基底・交換補題・次元"
@@ -66074,7 +66026,6 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        98,
         72,
         99
       ],
@@ -66092,7 +66043,6 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        99,
         100
       ],
       "goals": [
@@ -66176,7 +66126,6 @@
       "status": "draft",
       "depends_on": [
         105,
-        6,
         96,
         7
       ],
@@ -66194,8 +66143,7 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        73,
-        69
+        73
       ],
       "goals": [
         "PID・Euclid整域・一意分解"
@@ -66404,7 +66352,6 @@
       "area": "構造",
       "status": "verified",
       "depends_on": [
-        18,
         117
       ],
       "goals": [
@@ -66486,8 +66433,7 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        97,
-        62
+        97
       ],
       "goals": [
         "表現・部分表現・同値"
@@ -66521,7 +66467,8 @@
       "status": "draft",
       "depends_on": [
         126,
-        83
+        100,
+        153
       ],
       "goals": [
         "Schurの補題・複素指標・直交性"
@@ -66572,8 +66519,7 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        129,
-        6
+        129
       ],
       "goals": [
         "分解体・埋込み・代数閉包"
@@ -66589,7 +66535,6 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        129,
         130
       ],
       "goals": [
@@ -66606,7 +66551,6 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        130,
         131
       ],
       "goals": [
@@ -66657,8 +66601,7 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        129,
-        6
+        129
       ],
       "goals": [
         "代数独立・超越基底・超越次数"
@@ -66707,8 +66650,7 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        74,
-        70
+        74
       ],
       "goals": [
         "素イデアル対応・局所環・根基"
@@ -66725,9 +66667,7 @@
       "status": "draft",
       "depends_on": [
         129,
-        16,
-        138,
-        128
+        138
       ],
       "goals": [
         "整元・有限加群・整閉包"
@@ -66743,8 +66683,7 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        139,
-        6
+        139
       ],
       "goals": [
         "lying over・going up・incomparability"
@@ -66760,7 +66699,6 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        138,
         140
       ],
       "goals": [
@@ -66831,7 +66769,6 @@
       "status": "draft",
       "depends_on": [
         88,
-        82,
         22
       ],
       "goals": [
@@ -66899,8 +66836,7 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        145,
-        82
+        145
       ],
       "goals": [
         "上下和・可積分性・積分の性質"
@@ -66934,7 +66870,6 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        146,
         148,
         150
       ],
@@ -66952,7 +66887,6 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        147,
         151
       ],
       "goals": [
@@ -67022,8 +66956,7 @@
       "status": "draft",
       "depends_on": [
         155,
-        148,
-        110
+        148
       ],
       "goals": [
         "高階微分・対称性・剰余"
@@ -67060,8 +66993,7 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        157,
-        97
+        157
       ],
       "goals": [
         "陰函数・パラメータ依存"
@@ -67077,8 +67009,7 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        158,
-        97
+        158
       ],
       "goals": [
         "定階数・局所標準形"
@@ -67146,8 +67077,7 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        162,
-        3
+        162
       ],
       "goals": [
         "前測度・拡張定理・一意性"
@@ -67163,9 +67093,6 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        163,
-        13,
-        149,
         29,
         169
       ],
@@ -67184,8 +67111,7 @@
       "status": "draft",
       "depends_on": [
         24,
-        82,
-        7
+        82
       ],
       "goals": [
         "可測函数・演算・単函数近似"
@@ -67271,7 +67197,7 @@
       "status": "draft",
       "depends_on": [
         169,
-        168
+        167
       ],
       "goals": [
         "切断・反復積分・定理"
@@ -67305,7 +67231,6 @@
       "status": "draft",
       "depends_on": [
         171,
-        168,
         163
       ],
       "goals": [
@@ -67356,8 +67281,7 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        85,
-        3
+        85
       ],
       "goals": [
         "稠密開集合・完全距離空間"
@@ -67409,8 +67333,7 @@
       "area": "解析",
       "status": "draft",
       "depends_on": [
-        177,
-        4
+        177
       ],
       "goals": [
         "半ノルム・局所凸性・Minkowski汎函数"
@@ -67427,8 +67350,6 @@
       "status": "draft",
       "depends_on": [
         178,
-        6,
-        154,
         174
       ],
       "goals": [
@@ -67446,7 +67367,6 @@
       "status": "draft",
       "depends_on": [
         179,
-        56,
         91,
         153,
         144
@@ -67482,7 +67402,6 @@
       "status": "draft",
       "depends_on": [
         181,
-        87,
         153
       ],
       "goals": [
@@ -67517,7 +67436,6 @@
       "status": "draft",
       "depends_on": [
         183,
-        59,
         215
       ],
       "goals": [
@@ -67550,8 +67468,7 @@
       "area": "解析",
       "status": "planned",
       "depends_on": [
-        185,
-        151
+        185
       ],
       "goals": [
         "Taylor展開・一致の定理・零点"
@@ -67579,8 +67496,7 @@
       "area": "解析",
       "status": "planned",
       "depends_on": [
-        186,
-        183
+        186
       ],
       "goals": [
         "Laurent級数・特異点の分類"
@@ -67594,8 +67510,7 @@
       "area": "解析",
       "status": "planned",
       "depends_on": [
-        188,
-        184
+        188
       ],
       "goals": [
         "留数・偏角の原理・Rouché"
@@ -67625,8 +67540,6 @@
       "status": "verified",
       "depends_on": [
         27,
-        62,
-        56,
         58
       ],
       "goals": [
@@ -67745,7 +67658,6 @@
       "status": "draft",
       "depends_on": [
         197,
-        96,
         20
       ],
       "goals": [
@@ -67765,7 +67677,6 @@
         198,
         132,
         196,
-        138,
         140,
         153,
         99,
@@ -67787,8 +67698,6 @@
       "depends_on": [
         196,
         197,
-        128,
-        96,
         258,
         131
       ],
@@ -67824,8 +67733,9 @@
       "status": "draft",
       "depends_on": [
         29,
-        191,
-        91
+        91,
+        195,
+        162
       ],
       "goals": [
         "局所コンパクト群の左不変測度の存在・一意性"
@@ -67860,9 +67770,7 @@
       "status": "draft",
       "depends_on": [
         173,
-        151,
         152,
-        150,
         183
       ],
       "goals": [
@@ -67881,8 +67789,8 @@
       "depends_on": [
         203,
         168,
-        152,
-        204
+        204,
+        172
       ],
       "goals": [
         "実Euclid空間のFourier変換・反転"
@@ -67896,8 +67804,7 @@
       "area": "解析",
       "status": "planned",
       "depends_on": [
-        205,
-        173
+        205
       ],
       "goals": [
         "L^2 Fourier変換・Parseval"
@@ -67912,8 +67819,7 @@
       "status": "draft",
       "depends_on": [
         202,
-        192,
-        83
+        192
       ],
       "goals": [
         "連続指標・双対群・双対性入門"
@@ -67961,8 +67867,6 @@
       "area": "代数",
       "status": "verified",
       "depends_on": [
-        16,
-        6,
         21,
         74
       ],
@@ -68049,9 +67953,6 @@
       "status": "draft",
       "depends_on": [
         59,
-        81,
-        13,
-        84,
         145,
         23
       ],
@@ -68070,8 +67971,7 @@
       "area": "幾何",
       "status": "draft",
       "depends_on": [
-        215,
-        64
+        215
       ],
       "goals": [
         "道の積・基本群・函手性"
@@ -68086,8 +67986,7 @@
       "area": "幾何",
       "status": "draft",
       "depends_on": [
-        31,
-        216
+        31
       ],
       "goals": [
         "被覆写像・局所自明性・例"
@@ -68102,7 +68001,8 @@
       "area": "幾何",
       "status": "draft",
       "depends_on": [
-        217
+        217,
+        216
       ],
       "goals": [
         "道・ホモトピー・写像の持ち上げ"
@@ -68134,8 +68034,7 @@
       "area": "幾何",
       "status": "planned",
       "depends_on": [
-        219,
-        62
+        219
       ],
       "goals": [
         "基本群の部分群・被覆変換群"
@@ -68181,7 +68080,6 @@
       "status": "draft",
       "depends_on": [
         222,
-        87,
         43
       ],
       "goals": [
@@ -68198,7 +68096,8 @@
       "area": "幾何",
       "status": "planned",
       "depends_on": [
-        223
+        223,
+        18
       ],
       "goals": [
         "長完全列・球面のホモロジー"
@@ -68230,7 +68129,6 @@
       "status": "draft",
       "depends_on": [
         225,
-        111,
         112
       ],
       "goals": [
@@ -68248,7 +68146,8 @@
       "status": "planned",
       "depends_on": [
         223,
-        31
+        31,
+        18
       ],
       "goals": [
         "局所ホモロジー・向き・基本類"
@@ -68311,8 +68210,7 @@
       "area": "幾何",
       "status": "draft",
       "depends_on": [
-        229,
-        97
+        229
       ],
       "goals": [
         "局所自明性・接束・余接束"
@@ -68343,9 +68241,7 @@
       "status": "draft",
       "depends_on": [
         33,
-        61,
-        148,
-        60
+        148
       ],
       "goals": [
         "局所有限被覆・滑らかな分割の一"
@@ -68408,9 +68304,10 @@
         233,
         234,
         236,
-        170,
-        157,
-        160
+        160,
+        168,
+        195,
+        172
       ],
       "goals": [
         "変数変換・コンパクト台形式の積分"
@@ -68425,8 +68322,7 @@
       "status": "planned",
       "depends_on": [
         237,
-        235,
-        150
+        235
       ],
       "goals": [
         "境界上の積分と外微分"
@@ -68576,8 +68472,7 @@
       "status": "planned",
       "depends_on": [
         246,
-        230,
-        159
+        230
       ],
       "goals": [
         "Lie部分群・閉部分群定理入門"
@@ -68691,7 +68586,6 @@
       "status": "draft",
       "depends_on": [
         254,
-        118,
         111
       ],
       "goals": [
@@ -68709,8 +68603,7 @@
       "status": "draft",
       "depends_on": [
         254,
-        52,
-        137
+        52
       ],
       "goals": [
         "加群の層化・準連接性"
@@ -68745,8 +68638,7 @@
       "status": "draft",
       "depends_on": [
         141,
-        21,
-        139
+        21
       ],
       "goals": [
         "Dedekind整域の特徴"
@@ -68815,7 +68707,6 @@
       "area": "代数",
       "status": "draft",
       "depends_on": [
-        259,
         261,
         264
       ],
@@ -68833,8 +68724,6 @@
       "status": "draft",
       "depends_on": [
         261,
-        37,
-        150,
         152
       ],
       "goals": [
@@ -68968,8 +68857,7 @@
       "area": "離散",
       "status": "draft",
       "depends_on": [
-        268,
-        75
+        268
       ],
       "goals": [
         "ネットワーク・最大流最小カット"
@@ -68986,8 +68874,6 @@
       "status": "draft",
       "depends_on": [
         39,
-        89,
-        153,
         157,
         59
       ],
@@ -69022,8 +68908,6 @@
       "depends_on": [
         272,
         101,
-        151,
-        154,
         152
       ],
       "goals": [
@@ -69084,8 +68968,7 @@
       "area": "解析",
       "status": "planned",
       "depends_on": [
-        40,
-        205
+        40
       ],
       "goals": [
         "畳込み・緩増加分布"
@@ -69099,8 +68982,7 @@
       "area": "解析",
       "status": "planned",
       "depends_on": [
-        40,
-        25
+        40
       ],
       "goals": [
         "弱微分・Sobolevノルム・完備性"
@@ -69114,8 +68996,7 @@
       "area": "解析",
       "status": "planned",
       "depends_on": [
-        279,
-        205
+        279
       ],
       "goals": [
         "埋込み・Rellich型コンパクト性"
@@ -69231,7 +69112,8 @@
       "depends_on": [
         285,
         172,
-        173
+        173,
+        168
       ],
       "goals": [
         "条件付き期待値の存在・塔の性質"
@@ -69294,11 +69176,8 @@
       "status": "draft",
       "depends_on": [
         285,
-        164,
         152,
-        38,
-        160,
-        170
+        160
       ],
       "goals": [
         "Bernoulli・二項・Poisson・正規分布と基本計算"
@@ -69314,8 +69193,7 @@
       "status": "planned",
       "depends_on": [
         42,
-        289,
-        291
+        289
       ],
       "goals": [
         "Gaussian過程・連続修正版"
@@ -69346,8 +69224,7 @@
       "status": "planned",
       "depends_on": [
         292,
-        293,
-        173
+        293
       ],
       "goals": [
         "単純過程・Itô等距離・積分構成"
@@ -69391,8 +69268,7 @@
       "area": "応用",
       "status": "planned",
       "depends_on": [
-        295,
-        172
+        295
       ],
       "goals": [
         "指数マルチンゲール・Girsanovの定理"
@@ -69470,8 +69346,7 @@
       "area": "応用",
       "status": "planned",
       "depends_on": [
-        301,
-        299
+        301
       ],
       "goals": [
         "双対問題・強双対性・条件"
@@ -69502,7 +69377,6 @@
       "area": "応用",
       "status": "planned",
       "depends_on": [
-        299,
         303
       ],
       "goals": [
@@ -69518,7 +69392,8 @@
       "status": "draft",
       "depends_on": [
         44,
-        150
+        150,
+        168
       ],
       "goals": [
         "基本補題・変分による方程式"
@@ -69628,7 +69503,6 @@
       "status": "planned",
       "depends_on": [
         235,
-        231,
         311
       ],
       "goals": [
@@ -69643,8 +69517,7 @@
       "area": "応用",
       "status": "planned",
       "depends_on": [
-        312,
-        232
+        312
       ],
       "goals": [
         "Poisson括弧・保存則"
@@ -69674,7 +69547,6 @@
       "status": "draft",
       "depends_on": [
         46,
-        287,
         17
       ],
       "goals": [
@@ -69706,9 +69578,7 @@
       "status": "planned",
       "depends_on": [
         316,
-        297,
-        152,
-        291
+        297
       ],
       "goals": [
         "価格公式・ヘッジ"
@@ -69738,7 +69608,7 @@
       "status": "planned",
       "depends_on": [
         315,
-        285
+        287
       ],
       "goals": [
         "損失分布・リスク尺度"
@@ -69785,8 +69655,7 @@
       "area": "数学の研究",
       "status": "draft",
       "depends_on": [
-        47,
-        5
+        47
       ],
       "goals": [
         "計算モデル・符号化・万能機械"
@@ -69802,8 +69671,7 @@
       "area": "数学の研究",
       "status": "draft",
       "depends_on": [
-        322,
-        5
+        322
       ],
       "goals": [
         "原始再帰・μ再帰・計算可能性"
@@ -69870,8 +69738,7 @@
       "area": "数学の研究",
       "status": "draft",
       "depends_on": [
-        326,
-        2
+        326
       ],
       "goals": [
         "構造・割当て・充足関係"
@@ -69904,8 +69771,7 @@
       "area": "数学の研究",
       "status": "draft",
       "depends_on": [
-        328,
-        6
+        328
       ],
       "goals": [
         "Henkin構成・完全性・コンパクト性"
@@ -69974,8 +69840,7 @@
       "area": "数学の研究",
       "status": "draft",
       "depends_on": [
-        49,
-        6
+        49
       ],
       "goals": [
         "von Neumann順序数・整列型"
@@ -70221,8 +70086,7 @@
       "area": "構造",
       "status": "draft",
       "depends_on": [
-        347,
-        55
+        347
       ],
       "goals": [
         "局所同相・集合値層との同値"
@@ -70238,8 +70102,7 @@
       "area": "構造",
       "status": "draft",
       "depends_on": [
-        347,
-        55
+        347
       ],
       "goals": [
         "順像・逆像・随伴"
@@ -70339,8 +70202,7 @@
       "area": "構造",
       "status": "draft",
       "depends_on": [
-        353,
-        30
+        353
       ],
       "goals": [
         "開被覆・Čech複体・精密化"
@@ -70374,7 +70236,6 @@
       "status": "draft",
       "depends_on": [
         356,
-        349,
         350,
         59
       ],
@@ -71004,5 +70865,74 @@
     }
   },
   "numbering_version": 1,
-  "heading_version": 1
+  "heading_version": 1,
+  "dependency_metadata": {
+    "version": 1,
+    "background_ids": [
+      "K-000001",
+      "K-000002",
+      "K-000003",
+      "K-000004",
+      "K-000005",
+      "K-000007",
+      "K-000017"
+    ],
+    "policy": "depends_on は原稿の明示依存を保存する。背景言語は background_ids で識別し，実質的公理（部分集合の指定を含む）は背景言語に含めない。定義・証明の内訳が未査読の辺は未分類とし，推測で分類しない。学習経路の推移縮約は派生表示。knowledge_relations は論理DAGの辺ではない。"
+  },
+  "knowledge_relations": [
+    {
+      "from": "K-000150",
+      "to": "K-001104",
+      "kind": "extends_structure",
+      "description": "位相空間の離散・密着位相から位相環・位相体の例へ"
+    },
+    {
+      "from": "K-000450",
+      "to": "K-001128",
+      "kind": "analogous",
+      "description": "環の局所化と加群の局所化における分数の同値関係"
+    },
+    {
+      "from": "K-000512",
+      "to": "K-000733",
+      "kind": "same_name_distinct",
+      "description": "圏論の極限と距離空間の点列の極限"
+    },
+    {
+      "from": "K-000779",
+      "to": "K-001788",
+      "kind": "same_name_distinct",
+      "description": "外測度の可測集合に関する定理と凸包の定理"
+    },
+    {
+      "from": "K-000830",
+      "to": "K-001060",
+      "kind": "comparison",
+      "description": "Lebesgue積分とRiemann積分における複素積分の線形性・評価"
+    },
+    {
+      "from": "K-000840",
+      "to": "K-001307",
+      "kind": "analogous",
+      "description": "線形自己写像の消去多項式と代数元の最小多項式"
+    },
+    {
+      "from": "K-001753",
+      "to": "K-000851",
+      "kind": "generalizes",
+      "description": "完備絶対値付き体上の有限次元部分空間の閉性は実・複素ノルム空間の場合を含む"
+    },
+    {
+      "from": "K-001298",
+      "to": "K-001933",
+      "kind": "extends_structure",
+      "description": "一般線形群の群構造から実行列群のLie群構造へ"
+    },
+    {
+      "from": "K-001305",
+      "to": "K-001656",
+      "kind": "special_case_with_strengthening",
+      "description": "一般の既約表現間の準同型に関する補題と複素有限次元での自己準同型環の追加結論"
+    }
+  ]
 }

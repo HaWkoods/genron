@@ -1,4 +1,4 @@
-import {noteDisplayNumber,entryDisplayNumber,validate, affected, changedEntries, available, graph, prerequisites, validatePlan, planGraph, planPrerequisites, planMarkdown, statementsMarkdown} from "./knowledge-core.mjs";
+import {noteDisplayNumber,entryDisplayNumber,validate, affected, changedEntries, available, graph, reduceGraph, prerequisites, validatePlan, planGraph, planPrerequisites, planMarkdown, statementsMarkdown} from "./knowledge-core.mjs";
 function runTests(){
  const tests=[];
  const base={schema_version:1,foundation:{status:"adopted",description:"fixture only"},entries:[]};
@@ -105,6 +105,13 @@ function runTests(){
  check("unknown heading rejected",has(validate({...headingFixture,entries:headingFixture.entries.map(e=>({...e,heading_kind:"remark"}))},dagSources),"HEADING_KIND"));
  check("worked example requires prompt",has(validate({...headingFixture,entries:headingFixture.entries.map(e=>({...e,heading_kind:"worked_example"}))},dagSources),"WORKED_EXAMPLE_PROMPT"));
  check("empty statements list",statementsMarkdown({notes:[],entries:[]}).includes("全0項目"));
+ const triangle=ledger(a,b,{...c,depends_on:[a.id,b.id]});
+ const fullGraph=graph(triangle);
+ const reduced=reduceGraph(fullGraph);
+ check("transitive reduction removes only shortcut",fullGraph.edges.length===3&&reduced.edges.length===2&&!reduced.edges.some(e=>e.from===a.id&&e.to===c.id)&&JSON.stringify(fullGraph.layers)===JSON.stringify(reduced.layers));
+ check("invalid background axiom rejected",has(validate({...ledger(a),dependency_metadata:{version:1,background_ids:[a.id],policy:"fixture"}},src(a)),"DEPENDENCY_METADATA"));
+ check("valid non-dependency relation",validate({...ledger(a,b),knowledge_relations:[{from:a.id,to:b.id,kind:"analogous",description:"fixture"}]},src(a,b)).errors.length===0);
+ check("unknown knowledge relation rejected",has(validate({...ledger(a),knowledge_relations:[{from:a.id,to:b.id,kind:"analogous",description:"fixture"}]},src(a)),"KNOWLEDGE_RELATION"));
  return tests;
 }
 for(const name of runTests()) console.log("PASS "+name);
