@@ -70,6 +70,9 @@ T_uh=(\delta I_1(u;h),\ldots,\delta I_m(u;h))
 % genron:use K-000893
 % genron:use K-000850
 % genron:use K-000894
+% genron:use K-000844
+% genron:use K-000976
+% genron:use K-000968
 \begin{prop}[制約に沿う変分の速度]
 実行可能な $u$ で積分制約が正則とする．任意の $h\in\ker T_u$ に対し，ある $\varepsilon>0$ と $C^1$ 級曲線 $(-\varepsilon,\varepsilon)\ni t\mapsto u_t\in\mathcal A$ が存在し，
 \[
@@ -102,6 +105,8 @@ H(t,s)=\left(I_j(u+th+\sum_{i=1}^m s_i k_i)-c_j\right)_{j=1}^m
 % genron:use K-000896
 % genron:use K-000850
 % genron:use K-000894
+% genron:use K-000844
+% genron:use K-000976
 \begin{prop}[積分制約に対するLagrange乗数]
 $u$ が積分制約付き変分問題の局所極値で，制約が $u$ において正則ならば，一意の定数 $\lambda_1,\ldots,\lambda_m$ が存在して，任意の $h\in V$ に対し
 \[
@@ -158,6 +163,7 @@ $\lambda_i=-\delta J(u;k_i)$ とすればよい．一意性は $h=k_i$ を代入
 % genron:use K-001008
 % genron:use K-000969
 % genron:use K-001006
+% genron:use K-000968
 \begin{prop}[積分制約付きEuler–Lagrange方程式]
 積分制約付き変分問題の局所極値 $u$ に対し，前命題の乗数を取り，
 \[
@@ -224,6 +230,7 @@ E_j(x)=(M_j)_y(x,u,u')-\frac{d}{dx}(M_j)_v(x,u,u')
 % genron:use K-001967
 % genron:use K-001790
 % genron:use K-000969
+% genron:use K-000968
 \begin{prop}[凸な拡大汎函数による十分条件]
 実行可能な $u\in\mathcal A$ と実定数 $\lambda_j$ に対し $H=L+\sum_j\lambda_jM_j$ とおく．各 $x$ について $(y,v)\mapsto H(x,y,v)$ が凸であり，$\int_a^b(H_yh+H_vh')\,dx=0$ が全ての $h\in V$ について成立するなら，$u$ は $J$ の制約下の大域的最小点である．さらに全ての $x$ においてこの函数が狭義凸なら，最小点は一意である．
 \end{prop}
@@ -250,6 +257,8 @@ H(x,w,w')-H(x,u,u')\ge H_y(x,u,u')h+H_v(x,u,u')h'
 % genron:use K-001006
 % genron:use K-001008
 % genron:use K-000969
+% genron:use K-000964
+% genron:use K-000968
 \begin{example}[平均値制約下のDirichlet積分]
 $s\in\mathbb R$ とする．$u\in C^1([0,1])$，$u(0)=u(1)=0$，$\int_0^1u=s$ のもとで $\int_0^1(u')^2\,dx$ の最小値は $12s^2$ であり，唯一の最小函数は $u(x)=6sx(1-x)$ である．
 \end{example}
@@ -278,6 +287,10 @@ $s\in\mathbb R$ とする．$u\in C^1([0,1])$，$u(0)=u(1)=0$，$\int_0^1u=s$ �
 % genron:use K-001008
 % genron:use K-000969
 % genron:use K-001006
+% genron:use K-000963
+% genron:use K-000964
+% genron:use K-000968
+% genron:use K-001793
 \begin{example}[長さを固定したグラフの面積最大化]
 $0<r<R$ とし，$u\in C^1([-r,r])$，$u(-r)=u(r)=0$ を考える．
 \[
@@ -308,6 +321,7 @@ u_*(x)=\sqrt{R^2-x^2}-\sqrt{R^2-r^2}
 % genron:use K-001927
 % genron:use K-000969
 % genron:use K-001006
+% genron:use K-000968
 \begin{example}[正則性を欠く積分制約の例]
 $u\in C^1([0,1])$，$u(0)=u(1)=0$ とし，$I(u)=\int_0^1u^2\,dx=0$ のもとで $J(u)=\int_0^1u\,dx$ を最小化する．唯一の実行可能函数 $u=0$ は最小点であるが，$\delta J(0;h)+\lambda\delta I(0;h)=0$ を全ての $h\in V$ について満たす実定数 $\lambda$ は存在しない．
 \end{example}
