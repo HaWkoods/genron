@@ -1,0 +1,178 @@
+% 2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．
+% N. Elkies の Math 222 講義案内（https://people.math.harvard.edu/~elkies/M222.23/，Lecture 9）で中心・可解性・半単純性の用語を照合．証明は独立に構成．
+\section{Lie環の基本構造}
+
+% genron:begin K-002463
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002368
+\begin{defn}[Lie環のイデアルと商Lie環]
+実 Lie 環 $\mathfrak g$ の線形部分空間 $\mathfrak a$ が $[\mathfrak g,\mathfrak a]\subseteq\mathfrak a$ を満たすときイデアルという．部分空間 $U,V$ に対する $[U,V]$ は $[u,v]$ の線形包を意味する．イデアルに対する商空間 $\mathfrak g/\mathfrak a$ に $[x+\mathfrak a,y+\mathfrak a]=[x,y]+\mathfrak a$ によって括弧を定める．
+\end{defn}
+% genron:end K-002463
+
+% genron:begin K-002464
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002463
+\begin{prop}[Lie環の準同型と商]
+イデアルによる商の括弧は代表元に依存せず Lie 環を定める．任意の Lie 環準同型 $\phi:\mathfrak g\to\mathfrak h$ の核はイデアルであり，$\mathfrak g/\ker\phi\simeq\operatorname{im}\phi$ である．
+\end{prop}
+\begin{proof}
+代表元を $x+a,y+b$ に変えると括弧の差は $[a,y]+[x,b]+[a,b]\in\mathfrak a$ である．交代性と Jacobi 恒等式は商写像で保存される．核について $\phi([x,a])=[\phi(x),0]=0$ である．$x+\ker\phi\mapsto\phi(x)$ は代表元に依存しない全単射線形写像であり括弧を保存する．
+\end{proof}
+% genron:end K-002464
+
+% genron:begin K-002465
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002463
+% genron:use K-002464
+\begin{prop}[中心と交換子イデアル]
+中心 $Z(\mathfrak g)=\{x:[x,\mathfrak g]=0\}$ と交換子部分空間 $[\mathfrak g,\mathfrak g]$ はイデアルである．後者は商を可換にする最小のイデアルである．
+\end{prop}
+\begin{proof}
+中心については定義から明らかである．Jacobi 恒等式により $[z,[x,y]]=[[z,x],y]+[x,[z,y]]$ であり，交換子の線形包がイデアルとなる．商が可換であることは全ての $[x,y]$ が商の核に含まれることと同値である．
+\end{proof}
+% genron:end K-002465
+
+% genron:begin K-002466
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002463
+% genron:use K-002465
+\begin{defn}[導来列と下中心列]
+$\mathfrak g^{(0)}=\mathfrak g$，$\mathfrak g^{(k+1)}=[\mathfrak g^{(k)},\mathfrak g^{(k)}]$ を導来列という．$\mathfrak g_1=\mathfrak g$，$\mathfrak g_{k+1}=[\mathfrak g,\mathfrak g_k]$ を下中心列という．導来列が有限段階で零になる Lie 環を可解，下中心列が有限段階で零になる Lie 環を冪零という．
+\end{defn}
+% genron:end K-002466
+
+% genron:begin K-002467
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002463
+% genron:use K-002466
+\begin{prop}[導来列と下中心列の基本性質]
+両列はイデアルからなる減少列である．また $\mathfrak g^{(k)}\subseteq\mathfrak g_{k+1}$ であるから冪零 Lie 環は可解である．可解性と冪零性は部分環及び準同型像に継承される．
+\end{prop}
+\begin{proof}
+イデアル $I,J$ に対し Jacobi 恒等式から $[\mathfrak g,[I,J]]\subseteq[I,J]$ となるので $[I,J]$ はイデアルである．また $[I,J]\subseteq I\cap J$ である．これを帰納的に適用する．$\mathfrak g^{(k)}\subseteq\mathfrak g_{k+1}$ を仮定すれば $\mathfrak g^{(k+1)}\subseteq[\mathfrak g,\mathfrak g_{k+1}]=\mathfrak g_{k+2}$ である．部分環の各列は全体の対応する列に含まれ，準同型像の各列は全体の列の像と一致することも帰納法で従う．
+\end{proof}
+% genron:end K-002467
+
+% genron:begin K-002468
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002464
+% genron:use K-002466
+% genron:use K-002467
+\begin{prop}[可解Lie環の拡大]
+イデアル $\mathfrak a$ に対して $\mathfrak g$ が可解であるための必要十分条件は $\mathfrak a$ と $\mathfrak g/\mathfrak a$ がともに可解であることである．
+\end{prop}
+\begin{proof}
+必要性は前命題による．十分性について，商の導来列が第 $r$ 段で零になれば $\mathfrak g^{(r)}\subseteq\mathfrak a$ である．さらに $\mathfrak a^{(s)}=0$ なら $\mathfrak g^{(r+s)}\subseteq\mathfrak a^{(s)}=0$ となる．
+\end{proof}
+% genron:end K-002468
+
+% genron:begin K-002469
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002464
+% genron:use K-002467
+% genron:use K-002468
+\begin{prop}[根基の存在]
+有限次元 Lie 環 $\mathfrak g$ には全ての可解イデアルを含む可解イデアル $\operatorname{rad}\mathfrak g$ がただ一つ存在する．
+\end{prop}
+\begin{proof}
+二つの可解イデアル $I,J$ の和はイデアルであり，$(I+J)/I$ は $J$ の準同型像だから可解である．\GenronRef{K-002468} により $I+J$ も可解である．零イデアルは可解であるから可解イデアルのうち次元が最大のもの $R$ を選べる．任意の可解イデアル $I$ に対して $R+I$ は可解であり，次元の最大性から $R+I=R$，すなわち $I\subseteq R$ である．従って一意である．
+\end{proof}
+% genron:end K-002469
+
+% genron:begin K-002470
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002469
+\begin{defn}[半単純Lie環と単純Lie環]
+有限次元 Lie 環 $\mathfrak g$ が $\operatorname{rad}\mathfrak g=0$ を満たすとき半単純という．$\mathfrak g$ が非可換であり，イデアルが $0,\mathfrak g$ に限られるとき単純という．
+\end{defn}
+% genron:end K-002470
+
+% genron:begin K-002471
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002465
+% genron:use K-002468
+% genron:use K-002469
+% genron:use K-002470
+\begin{prop}[根基による半単純商]
+$\mathfrak g/\operatorname{rad}\mathfrak g$ は半単純である．単純 Lie 環は半単純である．
+\end{prop}
+\begin{proof}
+$R=\operatorname{rad}\mathfrak g$ とし，商の可解イデアル $\overline I$ の逆像を $I$ とする．$R$ と $I/R\simeq\overline I$ が可解なので $I$ も可解である．従って $I=R$，$\overline I=0$ である．単純 Lie 環では交換子イデアルが非零なので全体に等しく，導来列は零にならない．従って可解イデアルは零に限られる．
+\end{proof}
+% genron:end K-002471
+
+% genron:begin K-002472
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002466
+% genron:use K-002467
+% genron:use K-002369
+% genron:use K-002375
+\begin{example}[上三角行列と狭義上三角行列]
+実上三角行列の Lie 環 $\mathfrak b_n$ は可解であり，狭義上三角行列の Lie 環 $\mathfrak n_n$ は冪零である．$n\ge2$ なら $\mathfrak b_n$ は冪零でない．
+\end{example}
+\begin{proof}
+上三角行列の交換子の対角成分は零であるから $[\mathfrak b_n,\mathfrak b_n]\subseteq\mathfrak n_n$ である．$N_k$ を $j-i<k$ となる成分が零の行列全体とすれば $N_pN_q\subseteq N_{p+q}$ であり，$[N_p,N_q]\subseteq N_{p+q}$ である．従って $\mathfrak n_n=N_1$ の下中心列の第 $k$ 項は $N_k$ に含まれ，$N_n=0$ である．可解性は \GenronRef{K-002467} から従う．一方 $[E_{11},E_{12}]=E_{12}$ なので $E_{12}$ は $\mathfrak b_n$ の下中心列の全ての項に含まれる．
+\end{proof}
+% genron:end K-002472
+

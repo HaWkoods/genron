@@ -75542,6 +75542,929 @@
       "status": "draft",
       "source": "volumes/N-241/web.tex",
       "review": "2026-12-01 Web専用初稿・数学的自己点検．所蔵文献の検索を実施したが本文照合・独立査読・正式CLI検証は未了．"
+    },
+    {
+      "id": "K-002456",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "一径数部分群",
+      "statement": "滑らかな Lie 群 $G$ に対し，滑らかな群準同型 $\\gamma:(\\mathbb R,+)\\to G$ を一径数部分群という．その初速度を $\\gamma'(0)\\in\\mathfrak g=T_eG$ とする．",
+      "assumptions": [],
+      "position": [
+        246,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002370",
+        "K-002373",
+        "K-001934"
+      ],
+      "status": "draft",
+      "source": "volumes/N-246/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002457",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一径数部分群と左不変ベクトル場",
+      "statement": "任意の $v\\in\\mathfrak g$ に対し初速度 $v$ の一径数部分群 $\\gamma_v$ がただ一つ存在する．これは単位元を通る左不変ベクトル場 $X^v$ の積分曲線である．",
+      "assumptions": [],
+      "position": [
+        246,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002456",
+        "K-002371",
+        "K-001963",
+        "K-001965"
+      ],
+      "status": "draft",
+      "source": "volumes/N-246/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002458",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Lie群の指数写像",
+      "statement": "$\\exp_G:\\mathfrak g\\to G$ を $\\exp_G(v)=\\gamma_v(1)$ と定める．",
+      "assumptions": [],
+      "position": [
+        246,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002457"
+      ],
+      "status": "draft",
+      "source": "volumes/N-246/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002459",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "指数写像の一径数性",
+      "statement": "任意の $t,s\\in\\mathbb R$，$v\\in\\mathfrak g$ に対し\n\\[\n\\exp_G(tv)=\\gamma_v(t),\\qquad\n\\exp_G((s+t)v)=\\exp_G(sv)\\exp_G(tv).\n\\]\n特に $\\exp_G(0)=e$，$\\exp_G(-v)=\\exp_G(v)^{-1}$ である．",
+      "assumptions": [],
+      "position": [
+        246,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002457",
+        "K-002458"
+      ],
+      "status": "draft",
+      "source": "volumes/N-246/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002460",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "指数写像の滑らかさと局所可逆性",
+      "statement": "$\\exp_G$ は滑らかであり，$T_0\\exp_G:\\mathfrak g\\to T_eG=\\mathfrak g$ は恒等写像である．従って $0$ と $e$ の適当な開近傍の間で滑らかな微分同相を定める．",
+      "assumptions": [],
+      "position": [
+        246,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002457",
+        "K-002458",
+        "K-002459",
+        "K-002230",
+        "K-000978"
+      ],
+      "status": "draft",
+      "source": "volumes/N-246/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002461",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "指数写像の自然性",
+      "statement": "滑らかな Lie 群準同型 $\\Phi:G\\to H$ に対し\n\\[\n\\Phi(\\exp_G v)=\\exp_H(T_e\\Phi(v)).\n\\]",
+      "assumptions": [],
+      "position": [
+        246,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002456",
+        "K-002457",
+        "K-002458",
+        "K-002374",
+        "K-001955"
+      ],
+      "status": "draft",
+      "source": "volumes/N-246/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002462",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "加法群と一般線形群の指数写像",
+      "statement": "加法群 $\\mathbb R^n$ では指数写像は恒等写像である．$\\operatorname{GL}_n(\\mathbb R)$ では\n\\[\n\\exp_G(A)=\\sum_{k=0}^\\infty \\frac{A^k}{k!}\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        246,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002457",
+        "K-002458",
+        "K-002375",
+        "K-002061",
+        "K-002062"
+      ],
+      "status": "draft",
+      "source": "volumes/N-246/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002463",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Lie環のイデアルと商Lie環",
+      "statement": "実 Lie 環 $\\mathfrak g$ の線形部分空間 $\\mathfrak a$ が $[\\mathfrak g,\\mathfrak a]\\subseteq\\mathfrak a$ を満たすときイデアルという．部分空間 $U,V$ に対する $[U,V]$ は $[u,v]$ の線形包を意味する．イデアルに対する商空間 $\\mathfrak g/\\mathfrak a$ に $[x+\\mathfrak a,y+\\mathfrak a]=[x,y]+\\mathfrak a$ によって括弧を定める．",
+      "assumptions": [],
+      "position": [
+        249,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002368"
+      ],
+      "status": "draft",
+      "source": "volumes/N-249/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002464",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lie環の準同型と商",
+      "statement": "イデアルによる商の括弧は代表元に依存せず Lie 環を定める．任意の Lie 環準同型 $\\phi:\\mathfrak g\\to\\mathfrak h$ の核はイデアルであり，$\\mathfrak g/\\ker\\phi\\simeq\\operatorname{im}\\phi$ である．",
+      "assumptions": [],
+      "position": [
+        249,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002463"
+      ],
+      "status": "draft",
+      "source": "volumes/N-249/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002465",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "中心と交換子イデアル",
+      "statement": "中心 $Z(\\mathfrak g)=\\{x:[x,\\mathfrak g]=0\\}$ と交換子部分空間 $[\\mathfrak g,\\mathfrak g]$ はイデアルである．後者は商を可換にする最小のイデアルである．",
+      "assumptions": [],
+      "position": [
+        249,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002463",
+        "K-002464"
+      ],
+      "status": "draft",
+      "source": "volumes/N-249/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002466",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "導来列と下中心列",
+      "statement": "$\\mathfrak g^{(0)}=\\mathfrak g$，$\\mathfrak g^{(k+1)}=[\\mathfrak g^{(k)},\\mathfrak g^{(k)}]$ を導来列という．$\\mathfrak g_1=\\mathfrak g$，$\\mathfrak g_{k+1}=[\\mathfrak g,\\mathfrak g_k]$ を下中心列という．導来列が有限段階で零になる Lie 環を可解，下中心列が有限段階で零になる Lie 環を冪零という．",
+      "assumptions": [],
+      "position": [
+        249,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002463",
+        "K-002465"
+      ],
+      "status": "draft",
+      "source": "volumes/N-249/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002467",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "導来列と下中心列の基本性質",
+      "statement": "両列はイデアルからなる減少列である．また $\\mathfrak g^{(k)}\\subseteq\\mathfrak g_{k+1}$ であるから冪零 Lie 環は可解である．可解性と冪零性は部分環及び準同型像に継承される．",
+      "assumptions": [],
+      "position": [
+        249,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002463",
+        "K-002466"
+      ],
+      "status": "draft",
+      "source": "volumes/N-249/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002468",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "可解Lie環の拡大",
+      "statement": "イデアル $\\mathfrak a$ に対して $\\mathfrak g$ が可解であるための必要十分条件は $\\mathfrak a$ と $\\mathfrak g/\\mathfrak a$ がともに可解であることである．",
+      "assumptions": [],
+      "position": [
+        249,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002464",
+        "K-002466",
+        "K-002467"
+      ],
+      "status": "draft",
+      "source": "volumes/N-249/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002469",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "根基の存在",
+      "statement": "有限次元 Lie 環 $\\mathfrak g$ には全ての可解イデアルを含む可解イデアル $\\operatorname{rad}\\mathfrak g$ がただ一つ存在する．",
+      "assumptions": [],
+      "position": [
+        249,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002464",
+        "K-002467",
+        "K-002468"
+      ],
+      "status": "draft",
+      "source": "volumes/N-249/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002470",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "半単純Lie環と単純Lie環",
+      "statement": "有限次元 Lie 環 $\\mathfrak g$ が $\\operatorname{rad}\\mathfrak g=0$ を満たすとき半単純という．$\\mathfrak g$ が非可換であり，イデアルが $0,\\mathfrak g$ に限られるとき単純という．",
+      "assumptions": [],
+      "position": [
+        249,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002469"
+      ],
+      "status": "draft",
+      "source": "volumes/N-249/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002471",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "根基による半単純商",
+      "statement": "$\\mathfrak g/\\operatorname{rad}\\mathfrak g$ は半単純である．単純 Lie 環は半単純である．",
+      "assumptions": [],
+      "position": [
+        249,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002465",
+        "K-002468",
+        "K-002469",
+        "K-002470"
+      ],
+      "status": "draft",
+      "source": "volumes/N-249/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002472",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "上三角行列と狭義上三角行列",
+      "statement": "実上三角行列の Lie 環 $\\mathfrak b_n$ は可解であり，狭義上三角行列の Lie 環 $\\mathfrak n_n$ は冪零である．$n\\ge2$ なら $\\mathfrak b_n$ は冪零でない．",
+      "assumptions": [],
+      "position": [
+        249,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002466",
+        "K-002467",
+        "K-002369",
+        "K-002375"
+      ],
+      "status": "draft",
+      "source": "volumes/N-249/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002473",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "作用の一径数対称性",
+      "statement": "配置空間 $Q$ 上の滑らかな一径数変換群 $\\Phi_s$（$\\Phi_0=\\operatorname{id}$，$\\Phi_{s+t}=\\Phi_s\\circ\\Phi_t$）に対し，$L(t,\\Phi_s(q),T_q\\Phi_s(v))=L(t,q,v)$ が成立するとき Lagrange 函数の対称性という．生成ベクトル場を $\\xi(q)=\\left.\\partial_s\\Phi_s(q)\\right|_{s=0}$ とする．",
+      "assumptions": [],
+      "position": [
+        310,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002312",
+        "K-001955"
+      ],
+      "status": "draft",
+      "source": "volumes/N-310/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002474",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "対称性の無限小条件",
+      "statement": "座標内で対称性の無限小条件は\n\\[\n\\sum_i L_{q^i}\\xi^i+\\sum_{i,j}L_{v^i}(\\partial_j\\xi^i)v^j=0\n\\]\nである．逆にこの条件が全ての $(t,q,v)$ で成立すれば一径数変換群は対称性をなす．",
+      "assumptions": [],
+      "position": [
+        310,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002473",
+        "K-001955"
+      ],
+      "status": "draft",
+      "source": "volumes/N-310/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002475",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Noetherの定理",
+      "statement": "$\\Phi_s$ が Lagrange 函数の対称性であるとき，Euler–Lagrange 方程式の任意の解 $q(t)$ に沿って\n\\[\nJ(t)=\\sum_i L_{v^i}(t,q,\\dot q)\\xi^i(q)\n\\]\nは一定である．これは余接ベクトル $p=L_v$ と生成ベクトル $\\xi$ の自然な対 $p(\\xi)$ であり，座標に依存しない．",
+      "assumptions": [],
+      "position": [
+        310,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002473",
+        "K-002474",
+        "K-002315",
+        "K-002318"
+      ],
+      "status": "draft",
+      "source": "volumes/N-310/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002476",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "全微分を許すNoether保存量",
+      "statement": "滑らかな $B:I\\times Q\\to\\mathbb R$ に対して\n\\[\n\\sum_i L_{q^i}\\xi^i+\\sum_{i,j} L_{v^i}(\\partial_j\\xi^i)v^j\n=B_t+\\sum_j B_{q^j}v^j\n\\]\nが全ての $(t,q,v)$ で成立するならば，Euler–Lagrange 方程式の解に沿って $J-B(t,q(t))$ が保存される．",
+      "assumptions": [],
+      "position": [
+        310,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002475",
+        "K-002315"
+      ],
+      "status": "draft",
+      "source": "volumes/N-310/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002477",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "並進対称性と運動量",
+      "statement": "$Q=\\mathbb R^n$，$L(q,v)=m\\|v\\|^2/2-V(q)$ ($m>0$) とする．$V(q+sa)=V(q)$ が全ての $s\\in\\mathbb R$ で成立する固定ベクトル $a$ に対し $m\\langle \\dot q,a\\rangle$ は保存される．",
+      "assumptions": [],
+      "position": [
+        310,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002475",
+        "K-002320",
+        "K-002321"
+      ],
+      "status": "draft",
+      "source": "volumes/N-310/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002478",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "回転対称性と角運動量",
+      "statement": "$Q=\\mathbb R^3$，$L(q,v)=m\\|v\\|^2/2-V(q)$ とする．$V$ が回転不変であれば $m q\\times\\dot q$ は保存される．",
+      "assumptions": [],
+      "position": [
+        310,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002475",
+        "K-002320",
+        "K-002321"
+      ],
+      "status": "draft",
+      "source": "volumes/N-310/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002479",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Lagrange函数のLegendre写像",
+      "statement": "滑らかな Lagrange 函数 $L:I\\times TQ\\to\\mathbb R$ に対し，速度方向の微分 $p=L_v(t,q,v)\\in T_q^*Q$ を用いて\n\\[\n\\mathcal F L(t,q,v)=(t,q,L_v(t,q,v))\n\\]\nと定める．速度 Hess 行列 $L_{vv}$ が各点で可逆なら正則，$\\mathcal F L:I\\times TQ\\to I\\times T^*Q$ が微分同相なら超正則という．",
+      "assumptions": [],
+      "position": [
+        311,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002312",
+        "K-002317",
+        "K-002318"
+      ],
+      "status": "draft",
+      "source": "volumes/N-311/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002480",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則性と局所Legendre変換",
+      "statement": "速度 Hess 行列が可逆な点の近傍では $\\mathcal F L$ は局所微分同相である．逆写像を $(t,q,p)\\mapsto(t,q,v(t,q,p))$ と書ける．",
+      "assumptions": [],
+      "position": [
+        311,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002479",
+        "K-000978"
+      ],
+      "status": "draft",
+      "source": "volumes/N-311/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002481",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Hamilton函数",
+      "statement": "局所 Legendre 逆写像が定義された開集合において\n\\[\nH(t,q,p)=p(v(t,q,p))-L(t,q,v(t,q,p))\n\\]\nと定める．超正則の場合は $I\\times T^*Q$ 全体の函数である．",
+      "assumptions": [],
+      "position": [
+        311,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002479",
+        "K-002480"
+      ],
+      "status": "draft",
+      "source": "volumes/N-311/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002482",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hamilton函数の偏微分",
+      "statement": "局所座標において\n\\[\nH_{p_i}=v^i,\\qquad H_{q^i}=-L_{q^i},\\qquad H_t=-L_t\n\\]\nが成り立つ．右辺の $L$ の偏微分は $(t,q,v(t,q,p))$ において評価する．",
+      "assumptions": [],
+      "position": [
+        311,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002480",
+        "K-002481"
+      ],
+      "status": "draft",
+      "source": "volumes/N-311/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002483",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hamiltonの正準方程式",
+      "statement": "局所 Legendre 変換の範囲で，曲線 $q(t)$ が Euler–Lagrange 方程式を満たすことと，$(q(t),p(t))$（$p=L_v(t,q,\\dot q)$）が\n\\[\n\\dot q^i=H_{p_i},\\qquad\\dot p_i=-H_{q^i}\n\\]\nを満たすことは同値である．逆にこの正準方程式の $C^1$ 級解は対応する $C^2$ 級の Euler–Lagrange 解を定める．",
+      "assumptions": [],
+      "position": [
+        311,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002479",
+        "K-002480",
+        "K-002482",
+        "K-002315"
+      ],
+      "status": "draft",
+      "source": "volumes/N-311/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002484",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hamilton函数の時間変化",
+      "statement": "Hamiltonの正準方程式の解に沿って $\\frac d{dt}H=H_t$ が成立する．特に時間に陽に依存しない $H$ は保存される．",
+      "assumptions": [],
+      "position": [
+        311,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002481",
+        "K-002483",
+        "K-002318"
+      ],
+      "status": "draft",
+      "source": "volumes/N-311/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002485",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "凸共役との一致条件",
+      "statement": "固定した $(t,q)$ について $v\\mapsto L(t,q,v)$ が微分可能な凸函数であり，$p=L_v(t,q,v)$ であるなら\n\\[\nH(t,q,p)=\\sup_{w\\in T_qQ}\\{p(w)-L(t,q,w)\\}.\n\\]\nさらに狭義凸なら最大点は一意である．",
+      "assumptions": [],
+      "position": [
+        311,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002479",
+        "K-002481",
+        "K-001922",
+        "K-001923"
+      ],
+      "status": "draft",
+      "source": "volumes/N-311/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002486",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "自然なLagrange函数のHamilton函数",
+      "statement": "Riemann 計量 $g$ とポテンシャル $V$ に対し $L(q,v)=g_q(v,v)/2-V(q)$ とおく．この函数は超正則であり，\n\\[\nH(q,p)=\\frac12\\sum_{i,j}g^{ij}(q)p_ip_j+V(q)\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        311,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002479",
+        "K-002481",
+        "K-002320",
+        "K-002206"
+      ],
+      "status": "draft",
+      "source": "volumes/N-311/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002487",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "調和振動子のHamilton方程式",
+      "statement": "$L(q,v)=mv^2/2-kq^2/2$ ($m,k>0$) に対して $H(q,p)=p^2/(2m)+kq^2/2$ であり，$\\dot q=p/m$，$\\dot p=-kq$ となる．",
+      "assumptions": [],
+      "position": [
+        311,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002483",
+        "K-002484",
+        "K-002486"
+      ],
+      "status": "draft",
+      "source": "volumes/N-311/web.tex",
+      "review": "2026-12-01 Web専用初稿・数学的自己点検．独立査読・正式CLI検証・所蔵文献本文照合未了．"
     }
   ],
   "notes": [
@@ -79612,16 +80535,19 @@
       "number": 246,
       "title": "指数写像",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         245,
-        272
+        272,
+        276
       ],
       "goals": [
         "一径数部分群・指数写像"
       ],
       "treatise": "T-35",
-      "display_index": 3
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 247,
@@ -79657,7 +80583,7 @@
       "number": 249,
       "title": "Lie環の基本構造",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         245,
         100
@@ -79666,7 +80592,9 @@
         "イデアル・可解・冪零・半単純性"
       ],
       "treatise": "T-35",
-      "display_index": 6
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 250,
@@ -80679,7 +81607,7 @@
       "number": 310,
       "title": "保存則と対称性",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         45,
         35
@@ -80688,13 +81616,15 @@
         "Noetherの定理・保存量"
       ],
       "treatise": "T-45",
-      "display_index": 2
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 311,
       "title": "Legendre変換とHamilton力学",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         45,
         299
@@ -80703,7 +81633,9 @@
         "正則Lagrangian・Hamilton方程式"
       ],
       "treatise": "T-45",
-      "display_index": 3
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 312,
