@@ -79966,6 +79966,731 @@
       "status": "draft",
       "source": "volumes/N-294/web.tex",
       "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002607",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "曲線に沿う変分場",
+      "statement": "境界のない滑らかな多様体 $M$ 上の滑らかな曲線 $\\gamma:[a,b]\\to M$ に対し，滑らかな写像 $c:(-\\varepsilon,\\varepsilon)\\times[a,b]\\to M$ が $c(0,t)=\\gamma(t)$ を満たすとき変分という．ここで端点を含む滑らかさは局所延長の意味である．\n\\[\nV(t)=\\partial_s c(0,t)\\in T_{\\gamma(t)}M\n\\]\nを変分場という．$c(s,a)=\\gamma(a)$，$c(s,b)=\\gamma(b)$ のとき固定端点変分といい，その変分場は両端点で零となる．",
+      "assumptions": [],
+      "position": [
+        309,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002029",
+        "K-002313"
+      ],
+      "status": "draft",
+      "source": "volumes/N-309/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002608",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "変分場の実現",
+      "statement": "曲線 $\\gamma$ に沿う任意の滑らかなベクトル場 $V$ はある変分の変分場である．$V(a)=V(b)=0$ なら固定端点変分を選べる．",
+      "assumptions": [],
+      "position": [
+        309,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002607",
+        "K-002167",
+        "K-002200",
+        "K-001963",
+        "K-002230"
+      ],
+      "status": "draft",
+      "source": "volumes/N-309/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002609",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "速度変分の座標変換",
+      "statement": "局所座標 $x$ で変分場を $h(t)=\\partial_s x(c(s,t))|_{s=0}$ と書く．速度の変分は $\\partial_s\\partial_t x(c(s,t))|_{s=0}=\\dot h(t)$ である．別の座標 $y=F(x)$ では\n\\[\nh_y=DF(x)h,\\qquad\n\\dot h_y=DF(x)\\dot h+D^2F(x)(\\dot x,h).\n\\]\n従って速度変分の座標成分だけでは一般に接ベクトルの変換則に従わない．",
+      "assumptions": [],
+      "position": [
+        309,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002607",
+        "K-002029"
+      ],
+      "status": "draft",
+      "source": "volumes/N-309/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002610",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "微分一形式の線積分の第一変分",
+      "statement": "$\\alpha$ を $M$ 上の滑らかな一形式とし $J(\\gamma)=\\int_a^b\\alpha_{\\gamma(t)}(\\dot\\gamma(t))\\,dt$ と定める．変分 $c$ の変分場を $V$ とすると\n\\[\n\\left.\\frac d{ds}J(c(s,\\cdot))\\right|_{s=0}\n=\\alpha(V)(b)-\\alpha(V)(a)+\\int_a^b d\\alpha(V,\\dot\\gamma)\\,dt .\n\\]",
+      "assumptions": [],
+      "position": [
+        309,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002607",
+        "K-002186",
+        "K-002362",
+        "K-002537",
+        "K-001006"
+      ],
+      "status": "draft",
+      "source": "volumes/N-309/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002611",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉一形式の線積分の変分不変性",
+      "statement": "$d\\alpha=0$ とする．任意の滑らかな固定端点ホモトピー $c:[0,1]\\times[a,b]\\to M$ について $J(c(0,\\cdot))=J(c(1,\\cdot))$ が成り立つ．また $\\alpha=df$ なら $J(\\gamma)=f(\\gamma(b))-f(\\gamma(a))$ である．",
+      "assumptions": [],
+      "position": [
+        309,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002610",
+        "K-002364",
+        "K-001006"
+      ],
+      "status": "draft",
+      "source": "volumes/N-309/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002612",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一般のLagrange汎函数の第一変分",
+      "statement": "滑らかな $L:I\\times TM\\to\\mathbb R$ と滑らかな曲線 $\\gamma:[a,b]\\to M$ を取る．$S(\\gamma)=\\int_a^b L(t,\\gamma,\\dot\\gamma)\\,dt$ に対して，速度方向の微分 $p=L_v$ と局所残差 $E_i=L_{x^i}-\\frac d{dt}L_{v^i}$ はそれぞれ曲線に沿う余接ベクトルを定め，\n\\[\n\\delta S=\\bigl[p(V)\\bigr]_a^b+\\int_a^b E(V)\\,dt\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        309,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002607",
+        "K-002609",
+        "K-002314",
+        "K-002316"
+      ],
+      "status": "draft",
+      "source": "volumes/N-309/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002613",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "固定端点停留性の内在的条件",
+      "statement": "滑らかな曲線が全ての滑らかな固定端点変分について $\\delta S=0$ を満たすことと，曲線に沿う余接ベクトル $E$ が恒等的に零であることは同値である．",
+      "assumptions": [],
+      "position": [
+        309,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002608",
+        "K-002612",
+        "K-001928"
+      ],
+      "status": "draft",
+      "source": "volumes/N-309/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002614",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "閉形式と完全形式の変分による区別",
+      "statement": "穿孔平面 $M=\\mathbb R^2\\setminus\\{0\\}$ 上の閉一形式 $\\alpha=(-y\\,dx+x\\,dy)/(x^2+y^2)$ の線積分は固定端点ホモトピーで不変であるが，端点だけからは定まらない．",
+      "assumptions": [],
+      "position": [
+        309,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002611",
+        "K-002367"
+      ],
+      "status": "draft",
+      "source": "volumes/N-309/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002615",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "シンプレクティック形式",
+      "statement": "滑らかな多様体 $M$ 上の二形式 $\\omega$ が $d\\omega=0$ を満たし，かつ各 $p\\in M$ で\n\\[\nT_pM\\to T_p^*M,\\qquad v\\mapsto\\omega_p(v,\\cdot)\n\\]\nが線形同型であるとき，$\\omega$ をシンプレクティック形式という．組 $(M,\\omega)$ をシンプレクティック多様体という．後者の条件を非退化性という．",
+      "assumptions": [],
+      "position": [
+        312,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002183",
+        "K-002364",
+        "K-002030"
+      ],
+      "status": "draft",
+      "source": "volumes/N-312/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002616",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "非退化交代形式の標準基底",
+      "statement": "非退化交代双線形形式 $\\omega$ を持つ有限次元実線形空間 $V$ の次元は偶数 $2n$ であり，基底 $(e_1,\\ldots,e_n,f_1,\\ldots,f_n)$ で $\\omega(e_i,e_j)=\\omega(f_i,f_j)=0$，$\\omega(e_i,f_j)=\\delta_{ij}$ となるものが存在する．",
+      "assumptions": [],
+      "position": [
+        312,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002615"
+      ],
+      "status": "draft",
+      "source": "volumes/N-312/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002617",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "余接束上の標準一形式",
+      "statement": "滑らかな多様体 $Q$ の余接束 $\\pi:T^*Q\\to Q$ 上で，$\\lambda\\in T_q^*Q$ と $Z\\in T_\\lambda(T^*Q)$ に対し\n\\[\n\\theta_\\lambda(Z)=\\lambda(T_\\lambda\\pi(Z))\n\\]\nと置く．これを標準一形式という．余接束の局所座標 $(q^i,p_i)$（$\\lambda=\\sum_i p_i\\,dq^i$）では $\\theta=\\sum_i p_i\\,dq^i$ である．",
+      "assumptions": [],
+      "position": [
+        312,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002030",
+        "K-002184"
+      ],
+      "status": "draft",
+      "source": "volumes/N-312/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002618",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "余接束の標準シンプレクティック形式",
+      "statement": "$\\omega=-d\\theta$ は $T^*Q$ 上のシンプレクティック形式であり，局所座標では\n\\[\n\\omega=\\sum_i dq^i\\wedge dp_i\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        312,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002615",
+        "K-002617",
+        "K-002362"
+      ],
+      "status": "draft",
+      "source": "volumes/N-312/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002619",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Hamiltonベクトル場",
+      "statement": "シンプレクティック多様体 $(M,\\omega)$ の滑らかな実函数 $H$ に対して\n\\[\n\\iota_{X_H}\\omega=dH\n\\]\nを満たすベクトル場 $X_H$ を Hamilton ベクトル場という．非退化性によりただ一つ存在し，局所的には滑らかな可逆行列の逆を用いて得られるので滑らかである．",
+      "assumptions": [],
+      "position": [
+        312,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002615",
+        "K-002189"
+      ],
+      "status": "draft",
+      "source": "volumes/N-312/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002620",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hamilton方程式のシンプレクティック表示",
+      "statement": "余接束の標準形式に関して\n\\[\nX_H=\\sum_i\\left(H_{p_i}\\partial_{q^i}-H_{q^i}\\partial_{p_i}\\right)\n\\]\nである．従って積分曲線の方程式は Hamilton の正準方程式 $\\dot q^i=H_{p_i}$，$\\dot p_i=-H_{q^i}$ と一致する．",
+      "assumptions": [],
+      "position": [
+        312,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002618",
+        "K-002619",
+        "K-002483"
+      ],
+      "status": "draft",
+      "source": "volumes/N-312/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002621",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hamilton函数とシンプレクティック形式の保存",
+      "statement": "時間に依存しない $H$ の Hamilton ベクトル場の局所流 $\\Phi_t$ は，その定義域において $H\\circ\\Phi_t=H$ 及び $\\Phi_t^*\\omega=\\omega$ を満たす．",
+      "assumptions": [],
+      "position": [
+        312,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002615",
+        "K-002619",
+        "K-002362",
+        "K-002380",
+        "K-002381"
+      ],
+      "status": "draft",
+      "source": "volumes/N-312/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002622",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "シンプレクティック体積の保存",
+      "statement": "$M$ の次元が $2n$ なら $\\omega^n/n!$ は至る所零でない最高次形式であり，Hamilton の局所流はこれを保存する．",
+      "assumptions": [],
+      "position": [
+        312,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002616",
+        "K-002621",
+        "K-002185",
+        "K-002187"
+      ],
+      "status": "draft",
+      "source": "volumes/N-312/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002623",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "調和振動子のHamilton流",
+      "statement": "標準シンプレクティック平面 $(\\mathbb R^2,dq\\wedge dp)$ で $H=(q^2+p^2)/2$ とすると\n\\[\n\\Phi_t(q,p)=(q\\cos t+p\\sin t,\\,-q\\sin t+p\\cos t)\n\\]\nである．従って円周が軌道となり面積形式が保存される．",
+      "assumptions": [],
+      "position": [
+        312,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002620",
+        "K-002621",
+        "K-001963"
+      ],
+      "status": "draft",
+      "source": "volumes/N-312/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002624",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "連続時間の状態方程式と観測方程式",
+      "statement": "開集合 $U\\subseteq\\mathbb R^n$，パラメータ集合 $\\Theta$，各 $\\theta\\in\\Theta$ に対する $C^1$ 級ベクトル場 $F_\\theta:U\\to\\mathbb R^n$ と観測写像 $h_\\theta:U\\to\\mathbb R^m$ を指定する．\n\\[\n\\dot x(t)=F_\\theta(x(t)),\\qquad y(t)=h_\\theta(x(t))\n\\]\nをそれぞれ状態方程式，観測方程式という．初期値 $x(0)$ とパラメータは状態の時間発展を決定するためのモデルの仮定である．",
+      "assumptions": [],
+      "position": [
+        342,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001824",
+        "K-002488"
+      ],
+      "status": "draft",
+      "source": "volumes/N-342/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002625",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "状態方程式の予測の一意性",
+      "statement": "固定したパラメータ $\\theta$ と初期値 $x_0\\in U$ に対し，状態方程式は一意な最大解を持つ．従って任意の時刻における観測値も解の定義域上で一意に決まる．",
+      "assumptions": [],
+      "position": [
+        342,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002624",
+        "K-001963",
+        "K-001965"
+      ],
+      "status": "draft",
+      "source": "volumes/N-342/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002626",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "平衡状態の線形化と安定性",
+      "statement": "$F_\\theta(a)=0$ とする．行列 $DF_\\theta(a)$ の全固有値の実部が負なら $a$ は漸近安定であり，十分近い初期値からの状態の差は指数的に零へ収束する．実部正の固有値が存在すれば $a$ は不安定である．",
+      "assumptions": [],
+      "position": [
+        342,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002624",
+        "K-002492",
+        "K-002493"
+      ],
+      "status": "draft",
+      "source": "volumes/N-342/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002627",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "Logistic方程式",
+      "statement": "$r,K>0$ として $\\dot x=rx(1-x/K)$ を考える．初期値 $x(0)=x_0>0$ に対して\n\\[\nx(t)=\\frac{K}{1+(K/x_0-1)e^{-rt}}\\quad(t\\ge0)\n\\]\nであり，$x(t)\\to K$ である．平衡点 $0$ は不安定，$K$ は漸近安定である．",
+      "assumptions": [],
+      "position": [
+        342,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002625",
+        "K-002626"
+      ],
+      "status": "draft",
+      "source": "volumes/N-342/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002628",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "保存量を持つSIR模型",
+      "statement": "$\\beta,\\gamma>0$ に対し\n\\[\nS'=-\\beta SI,\\quad I'=\\beta SI-\\gamma I,\\quad R'=\\gamma I\n\\]\nとする．非負の初期値 $S_0,I_0,R_0$ が $S_0+I_0+R_0=1$ を満たすなら正時間で解は存在し，$S,I,R\\ge0$，$S+I+R=1$ を保つ．$I(t)>0$ の時刻で $I'(t)>0$ となることは $S(t)>\\gamma/\\beta$ と同値である．",
+      "assumptions": [],
+      "position": [
+        342,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002624",
+        "K-002625",
+        "K-001963",
+        "K-001965"
+      ],
+      "status": "draft",
+      "source": "volumes/N-342/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002629",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "観測による動的識別可能性",
+      "statement": "時間区間 $[0,T]$ で解が存在する初期状態とパラメータの組の集合を $D$ とし，観測写像を\n\\[\n\\mathcal Y:D\\to(\\mathbb R^m)^{[0,T]},\\qquad\n(\\theta,x_0)\\mapsto(t\\mapsto h_\\theta(x(t;\\theta,x_0)))\n\\]\nとする．$\\mathcal Y$ が単射なら組 $(\\theta,x_0)$ が識別可能であるという．予測量 $G:D\\to Z$ については $\\mathcal Y(u)=\\mathcal Y(v)$ なら $G(u)=G(v)$ となることをその識別可能性という．",
+      "assumptions": [],
+      "position": [
+        342,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002624",
+        "K-002625",
+        "K-001825"
+      ],
+      "status": "draft",
+      "source": "volumes/N-342/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002630",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "線形状態方程式の観測可能性",
+      "statement": "実行列 $A\\in\\operatorname{Mat}_n(\\mathbb R)$ と $C\\in\\operatorname{Mat}_{m\\times n}(\\mathbb R)$ に対し $x'=Ax$，$y=Cx$ とする．任意の $T>0$ について観測函数 $y|_{[0,T]}$ が初期値を一意に定めるための必要十分条件は\n\\[\n\\bigcap_{j=0}^{n-1}\\ker(CA^j)=\\{0\\}\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        342,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002629",
+        "K-000839",
+        "K-002061"
+      ],
+      "status": "draft",
+      "source": "volumes/N-342/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002631",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "安定性と識別可能性の相違",
+      "statement": "$x'=-x$，$z'=-2z$，$y=x$ とする二次元系では原点は漸近安定であるが，初期状態 $(x_0,z_0)$ は観測函数 $y(t)$ から一意に定まらない．",
+      "assumptions": [],
+      "position": [
+        342,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002626",
+        "K-002629",
+        "K-002630"
+      ],
+      "status": "draft",
+      "source": "volumes/N-342/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
     }
   ],
   "notes": [
@@ -85122,17 +85847,22 @@
       "number": 309,
       "title": "多様体上の変分",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         305,
         237,
-        276
+        276,
+        45,
+        235,
+        238
       ],
       "goals": [
         "曲線の変分・座標不変性"
       ],
       "treatise": "T-44",
-      "display_index": 6
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 310,
@@ -85172,16 +85902,19 @@
       "number": 312,
       "title": "シンプレクティック構造",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         235,
-        311
+        311,
+        275
       ],
       "goals": [
         "標準形式・Hamiltonベクトル場"
       ],
       "treatise": "T-45",
-      "display_index": 4
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 313,
@@ -85668,7 +86401,7 @@
       "number": 342,
       "title": "動的システムのモデル化",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         277,
         50
@@ -85677,7 +86410,9 @@
         "状態方程式・平衡・安定性"
       ],
       "treatise": "T-50",
-      "display_index": 4
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 343,

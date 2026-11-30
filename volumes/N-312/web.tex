@@ -1,0 +1,188 @@
+% 2026-12-01 Web専用初稿．所蔵文献の検索は実施したが本文照合・独立査読は未了．
+\section{シンプレクティック構造}
+
+% genron:begin K-002615
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002183
+% genron:use K-002364
+% genron:use K-002030
+\begin{defn}[シンプレクティック形式]
+滑らかな多様体 $M$ 上の二形式 $\omega$ が $d\omega=0$ を満たし，かつ各 $p\in M$ で
+\[
+T_pM\to T_p^*M,\qquad v\mapsto\omega_p(v,\cdot)
+\]
+が線形同型であるとき，$\omega$ をシンプレクティック形式という．組 $(M,\omega)$ をシンプレクティック多様体という．後者の条件を非退化性という．
+\end{defn}
+% genron:end K-002615
+
+% genron:begin K-002616
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002615
+\begin{prop}[非退化交代形式の標準基底]
+非退化交代双線形形式 $\omega$ を持つ有限次元実線形空間 $V$ の次元は偶数 $2n$ であり，基底 $(e_1,\ldots,e_n,f_1,\ldots,f_n)$ で $\omega(e_i,e_j)=\omega(f_i,f_j)=0$，$\omega(e_i,f_j)=\delta_{ij}$ となるものが存在する．
+\end{prop}
+\begin{proof}
+$V\ne0$ なら非零 $e_1$ を選び，非退化性から $\omega(e_1,f_1)=1$ となる $f_1$ を選ぶ．$W=\operatorname{span}(e_1,f_1)$ 上の形式は非退化である．任意の $v$ について $w=\omega(v,f_1)e_1-\omega(v,e_1)f_1$ と置けば $v-w$ は $W$ と直交する（ここで直交とは $\omega$ に関するものをいう）．よって $V=W\oplus W^\perp$ である．$W^\perp$ 上の制限も非退化である．実際，そこで全ての元と直交する元は $W$ にも直交するから $V$ 全体と直交し零である．次元に関する帰納法で結論を得る．
+\end{proof}
+% genron:end K-002616
+
+% genron:begin K-002617
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002030
+% genron:use K-002184
+\begin{defn}[余接束上の標準一形式]
+滑らかな多様体 $Q$ の余接束 $\pi:T^*Q\to Q$ 上で，$\lambda\in T_q^*Q$ と $Z\in T_\lambda(T^*Q)$ に対し
+\[
+\theta_\lambda(Z)=\lambda(T_\lambda\pi(Z))
+\]
+と置く．これを標準一形式という．余接束の局所座標 $(q^i,p_i)$（$\lambda=\sum_i p_i\,dq^i$）では $\theta=\sum_i p_i\,dq^i$ である．
+\end{defn}
+% genron:end K-002617
+
+% genron:begin K-002618
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002615
+% genron:use K-002617
+% genron:use K-002362
+\begin{prop}[余接束の標準シンプレクティック形式]
+$\omega=-d\theta$ は $T^*Q$ 上のシンプレクティック形式であり，局所座標では
+\[
+\omega=\sum_i dq^i\wedge dp_i
+\]
+である．
+\end{prop}
+\begin{proof}
+標準一形式は定義から座標によらず，局所表示によって滑らかである．外微分を計算すると表示式が得られ，$d^2=0$ から閉じている．局所基底 $\partial_{q^i},\partial_{p_i}$ に関する行列は $\begin{pmatrix}0&I\\-I&0\end{pmatrix}$ であり可逆であるから非退化である．
+\end{proof}
+% genron:end K-002618
+
+% genron:begin K-002619
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002615
+% genron:use K-002189
+\begin{defn}[Hamiltonベクトル場]
+シンプレクティック多様体 $(M,\omega)$ の滑らかな実函数 $H$ に対して
+\[
+\iota_{X_H}\omega=dH
+\]
+を満たすベクトル場 $X_H$ を Hamilton ベクトル場という．非退化性によりただ一つ存在し，局所的には滑らかな可逆行列の逆を用いて得られるので滑らかである．
+\end{defn}
+% genron:end K-002619
+
+% genron:begin K-002620
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002618
+% genron:use K-002619
+% genron:use K-002483
+\begin{prop}[Hamilton方程式のシンプレクティック表示]
+余接束の標準形式に関して
+\[
+X_H=\sum_i\left(H_{p_i}\partial_{q^i}-H_{q^i}\partial_{p_i}\right)
+\]
+である．従って積分曲線の方程式は Hamilton の正準方程式 $\dot q^i=H_{p_i}$，$\dot p_i=-H_{q^i}$ と一致する．
+\end{prop}
+\begin{proof}
+$X=\sum_i(a^i\partial_{q^i}+b_i\partial_{p_i})$ と置けば $\iota_X\omega=\sum_i(a^i\,dp_i-b_i\,dq^i)$ である．$dH$ の各係数と比較すれば $a^i=H_{p_i}$，$b_i=-H_{q^i}$ となる．時刻に依存する Hamilton 函数にも各時刻で同じ公式を適用できる．
+\end{proof}
+% genron:end K-002620
+
+% genron:begin K-002621
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002615
+% genron:use K-002619
+% genron:use K-002362
+% genron:use K-002380
+% genron:use K-002381
+\begin{prop}[Hamilton函数とシンプレクティック形式の保存]
+時間に依存しない $H$ の Hamilton ベクトル場の局所流 $\Phi_t$ は，その定義域において $H\circ\Phi_t=H$ 及び $\Phi_t^*\omega=\omega$ を満たす．
+\end{prop}
+\begin{proof}
+$X_HH=dH(X_H)=\omega(X_H,X_H)=0$ なので第一式が従う．第二式のため局所的に $\Phi:(t,p)\mapsto\Phi_t(p)$ を考え，$\Phi^*\omega=dt\wedge\alpha_t+\beta_t$ と分解する．ここで $\beta_t=\Phi_t^*\omega$，$\alpha_t=\Phi_t^*(\iota_{X_H}\omega)=\Phi_t^*dH=d(H\circ\Phi_t)$ である．$d\omega=0$ より $0=d(\Phi^*\omega)$ である．$dt$ を含む成分を比較すると $\partial_t\beta_t=d_M\alpha_t=0$ となる．従って $\beta_t=\beta_0=\omega$ である．各点の時間区間において局所的にこの議論を行い，流の合成則によって全定義域に延長する．
+\end{proof}
+% genron:end K-002621
+
+% genron:begin K-002622
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002616
+% genron:use K-002621
+% genron:use K-002185
+% genron:use K-002187
+\begin{prop}[シンプレクティック体積の保存]
+$M$ の次元が $2n$ なら $\omega^n/n!$ は至る所零でない最高次形式であり，Hamilton の局所流はこれを保存する．
+\end{prop}
+\begin{proof}
+\GenronRef{K-002616} の標準基底の双対基底を $e^i,f^i$ とすれば $\omega=\sum_i e^i\wedge f^i$ であり，$\omega^n=n!\,e^1\wedge f^1\wedge\cdots\wedge e^n\wedge f^n$ となる．従って零でない．引戻しは外積を保存し，\GenronRef{K-002621} によって $\Phi_t^*(\omega^n)=\omega^n$ である．
+\end{proof}
+% genron:end K-002622
+
+% genron:begin K-002623
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002620
+% genron:use K-002621
+% genron:use K-001963
+\begin{example}[調和振動子のHamilton流]
+標準シンプレクティック平面 $(\mathbb R^2,dq\wedge dp)$ で $H=(q^2+p^2)/2$ とすると
+\[
+\Phi_t(q,p)=(q\cos t+p\sin t,\,-q\sin t+p\cos t)
+\]
+である．従って円周が軌道となり面積形式が保存される．
+\end{example}
+\begin{proof}
+Hamilton 方程式は $\dot q=p$，$\dot p=-q$ である．表示した曲線を微分して初期条件と方程式を確認する．回転行列の行列式が $1$ であることからも $dq\wedge dp$ の保存が分かる．
+\end{proof}
+% genron:end K-002623
+

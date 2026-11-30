@@ -1,0 +1,177 @@
+% 2026-12-01 Web専用初稿．所蔵文献の検索は実施したが本文照合・独立査読は未了．
+\section{多様体上の変分}
+
+% genron:begin K-002607
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002029
+% genron:use K-002313
+\begin{defn}[曲線に沿う変分場]
+境界のない滑らかな多様体 $M$ 上の滑らかな曲線 $\gamma:[a,b]\to M$ に対し，滑らかな写像 $c:(-\varepsilon,\varepsilon)\times[a,b]\to M$ が $c(0,t)=\gamma(t)$ を満たすとき変分という．ここで端点を含む滑らかさは局所延長の意味である．
+\[
+V(t)=\partial_s c(0,t)\in T_{\gamma(t)}M
+\]
+を変分場という．$c(s,a)=\gamma(a)$，$c(s,b)=\gamma(b)$ のとき固定端点変分といい，その変分場は両端点で零となる．
+\end{defn}
+% genron:end K-002607
+
+% genron:begin K-002608
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002607
+% genron:use K-002167
+% genron:use K-002200
+% genron:use K-001963
+% genron:use K-002230
+\begin{prop}[変分場の実現]
+曲線 $\gamma$ に沿う任意の滑らかなベクトル場 $V$ はある変分の変分場である．$V(a)=V(b)=0$ なら固定端点変分を選べる．
+\end{prop}
+\begin{proof}
+曲線に沿う滑らかな場を各時刻の近傍で座標により表示し，その座標近傍上の局所ベクトル場 $X(t,q)$ として延長する（係数を時刻だけの函数としてよい）．時刻区間の有限個の近傍でこれを行い，時刻の分割の一と空間の滑らかな切断函数を掛けて，$\gamma(t)$ の近傍で一致する延長を貼り合わせる．具体的には各時刻の小区間の閉包の像が一つの座標に入るように取り，その像上で $1$ となる空間の切断函数を選ぶ．この積の有限和は $(t,q)$ について滑らかであり $X(t,\gamma(t))=V(t)$ となる．
+時刻 $t$ をパラメータとして $s$ に関する方程式 $\partial_s c(s,t)=X(t,c(s,t))$，$c(0,t)=\gamma(t)$ を解く．局所存在一意性及び解のパラメータに関する滑らかな依存により，コンパクトな $[a,b]$ に共通な $\varepsilon>0$ を選べる．実際 $t$ も微分方程式の定数変数とすれば滑らかな依存の命題を適用できる．端点で $V=0$ ならその初期点で $X$ は零であるから一意性によって対応する曲線は定値となる．
+\end{proof}
+% genron:end K-002608
+
+% genron:begin K-002609
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002607
+% genron:use K-002029
+\begin{prop}[速度変分の座標変換]
+局所座標 $x$ で変分場を $h(t)=\partial_s x(c(s,t))|_{s=0}$ と書く．速度の変分は $\partial_s\partial_t x(c(s,t))|_{s=0}=\dot h(t)$ である．別の座標 $y=F(x)$ では
+\[
+h_y=DF(x)h,\qquad
+\dot h_y=DF(x)\dot h+D^2F(x)(\dot x,h).
+\]
+従って速度変分の座標成分だけでは一般に接ベクトルの変換則に従わない．
+\end{prop}
+\begin{proof}
+滑らかさによって混合偏微分を交換できる．連鎖律から $h_y=DF(x)h$ であり，これを $t$ で微分して第二式を得る．第二項は一般には零でない．この組 $(h,\dot h)$ は接束 $TM$ 上の曲線 $s\mapsto\partial_t c(s,t)$ の速度を表している．
+\end{proof}
+% genron:end K-002609
+
+% genron:begin K-002610
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002607
+% genron:use K-002186
+% genron:use K-002362
+% genron:use K-002537
+% genron:use K-001006
+\begin{prop}[微分一形式の線積分の第一変分]
+$\alpha$ を $M$ 上の滑らかな一形式とし $J(\gamma)=\int_a^b\alpha_{\gamma(t)}(\dot\gamma(t))\,dt$ と定める．変分 $c$ の変分場を $V$ とすると
+\[
+\left.\frac d{ds}J(c(s,\cdot))\right|_{s=0}
+=\alpha(V)(b)-\alpha(V)(a)+\int_a^b d\alpha(V,\dot\gamma)\,dt .
+\]
+\end{prop}
+\begin{proof}
+変分長方形上で $c^*\alpha=A(s,t)\,ds+B(s,t)\,dt$ と書く．外微分の自然性から
+\[
+\partial_s B-\partial_t A=d\alpha(\partial_s c,\partial_t c).
+\]
+積分を $s$ で微分し，$s=0$ においてこの等式を用いて $t$ について積分すればよい．$A(0,t)=\alpha(V(t))$ である．この議論は座標の選択を必要としない．
+\end{proof}
+% genron:end K-002610
+
+% genron:begin K-002611
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002610
+% genron:use K-002364
+% genron:use K-001006
+\begin{prop}[閉一形式の線積分の変分不変性]
+$d\alpha=0$ とする．任意の滑らかな固定端点ホモトピー $c:[0,1]\times[a,b]\to M$ について $J(c(0,\cdot))=J(c(1,\cdot))$ が成り立つ．また $\alpha=df$ なら $J(\gamma)=f(\gamma(b))-f(\gamma(a))$ である．
+\end{prop}
+\begin{proof}
+各 $s$ で \GenronRef{K-002610} を適用すると端点項と積分項がともに零であるから $J(c(s,\cdot))$ は一定となる．完全形式の場合は連鎖律により $\alpha(\dot\gamma)=(f\circ\gamma)'$ なので Newton--Leibniz の公式から従う．
+\end{proof}
+% genron:end K-002611
+
+% genron:begin K-002612
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002607
+% genron:use K-002609
+% genron:use K-002314
+% genron:use K-002316
+\begin{prop}[一般のLagrange汎函数の第一変分]
+滑らかな $L:I\times TM\to\mathbb R$ と滑らかな曲線 $\gamma:[a,b]\to M$ を取る．$S(\gamma)=\int_a^b L(t,\gamma,\dot\gamma)\,dt$ に対して，速度方向の微分 $p=L_v$ と局所残差 $E_i=L_{x^i}-\frac d{dt}L_{v^i}$ はそれぞれ曲線に沿う余接ベクトルを定め，
+\[
+\delta S=\bigl[p(V)\bigr]_a^b+\int_a^b E(V)\,dt
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+座標上の部分区間では連鎖律と部分積分によって $\delta S=\sum_i[L_{v^i}h^i]+\int\sum_iE_ih^i$ である．速度の変換 $v=DF(x)w$ に対する連鎖律によって $p$ は余接ベクトルの変換則に従う．残差については座標変換 $x=F(y)$ で $\widetilde L(t,y,w)=L(t,F(y),DF(y)w)$ を微分する．$\widetilde L_{y^j}$ の $L_v$ に関する項は $\frac d{dt}\widetilde L_{w^j}$ の $DF$ の微分項と一致して相殺するため $\widetilde E_j=\sum_i E_i\partial_j F^i$ である．
+曲線を有限個の座標内の部分区間に分割する．各区間の積分を足せば内側の端点項は $p(V)$ の座標不変性により相殺し，全区間の公式を得る．
+\end{proof}
+% genron:end K-002612
+
+% genron:begin K-002613
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002608
+% genron:use K-002612
+% genron:use K-001928
+\begin{prop}[固定端点停留性の内在的条件]
+滑らかな曲線が全ての滑らかな固定端点変分について $\delta S=0$ を満たすことと，曲線に沿う余接ベクトル $E$ が恒等的に零であることは同値である．
+\end{prop}
+\begin{proof}
+$E=0$ なら第一変分公式の両項が零である．逆に内部の各座標部分区間で一つの座標成分だけを持つコンパクト台の任意の滑らかな変分場を考える．\GenronRef{K-002608} によりその場を実際の変分として実現できる．第一変分公式は $\int E_i h^i=0$ を与える．もし連続な $E_i$ がある点で非零なら，その符号が一定の近傍に非負の零でない滑らかな切断函数を選ぶことで矛盾する．従って内部で $E=0$，連続性により端点でも零である．
+\end{proof}
+% genron:end K-002613
+
+% genron:begin K-002614
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002611
+% genron:use K-002367
+\begin{example}[閉形式と完全形式の変分による区別]
+穿孔平面 $M=\mathbb R^2\setminus\{0\}$ 上の閉一形式 $\alpha=(-y\,dx+x\,dy)/(x^2+y^2)$ の線積分は固定端点ホモトピーで不変であるが，端点だけからは定まらない．
+\end{example}
+\begin{proof}
+閉性は \GenronRef{K-002367} により従う．定値曲線の積分は零であるが，$\gamma(t)=(\cos t,\sin t)$（$0\le t\le2\pi$）に沿って $\alpha(\dot\gamma)=1$ となるので積分は $2\pi$ である．両曲線は端点が同じであり，\GenronRef{K-002611} によって滑らかな固定端点ホモトピーでは結べない．
+\end{proof}
+% genron:end K-002614
+
