@@ -78594,6 +78594,646 @@
       "status": "draft",
       "source": "volumes/N-243/web.tex",
       "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CIの結果確認は未了．"
+    },
+    {
+      "id": "K-002560",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "指数写像と共役",
+      "statement": "滑らかな Lie 群 $G$ の Lie 環を $\\mathfrak g$ とする．\\GenronRef{K-002376} で定めた随伴表現に対し，任意の $g\\in G$ と $X\\in\\mathfrak g$ について\n\\[\ng\\exp_G(X)g^{-1}=\\exp_G(\\operatorname{Ad}_gX)\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        247,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002376",
+        "K-002461"
+      ],
+      "status": "draft",
+      "source": "volumes/N-247/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002561",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "随伴表現の微分",
+      "statement": "$\\operatorname{Ad}:G\\to\\operatorname{GL}_{\\mathbb R}(\\mathfrak g)$ の単位元での微分を $\\operatorname{ad}:\\mathfrak g\\to\\operatorname{End}_{\\mathbb R}(\\mathfrak g)$ と書く．ここで一般線形群の単位元での接空間を $\\operatorname{End}_{\\mathbb R}(\\mathfrak g)$ と同一視する．",
+      "assumptions": [],
+      "position": [
+        247,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002376",
+        "K-002375",
+        "K-001298"
+      ],
+      "status": "draft",
+      "source": "volumes/N-247/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002562",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "随伴表現の微分とLie括弧",
+      "statement": "任意の $X,Y\\in\\mathfrak g$ に対して\n\\[\n\\operatorname{ad}_X(Y)=\\left.\\frac{d}{dt}\\operatorname{Ad}_{\\exp_G(tX)}Y\\right|_{t=0}=[X,Y]\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        247,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002373",
+        "K-002172",
+        "K-002175",
+        "K-002459",
+        "K-002460",
+        "K-002561"
+      ],
+      "status": "draft",
+      "source": "volumes/N-247/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002563",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "随伴作用の括弧保存性",
+      "statement": "$\\operatorname{ad}:\\mathfrak g\\to\\operatorname{End}_{\\mathbb R}(\\mathfrak g)$ は Lie 環準同型であり，\n\\[\n[\\operatorname{ad}_X,\\operatorname{ad}_Y]=\\operatorname{ad}_{[X,Y]}.\n\\]\nその核は $Z(\\mathfrak g)$ である．",
+      "assumptions": [],
+      "position": [
+        247,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002562",
+        "K-002368",
+        "K-002369"
+      ],
+      "status": "draft",
+      "source": "volumes/N-247/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002564",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一径数部分群上の随伴表現",
+      "statement": "任意の $X\\in\\mathfrak g$ と $t\\in\\mathbb R$ に対して\n\\[\n\\operatorname{Ad}_{\\exp_G(tX)}=\\exp(t\\operatorname{ad}_X)\n\\]\nである．右辺は有限次元線形作用素の指数級数である．",
+      "assumptions": [],
+      "position": [
+        247,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002561",
+        "K-002461",
+        "K-002462"
+      ],
+      "status": "draft",
+      "source": "volumes/N-247/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002565",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "連結Lie群の随伴表現の核",
+      "statement": "$G$ が連結ならば $\\ker\\operatorname{Ad}=Z(G)$ である．",
+      "assumptions": [],
+      "position": [
+        247,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002560",
+        "K-002460",
+        "K-000499"
+      ],
+      "status": "draft",
+      "source": "volumes/N-247/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002566",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "一般線形群の随伴作用",
+      "statement": "$G=\\operatorname{GL}_n(\\mathbb R)$ について $\\operatorname{Ad}_g(A)=gAg^{-1}$，$\\operatorname{ad}_A(B)=AB-BA$ である．",
+      "assumptions": [],
+      "position": [
+        247,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002562",
+        "K-002375",
+        "K-002376"
+      ],
+      "status": "draft",
+      "source": "volumes/N-247/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002567",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Lie部分群",
+      "statement": "滑らかな Lie 群 $G$ の部分群 $H$ が独自の滑らかな Lie 群の構造を持ち，包含 $i:H\\to G$ が滑らかな単射はめ込みであるとき，$H$ を Lie 部分群という．包含が埋込みでもあるとき埋込み Lie 部分群という．",
+      "assumptions": [],
+      "position": [
+        248,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002019",
+        "K-002017",
+        "K-002370"
+      ],
+      "status": "draft",
+      "source": "volumes/N-248/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002568",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lie部分群のLie環",
+      "statement": "Lie 部分群 $H$ の Lie 環は包含の微分により $\\mathfrak g$ の Lie 部分環と同一視できる．この同一視の下で $\\exp_H X=\\exp_G X$ が $X\\in\\mathfrak h$ に対して成立する．",
+      "assumptions": [],
+      "position": [
+        248,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002567",
+        "K-002374",
+        "K-002461"
+      ],
+      "status": "draft",
+      "source": "volumes/N-248/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002569",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉部分群の一径数方向",
+      "statement": "$H$ を $G$ の閉部分群とし，\n\\[\n\\mathfrak h=\\{X\\in\\mathfrak g:\\exp_G(tX)\\in H\\text{ が全ての }t\\in\\mathbb R\\text{ で成立する}\\}\n\\]\nと置く．$X_j\\to0$，$s_j>0$，$s_j\\to0$，$X_j/s_j\\to X$，$\\exp_G(X_j)\\in H$ ならば $X\\in\\mathfrak h$ である．",
+      "assumptions": [],
+      "position": [
+        248,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002459",
+        "K-002460"
+      ],
+      "status": "draft",
+      "source": "volumes/N-248/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002570",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉部分群の一径数方向の線形性",
+      "statement": "上の $\\mathfrak h$ は $\\mathfrak g$ の閉線形部分空間である．",
+      "assumptions": [],
+      "position": [
+        248,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002569",
+        "K-002460"
+      ],
+      "status": "draft",
+      "source": "volumes/N-248/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002571",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉部分群の局所標準形",
+      "statement": "$\\mathfrak g=\\mathfrak h\\oplus\\mathfrak m$ となる補空間を取る．$0$ の十分小さい開近傍 $U\\subset\\mathfrak h$，$V\\subset\\mathfrak m$ に対して写像\n\\[\n\\Psi:U\\times V\\longrightarrow G,\\qquad (X,Y)\\longmapsto\\exp_G(X)\\exp_G(Y)\n\\]\nは単位元の開近傍 $W$ への微分同相であり，$\\Psi^{-1}(H\\cap W)=U\\times\\{0\\}$ となる．",
+      "assumptions": [],
+      "position": [
+        248,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002569",
+        "K-002570",
+        "K-002460",
+        "K-000978",
+        "K-000850",
+        "K-000800"
+      ],
+      "status": "draft",
+      "source": "volumes/N-248/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002572",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉部分群定理",
+      "statement": "滑らかな有限次元 Lie 群の任意の閉部分群 $H$ は相対位相に関して一意な埋込み Lie 部分群の構造を持つ．その Lie 環は $\\{X:\\exp_G(tX)\\in H\\ (\\forall t\\in\\mathbb R)\\}$ である．",
+      "assumptions": [],
+      "position": [
+        248,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002567",
+        "K-002568",
+        "K-002571",
+        "K-002019",
+        "K-002020",
+        "K-002370"
+      ],
+      "status": "draft",
+      "source": "volumes/N-248/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002573",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "直交群のLie環",
+      "statement": "実直交群 $O(n)=\\{A\\in\\operatorname{GL}_n(\\mathbb R):A^{\\mathsf T}A=I_n\\}$ は埋込み Lie 部分群であり，その Lie 環は $\\mathfrak o(n)=\\{X:X^{\\mathsf T}+X=0\\}$ である．",
+      "assumptions": [],
+      "position": [
+        248,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002572",
+        "K-002459",
+        "K-002462"
+      ],
+      "status": "draft",
+      "source": "volumes/N-248/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002574",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Lie環の表現",
+      "statement": "実 Lie 環 $\\mathfrak g$ の表現とは実線形空間 $V$ と Lie 環準同型 $\\rho:\\mathfrak g\\to\\operatorname{End}_{\\mathbb R}(V)$ の組である．すなわち $\\rho$ は実線形であり\n\\[\n\\rho([X,Y])=\\rho(X)\\rho(Y)-\\rho(Y)\\rho(X)\n\\]\nを満たす．$V$ が有限次元なら有限次元表現という．",
+      "assumptions": [],
+      "position": [
+        250,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002368",
+        "K-002369"
+      ],
+      "status": "draft",
+      "source": "volumes/N-250/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002575",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "不変部分空間と既約表現",
+      "statement": "表現 $(V,\\rho)$ の部分空間 $W$ が $\\rho(X)W\\subset W$ を全ての $X\\in\\mathfrak g$ で満たすとき不変部分空間という．$V\\ne0$ で不変部分空間が $0,V$ に限られる表現を既約という．表現の準同型とは $\\rho'(X)T=T\\rho(X)$ を全ての $X$ について満たす線形写像 $T:V\\to V'$ である．",
+      "assumptions": [],
+      "position": [
+        250,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002574",
+        "K-001300",
+        "K-001304"
+      ],
+      "status": "draft",
+      "source": "volumes/N-250/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002576",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "部分表現と商表現",
+      "statement": "不変部分空間 $W$ に対し，制限 $\\rho(X)|_W$ は $W$ 上の表現を定め，$\\overline\\rho(X)(v+W)=\\rho(X)v+W$ は $V/W$ 上の表現を定める．",
+      "assumptions": [],
+      "position": [
+        250,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002574",
+        "K-002575"
+      ],
+      "status": "draft",
+      "source": "volumes/N-250/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002577",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lie環表現に対するSchurの補題",
+      "statement": "二つの既約 Lie 環表現の間の零でない準同型は同値（全単射の準同型）である．",
+      "assumptions": [],
+      "position": [
+        250,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002575",
+        "K-001305"
+      ],
+      "status": "draft",
+      "source": "volumes/N-250/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002578",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "Lie環の随伴表現",
+      "statement": "$\\rho(X)(Y)=[X,Y]$ と定めれば $\\mathfrak g$ 自身を表現空間とする Lie 環表現を得る．この表現の不変部分空間は $\\mathfrak g$ のイデアルに等しい．",
+      "assumptions": [],
+      "position": [
+        250,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002574",
+        "K-002575",
+        "K-002368",
+        "K-002463"
+      ],
+      "status": "draft",
+      "source": "volumes/N-250/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002579",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "三次元Lie環sl2",
+      "statement": "$\\mathfrak{sl}_2(\\mathbb R)=\\{A\\in\\operatorname{Mat}_2(\\mathbb R):\\operatorname{tr}A=0\\}$ は Lie 部分環であり，基底\n\\[\nH=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\quad\nE=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix},\\quad\nF=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n\\]\nについて $[H,E]=2E$，$[H,F]=-2F$，$[E,F]=H$ である．",
+      "assumptions": [],
+      "position": [
+        250,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002369"
+      ],
+      "status": "draft",
+      "source": "volumes/N-250/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002580",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "最高ウェイトベクトルの生成する鎖",
+      "statement": "有限次元 $\\mathfrak{sl}_2(\\mathbb R)$ 表現において $H,E,F$ の作用素を同じ文字で書く．$v\\ne0$ が $Hv=\\lambda v$，$Ev=0$（$\\lambda\\in\\mathbb R$）を満たすとする．$v_k=F^kv$ と置くと\n\\[\nHv_k=(\\lambda-2k)v_k,\\qquad\nEv_k=k(\\lambda-k+1)v_{k-1}\\quad(k\\ge1)\n\\]\nである．ある非負整数 $m$ に対して $\\lambda=m$，$v_0,\\ldots,v_m\\ne0$，$v_{m+1}=0$ であり，これらのベクトルは一次独立で既約部分表現を張る．",
+      "assumptions": [],
+      "position": [
+        250,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002574",
+        "K-002575",
+        "K-002579"
+      ],
+      "status": "draft",
+      "source": "volumes/N-250/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
+    },
+    {
+      "id": "K-002581",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "斉次多項式上の既約表現",
+      "statement": "非負整数 $m$ に対し，二変数実斉次多項式の次数 $m$ の空間 $P_m$ 上に\n\\[\nH=x\\partial_x-y\\partial_y,\\quad E=x\\partial_y,\\quad F=y\\partial_x\n\\]\nと作用させれば，次元 $m+1$ の既約 $\\mathfrak{sl}_2(\\mathbb R)$ 表現を得る．",
+      "assumptions": [],
+      "position": [
+        250,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002579",
+        "K-002580",
+        "K-000351"
+      ],
+      "status": "draft",
+      "source": "volumes/N-250/web.tex",
+      "review": "2026-12-01 Web専用初稿・自己点検．所蔵文献の本文照合・独立査読・CI結果確認は未了．"
     }
   ],
   "notes": [
@@ -82691,22 +83331,25 @@
       "number": 247,
       "title": "随伴表現",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         246,
-        125
+        125,
+        191
       ],
       "goals": [
         "Ad・ad・括弧"
       ],
       "treatise": "T-35",
-      "display_index": 4
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 248,
       "title": "Lie部分群",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         246,
         230
@@ -82715,7 +83358,9 @@
         "Lie部分群・閉部分群定理入門"
       ],
       "treatise": "T-35",
-      "display_index": 5
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 249,
@@ -82738,7 +83383,7 @@
       "number": 250,
       "title": "Lie環の表現",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         249,
         125
@@ -82747,7 +83392,9 @@
         "表現・基本例・sl2の初歩"
       ],
       "treatise": "T-35",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 251,

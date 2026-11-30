@@ -1,0 +1,152 @@
+% 2026-12-01 Web専用初稿．所蔵文献の検索は実施したが本文照合・独立査読は未了．
+\section{Lie部分群}
+
+% genron:begin K-002567
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002019
+% genron:use K-002017
+% genron:use K-002370
+\begin{defn}[Lie部分群]
+滑らかな Lie 群 $G$ の部分群 $H$ が独自の滑らかな Lie 群の構造を持ち，包含 $i:H\to G$ が滑らかな単射はめ込みであるとき，$H$ を Lie 部分群という．包含が埋込みでもあるとき埋込み Lie 部分群という．
+\end{defn}
+% genron:end K-002567
+
+% genron:begin K-002568
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002567
+% genron:use K-002374
+% genron:use K-002461
+\begin{prop}[Lie部分群のLie環]
+Lie 部分群 $H$ の Lie 環は包含の微分により $\mathfrak g$ の Lie 部分環と同一視できる．この同一視の下で $\exp_H X=\exp_G X$ が $X\in\mathfrak h$ に対して成立する．
+\end{prop}
+\begin{proof}
+包含は群準同型であるから，\GenronRef{K-002374} によりその微分は括弧を保存し，はめ込み条件により単射である．指数写像の自然性 \GenronRef{K-002461} により $i(\exp_H X)=\exp_G(T_ei(X))$ が成立する．
+\end{proof}
+% genron:end K-002568
+
+% genron:begin K-002569
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002459
+% genron:use K-002460
+\begin{prop}[閉部分群の一径数方向]
+$H$ を $G$ の閉部分群とし，
+\[
+\mathfrak h=\{X\in\mathfrak g:\exp_G(tX)\in H\text{ が全ての }t\in\mathbb R\text{ で成立する}\}
+\]
+と置く．$X_j\to0$，$s_j>0$，$s_j\to0$，$X_j/s_j\to X$，$\exp_G(X_j)\in H$ ならば $X\in\mathfrak h$ である．
+\end{prop}
+\begin{proof}
+任意の $t\in\mathbb R$ について整数 $m_j$ を $m_js_j\to t$ となるように取る（例えば $m_j=\lfloor t/s_j\rfloor$）．指数写像の一径数性から $\exp_G(m_jX_j)=(\exp_G X_j)^{m_j}\in H$ である．$m_jX_j\to tX$ なので連続性と閉性により $\exp_G(tX)\in H$ を得る．$t$ は任意である．
+\end{proof}
+% genron:end K-002569
+
+% genron:begin K-002570
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002569
+% genron:use K-002460
+\begin{prop}[閉部分群の一径数方向の線形性]
+上の $\mathfrak h$ は $\mathfrak g$ の閉線形部分空間である．
+\end{prop}
+\begin{proof}
+実数倍に関する閉性は定義から従う．$X,Y\in\mathfrak h$ とし，零の近傍の指数座標の逆写像を $\log$ と書く．正の $s$ が十分小さいとき
+\[
+Z(s)=\log(\exp_G(sX)\exp_G(sY))
+\]
+が定義される．群の積の $(e,e)$ での微分は $(U,V)\mapsto U+V$ である（各因子を単位元に固定して偏微分すればよい）．指数写像及び $\log$ の単位元における微分は恒等写像である．従って $Z(s)=s(X+Y)+o(s)$ である．$\exp_G Z(s)\in H$ なので \GenronRef{K-002569} から $X+Y\in\mathfrak h$ を得る．閉性は $\mathfrak h=\bigcap_{t\in\mathbb R}(\exp_G(t\,\cdot))^{-1}(H)$ から従う．
+\end{proof}
+% genron:end K-002570
+
+% genron:begin K-002571
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002569
+% genron:use K-002570
+% genron:use K-002460
+% genron:use K-000978
+% genron:use K-000850
+% genron:use K-000800
+\begin{prop}[閉部分群の局所標準形]
+$\mathfrak g=\mathfrak h\oplus\mathfrak m$ となる補空間を取る．$0$ の十分小さい開近傍 $U\subset\mathfrak h$，$V\subset\mathfrak m$ に対して写像
+\[
+\Psi:U\times V\longrightarrow G,\qquad (X,Y)\longmapsto\exp_G(X)\exp_G(Y)
+\]
+は単位元の開近傍 $W$ への微分同相であり，$\Psi^{-1}(H\cap W)=U\times\{0\}$ となる．
+\end{prop}
+\begin{proof}
+$\Psi$ の $(0,0)$ での微分は $(X,Y)\mapsto X+Y$ であり，全単射である．逆写像定理で局所微分同相を得る．
+$\mathfrak m$ の原点近傍で $\exp_G Y\in H$ なら $Y=0$ であることを示す．そうでなければ非零 $Y_j\in\mathfrak m$ で $Y_j\to0$，$\exp_GY_j\in H$ となる列が取れる．$\mathfrak m$ に Euclid ノルムを入れると単位球面はコンパクトである．部分列により $Y_j/|Y_j|\to Y\in\mathfrak m$，$|Y|=1$ とできる．\GenronRef{K-002569} により $Y\in\mathfrak h$ となり $\mathfrak h\cap\mathfrak m=0$ に反する．
+この近傍に $V$ を縮小する．$X\in U$ なら $\exp_G X\in H$ なので $\exp_G(X)\exp_G(Y)\in H$ と $\exp_GY\in H$ は同値である．従って所望の等式が成立する．
+\end{proof}
+% genron:end K-002571
+
+% genron:begin K-002572
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002567
+% genron:use K-002568
+% genron:use K-002571
+% genron:use K-002019
+% genron:use K-002020
+% genron:use K-002370
+\begin{prop}[閉部分群定理]
+滑らかな有限次元 Lie 群の任意の閉部分群 $H$ は相対位相に関して一意な埋込み Lie 部分群の構造を持つ．その Lie 環は $\{X:\exp_G(tX)\in H\ (\forall t\in\mathbb R)\}$ である．
+\end{prop}
+\begin{proof}
+\GenronRef{K-002571} によって単位元の近傍で $H$ は座標部分空間として表される．任意の $h\in H$ による左移動は微分同相であり $H$ を保つから，各点で同じ標準形を得る．\GenronRef{K-002019} と \GenronRef{K-002020} により $H$ に自然な埋込み部分多様体の構造が入る．
+$G$ の滑らかな積・逆元写像の制限は像が $H$ に含まれる．埋込み部分多様体への写像は，周囲の座標で残りの成分が零であることを用いれば，周囲への写像として滑らかなら $H$ への写像としても滑らかである．従ってこれらの制限は滑らかである．単位元での接空間は局所標準形から $\mathfrak h$ に等しい．一意性は埋込み部分多様体の誘導構造の一意性による．
+\end{proof}
+% genron:end K-002572
+
+% genron:begin K-002573
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002572
+% genron:use K-002459
+% genron:use K-002462
+\begin{example}[直交群のLie環]
+実直交群 $O(n)=\{A\in\operatorname{GL}_n(\mathbb R):A^{\mathsf T}A=I_n\}$ は埋込み Lie 部分群であり，その Lie 環は $\mathfrak o(n)=\{X:X^{\mathsf T}+X=0\}$ である．
+\end{example}
+\begin{proof}
+直交条件は連続写像による一点の逆像なので閉集合であり，直交行列全体は積と逆元について閉じている．\GenronRef{K-002572} を適用する．$\exp(tX)\in O(n)$ が全ての $t$ で成立するなら $t=0$ で $\exp(tX)^{\mathsf T}\exp(tX)=I_n$ を微分して $X^{\mathsf T}+X=0$ を得る．逆にこの等式を仮定すると，指数級数により $\exp(tX)^{\mathsf T}=\exp(-tX)=\exp(tX)^{-1}$ である．
+\end{proof}
+% genron:end K-002573
+

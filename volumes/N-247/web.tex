@@ -1,0 +1,161 @@
+% 2026-12-01 Web専用初稿．所蔵文献の検索は実施したが本文照合・独立査読は未了．
+\section{随伴表現}
+
+% genron:begin K-002560
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002376
+% genron:use K-002461
+\begin{prop}[指数写像と共役]
+滑らかな Lie 群 $G$ の Lie 環を $\mathfrak g$ とする．\GenronRef{K-002376} で定めた随伴表現に対し，任意の $g\in G$ と $X\in\mathfrak g$ について
+\[
+g\exp_G(X)g^{-1}=\exp_G(\operatorname{Ad}_gX)
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+共役 $c_g:G\to G$ は滑らかな群自己同型で，単位元での微分は $\operatorname{Ad}_g$ である．従って \GenronRef{K-002461} を $c_g$ に適用すればよい．
+\end{proof}
+% genron:end K-002560
+
+% genron:begin K-002561
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002376
+% genron:use K-002375
+% genron:use K-001298
+\begin{defn}[随伴表現の微分]
+$\operatorname{Ad}:G\to\operatorname{GL}_{\mathbb R}(\mathfrak g)$ の単位元での微分を $\operatorname{ad}:\mathfrak g\to\operatorname{End}_{\mathbb R}(\mathfrak g)$ と書く．ここで一般線形群の単位元での接空間を $\operatorname{End}_{\mathbb R}(\mathfrak g)$ と同一視する．
+\end{defn}
+% genron:end K-002561
+
+% genron:begin K-002562
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002373
+% genron:use K-002172
+% genron:use K-002175
+% genron:use K-002459
+% genron:use K-002460
+% genron:use K-002561
+\begin{prop}[随伴表現の微分とLie括弧]
+任意の $X,Y\in\mathfrak g$ に対して
+\[
+\operatorname{ad}_X(Y)=\left.\frac{d}{dt}\operatorname{Ad}_{\exp_G(tX)}Y\right|_{t=0}=[X,Y]
+\]
+である．
+\end{prop}
+\begin{proof}
+$X^L,Y^L$ を $X,Y$ に対応する左不変ベクトル場とする．$a_t=\exp_G(tX)$ と置けば $X^L$ の流れは $\Phi_t(q)=qa_t$ である．実際，$a_t$ の一径数性から曲線 $qa_t$ の速度は $X^L_{qa_t}$ となる．
+一般に局所座標においてベクトル場 $U$ の流れ $\Phi_t$ と場 $V$ を考えると，
+\[
+((\Phi_{-t})_*V)(q)=D\Phi_{-t}(\Phi_t(q))V(\Phi_t(q)).
+\]
+$t=0$ で微分すると $DV(q)U(q)-DU(q)V(q)$ を得る．これは \GenronRef{K-002172} による $[U,V]_q$ の座標表示である．ここでは $\Phi_t$ は滑らかであるから混合偏微分を交換できる．
+$U=X^L,V=Y^L,q=e$ とすると左辺の移送は
+\[
+T_{a_t}R_{a_t^{-1}}\,T_eL_{a_t}(Y)=T_ec_{a_t}(Y)
+\]
+に等しい．よって微分は $[X^L,Y^L]_e=[X,Y]$ となる．
+\end{proof}
+% genron:end K-002562
+
+% genron:begin K-002563
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002562
+% genron:use K-002368
+% genron:use K-002369
+\begin{prop}[随伴作用の括弧保存性]
+$\operatorname{ad}:\mathfrak g\to\operatorname{End}_{\mathbb R}(\mathfrak g)$ は Lie 環準同型であり，
+\[
+[\operatorname{ad}_X,\operatorname{ad}_Y]=\operatorname{ad}_{[X,Y]}.
+\]
+その核は $Z(\mathfrak g)$ である．
+\end{prop}
+\begin{proof}
+Jacobi の恒等式を $[X,[Y,Z]]-[Y,[X,Z]]=[[X,Y],Z]$ と書けば，任意の $Z$ への作用が一致する．核は全ての $Y$ と可換な $X$ の集合であり，中心の定義そのものである．
+\end{proof}
+% genron:end K-002563
+
+% genron:begin K-002564
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002561
+% genron:use K-002461
+% genron:use K-002462
+\begin{prop}[一径数部分群上の随伴表現]
+任意の $X\in\mathfrak g$ と $t\in\mathbb R$ に対して
+\[
+\operatorname{Ad}_{\exp_G(tX)}=\exp(t\operatorname{ad}_X)
+\]
+である．右辺は有限次元線形作用素の指数級数である．
+\end{prop}
+\begin{proof}
+滑らかな群準同型 $\operatorname{Ad}$ に \GenronRef{K-002461} を適用する．その微分は \GenronRef{K-002561} で定めた $\operatorname{ad}$ であり，一般線形群の指数は \GenronRef{K-002462} により行列指数と一致する．
+\end{proof}
+% genron:end K-002564
+
+% genron:begin K-002565
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002560
+% genron:use K-002460
+% genron:use K-000499
+\begin{prop}[連結Lie群の随伴表現の核]
+$G$ が連結ならば $\ker\operatorname{Ad}=Z(G)$ である．
+\end{prop}
+\begin{proof}
+中心の元の共役は恒等写像なので一方の包含は明らかである．逆に $\operatorname{Ad}_g=\operatorname{id}$ なら \GenronRef{K-002560} により $c_g$ は指数写像の像を点ごとに固定する．指数写像は零の近傍から単位元の開近傍への微分同相を与える．$c_g$ の固定点全体は部分群であり，この開近傍を含むので開部分群である．各剰余類は開であるため補集合も開となる．連結性から固定点全体は $G$ であり，$g$ は中心に属する．
+\end{proof}
+% genron:end K-002565
+
+% genron:begin K-002566
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002562
+% genron:use K-002375
+% genron:use K-002376
+\begin{example}[一般線形群の随伴作用]
+$G=\operatorname{GL}_n(\mathbb R)$ について $\operatorname{Ad}_g(A)=gAg^{-1}$，$\operatorname{ad}_A(B)=AB-BA$ である．
+\end{example}
+\begin{proof}
+共役写像を行列空間の線形写像として微分すれば第一式を得る．第二式は \GenronRef{K-002562} と一般線形群の Lie 括弧の公式から従う．
+\end{proof}
+% genron:end K-002566
+
