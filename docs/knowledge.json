@@ -69353,6 +69353,434 @@
       "status": "draft",
       "source": "volumes/N-302/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．Nesterov, Introductory Lectures on Convex Optimization (2004), Theorem 3.1.17, pp.133–134（Slater条件と最適性）及び Stanford EE364A Convex Optimization I, Lecture 9 transcript（双対性・Slater条件）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002248",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "下半連続な真凸函数",
+      "statement": "$E=\\mathbb R^d$ とし，標準内積及びその誘導ノルムを用いる．函数 $g:E\\to\\mathbb R\\cup\\{+\\infty\\}$ の有効定義域を $\\operatorname{dom}g=\\{x\\in E:g(x)<+\\infty\\}$ とする．これが空でなく，$g((1-t)x+ty)\\le (1-t)g(x)+tg(y)$ が $x,y\\in\\operatorname{dom}g$，$0<t<1$ について成り立つとき，$g$ は真凸函数であるという．ここで $g$ が下半連続であるとは，任意の収束点列 $x_n\\to x$ に対し $g(x)\\le\\liminf_n g(x_n)$ が成立することをいう．",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001922",
+        "K-000874",
+        "K-001790"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002249",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "近接最小化問題の可解性",
+      "statement": "$g$ を下半連続な真凸函数とする．任意の $v\\in E$ と $\\alpha>0$ に対し，函数\n\\[\nQ_v(z)=g(z)+\\frac{1}{2\\alpha}\\|z-v\\|^2\n\\]\nは有限な最小値をただ一つの点で取る．",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002248",
+        "K-000850",
+        "K-000800",
+        "K-000875"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002250",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "近接写像",
+      "statement": "$g$ を下半連続な真凸函数，$\\alpha>0$ とする．写像 $\\operatorname{prox}_{\\alpha g}:E\\to E$ を\n\\[\n\\operatorname{prox}_{\\alpha g}(v)=\\mathop{\\mathrm{argmin}}_{z\\in E}\n\\left(g(z)+\\frac{\\|z-v\\|^2}{2\\alpha}\\right)\n\\]\nにより定め，$g$ の近接写像という．右辺は最小点の集合ではなく，ただ一つの最小点を表す．",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002249"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002251",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "近接写像の劣微分による特徴づけ",
+      "statement": "$p=\\operatorname{prox}_{\\alpha g}(v)$ であるための必要十分条件は $p\\in\\operatorname{dom}g$ かつ\n\\[\n(v-p)/\\alpha\\in\\partial g(p)\n\\]\nである．ここでは線形汎函数 $h\\mapsto\\langle s,h\\rangle$ をベクトル $s$ と同一視する．",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002250",
+        "K-001922",
+        "K-000874"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002252",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "近接写像の堅非拡大性",
+      "statement": "$P=\\operatorname{prox}_{\\alpha g}$ とおけば，任意の $v,w\\in E$ に対し\n\\[\n\\|Pv-Pw\\|^2\\le\\langle Pv-Pw,v-w\\rangle.\n\\]\n特に $\\|Pv-Pw\\|\\le\\|v-w\\|$ である．",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002251",
+        "K-000875"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002253",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉凸集合への射影",
+      "statement": "空でない閉凸集合 $C\\subset E$ の指示函数 $\\iota_C$ を $C$ 上で $0$，$E\\setminus C$ 上で $+\\infty$ と定める．$\\iota_C$ は下半連続な真凸函数であり，$\\operatorname{prox}_{\\alpha\\iota_C}(v)$ は $\\alpha$ に依らず $C$ への最近点射影 $P_Cv$ に等しい．さらに\n\\[\np=P_Cv\\ \\Longleftrightarrow\\ p\\in C,\\quad \\langle v-p,z-p\\rangle\\le0\\quad(z\\in C).\n\\]",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002248",
+        "K-002251",
+        "K-001784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002254",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "絶対値函数の近接写像",
+      "statement": "$g(x)=\\lambda\\sum_{i=1}^d |x_i|$ ($\\lambda>0$) とする．$P=\\operatorname{prox}_{\\alpha g}$ は成分ごとに\n\\[\n(Pv)_i=\n\\begin{cases}\nv_i-\\alpha\\lambda& (v_i>\\alpha\\lambda),\\\\\n0& (|v_i|\\le\\alpha\\lambda),\\\\\nv_i+\\alpha\\lambda& (v_i<-\\alpha\\lambda)\n\\end{cases}\n\\]\nで与えられる．これを軟閾値写像という．",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002251",
+        "K-001922"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002255",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "近接勾配法",
+      "statement": "$f:E\\to\\mathbb R$ を凸な $C^1$ 級函数，$g:E\\to\\mathbb R\\cup\\{+\\infty\\}$ を下半連続な真凸函数とし，$F=f+g$ とおく．$\\alpha>0$ に対し\n\\[\nT_\\alpha x=\\operatorname{prox}_{\\alpha g}(x-\\alpha\\nabla f(x)),\\qquad\nG_\\alpha(x)=\\frac{x-T_\\alpha x}{\\alpha}\n\\]\nと定める．初期点 $x_0\\in E$ から $x_{k+1}=T_\\alpha x_k$ とする反復を近接勾配法といい，$G_\\alpha$ を勾配写像という．",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        2,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002250",
+        "K-002088",
+        "K-001790"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002256",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "近接勾配法の不動点と最適性",
+      "statement": "任意の $x\\in E$ について\n\\[\nx=T_\\alpha x\\ \\Longleftrightarrow\\ G_\\alpha(x)=0\n\\ \\Longleftrightarrow\\ x\\in\\operatorname{dom}g,\\ -\\nabla f(x)\\in\\partial g(x)\n\\ \\Longleftrightarrow\\ F(x)=\\min_E F.\n\\]",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        2,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002255",
+        "K-002251",
+        "K-001967"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002257",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "近接勾配法の基本不等式",
+      "statement": "$\\nabla f$ は $L$-Lipschitz連続 ($L>0$) であるとする．$p=T_\\alpha x$ とおくと，任意の $z\\in\\operatorname{dom}g$ に対して\n\\[\nF(p)-F(z)\\le\\frac{\\|x-z\\|^2-\\|p-z\\|^2}{2\\alpha}\n-\\left(\\frac{1}{2\\alpha}-\\frac L2\\right)\\|p-x\\|^2.\n\\]\n特に $x\\in\\operatorname{dom}g$ かつ $0<\\alpha<2/L$ なら\n\\[\nF(p)\\le F(x)-\\alpha(1-L\\alpha/2)\\|G_\\alpha(x)\\|^2.\n\\]",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        2,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002255",
+        "K-002251",
+        "K-002089",
+        "K-001967"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002258",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "近接勾配法の収束速度",
+      "statement": "$\\nabla f$ は $L$-Lipschitz連続とし，$F$ は最小点 $a$ を持つとする．一定歩幅 $0<\\alpha\\le1/L$ で反復すれば，任意の $x_0\\in E$，$N\\ge1$ について\n\\[\n0\\le F(x_N)-F(a)\\le\\frac{\\|x_0-a\\|^2}{2\\alpha N}.\n\\]\nまた点列 $(x_k)$ はある最小点に収束する．",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        2,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002257",
+        "K-000850",
+        "K-000800",
+        "K-002248",
+        "K-000894"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002259",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "勾配写像のノルムの収束",
+      "statement": "$\\nabla f$ は $L$-Lipschitz連続，$F_*=\\inf_E F>-\\infty$ とする．$x_0\\in\\operatorname{dom}g$，$0<\\alpha<2/L$ なら\n\\[\n\\min_{0\\le k<N}\\|G_\\alpha(x_k)\\|^2\\le\n\\frac{F(x_0)-F_*}{N\\alpha(1-L\\alpha/2)},\\qquad G_\\alpha(x_k)\\to0.\n\\]\n点列の任意の集積点は最小点である．",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        2,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002257",
+        "K-002252",
+        "K-002256",
+        "K-000809"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002260",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "強凸な滑らかな項を持つ近接勾配法",
+      "statement": "$d\\ge1$ とし，$f$ が $\\mu$-強凸 ($\\mu>0$)，$\\nabla f$ が $L$-Lipschitz連続であるとする．$F=f+g$ は唯一の最小点 $a$ を持つ．$x_0\\in\\operatorname{dom}g$，$0<\\alpha\\le1/L$ なら\n\\[\nF(x_{k+1})-F(a)\\le (1-\\alpha\\mu)(F(x_k)-F(a)),\\qquad\n\\|x_k-a\\|^2\\le\\frac{2}{\\mu}(F(x_k)-F(a)).\n\\]",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        2,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002249",
+        "K-002255",
+        "K-002256",
+        "K-002094",
+        "K-002089",
+        "K-000850",
+        "K-000800"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
+    },
+    {
+      "id": "K-002261",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "射影勾配法と反復軟閾値法",
+      "statement": "空でない閉凸集合 $C$ 上の $f$ の最小化に対し，$g=\\iota_C$ と選べば近接勾配法は $x_{k+1}=P_C(x_k-\\alpha\\nabla f(x_k))$ となる．また $f(x)=\\|Ax-b\\|^2/2$，$g(x)=\\lambda\\sum_i|x_i|$ ($\\lambda>0$) のとき，\n\\[\nx_{k+1}=\\operatorname{prox}_{\\alpha g}\\bigl(x_k-\\alpha A^{\\mathsf T}(Ax_k-b)\\bigr)\n\\]\nは反復軟閾値法となる．ここで $A$ は実 $m\\times d$ 行列，$b\\in\\mathbb R^m$ である．",
+      "assumptions": [],
+      "position": [
+        304,
+        1,
+        2,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002253",
+        "K-002254",
+        "K-002255",
+        "K-002258",
+        "K-002088",
+        "K-000875"
+      ],
+      "status": "draft",
+      "source": "volumes/N-304/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．Junwei Lu, BST236 Computing, Proximal Gradient Descent（近接更新・射影・Lasso・収束率の節）を照合．独立査読・正式CLI検証未了．"
     }
   ],
   "notes": [
@@ -74313,7 +74741,7 @@
       "number": 304,
       "title": "近接写像と近接勾配法",
       "area": "応用",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         303
       ],
@@ -74321,7 +74749,8 @@
         "近接作用素・反復法"
       ],
       "treatise": "T-43",
-      "display_index": 8
+      "display_index": 8,
+      "web_only": true
     },
     {
       "number": 305,
