@@ -20,7 +20,7 @@
 と置くと，これは座標に依存しない曲線に沿うベクトル場を定める．
 \end{prop}
 \begin{proof}
-局所枠を $e$，接続形式を $A$ とし，$V=e(\gamma)u$ と表すと右辺は $e(\gamma)(u'+A(\dot\gamma)u)$ である．別の枠 $e'=eg$ では $u'=g^{-1}u$（ここで枠の変更後の係数を表す）となる．微分の積の法則と \GenronRef{K-002293} の変換則により，$e'(\gamma)$ に掛かる係数は元の係数の $g(\gamma)^{-1}$ 倍となる．よって同じベクトルを表す．この定義は曲線に自己交差があっても各時刻に意味を持つ．
+局所枠を $e$，接続形式を $A$ とし，$V=e(\gamma)u$ と表すと右辺は $e(\gamma)(u'+A(\dot\gamma)u)$ である．別の枠 $\widetilde e=eg$ に関する係数は $\widetilde u=g^{-1}u$ となる．微分の積の法則と \GenronRef{K-002293} の変換則により，$e'(\gamma)$ に掛かる係数は元の係数の $g(\gamma)^{-1}$ 倍となる．よって同じベクトルを表す．この定義は曲線に自己交差があっても各時刻に意味を持つ．
 \end{proof}
 % genron:end K-002544
 
@@ -32,7 +32,7 @@
 % genron:use K-000005
 % genron:use K-000007
 % genron:use K-000017
-% genron:use K-002543
+% genron:use K-002544
 % genron:use K-002452
 \begin{defn}[測地線]
 Riemann 多様体 $(M,g)$ の Levi-Civita 接続に関して $\frac{D\dot\gamma}{dt}=0$ を満たす滑らかな曲線 $\gamma:I\to M$ を測地線という．
@@ -47,8 +47,8 @@ Riemann 多様体 $(M,g)$ の Levi-Civita 接続に関して $\frac{D\dot\gamma}
 % genron:use K-000005
 % genron:use K-000007
 % genron:use K-000017
-% genron:use K-002543
 % genron:use K-002544
+% genron:use K-002545
 \begin{prop}[測地線方程式]
 測地線であることは各座標近傍において
 \[
@@ -70,7 +70,7 @@ Riemann 多様体 $(M,g)$ の Levi-Civita 接続に関して $\frac{D\dot\gamma}
 % genron:use K-000005
 % genron:use K-000007
 % genron:use K-000017
-% genron:use K-002545
+% genron:use K-002546
 % genron:use K-001963
 % genron:use K-001964
 \begin{prop}[測地線の存在と一意性]
@@ -90,8 +90,8 @@ Riemann 多様体 $(M,g)$ の Levi-Civita 接続に関して $\frac{D\dot\gamma}
 % genron:use K-000007
 % genron:use K-000017
 % genron:use K-002450
-% genron:use K-002543
-% genron:use K-002545
+% genron:use K-002544
+% genron:use K-002546
 \begin{prop}[測地線の速度一定性]
 測地線 $\gamma$ に沿う函数 $g(\dot\gamma,\dot\gamma)$ は一定である．また $a\ne0$ に対する $\gamma(at+b)$ は定義域の範囲で測地線である．
 \end{prop}
@@ -108,7 +108,7 @@ Riemann 多様体 $(M,g)$ の Levi-Civita 接続に関して $\frac{D\dot\gamma}
 % genron:use K-000005
 % genron:use K-000007
 % genron:use K-000017
-% genron:use K-002546
+% genron:use K-002547
 \begin{defn}[Riemann指数写像]
 $p\in M$ に対し，初期速度 $v\in T_pM$ の最大測地線 $\gamma_v$ が時刻 $1$ で定義されるとき $\exp_p(v)=\gamma_v(1)$ と置く．その定義域を $\mathcal D_p=\{v\in T_pM:1\in I_v\}$ とする．
 \end{defn}
@@ -122,8 +122,8 @@ $p\in M$ に対し，初期速度 $v\in T_pM$ の最大測地線 $\gamma_v$ が�
 % genron:use K-000005
 % genron:use K-000007
 % genron:use K-000017
+% genron:use K-002549
 % genron:use K-002548
-% genron:use K-002547
 % genron:use K-002226
 % genron:use K-002230
 % genron:use K-000978
@@ -144,8 +144,8 @@ $\mathcal D_p$ は零ベクトルを含む開集合であり，$\exp_p$ は滑�
 % genron:use K-000007
 % genron:use K-000017
 % genron:use K-002454
-% genron:use K-002545
-% genron:use K-002548
+% genron:use K-002546
+% genron:use K-002549
 \begin{example}[Euclid空間の測地線]
 標準計量を持つ $\mathbb R^n$ の測地線は $\gamma(t)=p+tv$ の形に限られ，$\exp_p(v)=p+v$ である．
 \end{example}
