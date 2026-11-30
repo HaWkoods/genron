@@ -67108,6 +67108,425 @@
       "status": "draft",
       "source": "volumes/N-232/web.tex",
       "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 8, pp. 180–188 の導分・Lie括弧・自然性を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002179",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "交代共変形式",
+      "statement": "有限次元実線形空間 $V$ に対し，$V^k$ 上の実数値交代 $k$ 重線形写像全体を $\\operatorname{Alt}^k(V)$ と書く．$k=0$ の場合は $\\operatorname{Alt}^0(V)=\\mathbb R$ とする．双対空間 $V^*$ の第 $k$ 外冪を $\\bigwedge^k V^*$ と書く．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-000607",
+        "K-000611",
+        "K-000649",
+        "K-001397",
+        "K-001400"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002180",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "外冪と交代共変形式の標準同型",
+      "statement": "任意の $k\\geq0$ について標準的な線形同型\n\\[\n \\bigwedge^k V^*\\longrightarrow\\operatorname{Alt}^k(V)\n\\]\nが存在し，$k\\geq1$ では\n\\[\n (\\alpha_1\\wedge\\cdots\\wedge\\alpha_k)(v_1,\\ldots,v_k)\n   =\\det(\\alpha_i(v_j))_{i,j=1}^k\n\\]\nによって与えられる．以下，両者をこの同型によって同一視する．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002179",
+        "K-001400",
+        "K-001401",
+        "K-000654",
+        "K-000687",
+        "K-000688",
+        "K-000610"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002181",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "交代形式の外積公式",
+      "statement": "$\\alpha\\in\\bigwedge^k V^*$，$\\beta\\in\\bigwedge^\\ell V^*$ とする．$S_{k+\\ell}$ を $k+\\ell$ 個の文字の置換群とし，\n\\[\n (\\alpha\\wedge\\beta)(v_1,\\ldots,v_{k+\\ell})\n =\\frac{1}{k!\\ell!}\\sum_{\\sigma\\in S_{k+\\ell}}\n \\operatorname{sgn}(\\sigma)\n \\alpha(v_{\\sigma(1)},\\ldots,v_{\\sigma(k)})\n \\beta(v_{\\sigma(k+1)},\\ldots,v_{\\sigma(k+\\ell)})\n\\]\nが成立する．各ブロック内の添字が増加する置換（shuffle）のみに和を取る場合には係数 $1/(k!\\ell!)$ を除く．零次形式は実数倍として解する．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002180",
+        "K-001398",
+        "K-001401"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002182",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "外冪束",
+      "statement": "滑らかな実ベクトル束 $E\\to M$ の階数を $r$ とする．任意の $k\\geq0$ について\n\\[\n \\bigwedge^k E=\\coprod_{p\\in M}\\bigwedge^k E_p\n\\]\nは自然な滑らかなベクトル束となる．$0\\leq k\\leq r$ では階数 $\\binom rk$ であり，$k>r$ では零束である．局所自明化の変換函数が $g_{ij}$ ならば，外冪束の変換函数は $\\bigwedge^k g_{ij}$ である．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-001399",
+        "K-001401",
+        "K-002026",
+        "K-002027",
+        "K-002028",
+        "K-002164",
+        "K-000687"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002183",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "微分形式",
+      "statement": "滑らかな $n$ 次元実多様体 $M$ 上の滑らかな $k$ 次微分形式とは，外冪束 $\\bigwedge^k T^*M$ の滑らかな切断のことである．その全体を\n\\[\n \\Omega^k(M)=\\Gamma(\\bigwedge^k T^*M)\n\\]\nと書く．点 $p$ における値 $\\omega_p$ は $T_pM$ 上の交代 $k$ 重線形形式とみなす．特に $\\Omega^0(M)=C^\\infty(M)$，$\\Omega^1(M)=\\Gamma(T^*M)$ であり，$k>n$ ならば $\\Omega^k(M)=0$ である．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002182",
+        "K-002180",
+        "K-002030",
+        "K-002031",
+        "K-002163"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002184",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "微分形式の局所座標表示",
+      "statement": "局所座標 $(x^1,\\ldots,x^n)$ の定義域 $U$ 上で，任意の $\\omega\\in\\Omega^k(U)$ は一意に\n\\[\n \\omega=\\sum_{1\\leq i_1<\\cdots<i_k\\leq n}\n \\omega_{i_1\\ldots i_k}\\,dx^{i_1}\\wedge\\cdots\\wedge dx^{i_k}\n\\]\nと表され，係数函数 $\\omega_{i_1\\ldots i_k}$ は滑らかである．逆に滑らかな係数函数によるこのような表示は微分形式を定める．$k=0$ では空の外積を $1$ とする．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002183",
+        "K-002180",
+        "K-002182",
+        "K-002032",
+        "K-002033",
+        "K-001954",
+        "K-000654"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002185",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "微分形式の外積と次数付き代数",
+      "statement": "$\\omega\\in\\Omega^k(M)$，$\\eta\\in\\Omega^\\ell(M)$ に対し $(\\omega\\wedge\\eta)_p=\\omega_p\\wedge\\eta_p$ と置けば $\\omega\\wedge\\eta\\in\\Omega^{k+\\ell}(M)$ となる．この演算は $C^\\infty(M)$ 双線形で結合的であり，\n\\[\n \\omega\\wedge\\eta=(-1)^{k\\ell}\\eta\\wedge\\omega\n\\]\nが成立する．従って $\\Omega^\\bullet(M)=\\bigoplus_{k=0}^n\\Omega^k(M)$ は単位的次数付き可換代数となる．単位元は定数函数 $1$ である．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002183",
+        "K-002184",
+        "K-002164",
+        "K-001398",
+        "K-002033"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002186",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "微分形式の引戻し",
+      "statement": "滑らかな写像 $F:M\\to N$ と $\\omega\\in\\Omega^k(N)$ に対し，$p\\in M$，$v_1,\\ldots,v_k\\in T_pM$ について\n\\[\n (F^*\\omega)_p(v_1,\\ldots,v_k)\n =\\omega_{F(p)}(T_pF(v_1),\\ldots,T_pF(v_k))\n\\]\nと定める．これを $\\omega$ の $F$ による引戻しという．$k=0$ では $F^*f=f\\circ F$ とする．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002183",
+        "K-002180",
+        "K-001955"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002187",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "引戻しの局所表示と函手性",
+      "statement": "引戻しは滑らかな形式を滑らかな形式に移し，実線形な次数保存代数準同型 $F^*:\\Omega^\\bullet(N)\\to\\Omega^\\bullet(M)$ を与える．すなわち\n\\[\n F^*(\\omega\\wedge\\eta)=F^*\\omega\\wedge F^*\\eta .\n\\]\nまた $G:N\\to P$ が滑らかなら $(G\\circ F)^*=F^*\\circ G^*$ であり，恒等写像の引戻しは恒等写像である．局所座標 $(y^1,\\ldots,y^m)$ で $\\omega=\\sum_I a_I\\,dy^{i_1}\\wedge\\cdots\\wedge dy^{i_k}$ ならば，対応する逆像開集合で\n\\[\n F^*\\omega=\\sum_I(a_I\\circ F)\\,\n d(y^{i_1}\\circ F)\\wedge\\cdots\\wedge d(y^{i_k}\\circ F)\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002186",
+        "K-002184",
+        "K-002185",
+        "K-002180",
+        "K-002033",
+        "K-002164",
+        "K-001955",
+        "K-001399"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002188",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "最高次形式の座標変換",
+      "statement": "同じ $n$ 次元多様体の二つの局所座標 $(x^1,\\ldots,x^n)$，$(y^1,\\ldots,y^n)$ の重なり上では\n\\[\n dy^1\\wedge\\cdots\\wedge dy^n\n =\\det\\left(\\frac{\\partial y^i}{\\partial x^j}\\right)_{i,j=1}^n\n dx^1\\wedge\\cdots\\wedge dx^n\n\\]\nが成り立つ．従って最高次形式の係数は座標変換の Jacobi 行列式によって変換される．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002187",
+        "K-002184",
+        "K-002180",
+        "K-000687"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002189",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "内部積と外積の積の法則",
+      "statement": "滑らかなベクトル場 $X$ と $k\\geq1$ 次形式 $\\omega$ に対し，\n\\[\n (\\iota_X\\omega)_p(v_1,\\ldots,v_{k-1})\n =\\omega_p(X_p,v_1,\\ldots,v_{k-1})\n\\]\nと置けば $\\iota_X\\omega\\in\\Omega^{k-1}(M)$ となる．これを内部積という．零次形式には $\\iota_X f=0$ と約束し，$\\Omega^{-1}(M)=0$ とする．$\\iota_X^2=0$ であり，$\\omega\\in\\Omega^k(M)$ について\n\\[\n \\iota_X(\\omega\\wedge\\eta)\n =(\\iota_X\\omega)\\wedge\\eta+(-1)^k\\omega\\wedge\\iota_X\\eta\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002183",
+        "K-002180",
+        "K-002184",
+        "K-002185",
+        "K-002031",
+        "K-002032",
+        "K-002033",
+        "K-000687"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002190",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "曲面のパラメータ表示による二次形式の引戻し",
+      "statement": "$\\mathbb R^3$ 上の二次形式 $\\omega=x\\,dy\\wedge dz+y\\,dz\\wedge dx+z\\,dx\\wedge dy$ と滑らかな写像 $F:\\mathbb R^2\\to\\mathbb R^3$，$F(u,v)=(u,v,u^2+v^2)$ について\n\\[\n F^*\\omega=-(u^2+v^2)\\,du\\wedge dv\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002187",
+        "K-002185",
+        "K-002033"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
+    },
+    {
+      "id": "K-002191",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "引戻しによる次数と階数の制限",
+      "statement": "滑らかな写像 $F:M\\to N$ の各点で $\\operatorname{rank}T_pF<k$ ならば，任意の $\\omega\\in\\Omega^k(N)$ に対して $F^*\\omega=0$ となる．特に $M$ が曲線ならば二次以上の形式の引戻しは常に零である．",
+      "assumptions": [],
+      "position": [
+        234,
+        1,
+        1,
+        13
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000024",
+        "K-002186",
+        "K-000613",
+        "K-002183"
+      ],
+      "status": "draft",
+      "source": "volumes/N-234/web.tex",
+      "review": "2026-12-01 初稿・数学的自己点検．John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Springer, 2013, Ch. 14, pp. 350–361（交代形式・外積・内部積・微分形式・引戻し）を照合．独立査読・全原稿CLI検証未了．"
     }
   ],
   "notes": [
@@ -70928,7 +71347,7 @@
       "number": 234,
       "title": "微分形式",
       "area": "幾何",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         231,
         114
@@ -70937,7 +71356,9 @@
         "外積・引戻し・形式の局所表示"
       ],
       "treatise": "T-33",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 235,
