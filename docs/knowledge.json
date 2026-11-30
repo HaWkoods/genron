@@ -81298,6 +81298,245 @@
       "status": "draft",
       "source": "volumes/N-282/web.tex",
       "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002653",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "熱方程式と波動方程式の初期値問題",
+      "statement": "$\\kappa,c>0$ とする．$\\mathbb R^n$ 上の熱方程式及び波動方程式とはそれぞれ\n\\[\n\\partial_tu=\\kappa\\Delta u,\\qquad \\partial_t^2u=c^2\\Delta u\n\\]\nをいう．熱方程式では初期値 $u(0,\\cdot)=f$ を，波動方程式では初期値 $u(0,\\cdot)=f$ と初速度 $\\partial_tu(0,\\cdot)=g$ を指定する．以下，全空間上の初期値問題を扱う．",
+      "assumptions": [],
+      "position": [
+        283,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002507",
+        "K-002508"
+      ],
+      "status": "draft",
+      "source": "volumes/N-283/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002654",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "熱核とそのFourier変換",
+      "statement": "$t>0$ に対し\n\\[\np_t(x)=(4\\pi\\kappa t)^{-n/2}\\exp(-|x|^2/(4\\kappa t))\n\\]\nと置く．このとき $\\partial_tp_t=\\kappa\\Delta p_t$，$\\int p_t=1$ であり，Fourier 変換は $\\widehat p_t(\\xi)=e^{-4\\pi^2\\kappa t|\\xi|^2}$ である．",
+      "assumptions": [],
+      "position": [
+        283,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002653",
+        "K-002127"
+      ],
+      "status": "draft",
+      "source": "volumes/N-283/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002655",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "熱方程式の全空間解",
+      "statement": "$f\\in L^2(\\mathbb R^n)$ とする．$u(t)=p_t*f$（$t>0$），$u(0)=f$ と置けば $u$ は $[0,\\infty)$ から $L^2$ への連続写像となり，$t>0$ で滑らかな代表を持つ古典解である．また\n\\[\n\\mathcal F_2u(t)(\\xi)=e^{-4\\pi^2\\kappa t|\\xi|^2}\\mathcal F_2f(\\xi),\\qquad\n\\|u(t)\\|_2\\le\\|f\\|_2 .\n\\]",
+      "assumptions": [],
+      "position": [
+        283,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002654",
+        "K-002125",
+        "K-002351",
+        "K-002353",
+        "K-002357"
+      ],
+      "status": "draft",
+      "source": "volumes/N-283/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002656",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "熱発展の半群則とエネルギー散逸",
+      "statement": "$P_tf=p_t*f$（$t>0$），$P_0=I$ と置けば $P_{t+s}=P_tP_s$（$t,s\\ge0$）である．また $t>0$ で\n\\[\n\\frac d{dt}\\|P_tf\\|_2^2=-2\\kappa\\|\\nabla P_tf\\|_2^2\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        283,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002655",
+        "K-002357",
+        "K-002358",
+        "K-002507"
+      ],
+      "status": "draft",
+      "source": "volumes/N-283/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002657",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "熱方程式のエネルギーによる一意性",
+      "statement": "$u\\in C([0,T];L^2)\\cap C^1((0,T);L^2)$ で各 $t>0$ に $u(t)\\in H^2(\\mathbb R^n)$，$\\partial_tu=\\kappa\\Delta u$ が $L^2$ で成立する解は初期値によって一意に定まる．",
+      "assumptions": [],
+      "position": [
+        283,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002653",
+        "K-002507",
+        "K-002510",
+        "K-002511"
+      ],
+      "status": "draft",
+      "source": "volumes/N-283/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002658",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "波動方程式のFourier解",
+      "statement": "$f\\in H^1(\\mathbb R^n)$，$g\\in L^2(\\mathbb R^n)$ とし，$\\omega(\\xi)=2\\pi c|\\xi|$ と置く．\n\\[\n\\widehat u(t,\\xi)=\\cos(t\\omega)\\widehat f(\\xi)+\\frac{\\sin(t\\omega)}{\\omega}\\widehat g(\\xi)\n\\]\n（$\\omega=0$ では商を $t$ とする）の逆 $L^2$ Fourier 変換は $C(\\mathbb R;H^1)\\cap C^1(\\mathbb R;L^2)$ に属し，波動方程式を分布の意味で満たす．初期値は $(f,g)$ である．",
+      "assumptions": [],
+      "position": [
+        283,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002653",
+        "K-002357",
+        "K-002358",
+        "K-002064",
+        "K-002507",
+        "K-002508",
+        "K-002510",
+        "K-002511"
+      ],
+      "status": "draft",
+      "source": "volumes/N-283/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002659",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "波動エネルギーの保存",
+      "statement": "前命題の解について\n\\[\n\\mathcal E(t)=\\tfrac12\\bigl(\\|\\partial_tu(t)\\|_2^2+c^2\\|\\nabla u(t)\\|_2^2\\bigr)\n=\\tfrac12(\\|g\\|_2^2+c^2\\|\\nabla f\\|_2^2)\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        283,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002658",
+        "K-002357"
+      ],
+      "status": "draft",
+      "source": "volumes/N-283/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
+    },
+    {
+      "id": "K-002660",
+      "kind": "proposition",
+      "heading_kind": "example",
+      "title": "一次元波動方程式のd'Alembert公式",
+      "statement": "$n=1$，$f,g\\in C_c^\\infty(\\mathbb R)$ とする．波動方程式の解は\n\\[\nu(t,x)=\\frac{f(x-ct)+f(x+ct)}2+\n\\frac1{2c}\\int_{x-ct}^{x+ct}g(y)\\,dy\n\\]\nである．特に初期値と初速度が $[-R,R]$ に台を持てば，$t\\ge0$ で解は $[-R-ct,R+ct]$ に台を持つ．",
+      "assumptions": [],
+      "position": [
+        283,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002658",
+        "K-002654",
+        "K-002655",
+        "K-002055"
+      ],
+      "status": "draft",
+      "source": "volumes/N-283/web.tex",
+      "review": "2026-12-01 Web専用初稿．自己点検・ID照合，所蔵文献本文照合・独立査読・正式機械検査未了．"
     }
   ],
   "notes": [
@@ -86016,7 +86255,7 @@
       "number": 283,
       "title": "発展方程式",
       "area": "解析",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         281,
         274,
@@ -86026,7 +86265,9 @@
         "熱方程式・波動方程式の基本解"
       ],
       "treatise": "T-40",
-      "display_index": 7
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false
     },
     {
       "number": 284,

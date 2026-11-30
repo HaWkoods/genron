@@ -1,0 +1,190 @@
+% 2026-12-01 Web専用初稿．所蔵文献検索実施，本文照合・独立査読未了．
+\section{熱方程式と波動方程式}
+
+% genron:begin K-002653
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002507
+% genron:use K-002508
+\begin{defn}[熱方程式と波動方程式の初期値問題]
+$\kappa,c>0$ とする．$\mathbb R^n$ 上の熱方程式及び波動方程式とはそれぞれ
+\[
+\partial_tu=\kappa\Delta u,\qquad \partial_t^2u=c^2\Delta u
+\]
+をいう．熱方程式では初期値 $u(0,\cdot)=f$ を，波動方程式では初期値 $u(0,\cdot)=f$ と初速度 $\partial_tu(0,\cdot)=g$ を指定する．以下，全空間上の初期値問題を扱う．
+\end{defn}
+% genron:end K-002653
+
+% genron:begin K-002654
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002653
+% genron:use K-002127
+\begin{prop}[熱核とそのFourier変換]
+$t>0$ に対し
+\[
+p_t(x)=(4\pi\kappa t)^{-n/2}\exp(-|x|^2/(4\kappa t))
+\]
+と置く．このとき $\partial_tp_t=\kappa\Delta p_t$，$\int p_t=1$ であり，Fourier 変換は $\widehat p_t(\xi)=e^{-4\pi^2\kappa t|\xi|^2}$ である．
+\end{prop}
+\begin{proof}
+指数函数を直接微分すれば $\partial_tp_t/p_t=-n/(2t)+|x|^2/(4\kappa t^2)$ 及び $\Delta p_t/p_t=-n/(2\kappa t)+|x|^2/(4\kappa^2t^2)$ を得る．$\GenronRef{K-002127}$ の Gauss 核の公式において尺度を $4\pi\kappa t$ とすれば，積分及び Fourier 変換の主張を得る．
+\end{proof}
+% genron:end K-002654
+
+% genron:begin K-002655
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002654
+% genron:use K-002125
+% genron:use K-002351
+% genron:use K-002353
+% genron:use K-002357
+\begin{prop}[熱方程式の全空間解]
+$f\in L^2(\mathbb R^n)$ とする．$u(t)=p_t*f$（$t>0$），$u(0)=f$ と置けば $u$ は $[0,\infty)$ から $L^2$ への連続写像となり，$t>0$ で滑らかな代表を持つ古典解である．また
+\[
+\mathcal F_2u(t)(\xi)=e^{-4\pi^2\kappa t|\xi|^2}\mathcal F_2f(\xi),\qquad
+\|u(t)\|_2\le\|f\|_2 .
+\]
+\end{prop}
+\begin{proof}
+$L^1\cap L^2$ 上では畳込みの Fourier 公式が使える．稠密性と Gauss 核の $L^2$ 評価により一般の $f$ に延長できる．Plancherel の定理及び優収束により全ての $t\ge0$ で $L^2$ 連続性が従う．$t>0$ では $p_t$ の任意の時空間微分は多項式と Gauss 函数の積であり，$t$ のコンパクト部分区間上で $L^2$ ノルムが局所有界で，平行移動を含め $L^2$ に連続である．差商についても同じ評価が使えるため，Cauchy--Schwarz の不等式により畳込み積分の任意階の微分が許される．熱核の方程式を代入して古典解であることを得る．
+\end{proof}
+% genron:end K-002655
+
+% genron:begin K-002656
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002655
+% genron:use K-002357
+% genron:use K-002358
+% genron:use K-002507
+\begin{prop}[熱発展の半群則とエネルギー散逸]
+$P_tf=p_t*f$（$t>0$），$P_0=I$ と置けば $P_{t+s}=P_tP_s$（$t,s\ge0$）である．また $t>0$ で
+\[
+\frac d{dt}\|P_tf\|_2^2=-2\kappa\|\nabla P_tf\|_2^2
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+半群則は Fourier 側で乗数を掛け合わせれば従う．$h=\mathcal F_2 f$ とすれば $\|P_tf\|_2^2=\int e^{-8\pi^2\kappa t|\xi|^2}|h|^2$ である．$t$ が正のコンパクト区間を動くとき，時間差商は定数倍の $|h|^2$ で支配されるので積分下で微分できる．空間微分の Fourier 乗数は $2\pi i\xi_j$ であることは，周波数切断した逆変換の微分と $L^2$ 極限から確かめられる．従って $\|\nabla P_tf\|_2^2=4\pi^2\int|\xi|^2e^{-8\pi^2\kappa t|\xi|^2}|h|^2$ であり，主張を得る．
+\end{proof}
+% genron:end K-002656
+
+% genron:begin K-002657
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002653
+% genron:use K-002507
+% genron:use K-002510
+% genron:use K-002511
+\begin{prop}[熱方程式のエネルギーによる一意性]
+$u\in C([0,T];L^2)\cap C^1((0,T);L^2)$ で各 $t>0$ に $u(t)\in H^2(\mathbb R^n)$，$\partial_tu=\kappa\Delta u$ が $L^2$ で成立する解は初期値によって一意に定まる．
+\end{prop}
+\begin{proof}
+二つの解の差 $w$ は初期値零の同じ方程式を満たす．弱微分の定義より $\langle\Delta w,w\rangle=-\|\nabla w\|_2^2$ である．この等式は $C_c^\infty$ の試験函数で成立する部分積分を $H^1$ に延長して得られる．全空間での近似はまず滑らかな切断函数で遠方を切り，次いで正則化することで得られる．従って $d\|w\|_2^2/dt=-2\kappa\|\nabla w\|_2^2\le0$ である．任意の $0<s<t$ に対し $\|w(t)\|_2\le\|w(s)\|_2$ であり，$s\downarrow0$ として零を得る．
+\end{proof}
+% genron:end K-002657
+
+% genron:begin K-002658
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002653
+% genron:use K-002357
+% genron:use K-002358
+% genron:use K-002064
+% genron:use K-002507
+% genron:use K-002508
+% genron:use K-002510
+% genron:use K-002511
+\begin{prop}[波動方程式のFourier解]
+$f\in H^1(\mathbb R^n)$，$g\in L^2(\mathbb R^n)$ とし，$\omega(\xi)=2\pi c|\xi|$ と置く．
+\[
+\widehat u(t,\xi)=\cos(t\omega)\widehat f(\xi)+\frac{\sin(t\omega)}{\omega}\widehat g(\xi)
+\]
+（$\omega=0$ では商を $t$ とする）の逆 $L^2$ Fourier 変換は $C(\mathbb R;H^1)\cap C^1(\mathbb R;L^2)$ に属し，波動方程式を分布の意味で満たす．初期値は $(f,g)$ である．
+\end{prop}
+\begin{proof}
+弱微分の Fourier 乗数が $2\pi i\xi_j$ となることは，全空間の滑らかなコンパクト台函数による $H^1$ 近似と Plancherel の定理から従う．逆に $\xi_j\widehat f\in L^2$ なら周波数切断と弱微分の閉性により弱微分が存在する．各有限時間区間で $|\sin(t\omega)/\omega|\le|t|$，$|\omega\sin(t\omega)/\omega|\le1$ であるため，表示式は $H^1$ に値を持ち優収束により連続である．時間微分の表示 $-\omega\sin(t\omega)\widehat f+\cos(t\omega)\widehat g$ も $L^2$ で連続で，差商は同じ可積分評価によって収束する．周波数切断した解では二階時間微分及び空間二階微分を $L^2$ で行え，方程式を満たす．切断半径を無限大にすると有限時間区間上で $H^1$ 及び時間微分の $L^2$ 収束が成立するため，試験函数に対する積分恒等式を極限に移して分布方程式を得る．$t=0$ の値と微分は直ちに確認できる．
+\end{proof}
+% genron:end K-002658
+
+% genron:begin K-002659
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002658
+% genron:use K-002357
+\begin{prop}[波動エネルギーの保存]
+前命題の解について
+\[
+\mathcal E(t)=\tfrac12\bigl(\|\partial_tu(t)\|_2^2+c^2\|\nabla u(t)\|_2^2\bigr)
+=\tfrac12(\|g\|_2^2+c^2\|\nabla f\|_2^2)
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+周波数ごとに $(\omega\widehat u,\partial_t\widehat u)$ は $(\omega\widehat f,\widehat g)$ に実直交行列
+$\left(\begin{smallmatrix}\cos(t\omega)&\sin(t\omega)\\-\sin(t\omega)&\cos(t\omega)\end{smallmatrix}\right)$ を作用させたものである．複素二次元空間においてもノルムを保存する．従って $|\omega\widehat u|^2+|\partial_t\widehat u|^2=|\omega\widehat f|^2+|\widehat g|^2$ であり，積分して Plancherel の定理を適用する．熱発展のエネルギー散逸とは対照的である．
+\end{proof}
+% genron:end K-002659
+
+% genron:begin K-002660
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002658
+% genron:use K-002654
+% genron:use K-002655
+% genron:use K-002055
+\begin{example}[一次元波動方程式のd'Alembert公式]
+$n=1$，$f,g\in C_c^\infty(\mathbb R)$ とする．波動方程式の解は
+\[
+u(t,x)=\frac{f(x-ct)+f(x+ct)}2+
+\frac1{2c}\int_{x-ct}^{x+ct}g(y)\,dy
+\]
+である．特に初期値と初速度が $[-R,R]$ に台を持てば，$t\ge0$ で解は $[-R-ct,R+ct]$ に台を持つ．
+\end{example}
+\begin{proof}
+直接微分すれば $u_{tt}=c^2u_{xx}$ と初期条件が確認できる．また各 $t$ で台は表示した範囲に含まれる．従って Fourier 変換の下で各周波数の時間発展は $z''+\omega^2z=0$ を満たす．その初期値問題の一意性から Fourier 解に一致する．これは有限伝播速度の一次元における具体例である．熱核は全空間で正であるため，非負で零でないコンパクト台初期函数の熱発展は任意の正時間に全空間で正となる．
+\end{proof}
+% genron:end K-002660
+
