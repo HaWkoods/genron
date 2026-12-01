@@ -87633,6 +87633,234 @@
       "status": "draft",
       "source": "volumes/N-422/web.tex",
       "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002863",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "豊穣圏",
+      "statement": "対称モノイド圏 $\\mathcal V$ の単位対象を $I$ とする．$\\mathcal V$-豊穣圏 $\\mathcal A$ は対象の集まり，各対象対に対する $\\mathcal V$ の対象 $\\mathcal A(X,Y)$，射\n\\[\nm_{XYZ}:\\mathcal A(Y,Z)\\otimes\\mathcal A(X,Y)\\to\\mathcal A(X,Z),\\qquad\nj_X:I\\to\\mathcal A(X,X)\n\\]\nからなり，結合律及び単位律を満たすものとする．結合律は三つのHom対象のテンソル積からの二通りの合成が結合同型を介して一致することであり，単位律は $m(j_Y\\otimes1)=l$，$m(1\\otimes j_X)=r$ である．以下，結合同型と単位同型による括弧の移動を明示的な型が一意に定まる場合に限り省略する．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002840",
+        "K-002841"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002864",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "豊穣圏の台圏",
+      "statement": "豊穣圏 $\\mathcal A$ に対し $\\operatorname{Hom}_{\\mathcal A_0}(X,Y)=\\operatorname{Hom}_{\\mathcal V}(I,\\mathcal A(X,Y))$ と定めると通常の局所小圏 $\\mathcal A_0$ を得る．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002863",
+        "K-000401"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002865",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "豊穣函手",
+      "statement": "$\\mathcal V$-函手 $F:\\mathcal A\\to\\mathcal B$ は対象の対応 $X\\mapsto FX$ と射 $F_{XY}:\\mathcal A(X,Y)\\to\\mathcal B(FX,FY)$ であって\n\\[\nF_{XZ}m^{\\mathcal A}=m^{\\mathcal B}(F_{YZ}\\otimes F_{XY}),\\qquad F_{XX}j_X=j_{FX}\n\\]\nを満たすものをいう．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002863"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002866",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "豊穣自然変換",
+      "statement": "二つの $\\mathcal V$-函手 $F,G:\\mathcal A\\to\\mathcal B$ に対する豊穣自然変換 $\\alpha:F\\to G$ は射 $\\alpha_X:I\\to\\mathcal B(FX,GX)$ の族であって，各 $X,Y$ に対し\n\\[\nm^{\\mathcal B}(\\alpha_Y\\otimes F_{XY})l^{-1}\n=m^{\\mathcal B}(G_{XY}\\otimes\\alpha_X)r^{-1}\n\\]\nを満たすものをいう．両辺は $\\mathcal A(X,Y)$ から $\\mathcal B(FX,GY)$ への射である．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002865"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002867",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉モノイド圏の自己豊穣化",
+      "statement": "対称閉モノイド圏 $\\mathcal V$ はHom対象を $[X,Y]$ として自己の上の豊穣圏となる．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002863",
+        "K-002842",
+        "K-002845"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002868",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "豊穣表現函手",
+      "statement": "$\\mathcal V$ を対称閉モノイド圏とし，$\\mathcal A$ をその上の豊穣圏とする．各 $K$ に対して $\\mathcal A(K,-):\\mathcal A\\to\\mathcal V$ は豊穣函手となる．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002865",
+        "K-002867",
+        "K-002845"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002869",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "豊穣Yonedaの補題（集合値形）",
+      "statement": "$\\mathcal A$ を小 $\\mathcal V$-豊穣圏，$\\mathcal V$ を局所小な対称閉モノイド圏とする．豊穣函手 $F:\\mathcal A\\to\\mathcal V$ と対象 $K$ に対し自然な全単射\n\\[\n\\operatorname{Nat}_{\\mathcal V}(\\mathcal A(K,-),F)\n\\simeq\\operatorname{Hom}_{\\mathcal V}(I,FK)\n\\]\nが存在する．対応は $\\alpha\\mapsto\\alpha_Kj_K$ である．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002866",
+        "K-002868",
+        "K-002845",
+        "K-000409"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002870",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "集合と加群による豊穣化",
+      "statement": "集合の圏を直積でモノイド圏とすれば豊穣圏は通常の局所小圏に一致する．可換環 $R$ 上の加群の圏をテンソル積でモノイド圏とすれば，豊穣圏は各Hom集合が $R$-加群で合成が両変数について $R$-線形である圏に対応する．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002863",
+        "K-002864",
+        "K-002843",
+        "K-002844"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
     }
   ],
   "notes": [
@@ -96411,7 +96639,7 @@
       "number": 491,
       "title": "豊穣圏と豊穣函手",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         490,
         120
