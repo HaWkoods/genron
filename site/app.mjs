@@ -40,7 +40,7 @@ function renderParts(target,parts,raw,metadata={}){
  for(const p of parts){
   if(p.tex&&globalThis.katex){
    const span=node("span","math");
-   try{katex.render(p.tex,span,{throwOnError:true,trust:false,strict:"ignore",output:"htmlAndMathml"});target.append(span)}
+   try{katex.render(metadata.exerciseDisplayMath?"\\displaystyle "+p.tex:p.tex,span,{throwOnError:true,trust:false,strict:"ignore",output:"htmlAndMathml"});target.append(span)}
    catch{target.append(document.createTextNode(p.raw??p.tex))}
   }else target.append(document.createTextNode(p.text??p.raw??""))
  }
@@ -437,7 +437,7 @@ function renderProof(target,proof,metadata){
   else if(m[2]){const env=m[2].replace("*","");const inner=token.slice(token.indexOf("}")+1,token.lastIndexOf("\\end"));formula=env==="align"?"\\begin{aligned}"+inner+"\\end{aligned}":env==="gather"||env==="multline"?"\\begin{gathered}"+inner+"\\end{gathered}":inner}
   const span=node(display?"div":"span",display?"proof-display":"math");
   if(display){span.style.cssText="max-width:100%;overflow-x:auto;margin:0.8em 0"}
-  try{katex.render(formula,span,{displayMode:display,throwOnError:true,trust:false,strict:"ignore",macros:{...macros}})}catch{span.textContent=token;span.title="未変換の原稿数式"}
+  try{katex.render(!display&&metadata.exerciseDisplayMath?"\\displaystyle "+formula:formula,span,{displayMode:display,throwOnError:true,trust:false,strict:"ignore",macros:{...macros}})}catch{span.textContent=token;span.title="未変換の原稿数式"}
   target.append(span)
  }
  plain(tex.slice(last));
@@ -472,8 +472,8 @@ function appendWebProof(section,proof,metadata){
  const block=node("details","web-proof");block.append(node("summary","",jpPunctuation(proof.title)));const body=node("div","proof-body");renderBookText(body,proof.tex,metadata);block.append(body,node("div","web-qed","□"));section.append(block);
  block.addEventListener("toggle",()=>{if(block.open)fitMath(body)});
 }
-function renderSourceEntry(section,e){
- const metadata={...e.webProof,noteNumber:e.position[0]};
+function renderSourceEntry(section,e,options={}){
+ const metadata={...e.webProof,noteNumber:e.position[0],...options};
  const re=/\\begin\{proof\}(?:\[([^\]]*)\])?([\s\S]*?)\\end\{proof\}/g;
  let last=0;
  for(const m of metadata.content.matchAll(re)){renderBookText(section,metadata.content.slice(last,m.index),metadata);appendWebProof(section,{title:m[1]??"証明",tex:m[2]},metadata);last=m.index+m[0].length}
@@ -481,9 +481,9 @@ function renderSourceEntry(section,e){
 }
 
 
-function renderEntryBody(section,e){
+function renderEntryBody(section,e,options={}){
+ const metadata={...e.webProof,noteNumber:e.position[0],...options};
  if(headingKind(e)==="worked_example"){
-  const metadata={...e.webProof,noteNumber:e.position[0]};
   const question=node("div","worked-question");
   renderBookText(question,e.problem_tex??e.statement,metadata);section.append(question);
   const answer=node("details","web-proof worked-answer"),body=node("div","proof-body");
@@ -492,23 +492,23 @@ function renderEntryBody(section,e){
    const answerTex=metadata.content.replace(/\\begin\{proof\}(?:\[[^\]]*\])?/g,"\n\n").replace(/\\end\{proof\}/g,"\n\n");
    renderBookText(body,answerTex,metadata);
   }else{
-   const p=node("p");renderParts(p,e.preview?.statement,jpPunctuation(e.statement),{...e.webProof,noteNumber:e.position[0]});body.append(p);
+   const p=node("p");renderParts(p,e.preview?.statement,jpPunctuation(e.statement),metadata);body.append(p);
    for(const proof of metadata.proofs??[])renderBookText(body,proof.tex,metadata);
   }
   answer.append(body);section.append(answer);
   answer.addEventListener("toggle",()=>{if(answer.open)fitMath(body)});
   return;
  }
-   if(e.webProof?.content)renderSourceEntry(section,e);
+   if(e.webProof?.content)renderSourceEntry(section,e,options);
    else{
-    if(e.assumptions.length){const p=node("p");p.append("仮定：");renderParts(p,e.preview?.assumptions,jpPunctuation(e.assumptions.join("；")),{...e.webProof,noteNumber:e.position[0]});section.append(p)}
-    const p=node("p");renderParts(p,e.preview?.statement,jpPunctuation(e.statement),{...e.webProof,noteNumber:e.position[0]});section.append(p);
-    for(const proof of e.webProof?.proofs??[])appendWebProof(section,proof,e.webProof);
+    if(e.assumptions.length){const p=node("p");p.append("仮定：");renderParts(p,e.preview?.assumptions,jpPunctuation(e.assumptions.join("；")),metadata);section.append(p)}
+    const p=node("p");renderParts(p,e.preview?.statement,jpPunctuation(e.statement),metadata);section.append(p);
+    for(const proof of e.webProof?.proofs??[])appendWebProof(section,proof,metadata);
    }
 }
 
-function renderEntryContent(section,e){
- renderEntryBody(section,e);
+function renderEntryContent(section,e,options={}){
+ renderEntryBody(section,e,options);
  const edit=node("a","meta web-editor-link","編集");edit.href="./editor.html?id="+encodeURIComponent(e.id);edit.rel="noopener noreferrer";section.append(edit);
  // Supplementary figures and mathematical diagrams are independently collapsible.
  const figures=e.figures??[];
@@ -688,12 +688,13 @@ function showTheoryProblems(restore){
  function makeCard(p){
   const card=node("section","theory-problem");card.id="problem-"+p.id;
   card.append(node("p","meta","問題 "+numbers.get(p.id)+"（初稿）"));
-  if(p.entry){renderEntryContent(card,p.entry);appendKnowledgeDependencies(card,p.entry);return card}
-  const question=node("div","theory-question");renderBookText(question,p.question,{});card.append(question);
+  const exerciseMath={exerciseDisplayMath:true};
+  if(p.entry){renderEntryContent(card,p.entry,exerciseMath);appendKnowledgeDependencies(card,p.entry);return card}
+  const question=node("div","theory-question");renderBookText(question,p.question,exerciseMath);card.append(question);
   const hint=node("details","theory-hint");hint.append(node("summary","","参照する知識"));const refs=node("ul");
   for(const id of p.refs){const e=entries.get(id);if(!e)continue;const li=node("li"),a=anchor(e.title,webUrl("id",id),"web-citation");bindPreview(a,e);li.append(a);if(notes.get(e.position[0])?.review_status==="draft")li.append(node("span","meta","（草稿）"));refs.append(li)}hint.append(refs);card.append(hint);
   const ans=node("details","web-proof theory-answer");ans.append(node("summary","","解答・考察"));const body=node("div","proof-body");ans.append(body);card.append(ans);
-  let rendered=false;ans.addEventListener("toggle",()=>{if(!ans.open)return;if(!rendered){rendered=true;renderBookText(body,p.solution,{});body.append(node("h4","web-section-title","理論の位置付け・発展"));renderBookText(body,p.purpose,{})}fitMath(body)});
+  let rendered=false;ans.addEventListener("toggle",()=>{if(!ans.open)return;if(!rendered){rendered=true;renderBookText(body,p.solution,exerciseMath);body.append(node("h4","web-section-title","理論の位置付け・発展"));renderBookText(body,p.purpose,exerciseMath)}fitMath(body)});
   return card;
  }
  function update(){
