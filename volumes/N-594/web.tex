@@ -1,0 +1,223 @@
+% 研究論文に基づく統合理論初稿．未公開．独立査読未了．
+\section{ベクトル値Banach極限と回帰性の特徴づけ}
+通常の極限を有界列全体に線形かつ平行移動不変に拡張することを考える．スカラー値ではHahn--Banachの定理によってそのような平均が存在する．値域がBanach空間の場合は，極限値に対する幾何学的制約が空間の反射性（回帰性，reflexivity）を特徴づける．以下では実Banach空間に限定する．Chojnacki (2026), Theorem 2.1, 3.1 の着想を扱い，反射性の証明に必要な弱点列コンパクト性からの推論も補う．
+
+% genron:begin K-003177
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000794
+% genron:use K-000904
+% genron:use K-000984
+\begin{defn}[第二双対への標準埋込みと反射性]
+実Banach空間 $X$ の連続双対を $X^*$，その双対を $X^{**}$ とする．$J_X:X\to X^{**}$ を $J_X(x)(f)=f(x)$ で定めると，$J_X$ は線形等長埋込みである．$J_X$ が全射であるとき $X$ は反射的であるという．
+\end{defn}
+\begin{proof}
+双対によるノルムの表示により $\|J_X(x)\|=\|x\|$．従って単射であり，線形性は評価写像の定義から従う．$X$ の完備性により $J_X(X)$ は閉部分空間である．
+\end{proof}
+% genron:end K-003177
+
+% genron:begin K-003178
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000956
+% genron:use K-000980
+% genron:use K-000982
+\begin{prop}[正のスカラー値Banach極限]
+$\ell^\infty$ を有界実数列全体の上限ノルム空間とする．左シフト $S(a)_n=a_{n+1}$ に対し，正線形汎函数 $m:\ell^\infty\to\mathbb R$ で
+\[
+m(\mathbf1)=1,\qquad m(Sa)=m(a),\qquad \|m\|=1
+\]
+を満たすものが存在する．このような $m$ を正のBanach極限と呼ぶ．通常の収束列では $m(a)=\lim_n a_n$ である．
+\end{prop}
+\begin{proof}
+$p(a)=\limsup_{N\to\infty}N^{-1}\sum_{n=1}^N a_n$ とする．$p$ は劣線形である．定数列上の汎函数 $c\mathbf1\mapsto c$ は $p$ に支配されるから，Hahn--Banachの定理により $m\le p$ を満たす線形延長が存在する．$a\ge0$ なら $m(-a)\le p(-a)\le0$ なので $m(a)\ge0$．定数列による上下評価から $\|m\|=1$．$a-Sa$ とその負のCesaro平均はいずれも零に収束するので $m(a-Sa)=0$．収束列のCesaro平均は通常の極限へ収束するから，上下評価 $-p(-a)\le m(a)\le p(a)$ によって最後の主張を得る．
+\end{proof}
+% genron:end K-003178
+
+% genron:begin K-003179
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000794
+% genron:use K-000852
+% genron:use K-000904
+\begin{defn}[ベクトル値Banach極限と線形包条件]
+$\ell^\infty(X)$ を有界 $X$ 値列の上限ノルム空間とする．有界線形写像 $M:\ell^\infty(X)\to X$ が $M((x,x,\ldots))=x$，$M(Su)=M(u)$ を満たすとき $X$ 値Banach極限と呼ぶ．更に全ての $u=(x_n)$ について
+\[
+M(u)\in\overline{\operatorname{span}}\{x_n:n\ge1\}
+\]
+となるとき線形包条件を満たすという．閉凸包に属するという条件を凸包条件と呼ぶ．凸包条件は線形包条件を含意する．
+\end{defn}
+% genron:end K-003179
+
+% genron:begin K-003180
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003179
+\begin{prop}[ベクトル値Banach極限と収束するスカラー評価]
+任意の $X$ 値Banach極限 $M$ はノルム収束列に対して通常の極限と一致する．更に $M$ が線形包条件を満たすなら，$f\in X^*$ と $u=(x_n)\in\ell^\infty(X)$ に対し $f(x_n)\to c$ のとき $f(M(u))=c$ である．
+\end{prop}
+\begin{proof}
+$x_n\to x$ なら $\|S^ku-(x,x,\ldots)\|_\infty\to0$ であり，シフト不変性と有界性で結論を得る．後半について $f=0$ は自明．$f(v)=1$ となる $v\in X$ を取る．$y_n=x_n-f(x_n)v$ は $\ker f$ に属する．$\ker f$ は閉部分空間だから線形包条件によって $M((y_n))\in\ker f$．他方 $f(x_n)v\to cv$ はノルム収束する．線形性より $f(M(u))=f(M((y_n))+cv)=c$．
+\end{proof}
+% genron:end K-003180
+
+% genron:begin K-003181
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003180
+% genron:use K-000984
+% genron:use K-000768
+% genron:use K-001022
+\begin{prop}[線形包条件による弱収束部分列の存在]
+線形包条件を満たす $X$ 値Banach極限が存在するとする．このとき $X$ の任意の有界列は弱収束部分列を持つ．
+\end{prop}
+\begin{proof}
+有界列 $(x_n)$ の閉線形包 $Y$ は可分である（有限有理線形結合の集合が稠密）．$Y=\{0\}$ は自明．$Y$ の単位球面の可算稠密集合 $(v_j)$ を取り，Hahn--Banachの定理で $\|f_j\|=1$，$f_j(v_j)=1$ となる $f_j\in Y^*$ を取る．これらは点を分離する：$y\ne0$ について $\|y/\|y\|-v_j\|<1/2$ なら $f_j(y)>\|y\|/2$ である．
+
+線形包条件により $M$ は $\ell^\infty(Y)$ に制限できる．Bolzano--Weierstrassの定理を各 $f_j(x_n)$ に適用して対角部分列 $(z_n)$ を取れば，全ての $f_j(z_n)$ は収束する．$z=M((z_n))\in Y$ と置く．任意の部分列 $(z_{n_k})$ に対し \GenronRef{K-003180} から $f_j(M((z_{n_k})))=f_j(z)$ であり，点の分離性により $M((z_{n_k}))=z$ である．任意の $f\in Y^*$ について $f(z_n)$ は有界であり，任意の収束部分列の極限は再び \GenronRef{K-003180} から $f(z)$ である．従って $f(z_n)\to f(z)$．$X^*$ の任意の元を $Y$ に制限できるので $z_n$ は $X$ でも $z$ に弱収束する．
+\end{proof}
+% genron:end K-003181
+
+% genron:begin K-003182
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003177
+% genron:use K-000986
+\begin{prop}[第二双対の有限個の評価の近似]
+$u\in X^{**}$，$\|u\|\le1$，$f_1,\ldots,f_m\in X^*$ とする．任意の $\varepsilon>0$ に対し $\|x\|\le1$ かつ全ての $j$ で $|f_j(x)-u(f_j)|<\varepsilon$ となる $x\in X$ が存在する．
+\end{prop}
+\begin{proof}
+$A:X\to\mathbb R^m$ を $Ax=(f_1(x),\ldots,f_m(x))$ とし，$b=(u(f_1),\ldots,u(f_m))$ と置く．もし $b$ が $A$ による閉単位球の像の閉包に属さなければ，有限次元の閉凸集合の分離により $c=(c_1,\ldots,c_m)$ が存在して $c\cdot b>\sup_{\|x\|\le1}c\cdot Ax$ となる．ところが右辺は $g=\sum_j c_j f_j$ のノルムに等しく，左辺は $u(g)\le\|g\|$ である．矛盾である．従って $b$ は閉包に属し，有限個の評価についての近似を得る．
+\end{proof}
+% genron:end K-003182
+
+% genron:begin K-003183
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003177
+% genron:use K-003182
+% genron:use K-000984
+% genron:use K-001024
+\begin{prop}[有界列の弱部分列性から反射性]
+実Banach空間 $X$ の任意の有界列が弱収束部分列を持つならば $X$ は反射的である．
+\end{prop}
+\begin{proof}
+反射的でないと仮定し，$\|u\|=1$，$u\in X^{**}\setminus J_X(X)$ とする．$d=\operatorname{dist}(u,J_X(X))>0$．有限次元部分空間 $E\subset X$ に対し $E^\perp=\{f\in X^*: f|_E=0\}$ と置くと $\|u|_{E^\perp}\|\ge d$ である．実際，$u|_{E^\perp}$ を同じノルムの $v\in X^{**}$ に延長すれば $u-v$ は $E^\perp$ を消滅させる．$E$ の基底を $e_1,\ldots,e_k$ とすれば評価写像 $f\mapsto(f(e_1),\ldots,f(e_k))$ の核は $E^\perp$ であり，Hahn--Banachにより全射である．従って $u-v$ はこれらの評価の線形結合，すなわち $J_X(E)$ の元である．よって $d\le\|v\|=\|u|_{E^\perp}\|$．
+
+帰納的に $\|f_n\|\le1$，$\|x_n\|\le1$ を選ぶ．$E=\operatorname{span}\{x_1,\ldots,x_{n-1}\}$ として $f_n|_E=0$，$u(f_n)>d/2$ となる $f_n$ を取る．\GenronRef{K-003182} で $f_1,\ldots,f_n$ を近似し，全ての $j\le n$ について $f_j(x_n)>d/4$ とする．仮定より部分列 $x_{n_k}$ は弱収束してある $x\in X$ に至る．閉線形包 $Y=\overline{\operatorname{span}}\{x_n\}$ は弱閉なので $x\in Y$．任意の固定した $j$ に対し $f_j(x)\ge d/4$．一方 $f_j$ は最初の $j-1$ 個の $x_n$ を消滅させ，ノルムは一様に $1$ 以下であるから $Y$ の任意の元について $f_j(y)\to0$．特に $f_j(x)\to0$ となり矛盾する．
+\end{proof}
+% genron:end K-003183
+
+% genron:begin K-003184
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003177
+% genron:use K-003178
+% genron:use K-003179
+% genron:use K-003181
+% genron:use K-003183
+% genron:use K-000986
+\begin{prop}[Banach極限による反射性の特徴づけ]
+実Banach空間 $X$ について次は同値である．(i) $X$ は反射的である．(ii) 凸包条件を満たす $X$ 値Banach極限が存在する．(iii) 線形包条件を満たす $X$ 値Banach極限が存在する．
+\end{prop}
+\begin{proof}
+(i) を仮定する．正のスカラー値Banach極限 $m$ を固定し，
+\[
+u_{(x_n)}(f)=m((f(x_n))_{n\ge1})
+\]
+と置く．$u_{(x_n)}\in X^{**}$，$\|u_{(x_n)}\|\le\sup_n\|x_n\|$ である．反射性によって $M((x_n))=J_X^{-1}u_{(x_n)}$ と置ける．線形性，有界性，定数保存性とシフト不変性は $m$ の性質から従う．もし $M((x_n))$ が閉凸包に属さなければ分離定理によって $f(M((x_n)))>\sup_n f(x_n)$ となる $f$ が存在する．しかし正性と定数保存性により $m((f(x_n)))\le\sup_n f(x_n)$．矛盾である．(ii) から (iii) は定義による．(iii) から (i) は \GenronRef{K-003181} と \GenronRef{K-003183} の帰結である．
+\end{proof}
+% genron:end K-003184
+
+% genron:begin K-003185
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000794
+% genron:use K-000904
+\begin{defn}[Schauder基底と縮小性・有界完備性]
+実Banach空間 $X$ の列 $(e_k)$ が，各 $x\in X$ を一意に $x=\sum_{k=1}^\infty e_k^*(x)e_k$ とノルム収束表示し，各座標汎函数 $e_k^*$ が連続であるときSchauder基底と呼ぶ．$P_nx=\sum_{k=1}^n e_k^*(x)e_k$ と置く．$\|f-f\circ P_n\|\to0$ が全ての $f\in X^*$ について成立するとき基底は縮小的という．任意の実数列 $(a_k)$ に対して部分和 $\sum_{k=1}^n a_ke_k$ が有界ならば級数がノルム収束するとき基底は有界完備という．
+\end{defn}
+% genron:end K-003185
+
+% genron:begin K-003186
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003178
+% genron:use K-003184
+% genron:use K-003185
+% genron:use K-000909
+% genron:use K-000984
+% genron:use K-000986
+\begin{prop}[Jamesの基底定理（Banach極限による証明）]
+Schauder基底 $(e_k)$ を持つ実Banach空間が反射的であるための必要十分条件は，その基底が縮小的かつ有界完備であることである．
+\end{prop}
+\begin{proof}
+$P_nx\to x$ なので一様有界性の原理により $C=\sup_n\|P_n\|<+\infty$．$X$ が反射的なら \GenronRef{K-003184} の証明で構成した $M$ を使用する．縮小性が成立しないなら，ある $f\in X^*$，$\eta>0$ と増加する添字列 $(n_j)$ があり，$\|x_j\|\le1$，$f((I-P_{n_j})x_j)>\eta$ とできる（必要なら符号を変える）．$y_j=(I-P_{n_j})x_j$ は有界で各固定 $k$ に対し $e_k^*(y_j)$ は最終的に零である．$M((y_j))$ の全座標が零だから $M((y_j))=0$ であるが，正のスカラー平均を用いた構成により $f(M((y_j)))\ge\eta$ となり矛盾する．
+
+部分和 $s_n=\sum_{k\le n}a_ke_k$ が有界なら，$x=M((s_n))$ に対し各座標 $e_k^*(x)=a_k$ が成立する．Schauder基底の定義により $s_n\to x$．従って有界完備である．
+
+逆に縮小性と有界完備性を仮定する．$u=(x_j)\in\ell^\infty(X)$ に対して
+\[
+z_n=\sum_{k=1}^n m((e_k^*(x_j))_{j\ge1})e_k
+\]
+と置く．各 $f\in X^*$ に対し $f(z_n)=m((f(P_nx_j))_j)$ なので $\|z_n\|\le C\|u\|_\infty$．有界完備性から $z_n\to M(u)$ となる．縮小性により
+\[
+|f(z_n)-m((f(x_j))_j)|\le\|f\circ P_n-f\|\,\|u\|_\infty\to0
+\]
+である．従って $f(M(u))=m((f(x_j))_j)$．各座標又はこの評価式から $M$ は有界線形，定数保存，シフト不変であり，正性と分離定理から凸包条件を満たす．\GenronRef{K-003184} により $X$ は反射的である．
+
+ここで扱ったのはSchauder基底に関するJamesの定理であり，任意のBanach空間のノルム達成性に関する別のJamesの定理とは区別する．
+\end{proof}
+% genron:end K-003186
+
+参考文献．W. Chojnacki, Reflexivity and James' Theorem via Vector-valued Banach Limits, Results in Mathematics 81 (2026), article 198, DOI: 10.1007/s00025-026-02744-y．第2節の線形包条件からの部分列選択，第3節の基底に関する構成を参照した．弱部分列性から反射性への補足証明を加え，スカラー平均については正性を明示した．本稿は実数体の場合に限定し，複素数体への拡張は別途扱う．

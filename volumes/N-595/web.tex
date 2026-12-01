@@ -1,0 +1,216 @@
+% 研究論文に基づく統合理論初稿．未公開．独立査読未了．
+\section{質量転移原理によるDiophantus近似と測度論の統一}
+Diophantus近似においては，近似不等式を無限回満たす点の集合を考える．Lebesgue測度が零であっても，その集合のHausdorff次元は正となり得る．本稿ではHausdorff測度・容度の基礎，近似集合の上界，He (2025) の質量転移原理の具体的な適用までを扱う．同論文の一般主定理の証明は未完であり，引用する箇所は明示的な条件付き命題として記録する．
+
+% genron:begin K-003187
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000722
+% genron:use K-000775
+% genron:use K-000776
+\begin{defn}[Hausdorff容度・測度と次元]
+距離空間 $X$，$s>0$，$\delta\in(0,+\infty]$ に対し
+\[
+\mathcal H_\delta^s(A)=\inf\left\{\sum_j(\operatorname{diam} B_j)^s:
+A\subset\bigcup_j B_j,\ B_j\text{ は開球},\ \operatorname{diam}B_j\le\delta\right\}
+\]
+と定める．空集合は費用零で被覆できるとする．$\mathcal H_\infty^s$ をHausdorff $s$ 容度（content），$\mathcal H^s=\lim_{\delta\downarrow0}\mathcal H_\delta^s$ をHausdorff $s$ 測度と呼ぶ．$\dim_H A=\inf\{s>0:\mathcal H^s(A)=0\}$ とする（空な集合の下限は $+\infty$）．
+\end{defn}
+% genron:end K-003187
+
+% genron:begin K-003188
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003187
+% genron:use K-000775
+% genron:use K-000776
+\begin{prop}[Hausdorff測度の外測度性と臨界指数]
+$\mathcal H_\delta^s$ と $\mathcal H^s$ は外測度である．$t>s>0$ なら $\mathcal H_\delta^t(A)\le\delta^{t-s}\mathcal H_\delta^s(A)$（有限 $\delta$）であり，$\mathcal H^s(A)<+\infty$ なら $\mathcal H^t(A)=0$．また $\mathcal H_\infty^s(A)=0$ と $\mathcal H^s(A)=0$ は同値である．
+\end{prop}
+\begin{proof}
+前半の外測度性は被覆による外測度の構成による．$\mathcal H^s$ は $\delta\downarrow0$ における増加極限であり，各固定 $\delta$ で $\mathcal H_\delta^s(\bigcup_i A_i)\le\sum_i\mathcal H^s(A_i)$ となるので極限でも劣加法性が成立する．指数の比較は各被覆球の費用について $(\operatorname{diam}B)^t\le\delta^{t-s}(\operatorname{diam}B)^s$ を用いる．容度が零なら任意の $\delta>0$ と $\varepsilon>0$ に対して費用総和を $\min(\delta^s,\varepsilon)$ より小さくする被覆が存在し，全ての球の直径は $\delta$ 未満である．よって $\mathcal H_\delta^s(A)=0$．逆は単調性による．
+\end{proof}
+% genron:end K-003188
+
+% genron:begin K-003189
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003188
+% genron:use K-000777
+% genron:use K-000779
+\begin{prop}[Hausdorff測度のBorel可測性]
+$\operatorname{dist}(A,B)>0$ なら $\mathcal H^s(A\cup B)=\mathcal H^s(A)+\mathcal H^s(B)$ である．従って $\mathcal H^s$ の制限はBorel集合上の測度である．
+\end{prop}
+\begin{proof}
+$\delta<\operatorname{dist}(A,B)$ なら直径 $\delta$ 以下の球は両方と交わらないので，被覆費用はそれぞれの費用の和以上である．極限と劣加法性から第一の主張を得る．
+
+閉集合 $F$ のCarathéodory可測性を示す．任意の $E$ に対し $\mathcal H^s(E)=+\infty$ なら必要な不等式は自明なので，有限の場合を考える．$A=E\cap F$，$B_n=E\cap\{x:d(x,F)\ge1/n\}$ と置けば $\mathcal H^s(E)\ge\mathcal H^s(A)+\mathcal H^s(B_n)$．$D_k=E\cap\{1/(k+1)\le d(x,F)<1/k\}$ とする．距離函数は非拡大なので同じ偶奇の異なる $D_k$ は正距離で分離され，有限個の和の測度は各測度の和に等しい．従って $\sum_k\mathcal H^s(D_k)\le2\mathcal H^s(E)<+\infty$．$E\setminus F\subset B_n\cup\bigcup_{k\ge n}D_k$ より $\mathcal H^s(E\setminus F)=\lim_n\mathcal H^s(B_n)$．よって可測性の条件が成立する．$F=\varnothing$ の場合は自明である．閉集合はBorel加法族を生成するからCarathéodoryの定理で結論を得る．
+\end{proof}
+% genron:end K-003189
+
+% genron:begin K-003190
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003189
+% genron:use K-000749
+% genron:use K-001019
+% genron:use K-000821
+\begin{prop}[区間のHausdorff容度とLebesgue測度]
+$X=[0,1]$ を通常の距離で考える．$0<s\le1$ とし，$I\subset X$ を正長の区間とする．このとき $\mathcal H_\infty^s(I)=|I|^s$ であり，$s<1$ なら $\mathcal H^s(I)=+\infty$．また $\mathcal H^1$ は $X$ のBorel集合上でLebesgue測度と一致する．
+\end{prop}
+\begin{proof}
+球被覆の各球は相対開区間であり，Lebesgue測度はその直径に等しい．従って $\sum_j\operatorname{diam}B_j\ge|I|$．$0<s\le1$ のとき $(\sum_j a_j)^s\le\sum_j a_j^s$ ($a_j\ge0$) なので費用は $|I|^s$ 以上である．逆に $I$ を直径が $|I|$ に任意に近い相対開球で覆えば上界を得る．$\delta$ 制限付き被覆については $\sum_j(\operatorname{diam}B_j)^s\ge\delta^{s-1}|I|$ なので $s<1$ なら無限大となる．$s=1$ では区間を小さい相対開区間で覆い，重なり分の長さを任意に小さくできるので $\mathcal H^1(I)=|I|$．有限Borel測度の一致判定によりBorel集合全体で一致する．
+\end{proof}
+% genron:end K-003190
+
+% genron:begin K-003191
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003187
+% genron:use K-003188
+% genron:use K-000809
+\begin{prop}[limsup集合とHausdorff測度の上界]
+集合列 $(E_n)$ の上極限を $\limsup_n E_n=\bigcap_{N\ge1}\bigcup_{n\ge N}E_n$ とする．$E_n$ が開球で直径が零に収束し，$\sum_n(\operatorname{diam}E_n)^s<+\infty$ ならば $\mathcal H^s(\limsup_n E_n)=0$ である．開集合列の上極限は $G_\delta$ 集合（可算個の開集合の交叉）である．
+\end{prop}
+\begin{proof}
+任意の $\delta>0$ に対し十分大きい $N$ 以降の球は直径 $\delta$ 以下であり，その全体で上極限を覆う．費用の尾部和は零へ収束するので $\mathcal H_\delta^s(\limsup E_n)=0$．$\delta\downarrow0$ とする．$G_\delta$ 性は表示式から明らかである．
+\end{proof}
+% genron:end K-003191
+
+% genron:begin K-003192
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000706
+% genron:use K-000110
+\begin{prop}[有理数による二次近似]
+$x\in[0,1]$ ならば，無限個の正整数 $q$ に対し整数 $0\le p\le q$ が存在して $|x-p/q|<q^{-2}$ となる．
+\end{prop}
+\begin{proof}
+有理数ならその表示の分母の倍数を取る．無理数なら任意の正整数 $N$ について $0,x,\ldots,Nx$ の小数部分を $[0,1)$ の長さ $1/N$ の $N$ 個の半開区間に振り分ける．二つは同じ区間に属するから $1\le q\le N$ と整数 $p$ で $|qx-p|<1/N$．従って $|x-p/q|<1/(qN)\le1/q^2$．$x\in[0,1]$ なのでこの整数 $p$ は $0\le p\le q$ を満たす．もし分母が有限個しかなければ，それらの $q$ について $\min_{p\in\mathbb Z}|qx-p|$ は正であり，$N\to\infty$ に矛盾する．
+\end{proof}
+% genron:end K-003192
+
+% genron:begin K-003193
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003190
+% genron:use K-003191
+% genron:use K-000809
+\begin{prop}[有理数近似集合のHausdorff次元の上界]
+$v>2$ とし，
+\[
+W_v=\{x\in[0,1]: |x-p/q|<q^{-v}\text{ が無限個の正整数 }q\text{ についてある }p\in\mathbb Z\text{ で成立する}\}
+\]
+と置く．このとき $W_v$ は $G_\delta$ 集合であり，$\dim_H W_v\le 2/v$．特にLebesgue測度は零である．
+\end{prop}
+\begin{proof}
+分母 $q$ に対し $0\le p\le q$ の球 $E_{p,q}=B(p/q,q^{-v})$ を考える（$q\ge2$ とすれば範囲外の $p$ は条件を満たさない）．$W_v$ は $q$ の増加順で列挙したこれらの球の上極限である．$s>2/v$ なら
+\[
+\sum_{q\ge2}\sum_{p=0}^q(\operatorname{diam}E_{p,q})^s
+\le 2^s\sum_{q\ge2}(q+1)q^{-vs}<+\infty
+\]
+である．収束は指数 $1-vs<-1$ に対する級数の積分比較から従う．\GenronRef{K-003191} により $\mathcal H^s(W_v)=0$．特に $s=1$ でも零であり \GenronRef{K-003190} でLebesgue測度零を得る．
+\end{proof}
+% genron:end K-003193
+
+% genron:begin K-003194
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003187
+% genron:use K-003190
+\begin{defn}[一様な局所Hausdorff容度条件]
+$0<s\le1$ とし $X=[0,1]$ とする．$G_\delta$ 集合 $A\subset X$ がある定数 $c>0$ に対し全ての正半径の相対開球 $B\subset X$ について
+\[
+\mathcal H_\infty^s(A\cap B)\ge c\,\mathcal H_\infty^s(B)
+\]
+を満たすとき $A\in\mathcal G^s(X)$ と記す．この定義における定数は全ての球に共通とする．
+\end{defn}
+% genron:end K-003194
+
+% genron:begin K-003195
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003188
+% genron:use K-003190
+% genron:use K-003194
+\begin{prop}[局所容度条件から得られる次元下界]
+$A\in\mathcal G^s([0,1])$ なら任意の空でない相対開区間 $I$ について $\dim_H(A\cap I)\ge s$ である．
+\end{prop}
+\begin{proof}
+$I$ の中に正長の相対開球 $B$ を取る．定義と \GenronRef{K-003190} から $\mathcal H^s(A\cap I)\ge\mathcal H_\infty^s(A\cap B)\ge c|B|^s>0$．\GenronRef{K-003188} の指数比較によって $s$ 未満の指数で測度が零となることはない．よって次元下界を得る．ここで局所容度条件の可算交叉保存や $\mathcal H^s(A)=\mathcal H^s(X)$ はまだ証明していない．
+\end{proof}
+% genron:end K-003195
+
+% genron:begin K-003196
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003190
+% genron:use K-003192
+% genron:use K-003193
+% genron:use K-003194
+% genron:use K-003195
+\begin{prop}[質量転移原理を仮定した有理数近似集合の次元の決定]
+次の二つの命題を追加仮定とする．（A）$0<s\le1$，相対開球列 $(B_n)$ の半径が零に収束し，$\mathcal H^1(\limsup B_n)=\mathcal H^1(X)$，開集合 $E_n\subset B_n$ について $\mathcal H_\infty^s(E_n)\ge c\mathcal H^1(B_n)$ が共通の $c>0$ で成立すれば $\limsup E_n\in\mathcal G^s(X)$．（B）$\mathcal G^s(X)$ は可算交叉で閉じ，各 $A\in\mathcal G^s(X)$ は $\mathcal H^s(A)=\mathcal H^s(X)$ を満たす．ここで $X=[0,1]$ である．この二仮定の下で，$v>2$ なら $W_v\in\mathcal G^{2/v}(X)$，$\dim_H W_v=2/v$，$\mathcal H^{2/v}(W_v)=+\infty$ となる．
+\end{prop}
+\begin{proof}
+$s=2/v$ とし，$B_{p,q}=B(p/q,q^{-2})$，$E_{p,q}=B(p/q,q^{-v})$ とする．\GenronRef{K-003192} から大きい球の上極限は $X$ である．各 $E_{p,q}$ の長さは少なくとも $q^{-v}$，$B_{p,q}$ の長さは高々 $2q^{-2}$ なので
+\[
+\mathcal H_\infty^s(E_{p,q})=|E_{p,q}|^s\ge q^{-2}\ge\tfrac12\mathcal H^1(B_{p,q}).
+\]
+仮定（A）から $W_v\in\mathcal G^s(X)$，\GenronRef{K-003195} により次元下界，\GenronRef{K-003193} により上界を得る．仮定（B）と \GenronRef{K-003190} により $\mathcal H^s(W_v)=\mathcal H^s(X)=+\infty$．
+
+同じ仮定（B）は独立な近似条件から得た集合の可算交叉についても次元下界を保存する．ただし（A），（B）はHeの論文の主定理（Theorem 2.5，2.4）の一次元・冪函数の場合を外部仮定として用いており，本稿で証明した結果としては扱わない．
+\end{proof}
+% genron:end K-003196
+
+参考文献．Y. He, A unified approach to mass transference principle and large intersection property, Advances in Mathematics (2025), DOI: 10.1016/j.aim.2025.110267, arXiv:2402.00513v3（2025年4月13日）．第2節のDefinitions 2.1--2.3及びTheorems 2.4--2.5を参照した．本稿で証明したのは測度論的準備と上界，外部定理を仮定した下界の導出である．論文の第3--5節に基づく容度の可算交叉保存及び質量転移そのものの証明，Ahlfors正則空間への拡張は未了であり，本稿を完成稿として扱わない．

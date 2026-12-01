@@ -96982,6 +96982,593 @@
       "status": "draft",
       "source": "volumes/N-579/web.tex",
       "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003177",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "第二双対への標準埋込みと反射性",
+      "statement": "実Banach空間 $X$ の連続双対を $X^*$，その双対を $X^{**}$ とする．$J_X:X\\to X^{**}$ を $J_X(x)(f)=f(x)$ で定めると，$J_X$ は線形等長埋込みである．$J_X$ が全射であるとき $X$ は反射的であるという．",
+      "assumptions": [],
+      "position": [
+        594,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000794",
+        "K-000904",
+        "K-000984"
+      ],
+      "status": "draft",
+      "source": "volumes/N-594/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003178",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正のスカラー値Banach極限",
+      "statement": "$\\ell^\\infty$ を有界実数列全体の上限ノルム空間とする．左シフト $S(a)_n=a_{n+1}$ に対し，正線形汎函数 $m:\\ell^\\infty\\to\\mathbb R$ で\n\\[\nm(\\mathbf1)=1,\\qquad m(Sa)=m(a),\\qquad \\|m\\|=1\n\\]\nを満たすものが存在する．このような $m$ を正のBanach極限と呼ぶ．通常の収束列では $m(a)=\\lim_n a_n$ である．",
+      "assumptions": [],
+      "position": [
+        594,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000956",
+        "K-000980",
+        "K-000982"
+      ],
+      "status": "draft",
+      "source": "volumes/N-594/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003179",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "ベクトル値Banach極限と線形包条件",
+      "statement": "$\\ell^\\infty(X)$ を有界 $X$ 値列の上限ノルム空間とする．有界線形写像 $M:\\ell^\\infty(X)\\to X$ が $M((x,x,\\ldots))=x$，$M(Su)=M(u)$ を満たすとき $X$ 値Banach極限と呼ぶ．更に全ての $u=(x_n)$ について\n\\[\nM(u)\\in\\overline{\\operatorname{span}}\\{x_n:n\\ge1\\}\n\\]\nとなるとき線形包条件を満たすという．閉凸包に属するという条件を凸包条件と呼ぶ．凸包条件は線形包条件を含意する．",
+      "assumptions": [],
+      "position": [
+        594,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000794",
+        "K-000852",
+        "K-000904"
+      ],
+      "status": "draft",
+      "source": "volumes/N-594/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003180",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "ベクトル値Banach極限と収束するスカラー評価",
+      "statement": "任意の $X$ 値Banach極限 $M$ はノルム収束列に対して通常の極限と一致する．更に $M$ が線形包条件を満たすなら，$f\\in X^*$ と $u=(x_n)\\in\\ell^\\infty(X)$ に対し $f(x_n)\\to c$ のとき $f(M(u))=c$ である．",
+      "assumptions": [],
+      "position": [
+        594,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003179"
+      ],
+      "status": "draft",
+      "source": "volumes/N-594/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003181",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "線形包条件による弱収束部分列の存在",
+      "statement": "線形包条件を満たす $X$ 値Banach極限が存在するとする．このとき $X$ の任意の有界列は弱収束部分列を持つ．",
+      "assumptions": [],
+      "position": [
+        594,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003180",
+        "K-000984",
+        "K-000768",
+        "K-001022"
+      ],
+      "status": "draft",
+      "source": "volumes/N-594/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003182",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "第二双対の有限個の評価の近似",
+      "statement": "$u\\in X^{**}$，$\\|u\\|\\le1$，$f_1,\\ldots,f_m\\in X^*$ とする．任意の $\\varepsilon>0$ に対し $\\|x\\|\\le1$ かつ全ての $j$ で $|f_j(x)-u(f_j)|<\\varepsilon$ となる $x\\in X$ が存在する．",
+      "assumptions": [],
+      "position": [
+        594,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003177",
+        "K-000986"
+      ],
+      "status": "draft",
+      "source": "volumes/N-594/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003183",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有界列の弱部分列性から反射性",
+      "statement": "実Banach空間 $X$ の任意の有界列が弱収束部分列を持つならば $X$ は反射的である．",
+      "assumptions": [],
+      "position": [
+        594,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003177",
+        "K-003182",
+        "K-000984",
+        "K-001024"
+      ],
+      "status": "draft",
+      "source": "volumes/N-594/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003184",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Banach極限による反射性の特徴づけ",
+      "statement": "実Banach空間 $X$ について次は同値である．(i) $X$ は反射的である．(ii) 凸包条件を満たす $X$ 値Banach極限が存在する．(iii) 線形包条件を満たす $X$ 値Banach極限が存在する．",
+      "assumptions": [],
+      "position": [
+        594,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003177",
+        "K-003178",
+        "K-003179",
+        "K-003181",
+        "K-003183",
+        "K-000986"
+      ],
+      "status": "draft",
+      "source": "volumes/N-594/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003185",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Schauder基底と縮小性・有界完備性",
+      "statement": "実Banach空間 $X$ の列 $(e_k)$ が，各 $x\\in X$ を一意に $x=\\sum_{k=1}^\\infty e_k^*(x)e_k$ とノルム収束表示し，各座標汎函数 $e_k^*$ が連続であるときSchauder基底と呼ぶ．$P_nx=\\sum_{k=1}^n e_k^*(x)e_k$ と置く．$\\|f-f\\circ P_n\\|\\to0$ が全ての $f\\in X^*$ について成立するとき基底は縮小的という．任意の実数列 $(a_k)$ に対して部分和 $\\sum_{k=1}^n a_ke_k$ が有界ならば級数がノルム収束するとき基底は有界完備という．",
+      "assumptions": [],
+      "position": [
+        594,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000794",
+        "K-000904"
+      ],
+      "status": "draft",
+      "source": "volumes/N-594/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003186",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Jamesの基底定理（Banach極限による証明）",
+      "statement": "Schauder基底 $(e_k)$ を持つ実Banach空間が反射的であるための必要十分条件は，その基底が縮小的かつ有界完備であることである．",
+      "assumptions": [],
+      "position": [
+        594,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003178",
+        "K-003184",
+        "K-003185",
+        "K-000909",
+        "K-000984",
+        "K-000986"
+      ],
+      "status": "draft",
+      "source": "volumes/N-594/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003187",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Hausdorff容度・測度と次元",
+      "statement": "距離空間 $X$，$s>0$，$\\delta\\in(0,+\\infty]$ に対し\n\\[\n\\mathcal H_\\delta^s(A)=\\inf\\left\\{\\sum_j(\\operatorname{diam} B_j)^s:\nA\\subset\\bigcup_j B_j,\\ B_j\\text{ は開球},\\ \\operatorname{diam}B_j\\le\\delta\\right\\}\n\\]\nと定める．空集合は費用零で被覆できるとする．$\\mathcal H_\\infty^s$ をHausdorff $s$ 容度（content），$\\mathcal H^s=\\lim_{\\delta\\downarrow0}\\mathcal H_\\delta^s$ をHausdorff $s$ 測度と呼ぶ．$\\dim_H A=\\inf\\{s>0:\\mathcal H^s(A)=0\\}$ とする（空な集合の下限は $+\\infty$）．",
+      "assumptions": [],
+      "position": [
+        595,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000722",
+        "K-000775",
+        "K-000776"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003188",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hausdorff測度の外測度性と臨界指数",
+      "statement": "$\\mathcal H_\\delta^s$ と $\\mathcal H^s$ は外測度である．$t>s>0$ なら $\\mathcal H_\\delta^t(A)\\le\\delta^{t-s}\\mathcal H_\\delta^s(A)$（有限 $\\delta$）であり，$\\mathcal H^s(A)<+\\infty$ なら $\\mathcal H^t(A)=0$．また $\\mathcal H_\\infty^s(A)=0$ と $\\mathcal H^s(A)=0$ は同値である．",
+      "assumptions": [],
+      "position": [
+        595,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003187",
+        "K-000775",
+        "K-000776"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003189",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hausdorff測度のBorel可測性",
+      "statement": "$\\operatorname{dist}(A,B)>0$ なら $\\mathcal H^s(A\\cup B)=\\mathcal H^s(A)+\\mathcal H^s(B)$ である．従って $\\mathcal H^s$ の制限はBorel集合上の測度である．",
+      "assumptions": [],
+      "position": [
+        595,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003188",
+        "K-000777",
+        "K-000779"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003190",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "区間のHausdorff容度とLebesgue測度",
+      "statement": "$X=[0,1]$ を通常の距離で考える．$0<s\\le1$ とし，$I\\subset X$ を正長の区間とする．このとき $\\mathcal H_\\infty^s(I)=|I|^s$ であり，$s<1$ なら $\\mathcal H^s(I)=+\\infty$．また $\\mathcal H^1$ は $X$ のBorel集合上でLebesgue測度と一致する．",
+      "assumptions": [],
+      "position": [
+        595,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003189",
+        "K-000749",
+        "K-001019",
+        "K-000821"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003191",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "limsup集合とHausdorff測度の上界",
+      "statement": "集合列 $(E_n)$ の上極限を $\\limsup_n E_n=\\bigcap_{N\\ge1}\\bigcup_{n\\ge N}E_n$ とする．$E_n$ が開球で直径が零に収束し，$\\sum_n(\\operatorname{diam}E_n)^s<+\\infty$ ならば $\\mathcal H^s(\\limsup_n E_n)=0$ である．開集合列の上極限は $G_\\delta$ 集合（可算個の開集合の交叉）である．",
+      "assumptions": [],
+      "position": [
+        595,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003187",
+        "K-003188",
+        "K-000809"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003192",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有理数による二次近似",
+      "statement": "$x\\in[0,1]$ ならば，無限個の正整数 $q$ に対し整数 $0\\le p\\le q$ が存在して $|x-p/q|<q^{-2}$ となる．",
+      "assumptions": [],
+      "position": [
+        595,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000706",
+        "K-000110"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003193",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有理数近似集合のHausdorff次元の上界",
+      "statement": "$v>2$ とし，\n\\[\nW_v=\\{x\\in[0,1]: |x-p/q|<q^{-v}\\text{ が無限個の正整数 }q\\text{ についてある }p\\in\\mathbb Z\\text{ で成立する}\\}\n\\]\nと置く．このとき $W_v$ は $G_\\delta$ 集合であり，$\\dim_H W_v\\le 2/v$．特にLebesgue測度は零である．",
+      "assumptions": [],
+      "position": [
+        595,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003190",
+        "K-003191",
+        "K-000809"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003194",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "一様な局所Hausdorff容度条件",
+      "statement": "$0<s\\le1$ とし $X=[0,1]$ とする．$G_\\delta$ 集合 $A\\subset X$ がある定数 $c>0$ に対し全ての正半径の相対開球 $B\\subset X$ について\n\\[\n\\mathcal H_\\infty^s(A\\cap B)\\ge c\\,\\mathcal H_\\infty^s(B)\n\\]\nを満たすとき $A\\in\\mathcal G^s(X)$ と記す．この定義における定数は全ての球に共通とする．",
+      "assumptions": [],
+      "position": [
+        595,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003187",
+        "K-003190"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003195",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "局所容度条件から得られる次元下界",
+      "statement": "$A\\in\\mathcal G^s([0,1])$ なら任意の空でない相対開区間 $I$ について $\\dim_H(A\\cap I)\\ge s$ である．",
+      "assumptions": [],
+      "position": [
+        595,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003188",
+        "K-003190",
+        "K-003194"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003196",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "質量転移原理を仮定した有理数近似集合の次元の決定",
+      "statement": "次の二つの命題を追加仮定とする．（A）$0<s\\le1$，相対開球列 $(B_n)$ の半径が零に収束し，$\\mathcal H^1(\\limsup B_n)=\\mathcal H^1(X)$，開集合 $E_n\\subset B_n$ について $\\mathcal H_\\infty^s(E_n)\\ge c\\mathcal H^1(B_n)$ が共通の $c>0$ で成立すれば $\\limsup E_n\\in\\mathcal G^s(X)$．（B）$\\mathcal G^s(X)$ は可算交叉で閉じ，各 $A\\in\\mathcal G^s(X)$ は $\\mathcal H^s(A)=\\mathcal H^s(X)$ を満たす．ここで $X=[0,1]$ である．この二仮定の下で，$v>2$ なら $W_v\\in\\mathcal G^{2/v}(X)$，$\\dim_H W_v=2/v$，$\\mathcal H^{2/v}(W_v)=+\\infty$ となる．",
+      "assumptions": [
+        "He (2025), Theorems 2.4 and 2.5 の一次元・冪函数の場合を外部仮定（A），（B）として採用．未収録・未証明．"
+      ],
+      "position": [
+        595,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003190",
+        "K-003192",
+        "K-003193",
+        "K-003194",
+        "K-003195"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
     }
   ],
   "notes": [
@@ -108060,13 +108647,17 @@
       "number": 594,
       "title": "ベクトル値Banach極限と回帰性の特徴づけ",
       "area": "統合理論",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         146,
         154,
         176,
         179,
-        180
+        180,
+        1,
+        23,
+        174,
+        22
       ],
       "goals": [
         "古典的Banach極限と平行移動不変性",
@@ -108077,21 +108668,27 @@
       "treatise": "T-63",
       "display_index": 26,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification"
     },
     {
       "number": 595,
       "title": "質量転移原理によるDiophantus近似と測度論の統一",
       "area": "統合理論",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         81,
         162,
         164,
         165,
         168,
-        29
+        29,
+        1,
+        13,
+        161,
+        163,
+        144,
+        5
       ],
       "goals": [
         "Hausdorff測度・次元・content",
@@ -108103,7 +108700,7 @@
       "treatise": "T-63",
       "display_index": 27,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification"
     },
     {
