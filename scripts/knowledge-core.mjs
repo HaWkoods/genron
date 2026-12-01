@@ -309,11 +309,11 @@ function planMarkdown(ledger,published=[]){
   const ids=n=>n.depends_on.map(d=>"["+noteDisplayNumber(ledger,d)+"](#n-"+d+")").join(", ")||"なし";
   const count=ns=>ns.filter(n=>n.status==="verified").length+"/"+ns.length;
   const all=ledger.notes.filter(n=>n.status!=="retired"),byNumber=new Map(all.map(n=>[n.number,n]));
-  const ready=all.filter(n=>n.status==="planned"&&n.depends_on.every(d=>byNumber.get(d)?.status==="verified")).sort((a,b)=>depth.get("N-"+a.number)-depth.get("N-"+b.number)||a.number-b.number);
-  const lines=["# 数学原論：総目次","","部・篇は分類階層、ノートと知識の依存関係は別個のDAGである。表示番号は部.篇.篇内ノート番号。恒久ID（N-ID・K-ID）は内部で維持する。番号の大小は論理順を意味しない。予定は暫定であり、実際の依存は原稿と知識台帳で検証する。","", "**全"+ledger.parts.length+"部・"+ledger.treatises.length+"篇・"+all.length+"ノート（完成 "+count(all)+"）**","","[電子閲覧室](https://hawkoods.github.io/genron/) · [定義・命題一覧（PDF）](statements.pdf) · [テキスト版](statements.md)","","## 現在着手可能なノート","","| ノート番号 | ノート | 層 | 直接前提 |","|---|---|---:|---|"];
+  const ready=all.filter(n=>n.status==="planned"&&n.depends_on.every(d=>["verified","draft"].includes(byNumber.get(d)?.status))).sort((a,b)=>depth.get("N-"+a.number)-depth.get("N-"+b.number)||a.number-b.number);
+  const lines=["# 数学原論：総目次","","部・篇は分類階層、ノートと知識の依存関係は別個のDAGである。表示番号は部.篇.篇内ノート番号。恒久ID（N-ID・K-ID）は内部で維持する。番号の大小は論理順を意味しない。予定は暫定であり、実際の依存は原稿と知識台帳で検証する。","", "**全"+ledger.parts.length+"部・"+ledger.treatises.length+"篇・"+all.length+"ノート（検証済み "+count(all)+"，執筆済み "+all.filter(n=>n.status!=="planned").length+"，未執筆 "+all.filter(n=>n.status==="planned").length+"）**","","[電子閲覧室](https://hawkoods.github.io/genron/) · [演習問題](https://hawkoods.github.io/genron/?note=problems) · [テキスト版定義・命題一覧](statements.md)","","## 現在着手可能なノート","","草稿の前提利用を許容する現行制作方針に従う．","","| ノート番号 | ノート | 層 | 直接前提 |","|---|---|---:|---|"];
   for(const n of ready)lines.push("| ["+noteDisplayNumber(ledger,n.number)+"](#n-"+n.number+") | "+esc(n.title)+" | "+depth.get("N-"+n.number)+" | "+ids(n)+" |");
   if(!ready.length)lines.push("| — | なし | — | — |");
-  lines.push("","## 部別の構成","","| 部 | 篇数 | 完成 / 計画総数 |","|---|---:|---:|");
+  lines.push("","## 部別の構成","","| 部 | 篇数 | 検証済み / 計画総数 |","|---|---:|---:|");
   for(const p of ledger.parts){const ts=ledger.treatises.filter(t=>t.part===p.id),ns=all.filter(n=>ts.some(t=>t.id===n.treatise));lines.push("| ["+p.id+" "+esc(p.title)+"](#"+p.id.toLowerCase()+") | "+ts.length+" | "+count(ns)+" |")}
   for(const p of ledger.parts){
    const ts=ledger.treatises.filter(t=>t.part===p.id),ns=all.filter(n=>ts.some(t=>t.id===n.treatise));
@@ -325,7 +325,7 @@ function planMarkdown(ledger,published=[]){
     lines.push("","</details>","");
    }
   }
-  lines.push("## 依存関係の確認","","全ノートの計画DAGは \`node scripts/knowledge.mjs graph plan\`（JSON）、\`graph plan --mermaid\`（Mermaid）で生成できる。巨大な全体図は総目次には埋め込まない。個別の前提は \`prerequisites N-番号\` で取得する。","");
+  lines.push("## 依存関係の確認","","全ノートの計画DAGは \`node scripts/knowledge.mjs graph plan\`（JSON）、\`graph plan --mermaid\`（Mermaid）で生成できる。個別の前提は \`prerequisites N-番号\` で取得する。","");
   return lines.join("\n")
  }
  const table=["| ID | 層 | ノート | 分野 | 状態 | 直接前提 | 到達目標 |","|---|---:|---|---|---|---|---|",...ledger.notes.map(n=>"| N-"+n.number+" | "+depth.get("N-"+n.number)+" | "+noteTitle(n)+" | "+n.area+" | "+n.status+" | "+(n.depends_on.map(d=>"N-"+d).join(", ")||"なし")+" | "+n.goals.join("；")+" |")];
