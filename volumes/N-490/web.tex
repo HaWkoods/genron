@@ -1,0 +1,133 @@
+% 2026-12-01 未公開初稿．nLab, monoidal category / closed monoidal category の検索記述と既出のテンソル積・随伴を照合．一般の定義及び加群の論証を独立に記述．
+\section{モノイド圏と閉構造}
+
+% genron:begin K-002840
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000241
+% genron:use K-000245
+% genron:use K-000279
+\begin{defn}[モノイド圏]
+局所小圏 $\mathcal C$，二変数函手 $\otimes:\mathcal C\times\mathcal C\to\mathcal C$，対象 $I$，自然同型
+\[
+a_{X,Y,Z}:(X\otimes Y)\otimes Z\to X\otimes(Y\otimes Z),\quad
+l_X:I\otimes X\to X,\quad r_X:X\otimes I\to X
+\]
+が次の二式を満たすときモノイド圏という．
+\[
+a_{W,X,Y\otimes Z}a_{W\otimes X,Y,Z}
+=(1_W\otimes a_{X,Y,Z})a_{W,X\otimes Y,Z}(a_{W,X,Y}\otimes1_Z),
+\]
+\[
+(1_X\otimes l_Y)a_{X,I,Y}=r_X\otimes1_Y.
+\]
+前者を五角形条件，後者を三角形条件という．
+\end{defn}
+% genron:end K-002840
+
+% genron:begin K-002841
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002840
+\begin{defn}[対称モノイド圏]
+モノイド圏に自然同型 $c_{X,Y}:X\otimes Y\to Y\otimes X$ が与えられ，
+\[
+c_{Y,X}c_{X,Y}=1,\qquad
+a_{Y,Z,X}c_{X,Y\otimes Z}a_{X,Y,Z}
+=(1_Y\otimes c_{X,Z})a_{Y,X,Z}(c_{X,Y}\otimes1_Z)
+\]
+及びその逆向きの六角形条件を満たすとき対称モノイド圏という．逆向きの条件は前の六角形条件を逆射にして対象の順序を置換することで得られる．単位との整合条件 $l_Xc_{X,I}=r_X$ も要求する．
+\end{defn}
+% genron:end K-002841
+
+% genron:begin K-002842
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002841
+% genron:use K-000520
+\begin{defn}[閉モノイド圏と内部Hom]
+対称モノイド圏 $\mathcal C$ において各 $X$ に対し函手 $-\otimes X$ が右随伴 $[X,-]$ を持つとき対称閉モノイド圏という．対象 $[X,Y]$ を内部Homと呼ぶ．すなわち自然な全単射
+\[
+\operatorname{Hom}(Z\otimes X,Y)\simeq\operatorname{Hom}(Z,[X,Y])
+\]
+がある．
+\end{defn}
+% genron:end K-002842
+
+% genron:begin K-002843
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002841
+% genron:use K-001226
+% genron:use K-001227
+% genron:use K-001229
+% genron:use K-001230
+% genron:use K-001231
+% genron:use K-000338
+\begin{example}[加群の対称モノイド圏]
+単位元を持つ可換環 $R$ 上の加群の圏は $\otimes_R$，単位対象 $R$ によって対称モノイド圏となる．
+\end{example}
+\begin{proof}
+結合同型は $(x\otimes y)\otimes z\mapsto x\otimes(y\otimes z)$ により定まる．実際，テンソル積の普遍性を二度用いれば両辺への準同型は三重線形写像に対応するので，この対応及び逆対応が存在する．単位同型は $r\otimes x\mapsto rx$ 及び $x\otimes r\mapsto rx$，交換同型は $x\otimes y\mapsto y\otimes x$ である．自然性は純テンソルにおいて確認できる．五角形の両経路は四つの純テンソルを同じ括弧付けに移す．三角形の両経路は $(x\otimes r)\otimes y$ を $rx\otimes y=x\otimes ry$ に移す．六角形の両経路は同じ順列を与え，二度の交換は恒等である．純テンソルは加群を生成するため，これらの等式は全体で成立する．
+\end{proof}
+% genron:end K-002843
+
+% genron:begin K-002844
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002842
+% genron:use K-002843
+% genron:use K-001225
+% genron:use K-001226
+% genron:use K-000338
+\begin{prop}[テンソル積と内部Homの随伴]
+可換環 $R$ 上の加群の圏は対称閉モノイド圏であり，内部Homは点ごとの加法とスカラー倍を入れた $\operatorname{Hom}_R(M,N)$ である．
+\end{prop}
+\begin{proof}
+$u:L\otimes_R M\to N$ に対し $\widehat u(l)(m)=u(l\otimes m)$ と定める．双線形性により $\widehat u$ は加群準同型である．逆に $v:L\to\operatorname{Hom}_R(M,N)$ に対し $(l,m)\mapsto v(l)(m)$ は双線形であり，テンソル積の普遍性によって $\check v:L\otimes_R M\to N$ を得る．純テンソル上及び各 $l,m$ で値を比較すると両対応は互いに逆である．各変数の準同型について前合成又は後合成を行えば対応が可換となるから自然性も成立する．
+\end{proof}
+% genron:end K-002844
+
+% genron:begin K-002845
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002842
+% genron:use K-000520
+% genron:use K-000521
+\begin{prop}[内部Homの評価と転置]
+対称閉モノイド圏において $\operatorname{ev}_{X,Y}:[X,Y]\otimes X\to Y$ が存在して，任意の $f:Z\otimes X\to Y$ は一意の $\widehat f:Z\to[X,Y]$ により $f=\operatorname{ev}_{X,Y}(\widehat f\otimes1_X)$ と表される．また $\operatorname{Hom}(I,[X,Y])\simeq\operatorname{Hom}(X,Y)$ である．
+\end{prop}
+\begin{proof}
+評価射を $1_{[X,Y]}$ の随伴による逆像とする．随伴の $Z$ に関する自然性から等式及び一意性を得る．最後の主張は $Z=I$ として左単位同型を合成することで従う．
+\end{proof}
+% genron:end K-002845
