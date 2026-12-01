@@ -1,0 +1,134 @@
+% 2026-12-01 未公開初稿．Diestel, Graph Theory, 5th ed., Ch.9 §§9.1–9.2 の目次を確認．Turán及びRamseyの以下の証明は独立に記述．
+\section{極値グラフとRamsey数}
+
+% genron:begin K-002885
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001337
+% genron:use K-000110
+\begin{defn}[クリークと極値数]
+有限単純グラフ $G$ の頂点の部分集合で，相異なる二点が全て隣接するものをクリークという．相異なる二点が全て非隣接であるものを独立集合という．$K_s$ を $s$ 頂点の完全グラフとし，$\operatorname{ex}(n,K_s)$ を $K_s$ を部分グラフとして含まない $n$ 頂点グラフの最大辺数とする．
+\end{defn}
+% genron:end K-002885
+
+% genron:begin K-002886
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001337
+% genron:use K-000110
+\begin{defn}[Turánグラフ]
+$n\geq0$，$r\geq1$ とする．$n$ 頂点を大きさの差が高々 $1$ である $r$ 個の部分に分け，同じ部分には辺を置かず異なる部分の二点間には全て辺を置く．このグラフを $T_r(n)$ と記す．空の部分も許す．$n=qr+s$（$0\leq s<r$）ならその辺数は
+\[
+t_r(n)=\frac{n^2-(r-s)q^2-s(q+1)^2}{2}
+\]
+である．
+\end{defn}
+% genron:end K-002886
+
+% genron:begin K-002887
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002885
+% genron:use K-002886
+% genron:use K-000100
+% genron:use K-001206
+\begin{prop}[Turánの定理]
+$n\geq0$，$r\geq1$ に対し $\operatorname{ex}(n,K_{r+1})=t_r(n)$ である．特に $K_{r+1}$ を含まない有限単純グラフの辺数は $(1-1/r)n^2/2$ 以下である．
+\end{prop}
+\begin{proof}
+完全多部グラフの辺数は部分の大きさ $a_i$ を用いて $(n^2-\sum_i a_i^2)/2$ となる．$a_i\geq a_j+2$ なら大きい部分から小さい部分へ一点を移すと平方和が $2(a_i-a_j-1)$ だけ減る．従って均等分割が最大辺数を与える．
+
+任意の $K_{r+1}$ を含まないグラフについて $r,n$ による帰納法を行う．$r=1$ では辺がなく，$n<r$ では完全グラフが上限を達成する．$n\geq r\geq2$ とする．$K_r$ がなければ $r-1$ に対する結果により $t_{r-1}(n)\leq t_r(n)$ である（空の部分を追加して比較する）．$r$ 頂点のクリーク $Q$ があれば外部の各頂点は $Q$ の高々 $r-1$ 頂点に隣接する．従って
+\[
+|E(G)|\leq t_r(n-r)+(r-1)(n-r)+\binom r2=t_r(n).
+\]
+最後の等式は $T_r(n)$ の各部分から一点ずつ除くことによって得る．$T_r(n)$ 自身には $K_{r+1}$ がないから上限は達成される．また $r\sum a_i^2-n^2=\sum_{i<j}(a_i-a_j)^2\geq0$ から第二の評価が従う．
+\end{proof}
+% genron:end K-002887
+
+% genron:begin K-002888
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002885
+\begin{defn}[Ramsey数]
+正整数 $a,b$ に対し，全ての $N$ 頂点単純グラフが $a$ 頂点のクリーク又は $b$ 頂点の独立集合を持つような最小の正整数 $N$ を，存在する場合 $R(a,b)$ と書く．これは完全グラフの辺の二色塗り分けに対する同色クリークの存在問題に等しい．
+\end{defn}
+% genron:end K-002888
+
+% genron:begin K-002889
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002888
+% genron:use K-000104
+% genron:use K-001206
+\begin{prop}[有限Ramseyの定理（二色・辺）]
+全ての正整数 $a,b$ について $R(a,b)$ は存在し，$R(1,b)=R(a,1)=1$ 及び
+\[
+R(a,b)\leq R(a-1,b)+R(a,b-1)\leq\binom{a+b-2}{a-1}\quad(a,b\geq2)
+\]
+を満たす．
+\end{prop}
+\begin{proof}
+$a+b$ に関する帰納法を用いる．境界の場合は一点を取ればよい．$m=R(a-1,b)$，$l=R(a,b-1)$ とし $m+l$ 頂点のグラフで一点 $v$ を固定する．残りの $m+l-1$ 点は隣接点と非隣接点に分かれる．隣接点が $m$ 以上ならその誘導グラフは $(a-1)$ クリーク又は $b$ 独立集合を持つ．前者に $v$ を加えれば $a$ クリークとなる．さもなければ非隣接点が $l$ 以上あり，$a$ クリーク又は $(b-1)$ 独立集合を得る．後者に $v$ を加えればよい．これで存在と第一の不等式が従う．第二の不等式は二項係数のPascalの関係式に従って帰納的に得られる．
+\end{proof}
+% genron:end K-002889
+
+% genron:begin K-002890
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002889
+\begin{example}[Ramsey数R(3,3)]
+$R(3,3)=6$ である．
+\end{example}
+\begin{proof}
+前命題より $R(3,3)\leq6$ である．一方，五角形の辺からなる五頂点グラフは三角形を持たず，補グラフも五角形であるから三点独立集合を持たない．従って $R(3,3)>5$ である．
+\end{proof}
+% genron:end K-002890
+
+% genron:begin K-002891
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002889
+% genron:use K-000100
+\begin{prop}[有限多色Ramseyの定理（辺）]
+正整数 $c,s$ に対し，十分大きな有限完全グラフの辺を $c$ 色で彩色すれば $s$ 頂点の単色完全グラフが存在する．
+\end{prop}
+\begin{proof}
+$c$ について帰納する．$c=1$ では自明である．$c-1$ 色の場合に必要な頂点数を $M$ とする．二色の定理を第一色と残り全色の合併に適用すると，$R(s,M)$ 頂点において第一色の $s$ クリーク又は他の色だけからなる $M$ クリークが得られる．後者に帰納法を適用する．
+\end{proof}
+% genron:end K-002891

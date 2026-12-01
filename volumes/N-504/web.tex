@@ -1,0 +1,159 @@
+% 2026-12-01 未公開初稿．M. Aigner, A Course in Enumeration, §5.2（局所有限半順序集合の定義と導入を確認）．環係数で独立に論証．
+\section{局所有限半順序集合上の反転}
+
+% genron:begin K-002878
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000068
+% genron:use K-000110
+% genron:use K-000249
+\begin{defn}[局所有限半順序集合と入射代数]
+半順序集合 $P$ は各閉区間 $[x,y]=\{z\mid x\leq z\leq y\}$ が有限であるとき局所有限という．単位元を持つ可換環 $R$ に対し，順序対 $(x,y)$（$x\leq y$）上の $R$ 値函数全体を $I(P,R)$ とし，点ごとの加法と畳込み
+\[
+(f*g)(x,y)=\sum_{x\leq z\leq y}f(x,z)g(z,y)
+\]
+を入れる．
+\end{defn}
+% genron:end K-002878
+
+% genron:begin K-002879
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002878
+\begin{prop}[入射代数の単位元と結合律]
+$I(P,R)$ は単位的な $R$ 代数である．単位元は $\delta(x,y)=1$（$x=y$），$\delta(x,y)=0$（$x<y$）である．
+\end{prop}
+\begin{proof}
+加法・スカラー倍・分配律は各点での環演算から従う．二通りの積 $(f*g)*h$ と $f*(g*h)$ はいずれも
+\[
+\sum_{x\leq u\leq v\leq y} f(x,u)g(u,v)h(v,y)
+\]
+に等しい．区間が有限なので和の順序変更に条件は要らない．$\delta$ との積では一つの項のみが残り，左右単位律を得る．
+\end{proof}
+% genron:end K-002879
+
+% genron:begin K-002880
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002879
+% genron:use K-000104
+\begin{prop}[入射代数の可逆性判定]
+$f\in I(P,R)$ が可逆である必要十分条件は全ての $x\in P$ について $f(x,x)$ が $R$ の単元であることである．
+\end{prop}
+\begin{proof}
+必要性は対角成分で積を評価すれば明らかである．逆に $f*g=\delta$ を満たす $g$ を区間の濃度についての帰納法で定める．
+\[
+g(x,x)=f(x,x)^{-1},\qquad
+g(x,y)=-f(x,x)^{-1}\sum_{x<z\leq y}f(x,z)g(z,y)
+\]
+である．同様に $h*f=\delta$ を右端の対角成分を用いて解ける．結合律から $h=h*(f*g)=(h*f)*g=g$ となる．
+\end{proof}
+% genron:end K-002880
+
+% genron:begin K-002881
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002880
+\begin{defn}[ゼータ函数とMöbius函数]
+$\zeta(x,y)=1$ と置く．$\zeta$ の畳込み逆元を $\mu$ とし，$P$ のMöbius函数という．特に整数係数の場合を標準とする．
+\[
+\mu(x,x)=1,\quad
+\sum_{x\leq z\leq y}\mu(x,z)=\sum_{x\leq z\leq y}\mu(z,y)=0\quad(x<y)
+\]
+であり，これらは $\mu$ を一意に定める．
+\end{defn}
+% genron:end K-002881
+
+% genron:begin K-002882
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002881
+\begin{prop}[Möbius反転公式]
+各主下集合 $\{x\mid x\leq y\}$ が有限な半順序集合 $P$ と可換環 $R$ に対し，函数 $f,g:P\to R$ が
+\[
+g(y)=\sum_{x\leq y}f(x)
+\]
+を満たすことと
+\[
+f(y)=\sum_{x\leq y}\mu(x,y)g(x)
+\]
+を満たすことは同値である．双対的に主上集合が有限なとき上向きの和にも反転公式が成り立つ．
+\end{prop}
+\begin{proof}
+第一式を第二式の右辺に代入すれば
+\[
+\sum_{z\leq y}f(z)\sum_{z\leq x\leq y}\mu(x,y)=f(y)
+\]
+となる．逆方向は $\mu*\zeta=\delta$ を用い同じ有限和の交換で従う．双対順序ではMöbius函数の引数が逆転するため上向きの式も従う．局所有限性だけから無限の主下集合での和が定まるとは限らないので，ここでは主下集合の有限性を課した．
+\end{proof}
+% genron:end K-002882
+
+% genron:begin K-002883
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002882
+% genron:use K-000117
+% genron:use K-001327
+\begin{example}[冪集合上のMöbius函数と包除原理]
+有限集合 $S$ の冪集合を包含で順序付けると
+\[
+\mu(A,B)=(-1)^{|B\setminus A|}\quad(A\subseteq B)
+\]
+である．従って反転公式は包除原理を含む．
+\end{example}
+\begin{proof}
+対角では値が $1$ である．$A\subsetneq B$ なら $B\setminus A$ の元を一つ固定し，$A\subseteq C\subseteq B$ をその元を含むか否かで対にする．$\sum_{A\subseteq C\subseteq B}(-1)^{|C\setminus A|}=0$ である．従って逆元の一意性から公式を得る．有限集合の部分集合族 $(S_i)_{i\in S}$ について，丁度添字集合 $A$ の集合に属する点の数を $f(A)$，全ての $i\in A$ について $S_i$ に属する点の数を $g(A)$ と置けば $g(A)=\sum_{B\supseteq A} f(B)$ である（全体集合は有限とする）．上向きの反転を $A=\varnothing$ に適用し，補集合の濃度を引けば包除原理となる．
+\end{proof}
+% genron:end K-002883
+
+% genron:begin K-002884
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002881
+% genron:use K-000075
+\begin{prop}[鎖によるMöbius函数の表示]
+局所有限半順序集合で $c_j(x,y)$ を $x=x_0<x_1<\cdots<x_j=y$ なる狭義鎖の数とすると
+\[
+\mu(x,y)=\sum_{j\geq0}(-1)^jc_j(x,y)
+\]
+が成り立つ．各区間において和は有限である．
+\end{prop}
+\begin{proof}
+$\eta=\zeta-\delta$ と置くと，積の定義から $\eta^{*j}(x,y)=c_j(x,y)$ が帰納的に従う（$j=0$ では $\delta$）．区間の濃度以上の長さを持つ狭義鎖は存在しない．従って各区間ごとに幾何級数の有限和を用い $(\delta+\eta)*\sum_{j\geq0}(-1)^j\eta^{*j}=\delta$ を確かめられる．逆元の一意性から主張を得る．
+\end{proof}
+% genron:end K-002884
