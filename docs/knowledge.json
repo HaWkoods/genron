@@ -93453,6 +93453,262 @@
       "status": "draft",
       "source": "volumes/N-496/web.tex",
       "review": "2026-12-01 未公開初稿．所蔵文献との照合，直接依存の点検済．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003060",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "形式的実体と平方和",
+      "statement": "体 $F$ に対し $\\Sigma F^2=\\{\\sum_{i=1}^m x_i^2\\mid m\\geq0,\\ x_i\\in F\\}$ とおく（空和は $0$）．$-1\\notin\\Sigma F^2$ である体を形式的実体という．",
+      "assumptions": [],
+      "position": [
+        379,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000639"
+      ],
+      "status": "draft",
+      "source": "volumes/N-379/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.1の定義及び順序付け定理を照合し，直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003061",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "体の前順序錐",
+      "statement": "体 $F$ の部分集合 $T$ が $\\Sigma F^2\\subset T$，$T+T\\subset T$，$TT\\subset T$ を満たすとき，$T$ を前順序錐という．$-1\\notin T$ のとき真の前順序錐という．",
+      "assumptions": [],
+      "position": [
+        379,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003060"
+      ],
+      "status": "draft",
+      "source": "volumes/N-379/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.1の定義及び順序付け定理を照合し，直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003062",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "真の前順序錐の基本性質",
+      "statement": "真の前順序錐 $T$ について $T\\cap(-T)=\\{0\\}$ であり，$t\\in T\\setminus\\{0\\}$ ならば $t^{-1}\\in T$ である．",
+      "assumptions": [],
+      "position": [
+        379,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003061"
+      ],
+      "status": "draft",
+      "source": "volumes/N-379/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.1の定義及び順序付け定理を照合し，直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003063",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "前順序錐の順序錐への拡張",
+      "statement": "体 $F$ の任意の真の前順序錐 $T$ に対し，$T$ を含む順序体の非負元集合 $P$ が存在する．",
+      "assumptions": [],
+      "position": [
+        379,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003061",
+        "K-003062",
+        "K-000131",
+        "K-000640"
+      ],
+      "status": "draft",
+      "source": "volumes/N-379/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.1の定義及び順序付け定理を照合し，直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003064",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Artin–Schreierの順序付け定理",
+      "statement": "体 $F$ に対し次の条件は同値である．(i) $F$ は形式的実体である．(ii) $F$ に順序体の順序を入れることができる．(iii) $\\sum_{i=1}^m x_i^2=0$ ならば全ての $x_i$ は零である．",
+      "assumptions": [],
+      "position": [
+        379,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003060",
+        "K-003063",
+        "K-000641"
+      ],
+      "status": "draft",
+      "source": "volumes/N-379/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.1の定義及び順序付け定理を照合し，直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003065",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "すべての順序で非負となる元",
+      "statement": "形式的実体 $F$ の元 $a$ が平方和であるための必要十分条件は，$F$ に入るすべての順序体の順序で $a\\geq0$ となることである．",
+      "assumptions": [],
+      "position": [
+        379,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003062",
+        "K-003063",
+        "K-003064"
+      ],
+      "status": "draft",
+      "source": "volumes/N-379/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.1の定義及び順序付け定理を照合し，直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003066",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "拡大体への順序の延長条件",
+      "statement": "順序体 $K$ の拡大体 $L$ に対し，$K$ の順序が $L$ に延長されるための必要十分条件は\n\\[\n-1\\notin T_{L/K}:=\\left\\{\\sum_{i=1}^m a_i x_i^2\\mid a_i\\in K,\\ a_i\\geq0,\\ x_i\\in L\\right\\}\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        379,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003061",
+        "K-003062",
+        "K-003063",
+        "K-000639"
+      ],
+      "status": "draft",
+      "source": "volumes/N-379/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.1の定義及び順序付け定理を照合し，直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003067",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正元の平方根の添加と順序",
+      "statement": "順序体 $K$ の正元 $a$ が $K$ の平方でないとする．$L=K[X]/(X^2-a)$ の順序で $K$ の順序を延長するものは存在する．",
+      "assumptions": [],
+      "position": [
+        379,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003066",
+        "K-001308",
+        "K-000639"
+      ],
+      "status": "draft",
+      "source": "volumes/N-379/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.1の定義及び順序付け定理を照合し，直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003068",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "順序の非一意性と延長不能",
+      "statement": "$\\mathbb Q(\\sqrt2)$ には $\\mathbb Q$ の通常の順序を延長し $\\sqrt2$ の符号が異なる順序がある．一方 $\\mathbb Q(\\sqrt{-1})$ には体の順序が存在しない．",
+      "assumptions": [],
+      "position": [
+        379,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003064",
+        "K-003067"
+      ],
+      "status": "draft",
+      "source": "volumes/N-379/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.1の定義及び順序付け定理を照合し，直接依存を点検．独立査読・全原稿CLI検査未了．"
     }
   ],
   "notes": [
@@ -99923,7 +100179,7 @@
       "number": 379,
       "title": "形式的実体と順序の延長",
       "area": "数体系",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         79,
         133,
