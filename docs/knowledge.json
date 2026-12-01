@@ -95456,6 +95456,253 @@
       "status": "draft",
       "source": "volumes/N-398/web.tex",
       "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003126",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "乗法作用素と最小多項式",
+      "statement": "有限次拡大 $L/K$ に対し $m_a:L\\to L,\\ x\\mapsto ax$ と置く．写像 $a\\mapsto m_a$ は単射な $K$ 代数準同型であり，$m_a$ の最小多項式は $a$ の $K$ 上の最小多項式に一致する．",
+      "assumptions": [],
+      "position": [
+        575,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000840",
+        "K-001307",
+        "K-001311",
+        "K-000660"
+      ],
+      "status": "draft",
+      "source": "volumes/N-575/web.tex",
+      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+    },
+    {
+      "id": "K-003127",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "係数拡大と同時対角化",
+      "statement": "有限次元 $K$ 線形空間 $V$ の自己準同型 $A$ の最小多項式は係数体 $E/K$ を拡大しても変わらない．また互いに可換な有限個の $E$ 線形自己準同型は，各々の最小多項式が相異なる一次因子の積ならば同時対角化可能である．",
+      "assumptions": [],
+      "position": [
+        575,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000667",
+        "K-000840",
+        "K-000841",
+        "K-000660"
+      ],
+      "status": "draft",
+      "source": "volumes/N-575/web.tex",
+      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+    },
+    {
+      "id": "K-003128",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "同時対角化によるGalois拡大の特徴づけ",
+      "statement": "$L/K$ を有限次拡大とし，$M_a$ を乗法作用素 $m_a$ の固定された $K$ 基底に関する行列とする．任意の拡大体 $E/K$ に対し，全ての $M_a$ が $E$ 上同時対角化可能であることと，全ての $a\\in L$ の $K$ 上の最小多項式が $E$ 上相異なる一次因子に分解することは同値である．特に $E=L$ のとき，これらの条件は $L/K$ がGalois拡大であることと同値である．",
+      "assumptions": [],
+      "position": [
+        575,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003126",
+        "K-003127",
+        "K-001415",
+        "K-001511",
+        "K-001515"
+      ],
+      "status": "draft",
+      "source": "volumes/N-575/web.tex",
+      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+    },
+    {
+      "id": "K-003129",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "共通固有値函数と体の埋込み",
+      "statement": "$L/K$ を次数 $n$ の有限次拡大，$E/K$ を拡大体とする．$V_E=E\\otimes_K L$ 上の乗法作用素族が同時対角化可能ならば，その共通固有値函数はちょうど $n$ 個の相異なる $K$ 埋込み $\\sigma:L\\to E$ であり，各共通固有空間は一次元である．",
+      "assumptions": [],
+      "position": [
+        575,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003126",
+        "K-003127",
+        "K-001308",
+        "K-001408",
+        "K-001226",
+        "K-001232"
+      ],
+      "status": "draft",
+      "source": "volumes/N-575/web.tex",
+      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+    },
+    {
+      "id": "K-003130",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "分離拡大の係数拡大による直積分解",
+      "statement": "$L/K$ を次数 $n$ の有限分離拡大とし，$E/K$ を全ての $K$ 埋込み $L\\to\\overline K$ の像を含む拡大体とする（共通の代数閉包内で考える）．$\\Sigma=\\operatorname{Hom}_K(L,E)$ とすれば $E$ 代数同型\n\\[\nE\\otimes_K L\\longrightarrow\\prod_{\\sigma\\in\\Sigma}E,\\qquad\nc\\otimes a\\longmapsto(c\\sigma(a))_{\\sigma\\in\\Sigma}\n\\]\nが存在する．特に有限Galois拡大では $E=L$ とできる．",
+      "assumptions": [],
+      "position": [
+        575,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003128",
+        "K-003129",
+        "K-001552",
+        "K-001416",
+        "K-001618",
+        "K-001232"
+      ],
+      "status": "draft",
+      "source": "volumes/N-575/web.tex",
+      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+    },
+    {
+      "id": "K-003131",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Galois対応の線形代数的証明",
+      "statement": "$L/K$ を有限Galois拡大，$G=\\operatorname{Aut}_K(L)$ とする．任意の部分群 $H\\le G$ に対して $[L^H:K]=[G:H]$ であり，写像 $H\\mapsto L^H$ と $F\\mapsto\\operatorname{Aut}_F(L)$ は部分群と中間体の間の互いに逆な包含反転対応である．",
+      "assumptions": [],
+      "position": [
+        575,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003130",
+        "K-001551",
+        "K-001416",
+        "K-001513",
+        "K-000667",
+        "K-000637"
+      ],
+      "status": "draft",
+      "source": "volumes/N-575/web.tex",
+      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+    },
+    {
+      "id": "K-003132",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "固有値によるトレースとノルムの表示",
+      "statement": "有限Galois拡大 $L/K$ と $a\\in L$ に対し，乗法作用素のトレース及び行列式は\n\\[\n\\operatorname{Tr}_{L/K}(a)=\\sum_{\\sigma\\in G}\\sigma(a),\\qquad\nN_{L/K}(a)=\\prod_{\\sigma\\in G}\\sigma(a)\n\\]\nで与えられる．また特性多項式は $\\prod_{\\sigma\\in G}(X-\\sigma(a))$ に等しい．",
+      "assumptions": [],
+      "position": [
+        575,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003130",
+        "K-000687",
+        "K-000689",
+        "K-000839"
+      ],
+      "status": "draft",
+      "source": "volumes/N-575/web.tex",
+      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+    },
+    {
+      "id": "K-003133",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "二次拡大の対角化と非分離性の障害",
+      "statement": "$d\\in\\mathbb Q$ を非平方元とすれば $L=\\mathbb Q(\\sqrt d)$ の乗法作用素は $L$ 上同時対角化可能である．一方，$K=\\mathbb F_p(t)$，$L=K(u)$，$u^p=t$ とする拡大では $m_u$ は任意の係数拡大において対角化できない．",
+      "assumptions": [],
+      "position": [
+        575,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003128",
+        "K-003132",
+        "K-001418",
+        "K-001307"
+      ],
+      "status": "draft",
+      "source": "volumes/N-575/web.tex",
+      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
     }
   ],
   "notes": [
@@ -105997,6 +106244,38 @@
       "display_index": 3,
       "web_only": true,
       "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 575,
+      "title": "線形代数によるGalois理論の再構成",
+      "area": "統合理論",
+      "status": "draft",
+      "depends_on": [
+        1,
+        97,
+        98,
+        99,
+        101,
+        111,
+        129,
+        130,
+        131,
+        132,
+        133,
+        255
+      ],
+      "goals": [
+        "乗法作用素と最小多項式",
+        "同時対角化によるGalois拡大の特徴づけ",
+        "埋込みと係数拡大による直積分解",
+        "Galois対応の別証明",
+        "トレース・ノルムと非分離性"
+      ],
+      "treatise": "T-63",
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": true,
       "note_type": "unification"
     }
   ],
