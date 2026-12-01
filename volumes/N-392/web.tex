@@ -1,0 +1,279 @@
+% 2026-12-01 未公開初稿．整閉性・正規化・高さ1の局所化・Noether整閉整域のKrull性を論証．Atiyah–Macdonald (1969) Ch.5 Cor.5.5, Prop.5.12, Ch.9 のDVR・Dedekind整域の記述を参考に独自の証明を構成．独立査読・全原稿CLI検査未了．
+\section{正規環と高さ1の局所化}
+
+% genron:begin K-003090
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001432
+% genron:use K-001431
+% genron:use K-000454
+% genron:use K-001139
+\begin{defn}[正規環と正規化]
+可換環 $A$ が正規であるとは，任意の素イデアル $\mathfrak p$ において $A_{\mathfrak p}$ が整閉整域であることをいう．整域 $A$ に対し，その分数体 $K=\operatorname{Frac}(A)$ における整閉包を $\overline A$ と書き，$A$ の正規化という．本節では環としての正規化を扱い，主として整域を考える．
+\end{defn}
+% genron:end K-003090
+
+% genron:begin K-003091
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001426
+% genron:use K-001431
+% genron:use K-000449
+% genron:use K-000451
+\begin{prop}[整閉包と局所化]
+整域 $A$ の分数体 $K$ を含む体 $L$ における整閉包を $C$ とする．$0\notin S\subseteq A$ を積閉集合とすれば，$S^{-1}C$ は $L$ における $S^{-1}A$ の整閉包である．
+\end{prop}
+\begin{proof}
+$c/s$ ($c\in C,\ s\in S$) は $S^{-1}A$ 上整である．実際，$c$ のモニック方程式を $s^n$ で割れば $c/s$ のモニック方程式を得る．逆に $z\in L$ が $S^{-1}A$ 上整とする．
+\[
+z^n+\sum_{i=0}^{n-1}\frac{a_i}{s_i}z^i=0,\qquad a_i\in A,\ s_i\in S.
+\]
+$s=\prod_{i=0}^{n-1}s_i$ とおき，$s^n$ を掛ければ
+\[
+(sz)^n+\sum_{i=0}^{n-1}a_i\frac{s^{n-i}}{s_i}(sz)^i=0.
+\]
+$n-i\geq1$ であるから各係数は $A$ に属する．従って $sz\in C$ であり，$z\in S^{-1}C$ となる．
+\end{proof}
+% genron:end K-003091
+
+% genron:begin K-003092
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003090
+% genron:use K-003091
+% genron:use K-001426
+% genron:use K-001432
+% genron:use K-001139
+% genron:use K-000328
+% genron:use K-000446
+% genron:use K-000454
+\begin{prop}[極大イデアルにおける局所判定]
+整域 $A$ の分数体 $K$ の内部で
+\[
+A=\bigcap_{\mathfrak m\in\operatorname{Max}(A)}A_{\mathfrak m}
+\]
+が成り立つ．従って $A$ が整閉であること，$A$ が正規であること，全ての極大イデアルにおける局所化が整閉であることは同値である．
+\end{prop}
+\begin{proof}
+$x\in K$ に対し $I_x=\{a\in A\mid ax\in A\}$ とおくと $I_x$ はイデアルであり，$x\in A_{\mathfrak m}$ であることは $I_x\not\subseteq\mathfrak m$ と同値である．$x\notin A$ なら $I_x$ は真イデアルであるから，極大イデアルの存在によりある $\mathfrak m$ に含まれる．従って共通部分の等式が従う．整閉性から正規性は \GenronRef{K-003091} によって従う．正規性から極大イデアルでの条件は定義による．最後に $x\in K$ が $A$ 上整ならば各 $A_{\mathfrak m}$ 上整である．仮定によりその全てに属し，先の等式から $x\in A$ となる．
+\end{proof}
+% genron:end K-003092
+
+% genron:begin K-003093
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003090
+% genron:use K-003092
+% genron:use K-001431
+% genron:use K-001426
+% genron:use K-000454
+% genron:use K-000453
+\begin{prop}[正規化の整閉性と普遍性]
+整域 $A$ の正規化 $\overline A$ は分数体 $K$ を持つ正規整域であり，$A\subseteq\overline A$ は整拡大である．$D$ が整閉整域で $A\subseteq D\subseteq K$ ならば $\overline A\subseteq D$ である．より一般に単射 $f:A\to D$ に対して $D$ が整閉整域ならば，$f$ はただ一つの準同型 $\overline A\to D$ に延長される．
+\end{prop}
+\begin{proof}
+$A\subseteq\overline A\subseteq K$ により分数体は $K$ である．$\overline A$ 上整な $x\in K$ は \GenronRef{K-001431} による整性の推移性から $A$ 上整である．よって $x\in\overline A$ となる．従って \GenronRef{K-003092} により正規である．単射 $f$ は分数体の単射 $\widetilde f:K\to\operatorname{Frac}(D)$ にただ一通り延長される．$x\in\overline A$ のモニック方程式に $f$ を作用させると，$\widetilde f(x)$ は $D$ 上整である．$D$ の整閉性から $\widetilde f(x)\in D$ となる．従って制限が求める延長である．一意性は $x=a/b$ ($a,b\in A,\ b\ne0$) に対して $f(b)g(x)=f(a)$ となることから従う．包含の場合は $f$ を包含写像とすればよい．
+\end{proof}
+% genron:end K-003093
+
+% genron:begin K-003094
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003091
+% genron:use K-001557
+% genron:use K-001632
+% genron:use K-001135
+% genron:use K-001139
+% genron:use K-000463
+% genron:use K-000466
+\begin{prop}[高さ1の局所環]
+Noether整閉整域 $A$ の高さ1の素イデアル $\mathfrak p$ に対して $A_{\mathfrak p}$ は離散付値環である．
+\end{prop}
+\begin{proof}
+\GenronRef{K-003091} により $A_{\mathfrak p}$ は整閉整域である．局所化のイデアルは $A$ のイデアルの拡大であるから，$A$ の各イデアルの有限生成性により $A_{\mathfrak p}$ はNoether環である．また \GenronRef{K-001557} により次元は1であり，局所環なので全ての非零素イデアルは極大イデアルに一致する．\GenronRef{K-001632} を適用すればよい．
+\end{proof}
+% genron:end K-003094
+
+% genron:begin K-003095
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003091
+% genron:use K-001428
+% genron:use K-001557
+% genron:use K-001139
+% genron:use K-001135
+% genron:use K-001138
+% genron:use K-000463
+% genron:use K-000466
+% genron:use K-000446
+% genron:use K-000328
+% genron:use K-000454
+\begin{prop}[分数の非所属を検出する高さ1の素イデアル]
+Noether整閉整域 $A$ の分数体を $K$ とする．$x\in K\setminus A$ ならば，高さ1の素イデアル $\mathfrak p$ で $x\notin A_{\mathfrak p}$ となるものが存在する．
+\end{prop}
+\begin{proof}
+$y\in K\setminus A$ に対して $(A:y)=\{a\in A\mid ay\in A\}$ とおく．$ax\notin A$ となる $a\in A$ についてのイデアル $(A:ax)$ の族は空でなく，Noether性により極大元 $\mathfrak p=(A:y)$ ($y=ax$) を持つ．$\mathfrak p$ は真イデアルである．$uv\in\mathfrak p$ かつ $v\notin\mathfrak p$ なら $vy\notin A$ であるから，$\mathfrak p\subseteq(A:vy)$ と極大性により $(A:vy)=\mathfrak p$ となる．従って $u\in\mathfrak p$ であり，$\mathfrak p$ は素である．$y$ の分母は $\mathfrak p$ の非零元である．
+
+$R=A_{\mathfrak p}$，$\mathfrak m=\mathfrak pR$ とおく．$y\notin R$ である（さもなくばある $s\in A\setminus\mathfrak p$ について $sy\in A$ となる）．一方 $y\mathfrak m\subseteq R$ である．$R$ はNoether整閉局所整域であり，$\mathfrak m\ne0$ は有限生成である．仮に $y\mathfrak m\subseteq\mathfrak m$ なら，$\mathfrak m$ 上の乗法作用 $u(v)=yv$ に \GenronRef{K-001428} を適用して $f(y)\mathfrak m=0$ となるモニック多項式 $f\in R[X]$ を得る．$\mathfrak m\ne0$ かつ $R\subseteq K$ なので $f(y)=0$ となり，整閉性によって $y\in R$ となって矛盾する．従って $y\mathfrak m$ は $R$ のイデアルであって $\mathfrak m$ に含まれない．局所性から $y\mathfrak m=R$ となる．ゆえに $t=1/y\in\mathfrak m$ であり，$\mathfrak m=tR$ となる．
+
+任意の $0\ne b\in R$ を $t$ で割れる限り割る．この操作が無限に続けば $b_i=tb_{i+1}$ によって非零元の単項イデアルの厳密増加鎖 $(b_0)\subsetneq(b_1)\subsetneq\cdots$ が得られる（等号なら整域性により $t$ は単元となる）．これはNoether性に反する．従って $b=t^nu$（$u$ は単元）と書ける．よって任意の非零素イデアルは $t$ を含み $\mathfrak m$ に等しい．従って $\dim R=1$，すなわち $\operatorname{ht}\mathfrak p=1$ である．最後に $x\in R$ なら $y=ax\in R$ となるので，$x\notin R$ である．
+\end{proof}
+% genron:end K-003095
+
+% genron:begin K-003096
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003095
+% genron:use K-000454
+\begin{prop}[高さ1の局所化の共通部分]
+Noether整閉整域 $A$ の分数体 $K$ の内部で
+\[
+A=\bigcap_{\operatorname{ht}\mathfrak p=1}A_{\mathfrak p}.
+\]
+空の共通部分は $K$ と約束する．
+\end{prop}
+\begin{proof}
+左辺から右辺への包含は局所化の定義による．逆包含は \GenronRef{K-003095} の対偶である．
+\end{proof}
+% genron:end K-003096
+
+% genron:begin K-003097
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000463
+% genron:use K-000466
+% genron:use K-000446
+% genron:use K-000328
+% genron:use K-001556
+\begin{prop}[高さ1の素イデアルの有限性]
+Noether整域 $A$ の各非零元 $a$ を含む高さ1の素イデアルは有限個である．
+\end{prop}
+\begin{proof}
+まず任意のイデアル $I$ を含む素イデアル全体は，有限個の素イデアル $\mathfrak p_i$ のいずれかを含むもの全体として表せることを示す．反例が存在すればNoether性により極大な反例 $I$ がある．$I=A$ なら空族，$I$ が素なら一元族で表せるから，$I$ は真イデアルで素でない．従って $u,v\notin I$ かつ $uv\in I$ となる元がある．$I$ を含む素イデアルは $I+(u)$ 又は $I+(v)$ を含む．両イデアルは $I$ より真に大きいので各々について有限族が得られ，合わせれば $I$ に対しても有限族が得られる．矛盾である．
+
+これを $I=(a)$ に適用する．高さ1の素イデアル $\mathfrak p$ が $a$ を含むなら，ある $\mathfrak p_i$ について $(a)\subseteq\mathfrak p_i\subseteq\mathfrak p$ となる．$a\ne0$ なので $\mathfrak p_i\ne(0)$ である．$(0)\subsetneq\mathfrak p_i\subsetneq\mathfrak p$ は高さ1に反するため，$\mathfrak p_i=\mathfrak p$ である．
+\end{proof}
+% genron:end K-003097
+
+% genron:begin K-003098
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001631
+% genron:use K-000454
+\begin{defn}[Krull整域]
+分数体 $K$ を持つ整域 $A$ がKrull整域であるとは，$K$ を分数体とする離散付値環の族 $(V_i)_{i\in I}$ が存在して $A=\bigcap_{i\in I}V_i$ となり，任意の $x\in K^\times$ が有限個を除く全ての $V_i$ で単元となることをいう．体に対しては空族を許す．
+\end{defn}
+% genron:end K-003098
+
+% genron:begin K-003099
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003092
+% genron:use K-003094
+% genron:use K-003096
+% genron:use K-003097
+% genron:use K-003098
+% genron:use K-001633
+% genron:use K-001426
+\begin{prop}[Noether正規整域のKrull性]
+Noether整閉整域はKrull整域である．逆にKrull整域は整閉である（Noether性は仮定しない）．従ってNoether整域において正規性とKrull性は同値である．
+\end{prop}
+\begin{proof}
+Noether整閉整域について高さ1の局所環は \GenronRef{K-003094} により離散付値環であり，\GenronRef{K-003096} によりその共通部分は $A$ に等しい．$x=a/b$ ($a,b\in A\setminus\{0\}$) に対し，$a,b$ のどちらも含まない高さ1の素イデアルにおける局所化では $a,b$ は単元なので $x$ も単元である．例外は \GenronRef{K-003097} により有限個である．逆にKrull整域の表示をとれば，各 $V_i$ は \GenronRef{K-001633} により整閉である．$A$ 上整な $x\in K$ は各 $V_i$ 上整であるから各 $V_i$ に属し，共通部分 $A$ に属する．
+\end{proof}
+% genron:end K-003099
+
+% genron:begin K-003100
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003092
+% genron:use K-003093
+% genron:use K-001429
+% genron:use K-001635
+% genron:use K-001426
+% genron:use K-000352
+% genron:use K-000354
+% genron:use K-000454
+\begin{example}[尖点を持つ曲線の正規化]
+任意の体 $k$ に対し $A=k[t^2,t^3]\subseteq k[t]$ とおく．$A$ の分数体は $k(t)$ であり，正規化は $k[t]$ である．$A$ は正規でなく，正規化は有限生成 $A$ 加群である．
+\end{example}
+\begin{proof}
+$t=t^3/t^2$ により分数体は $k(t)$ である．$t$ は $X^2-t^2\in A[X]$ の根なので $A$ 上整であり，$k[t]=A[t]=A+At$ となる．従って \GenronRef{K-001429} により $k[t]$ は $A$ 上整である．
+
+$k[t]$ は多項式の除法によって単項イデアル整域である．実際，非零イデアル中の最小次数の非零多項式で任意の元を割れば，剰余もイデアルに属し，最小性から零となる．また $k[t]$ は体でないので \GenronRef{K-001635} によって整閉である．\GenronRef{K-003093} と整性から $\overline A=k[t]$ が従う．$A$ の元は定数項と次数2以上の項のみを含む多項式であり，$t$ は属さない．従って $A$ は整閉でなく，正規でない．有限性は上の二生成元表示から分かる．一般のNoether整域の正規化が有限であるとはここでは主張しない．
+\end{proof}
+% genron:end K-003100
+
+% genron:begin K-003101
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003098
+% genron:use K-003099
+% genron:use K-001630
+\begin{example}[Dedekind整域と体のKrull性]
+任意のDedekind整域はKrull整域である．任意の体もKrull整域である．
+\end{example}
+\begin{proof}
+Dedekind整域は定義によりNoether整閉整域なので \GenronRef{K-003099} を適用できる．体の場合は分数体が自身に一致し，\GenronRef{K-003098} において空族を取ればよい．
+\end{proof}
+% genron:end K-003101
