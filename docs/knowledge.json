@@ -89221,6 +89221,543 @@
       "status": "draft",
       "source": "volumes/N-390/web.tex",
       "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002918",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "G加群と不変元函手",
+      "statement": "群 $G$ に対し $G$ 加群とは左 $\\mathbb Z[G]$ 加群をいう．すなわち可換群に $G$ が加法を保つ自己同型によって作用したものである．$M$ の不変元部分群を\n\\[\nM^G=\\{m\\in M\\mid gm=m\\ (\\forall g\\in G)\\}\n\\]\nと書く．整数環 $\\mathbb Z$ には増大準同型を通じて自明な $G$ 作用を与える．",
+      "assumptions": [],
+      "position": [
+        399,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002898",
+        "K-002899",
+        "K-000550"
+      ],
+      "status": "draft",
+      "source": "volumes/N-399/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002919",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "不変元函手の左完全性",
+      "statement": "自然同型 $M^G\\simeq\\operatorname{Hom}_{\\mathbb Z[G]}(\\mathbb Z,M)$ が存在する．従って不変元函手は左完全な加法函手である．",
+      "assumptions": [],
+      "position": [
+        399,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002918",
+        "K-001443",
+        "K-000279"
+      ],
+      "status": "draft",
+      "source": "volumes/N-399/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002920",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "群コホモロジー",
+      "statement": "$n\\geq0$ に対し\n\\[\nH^n(G,M)=\\operatorname{Ext}_{\\mathbb Z[G]}^n(\\mathbb Z,M)\n\\]\nを $G$ の $M$ に係数を持つ第 $n$ 群コホモロジーという．特に $H^0(G,M)\\simeq M^G$ であり，係数加群の短完全列はコホモロジーの長完全列を誘導する．",
+      "assumptions": [],
+      "position": [
+        399,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002919",
+        "K-001444",
+        "K-001445"
+      ],
+      "status": "draft",
+      "source": "volumes/N-399/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002921",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "斉次bar自由分解",
+      "statement": "$P_n=\\mathbb Z[G^{n+1}]$（組を基底とする自由可換群）に対角作用 $g(g_0,\\ldots,g_n)=(gg_0,\\ldots,gg_n)$ を与える．$n\\geq1$ に対し\n\\[\nd_n(g_0,\\ldots,g_n)=\\sum_{i=0}^n(-1)^i(g_0,\\ldots,\\widehat{g_i},\\ldots,g_n)\n\\]\nとし，$d_0:P_0\\to\\mathbb Z$ は各基底元を $1$ に移す写像とする．このとき $P_\\bullet\\to\\mathbb Z$ は群環上の自由分解である．帽子は成分の省略を表す．",
+      "assumptions": [],
+      "position": [
+        399,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002918",
+        "K-000581",
+        "K-000582",
+        "K-001148",
+        "K-001152"
+      ],
+      "status": "draft",
+      "source": "volumes/N-399/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002922",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "射影分解による群コホモロジーの計算",
+      "statement": "$\\mathbb Z$ の群環上の任意の射影分解 $P_\\bullet\\to\\mathbb Z$ に対し\n\\[\nH^n(G,M)\\simeq H^n(\\operatorname{Hom}_{\\mathbb Z[G]}(P_\\bullet,M))\n\\]\nが成り立つ．",
+      "assumptions": [],
+      "position": [
+        399,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002920",
+        "K-001152",
+        "K-000548",
+        "K-000558",
+        "K-001320",
+        "K-001144",
+        "K-001445"
+      ],
+      "status": "draft",
+      "source": "volumes/N-399/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002923",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "非斉次コチェイン複体",
+      "statement": "群コホモロジーは $C^n(G,M)=\\{f:G^n\\to M\\}$（$C^0=M$）と微分\n\\[\n\\begin{aligned}\n(\\delta f)(g_1,\\ldots,g_{n+1})\n={}&g_1f(g_2,\\ldots,g_{n+1})\\\\\n&+\\sum_{i=1}^n(-1)^if(g_1,\\ldots,g_ig_{i+1},\\ldots,g_{n+1})\\\\\n&+(-1)^{n+1}f(g_1,\\ldots,g_n)\n\\end{aligned}\n\\]\nによって計算できる．",
+      "assumptions": [],
+      "position": [
+        399,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002921",
+        "K-002922"
+      ],
+      "status": "draft",
+      "source": "volumes/N-399/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002924",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一次コホモロジーと交叉準同型",
+      "statement": "$H^1(G,M)$ は $f(gh)=f(g)+gf(h)$ を満たす函数 $f:G\\to M$ 全体を $f(g)=gm-m$（$m\\in M$）の形の函数全体で割った商群である．作用が自明なら $H^1(G,M)=\\operatorname{Hom}(G,M)$ である．",
+      "assumptions": [],
+      "position": [
+        399,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002923"
+      ],
+      "status": "draft",
+      "source": "volumes/N-399/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002925",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二次コホモロジーと群拡大",
+      "statement": "作用を固定した可換 $G$ 加群 $M$ に対し $H^2(G,M)$ の元は $1\\to M\\to E\\to G\\to1$ なる群拡大の同値類と一対一に対応する．ここで $M$ を加法群として同一視し，共役作用が与えられた $G$ 作用を誘導することを要求する．同値とは両端で恒等となる群同型の存在である．零類は分裂拡大に対応する．",
+      "assumptions": [],
+      "position": [
+        399,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002923",
+        "K-000060",
+        "K-000267"
+      ],
+      "status": "draft",
+      "source": "volumes/N-399/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002926",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限巡回群のコホモロジー",
+      "statement": "$G=\\langle\\sigma\\rangle$ を位数 $m\\geq1$ の巡回群とし $D=\\sigma-1$，$T=1+\\sigma+\\cdots+\\sigma^{m-1}$ と置く．$j\\geq1$ について\n\\[\nH^{2j-1}(G,M)=\\ker T/DM,\\qquad H^{2j}(G,M)=M^G/TM\n\\]\nとなる．",
+      "assumptions": [],
+      "position": [
+        399,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002918",
+        "K-002922",
+        "K-000581"
+      ],
+      "status": "draft",
+      "source": "volumes/N-399/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002927",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "巡回群の整数係数コホモロジー",
+      "statement": "位数 $m$ の巡回群 $C_m$ の自明整数係数について $H^0(C_m,\\mathbb Z)=\\mathbb Z$，$H^{2j-1}(C_m,\\mathbb Z)=0$，$H^{2j}(C_m,\\mathbb Z)=\\mathbb Z/m\\mathbb Z$（$j\\geq1$）である．",
+      "assumptions": [],
+      "position": [
+        399,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002926"
+      ],
+      "status": "draft",
+      "source": "volumes/N-399/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002928",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "単位元の連結成分",
+      "statement": "位相群 $G$ の単位元の連結成分を $G^\\circ$ と書く．これは閉正規部分群であり任意の $g\\in G$ の連結成分は $gG^\\circ$ である．",
+      "assumptions": [],
+      "position": [
+        423,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000369",
+        "K-000370",
+        "K-000366",
+        "K-000383",
+        "K-000382"
+      ],
+      "status": "draft",
+      "source": "volumes/N-423/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002929",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "連結成分による商の完全不連結性",
+      "statement": "Hausdorff位相群 $G$ の商群 $G/G^\\circ$ はHausdorffかつ完全不連結である．$G$ が局所コンパクトならこの商も局所コンパクトである．",
+      "assumptions": [],
+      "position": [
+        423,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002928",
+        "K-000390",
+        "K-000501",
+        "K-000618",
+        "K-002858"
+      ],
+      "status": "draft",
+      "source": "volumes/N-423/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002930",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクトHausdorff空間の開閉近傍",
+      "statement": "コンパクトHausdorff空間 $X$ の点 $x$ の連結成分は $x$ を含む全開閉集合の共通部分に等しい．特に $X$ が完全不連結なら各点の任意の開近傍は開閉近傍を含む．",
+      "assumptions": [],
+      "position": [
+        423,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000369",
+        "K-000365",
+        "K-000372",
+        "K-000373",
+        "K-000375",
+        "K-000377",
+        "K-002861"
+      ],
+      "status": "draft",
+      "source": "volumes/N-423/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002931",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "局所コンパクト完全不連結空間のコンパクト開基",
+      "statement": "局所コンパクトHausdorff完全不連結空間の各点の近傍にはその点を含むコンパクト開集合が存在する．",
+      "assumptions": [],
+      "position": [
+        423,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002930",
+        "K-000481",
+        "K-000375",
+        "K-000302"
+      ],
+      "status": "draft",
+      "source": "volumes/N-423/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002932",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト開集合の安定化部分群",
+      "statement": "位相群 $G$ の単位元を含むコンパクト開集合 $C$ に対し $H_C=\\{g\\in G\\mid gC=C\\}$ はコンパクト開部分群であり $H_C\\subseteq C$ である．",
+      "assumptions": [],
+      "position": [
+        423,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000382",
+        "K-000383",
+        "K-000499",
+        "K-000375",
+        "K-000372"
+      ],
+      "status": "draft",
+      "source": "volumes/N-423/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002933",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "van Dantzigの定理",
+      "statement": "Hausdorff局所コンパクト完全不連結群においてコンパクト開部分群は単位元の近傍基をなす．逆にHausdorff位相群がコンパクト開部分群からなる単位元近傍基を持つなら局所コンパクト完全不連結である．",
+      "assumptions": [],
+      "position": [
+        423,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002928",
+        "K-002931",
+        "K-002932",
+        "K-000499",
+        "K-000614"
+      ],
+      "status": "draft",
+      "source": "volumes/N-423/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002934",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "局所Profinite構造",
+      "statement": "Hausdorff局所コンパクト完全不連結群の任意のコンパクト開部分群はProfinite群である．任意のHausdorff局所コンパクト群 $G$ に対し $G^\\circ$ を含む開部分群 $H$ で $H/G^\\circ$ がProfinite群となるものが存在する．",
+      "assumptions": [],
+      "position": [
+        423,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002929",
+        "K-002933",
+        "K-002861",
+        "K-000390"
+      ],
+      "status": "draft",
+      "source": "volumes/N-423/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002935",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "離散群と連結群",
+      "statement": "任意の離散群は局所コンパクト完全不連結であり単位元のみの部分群がコンパクト開近傍である．連結なHausdorff局所コンパクト群の開部分群は群全体に限られる．",
+      "assumptions": [],
+      "position": [
+        423,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002933",
+        "K-000365",
+        "K-000499"
+      ],
+      "status": "draft",
+      "source": "volumes/N-423/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
     }
   ],
   "notes": [
@@ -96105,11 +96642,12 @@
       "number": 399,
       "title": "群コホモロジー",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         212,
         213,
-        125
+        125,
+        386
       ],
       "goals": [
         "不変元函手",
@@ -96119,7 +96657,7 @@
       "treatise": "T-69",
       "display_index": 2,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -96604,7 +97142,7 @@
       "number": 423,
       "title": "局所コンパクト群の構造",
       "area": "位相",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         195,
         422
@@ -96617,7 +97155,7 @@
       "treatise": "T-74",
       "display_index": 2,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
