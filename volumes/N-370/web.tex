@@ -1,0 +1,131 @@
+% 統合理論ノート初稿．公開プレビュー．独立査読・所蔵文献照合未了．
+\section{抽象定理とその応用}
+
+% genron:begin K-002760
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000409
+% genron:use K-000410
+% genron:use K-000411
+% genron:use K-000401
+% genron:use K-000402
+% genron:use K-000403
+% genron:use K-000405
+\begin{example}[表現対象の一意性]
+局所小圏 $\mathcal C$ の対象 $A,B$ に対し，
+\[
+\operatorname{Nat}(\operatorname{Hom}(A,-),\operatorname{Hom}(B,-))\simeq\operatorname{Hom}(B,A)
+\]
+である．特に二つの共変表現可能函手が自然同型ならば $A,B$ は同型である．
+\end{example}
+\begin{proof}
+共変Yonedaの補題で $F=\operatorname{Hom}(B,-)$ とする．自然変換 $\eta$ は $u=\eta_A(1_A):B\to A$ に対応し，$\eta_X(f)=f\circ u$．自然変換の逆が $v:A\to B$ に対応すると，二つの合成が恒等変換であることから $uv=1_A,vu=1_B$ を得る．反変形では射の方向が逆となる．
+
+より一般に，対 $(A,a)$（$a\in F(A)$）が $F$ を表現するとは，$f\mapsto F(f)(a)$ が全ての $X$ について $\operatorname{Hom}(A,X)\to F(X)$ の全単射であることをいう．Yonedaの補題は，この対応が自然変換の全てを尽くすことを示す．二つの表現対は普遍元を保つ唯一の同型で結ばれる．
+\end{proof}
+% genron:end K-002760
+
+% genron:begin K-002761
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000409
+% genron:use K-000410
+% genron:use K-000048
+% genron:use K-000345
+% genron:use K-000458
+% genron:use K-002760
+\begin{example}[直積・直和の一意性]
+対象族 $(A_i)$ の直積は反変函手 $X\mapsto\prod_i\operatorname{Hom}(X,A_i)$ の表現対象であり，余積は共変函手 $X\mapsto\prod_i\operatorname{Hom}(A_i,X)$ の表現対象である．従って各々は構造射を保つ唯一の同型を除いて一意である．
+\end{example}
+\begin{proof}
+直積の定義によれば $\operatorname{Hom}(X,P)\to\prod_i\operatorname{Hom}(X,A_i)$，$f\mapsto(p_if)_i$ は自然な全単射である．反変Yonedaを適用する．余積も同様．集合の直積（\GenronRef{K-000048}），群の直積（\GenronRef{K-000345}），加群の直和（\GenronRef{K-000458}）の一意性がこの特殊例である．
+\end{proof}
+% genron:end K-002761
+
+% genron:begin K-002762
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000409
+% genron:use K-000410
+% genron:use K-000520
+% genron:use K-000429
+% genron:use K-000582
+% genron:use K-000245
+% genron:use K-002760
+% genron:use K-002761
+\begin{example}[自由対象の一意性と函手性]
+$U:\mathcal C\to\mathbf{Set}$ を函手とし，集合 $S$ に対して $F_S(X)=\operatorname{Hom}_{\mathbf{Set}}(S,U(X))$ と置く．$F_S$ を表現する対 $(L(S),i_S)$ は自由対象であり，一意的同型を除いて一意である．各集合に対して表現対を選んだとき，これらは函手 $L$ を定め，$L\dashv U$ となる．
+\end{example}
+\begin{proof}
+表現対の一意性は中心定理による．写像 $h:S\to S'$ は前合成による自然変換 $F_{S'}\to F_S$ を定める．Yonedaによって一意の射 $L(h):L(S)\to L(S')$ が得られる．自然変換の合成を射に移せば恒等射と合成の保存が従う．表現の全単射は $X$ と $S$ に関して自然であるから随伴の定義を満たす．自由群（\GenronRef{K-000429}），自由加群（\GenronRef{K-000582}）はこの例である．存在自体は別途証明する．
+\end{proof}
+% genron:end K-002762
+
+% genron:begin K-002763
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000409
+% genron:use K-000453
+% genron:use K-001226
+% genron:use K-000405
+% genron:use K-002760
+% genron:use K-002761
+% genron:use K-002762
+\begin{example}[テンソル積・局所化の一意性]
+可換環 $R$ 上の加群 $M,N$ に対し，テンソル積 $M\otimes_RN$ は共変函手 $P\mapsto\operatorname{Bil}_R(M,N;P)$ を表現する．また可換環 $A$ と積閉集合 $S$ に対し，$S^{-1}A$ は
+\[
+B\longmapsto\{f:A\to B\mid f(S)\subseteq B^\times\}
+\]
+を表現する．いずれも普遍写像を保つ唯一の同型を除いて一意である．
+\end{example}
+\begin{proof}
+前者は普遍双線形写像との合成，後者は標準環準同型との合成が自然な全単射を与える（\GenronRef{K-001226}，\GenronRef{K-000453}）．表現対象の一意性を適用する．局所化では全射の条件を要求せず，単元への写像という条件だけが必要である．
+\end{proof}
+% genron:end K-002763
+
+% genron:begin K-002764
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000410
+% genron:use K-000413
+% genron:use K-000414
+% genron:use K-002760
+% genron:use K-002761
+% genron:use K-002762
+% genron:use K-002763
+\begin{example}[対象の射による識別]
+自然同型 $\operatorname{Hom}(-,A)\simeq\operatorname{Hom}(-,B)$ があれば $A\simeq B$ である．特に単に各集合の濃度が等しいだけでなく，全ての前合成に対する自然性が同型の復元を可能にする．
+\end{example}
+\begin{proof}
+反変Yonedaにより自然変換は $A\to B$ の射との後合成で与えられる．逆自然変換も同様であるから，対応する射は互いに逆射となる．
+
+例．集合の圏では一元集合からの射が元そのものを記述するが，一般の圏では全ての試験対象からの射を考える必要がある．群の圏の終対象からの射は常に一つしかなく，これだけでは群を識別できない．
+\end{proof}
+
+統一の内容と限界．普遍性とは適切な函手を表現するという性質である．直積，余積，自由対象，テンソル積，局所化の定義の違いは，表現する函手の違いに集約される．Yonedaの補題は既に存在する表現対象を一意に特徴づけるが，任意の函手の表現可能性を保証しない．例えば集合の圏の定数二元集合値共変函手は，どの $A$ に対しても $\operatorname{Hom}(A,1)$ が一元集合であることから表現不可能である．
+% genron:end K-002764

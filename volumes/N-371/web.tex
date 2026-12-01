@@ -1,0 +1,130 @@
+% 統合理論ノート初稿．公開プレビュー．独立査読・所蔵文献照合未了．
+\section{抽象定理とその応用}
+
+% genron:begin K-002765
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000803
+% genron:use K-000804
+% genron:use K-000805
+\begin{example}[Banachの不動点定理と誤差評価]
+空でない完備距離空間 $(X,d)$ の写像 $T:X\to X$ が $d(Tx,Ty)\le qd(x,y)$（$0\le q<1$）を満たすなら，不動点 $x_*$ は一意に存在する．$x_{n+1}=Tx_n$ とすると
+\[
+d(x_n,x_*)\le \frac{q^n}{1-q}d(x_1,x_0),\qquad
+d(x_n,x_*)\le\frac{d(x_{n+1},x_n)}{1-q}.
+\]
+後者は三角不等式と縮小性，前者は反復評価から得られる．
+\end{example}
+% genron:end K-002765
+
+% genron:begin K-002766
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000805
+% genron:use K-000794
+% genron:use K-000810
+% genron:use K-002765
+\begin{example}[有界線形作用素のNeumann級数]
+Banach空間 $E$ 上の有界線形作用素 $A$ が $\|A\|<1$ を満たすなら $I-A$ は可逆で，
+\[
+(I-A)^{-1}b=\sum_{k=0}^\infty A^k b,\qquad \|(I-A)^{-1}\|\le(1-\|A\|)^{-1}.
+\]
+\end{example}
+\begin{proof}
+各 $b$ に対し $T_b(x)=Ax+b$ は $E$ 上の縮小写像である．不動点の存在一意性から $I-A$ は全単射．$x_0=0$ からの反復を計算すれば $x_n=\sum_{k=0}^{n-1}A^kb$ となり，不動点への収束と幾何級数評価から結論を得る．
+\end{proof}
+% genron:end K-002766
+
+% genron:begin K-002767
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000805
+% genron:use K-000794
+% genron:use K-001005
+% genron:use K-001963
+% genron:use K-000956
+% genron:use K-002765
+% genron:use K-002766
+\begin{example}[Picard–Lindelöfの局所存在一意性]
+連続函数 $F:U\subset\mathbb R\times\mathbb R^d\to\mathbb R^d$ が初期点 $(t_0,x_0)$ の近傍で空間変数について一様にLipschitzであるとする．初期値問題 $x'=F(t,x),x(t_0)=x_0$ は局所解を持ち，解の芽は一意である（\GenronRef{K-001963}）．
+\end{example}
+\begin{proof}
+近傍内の閉領域 $[t_0-\delta,t_0+\delta]\times\overline B(x_0,r)$ 上で $\|F\|\le M$，空間変数のLipschitz定数を $L$ とする．$0<h\le\delta$，$hM\le r$，$hL<1$ を満たす $h$ を取り，$I=[t_0-h,t_0+h]$ とする．完備距離空間
+\[
+X=\{u\in C(I,\mathbb R^d):\|u-x_0\|_\infty\le r\}
+\]
+上で $Tu(t)=x_0+\int_{t_0}^t F(s,u(s))\,ds$ と置く．$\|Tu-x_0\|_\infty\le hM$，$\|Tu-Tv\|_\infty\le hL\|u-v\|_\infty$ であり，定理を適用できる．微積分の基本定理により不動点は初期値問題を満たす．逆に局所解は積分方程式を満たし，十分小さい共通区間で $X$ の条件を満たすから一致する．
+\end{proof}
+% genron:end K-002767
+
+% genron:begin K-002768
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000805
+% genron:use K-000893
+% genron:use K-000976
+% genron:use K-001013
+% genron:use K-002765
+% genron:use K-002766
+% genron:use K-002767
+\begin{example}[Banach空間の陰函数定理]
+Banach空間 $E,F,G$ の開集合 $U\subset E\times F$ 上の $C^1$ 級写像 $\Phi:U\to G$ に対し $\Phi(a,b)=0$，$A=D_y\Phi(a,b)$ が有界逆を持つとする．このとき適当な開近傍 $V,W$ 上で $\Phi(x,y)=0$ は一意の $C^1$ 級函数 $y=g(x)$ と同値で，
+\[
+Dg(x)=-D_y\Phi(x,g(x))^{-1}D_x\Phi(x,g(x))
+\]
+が成立する（\GenronRef{K-001013}）．
+\end{example}
+\begin{proof}
+$T_x(y)=y-A^{-1}\Phi(x,y)$ とおけば $D_yT_a(b)=0$．連続性から $a$ の開球 $V$ と $b$ の閉球 $\overline B(b,r)$ の積において $\|D_yT_x(y)\|\le q<1$ とできる．$V$ を縮め $\|T_x(b)-b\|<(1-q)r$ とすれば平均値評価より $T_x$ は閉球をそれ自身に写す縮小写像である．従って唯一の不動点 $g(x)$ があり，$\|g(x)-b\|\le\|T_x(b)-b\|/(1-q)<r$．$W=B(b,r)$ と取れば存在一意性が従う．
+
+さらに $V,r$ を初めから十分小さく取れば $D_xT_x(y)$ はその積で有界である．その上界を $C$ とすれば
+\[
+(1-q)\|g(x)-g(x')\|\le C\|x-x'\|.
+\]
+従って $g$ はLipschitz連続である．$\|I-A^{-1}D_y\Phi\|\le q$ とNeumann級数から $D_y\Phi$ は可逆．$\Phi(x+h,g(x+h))-\Phi(x,g(x))=0$ をFréchet微分で展開し，$g(x+h)-g(x)=O(\|h\|)$ を用いれば微分公式が得られる．逆作用素の連続性と $\Phi$ の $C^1$ 性から $g$ は $C^1$ 級である．
+\end{proof}
+% genron:end K-002768
+
+% genron:begin K-002769
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001013
+% genron:use K-000978
+% genron:use K-002765
+% genron:use K-002766
+% genron:use K-002767
+% genron:use K-002768
+\begin{example}[逆函数定理]
+$C^1$ 級写像 $f:U\subset E\to F$ の $Df(a)$ が有界逆を持つなら，$f$ は $a$ の適当な開近傍から $f(a)$ の開近傍への $C^1$ 級微分同相を与える．
+\end{example}
+\begin{proof}
+$\Phi(z,y)=f(y)-z$ に陰函数定理を適用する．$f(a)$ の開近傍 $V$，$a$ の開近傍 $W$，$g:V\to W$ を得る．$W'=W\cap f^{-1}(V)$ は開であり，$f|_{W'}:W'\to V$ と $g$ は互いに逆である．
+\end{proof}
+
+統一の内容と限界．線形方程式，微分方程式，非線形方程式を全て $x=Tx$ の形に直す．完備性と縮小率が存在一意性及び誤差評価を与える．単に連続な写像ではこの結論は成立しない（実数上の $x\mapsto x+1$ は不動点を持たない）．微分可能性は不動点の存在とは別に追加論証を要する．
+% genron:end K-002769
