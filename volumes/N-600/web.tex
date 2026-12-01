@@ -12,11 +12,13 @@
 % genron:use K-000017
 % genron:use K-003142
 % genron:use K-003147
+% genron:use K-001775
+% genron:use K-000716
 \begin{prop}[グラフの非彩色性のイデアルによる特徴づけ]
 $G=(V,E)$ を有限単純グラフ，$F$ を体，$S\subset F$ を $k$ 元集合（$k\ge1$）とする．各辺に向きを与えたグラフ多項式を $P_G$ とし，$g_v(X_v)=\prod_{s\in S}(X_v-s)$ と置く．$G$ が $k$ 色で彩色できないための必要十分条件は $P_G\in(g_v:v\in V)$ である．特に $F=\mathbb C$ で $S$ を $1$ の $k$ 乗根全体とすれば，生成元は $X_v^k-1$ となる．
 \end{prop}
 \begin{proof}
-$S^V$ の元は $S$ を色集合とする全ての彩色候補に対応する．各辺の両端が異なる色を持つことは，体の零因子が存在しないことにより $P_G$ の値が零でないことと同値である．従って非彩色性は $S^V$ 上での恒等的消滅に等しい．\GenronRef{K-003142} により，これは指定したイデアルへの所属に等しい．複素数体では $X^k-1$ は $k$ 個の相異なる根を持つので最後の主張も従う．
+$S^V$ の元は $S$ を色集合とする全ての彩色候補に対応する．各辺の両端が異なる色を持つことは，体の零因子が存在しないことにより $P_G$ の値が零でないことと同値である．従って非彩色性は $S^V$ 上での恒等的消滅に等しい．\GenronRef{K-003142} により，これは指定したイデアルへの所属に等しい．\GenronRef{K-001775} により $X^k-1$ は複素数体上一次因子に分解する．導多項式 $kX^{k-1}$ と共通根を持たないので，全ての根は相異なる．従って最後の主張を得る．
 \end{proof}
 % genron:end K-003197
 
@@ -30,9 +32,9 @@ $S^V$ の元は $S$ を色集合とする全ての彩色候補に対応する．
 % genron:use K-000017
 % genron:use K-001337
 % genron:use K-000594
-\begin{definition}[グラフの帯幅]
+\begin{defn}[グラフの帯幅]
 $G=(V,E)$ を $n\ge1$ 個の頂点を持つ有限単純グラフとする．全単射 $a:V\to\{1,\ldots,n\}$ に対し $b(a)=\max(\{0\}\cup\{|a(u)-a(v)|:\{u,v\}\in E\})$ と置く．全ての $a$ にわたる $b(a)$ の最小値を $G$ の帯幅 $\operatorname{bw}(G)$ と呼ぶ．
-\end{definition}
+\end{defn}
 % genron:end K-003198
 
 % genron:begin K-003199
@@ -66,9 +68,9 @@ g_i=\prod_{r=1}^{n}(X_i-r)
 % genron:use K-000005
 % genron:use K-000007
 % genron:use K-000017
-\begin{definition}[一様超グラフと二彩色]
+\begin{defn}[一様超グラフと二彩色]
 有限集合 $V$ とその部分集合からなる集合 $E$ の組 $(V,E)$ を有限超グラフと呼ぶ．各 $e\in E$ がちょうど $r$ 個の元を持つとき $r$ 一様という．写像 $a:V\to\{-1,1\}$ が各辺 $e$ 上で定数でないとき，これを二彩色という．
-\end{definition}
+\end{defn}
 % genron:end K-003200
 
 % genron:begin K-003201
