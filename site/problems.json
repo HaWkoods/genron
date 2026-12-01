@@ -2819,5 +2819,135 @@
       "K-002506"
     ],
     "status": "draft"
+  },
+  {
+    "id": "generic-symmetric-inverse-galois",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "任意の有限群のGalois群としての実現",
+    "background": "Galois理論による方程式と体拡大の構造の理解．",
+    "question": "$X_1,\\ldots,X_n$ を体 $K$ 上代数的に独立な元，$s_1,\\ldots,s_n$ を基本対称式とする．(1) $K(X_1,\\ldots,X_n)/K(s_1,\\ldots,s_n)$ が有限Galois拡大であることを示し，Galois群を求めよ．(2) 任意の有限群 $G$ をGalois群として持つ有限Galois拡大 $L/F$ が存在することを示せ．",
+    "solution": "$L=K(X_1,\\ldots,X_n)$，$F=K(s_1,\\ldots,s_n)$ とする．$L$ は $\\prod_i(T-X_i)\\in F[T]$ の分解体で，根は相異なる．各置換は代数的独立性により $L$ の $F$ 自己同型を与え，逆に自己同型は根の置換で決まる．ゆえに $\\operatorname{Gal}(L/F)=S_n$．(2) $n=|G|$ とし，左正則作用で $G$ を $S_n$ の部分群 $H$ とみなす．Galois対応によって $L/L^H$ のGalois群は $H\\simeq G$．",
+    "purpose": "基礎体を自由に選ぶ逆Galois問題は解けるが，有理数体に固定した一般問題は未解決である．",
+    "refs": [
+      "K-001515",
+      "K-001554",
+      "K-000307"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "prime-degree-transposition-quintic",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "非実根の個数と五次方程式の冪根非可解性",
+    "background": "Galois理論による方程式と体拡大の構造の理解．",
+    "question": "(1) 素数 $p$ 次の有理数係数既約多項式がちょうど二つの非実根を持つなら，Galois群は $S_p$ と同型であることを示せ．(2) $X^5-4X+2=0$ の根を有理数から四則演算と冪根によって表せるか．",
+    "solution": "既約性から群の作用は推移的で，軌道安定化群の公式により群の位数は $p$ の倍数．Cauchyの定理により $p$ 巡回置換 $c$ が存在する．複素共役は互換 $\\tau$ である．根を $\\mathbb Z/p\\mathbb Z$ で添字付けし $c:i\\mapsto i+1$ とすると，$\\tau=(a,b)$ の共役は $(a+j,b+j)$．差 $b-a\\ne0$ が加法群を生成するのでこれらの辺のグラフは連結．連結グラフの辺の互換は任意の互換を生成する（経路に沿う共役）．よって群は $S_p$．(2) 素数2でEisensteinの判定法を適用する．$f(-2)<0<f(-1)$，$f(0)>0>f(1)$，$f(2)>0$ から少なくとも三実根があり，$f'=5X^4-4$ の実零点が二つなのでRolleの定理から高々三実根．従って群は $S_5$．$S_5$ は非可解なので冪根可解性の判定法より方程式は冪根可解でない．一根だけが冪根で表せると仮定しても，その冪根拡大を含む可解Galois拡大に既約性から全共役根が含まれ，矛盾する．",
+    "purpose": "微分法による実根の個数と群の構造から冪根非可解性を判定する．関連論文： https://doi.org/10.1080/00029890.2025.2583719",
+    "refs": [
+      "K-000307",
+      "K-001293",
+      "K-001615",
+      "K-001616"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "casus-irreducibilis-real-radicals",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "実三次方程式と実冪根の限界",
+    "background": "Galois理論による方程式と体拡大の構造の理解．",
+    "question": "$K\\subset\\mathbb R$ を部分体とし，$f\\in K[X]$ を三つの相異なる実根を持つ既約三次多項式とする．(1) いずれの根も $K$ の元から四則演算と実冪根の有限回の操作では表せないことを示せ．(2) $X^3-3X+1=0$ に適用し，Cardanoの公式に複素数が現れる意味を説明せよ．",
+    "solution": "実冪根の添加列を素数指数の添加に細分する．実体 $E$ に実数 $\\beta$ ($\\beta^p\\in E$，$p$ 素数) を添加すると次数は1又は $p$ である：$\\beta\\ne0$ の最小多項式の次数 $d<p$ なら根は $\\beta$ と一の $p$ 乗根との積なので定数項から $\\beta^d$ と実の一の $p$ 乗根の積が $E$ に属する．実の一の $p$ 乗根は $\\pm1$ なので $\\beta^d\\in E$，$\\gcd(d,p)=1$ より $\\beta\\in E$．$f$ が初めて可約になる段階を $E\\subset E(\\beta)$ とする．三次なので根 $\\alpha$ が添加後の体に存在し，$[E(\\alpha):E]=3$ が素数次数 $p$ を割る．よって $p=3$，$E(\\alpha)=E(\\beta)$．前者には三つの実埋込みがあるのに，後者の最小多項式 $X^3-\\beta^3$ は実根を一つしか持たず矛盾．(2) 有理根判定で既約，$f(-2)<0<f(-1)$，$f(0)>0>f(1)$，$f(2)>0$ から三実根を持つ．Cardanoの公式の複素数は実冪根だけでは表せないという本質的な障害を反映する．",
+    "purpose": "実数の答えを求めるのに非実数が必要なことがある（casus irreducibilis）．",
+    "refs": [
+      "K-001307",
+      "K-001415",
+      "K-001611"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "intersective-polynomial-klein-cover",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "全ての合同式に解を持つ多項式とGalois群の被覆",
+    "background": "Galois理論による方程式と体拡大の構造の理解．",
+    "question": "(1) $f(X)=(X^2-2)(X^2-17)(X^2-34)$ に対し全ての正整数 $m$ を法とする合同式 $f(x)\\equiv0\\pmod m$ が解を持つが，$f(x)=0$ は有理数解を持たないことを示せ．(2) 分解体 $L/\\mathbb Q$ のGalois群の各元は少なくとも一つの根を固定するが，全元に共通して固定される根はないことを示せ．",
+    "solution": "奇素数 $p\\nmid34$ では $\\mathbb F_p^\\times$ の平方元は指数2の部分群なので $2,17,34$ の少なくとも一つが平方元．非零根は単根でありHenselの持上げで全ての素数冪を法とする解を得る．$p=17$ では $6^2\\equiv2$，単根なので同様．$p=2$ では $17\\equiv1\\pmod8$．奇数 $u$ が $u^2\\equiv17\\pmod{2^k}$ ($k\\ge3$) を満たせば $u$ 又は $u+2^{k-1}$ が法 $2^{k+1}$ で解となる（平方の差は $2^ku$ modulo $2^{k+1}$）．帰納法と中国剰余定理から結論．三つの被開平数は有理数の平方でない．(2) $L=\\mathbb Q(\\sqrt2,\\sqrt{17})$ は次数4のGalois拡大で群は独立な符号変更の群 $C_2\\times C_2$．各非恒等元は $\\sqrt2,\\sqrt{17},\\sqrt{34}$ のうちちょうど一つを固定するが全群の固定体は $\\mathbb Q$ であり有理根はない．",
+    "purpose": "局所大域原理の破れと群の真部分群による被覆．関連研究：Jack Sonn, Two remarks on the inverse Galois problem for intersective polynomials, https://www.numdam.org/item/JTNB_2009__21_2_435_0/ .",
+    "refs": [
+      "K-001276",
+      "K-001760",
+      "K-001554",
+      "K-001515"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cyclic-galois-normal-basis",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "巡回Galois拡大の正規基底",
+    "background": "Galois理論による方程式と体拡大の構造の理解．",
+    "question": "$L/K$ を次数 $n$ の有限巡回Galois拡大とし，$\\sigma$ をGalois群の生成元とする．(1) $K$ 線形作用素 $\\sigma$ の最小多項式は $X^n-1$ であることを示せ．(2) ある $\\alpha\\in L$ に対し $\\alpha,\\sigma(\\alpha),\\ldots,\\sigma^{n-1}(\\alpha)$ が $K$ 基底となることを示せ．",
+    "solution": "(1) 相異なる体準同型の一次独立性から $1,\\sigma,\\ldots,\\sigma^{n-1}$ の非自明な $K$ 線形関係はなく，$\\sigma^n=1$ より結論．(2) 一般に作用素 $T$ の最小多項式 $m=\\prod_i P_i^{e_i}$ に対し，Bezoutの等式で空間は $\\bigoplus_i\\ker P_i(T)^{e_i}$ に分解する．各成分で $P_i(T)^{e_i-1}v_i\\ne0$ となる $v_i$ を選べる（さもなくば最小多項式の指数を下げられる）．$v=\\sum_i v_i$ の消去多項式のモニック生成元は $m$ である．従って $\\deg m=n$ の場合 $v,Tv,\\ldots,T^{n-1}v$ は一次独立で基底．$T=\\sigma$ とすればよい．",
+    "purpose": "線形代数の巡回ベクトルによる正規基底定理の巡回拡大の場合．有限体ではFrobeniusの行列が巡回置換行列になる．",
+    "refs": [
+      "K-001552",
+      "K-000840",
+      "K-001516"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "hilbert90-rational-conic",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "Hilbertの定理90と二次曲線の有理点",
+    "background": "Galois理論による方程式と体拡大の構造の理解．",
+    "question": "$L/K$ を有限巡回Galois拡大，$\\sigma$ を生成元とする．(1) $N_{L/K}(a)=1$ ($a\\in L^\\times$) と $a=b/\\sigma(b)$ となる $b\\in L^\\times$ の存在が同値であることを示せ．(2) 正の非平方整数 $d$ に対し $x^2-dy^2=1$ の有理数解を全て求めよ．",
+    "solution": "$n=[L:K]$ とする．ノルム1を仮定し $A_0=1$，$A_i=\\prod_{j=0}^{i-1}\\sigma^j(a)$ と置く．$A_n=1$．相異なる体準同型の一次独立性から $b=\\sum_{i=0}^{n-1}A_i\\sigma^i(c)\\ne0$ となる $c\\in L$ が存在する．添字を巡回させると $a\\sigma(b)=b$．逆はノルムの積の相殺．(2) $L=\\mathbb Q(\\sqrt d)$ で $a=x+y\\sqrt d$ のノルムが1であることと方程式は同値．$b=u+v\\sqrt d$ と置くと全解は $x=(u^2+dv^2)/(u^2-dv^2)$，$y=2uv/(u^2-dv^2)$ ($u,v\\in\\mathbb Q$，$(u,v)\\ne(0,0)$)．分母は非零で逆代入も成立する．",
+    "purpose": "ノルムの核から有理点の完全表示を得る．一般のGaloisコホモロジーの消滅定理への入口．",
+    "refs": [
+      "K-001552",
+      "K-001554",
+      "K-001515"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cyclotomic-real-constructible-polygons",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "実円分体と正多角形の作図可能性",
+    "background": "Galois理論による方程式と体拡大の構造の理解．",
+    "question": "$n\\ge3$ とする．(1) $\\mathbb Q(\\cos(2\\pi/n))/\\mathbb Q$ がGalois拡大であることを示し，群を求めよ．(2) 正 $n$ 角形が定規とコンパスで作図可能であるための必要十分条件が $n=2^a p_1\\cdots p_r$ （$a\\ge0$，$p_i$ は相異なるFermat素数）であることを示せ．",
+    "solution": "$\\zeta=e^{2\\pi i/n}$ と置く．円分多項式の既約性から $\\operatorname{Gal}(\\mathbb Q(\\zeta)/\\mathbb Q)=(\\mathbb Z/n\\mathbb Z)^\\times$．複素共役は $-1$ に対応し，$\\zeta$ は $\\mathbb Q(\\zeta+\\zeta^{-1})$ 上の二次方程式を満たすが非実なので，実円分体は複素共役の固定体．群は可換ゆえ商群 $(\\mathbb Z/n\\mathbb Z)^\\times/\\{\\pm1\\}$．(2) 作図可能な実数は二次拡大の列で得られるので次数は2の冪．逆に実円分体の次数 $\\varphi(n)/2$ が2の冪なら，有限2群の指数2の部分群列とGalois対応から二次拡大の列が得られる．従って余弦，さらに正弦は平方根で作図できる．$\\varphi(n)=\\prod_{p^e\\parallel n}p^{e-1}(p-1)$ が2の冪となるには奇素数の指数は1，$p-1=2^b$ が必要十分．$b=2^k m$ ($m$ 奇数) で $m>1$ なら $2^b+1$ は $2^{2^k}+1$ で割り切れるので素数でない．よって $b=2^k$．",
+    "purpose": "Galois対応による古典幾何学の完全分類．円分多項式の既約性及び二次拡大と作図の対応は既知の古典結果として用いる．",
+    "refs": [
+      "K-001554",
+      "K-001555",
+      "K-001515"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "composite-degree-no-intermediate-field",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "合成数次拡大と中間体の不存在",
+    "background": "Galois理論による方程式と体拡大の構造の理解．",
+    "question": "$K$ を標数0の体，$f$ を $K$ 上次数 $n\\ge2$ の既約多項式，$L$ を分解体，$\\alpha$ を一根とする．(1) $\\operatorname{Gal}(L/K)\\simeq S_n$ なら $K(\\alpha)/K$ は真の中間体を持たないことを示せ．(2) 任意の $n\\ge2$ について次数 $n$ のそのような体拡大が存在することを示せ．",
+    "solution": "根への忠実な作用は位数 $n!$ なので全対称群である．根の固定部分群 $H=S_{n-1}$ は極大：$H$ を真に含む部分群は根を別の根へ移す元を持ち，$H$ が残りの根に推移的に作用するので全根に推移的．軌道安定化群の公式から位数は少なくとも $n(n-1)!=n!$．Galois対応から結論．(2) 独立な変数 $X_i$ と基本対称式 $s_i$ について $L=\\mathbb Q(X_1,\\ldots,X_n)$，$F=\\mathbb Q(s_1,\\ldots,s_n)$ とすれば $\\prod(T-X_i)$ の分解体の群は全置換群であり $[F(X_1):F]=n$．",
+    "purpose": "体拡大の次数が合成数であることだけでは中間体の存在を保証しない．",
+    "refs": [
+      "K-000307",
+      "K-001554",
+      "K-001515"
+    ],
+    "status": "draft"
   }
 ]
