@@ -2679,5 +2679,142 @@
     ],
     "status": "draft",
     "treatise": "T-52"
+  },
+  {
+    "id": "moment-determinacy-compact-lognormal",
+    "area": "解析学",
+    "treatise": "T-24",
+    "title": "モーメントによる函数の決定と非一意性",
+    "background": "具体的な数学的問題を通じて理論の役割を明らかにする．",
+    "question": "(1) $[0,1]$ 上の連続函数 $f,g$ が全ての非負整数 $n$ について $\\int_0^1x^nf(x)\\,dx=\\int_0^1x^ng(x)\\,dx$ を満たすなら $f=g$ であることを示せ．\n(2) 相異なる正値連続函数 $f,g:(0,\\infty)\\to\\mathbb R$ であって，全ての非負整数 $n$ に対して $\\int_0^\\infty x^nf(x)\\,dx=\\int_0^\\infty x^ng(x)\\,dx<\\infty$ を満たすものは存在するか．",
+    "solution": "(1) $h=f-g$ とおくと任意の実多項式 $P$ に対し $\\int_0^1Ph=0$ である．多項式近似定理により $P_j\\to h$ 一様とすれば $\\int_0^1h^2=0$ となり連続性から $h=0$．複素値の場合は $\\overline h$ を近似する．\n(2) $f(x)=e^{-(\\log x)^2/2}/(x\\sqrt{2\\pi})$，$g(x)=f(x)(1+\\tfrac12\\sin(2\\pi\\log x))$ とする．両函数は正値連続で相異なる．$t=\\log x$ と置換すると全モーメントの有限性は $nt-t^2/2=-(t-n)^2/2+n^2/2$ から従う．差の積分は定数倍を除いて $\\int_{\\mathbb R} e^{-(t-n)^2/2}\\sin(2\\pi t)\\,dt$ であり，$u=t-n$ とおけば $n$ が整数であるため奇函数の絶対可積分な積分となり零である．",
+    "purpose": "無限個の積分値でも函数を一意に決定できるとは限らない．コンパクト台のモーメント問題と非コンパクト台の非一意性を対照する．古典的な対数正規分布の例（C. C. Heyde, 1963）．",
+    "refs": [
+      "K-000953",
+      "K-000955",
+      "K-000858",
+      "K-002074"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "hardy-average-sharp-constant",
+    "area": "解析学",
+    "treatise": "T-24",
+    "title": "Hardyの積分不等式の最良定数",
+    "background": "具体的な数学的問題を通じて理論の役割を明らかにする．",
+    "question": "$1<p<\\infty$ とする．非負可測函数 $f\\in L^p(0,1)$ に対して $\\int_0^1(\\frac1x\\int_0^x f(t)\\,dt)^p dx\\le C\\int_0^1 f(x)^p\\,dx$ が成立する定数 $C$ は存在するか．存在するなら最小値を求めよ．",
+    "solution": "まず有界な $f$ に対し $F(x)=\\int_0^x f(t)\\,dt$ とする．$F$ は絶対連続で $F'=f$ 概至る所．$F(x)=O(x)$ なので $F(x)^p x^{1-p}\\to0$ ($x\\to0+$)．部分積分より $I=\\int_0^1(F/x)^p=-F(1)^p/(p-1)+p/(p-1)\\int_0^1(F/x)^{p-1}f$．Hölderの不等式から $I\\le p/(p-1) I^{1-1/p}\\|f\\|_p$．$I=0$ の場合も含め $I\\le(p/(p-1))^p\\|f\\|_p^p$．一般の場合は $\\min(f,m)$ に適用し単調収束定理を用いる．$f_\\varepsilon(x)=x^{-1/p+\\varepsilon}$ ($\\varepsilon>0$) は $L^p$ に属し，積分の比は $(1-1/p+\\varepsilon)^{-p}$ である．$\\varepsilon\\downarrow0$ により最小値は $(p/(p-1))^p$．",
+    "purpose": "積分不等式の最良定数が平均作用素のノルムを決定する．",
+    "refs": [
+      "K-000933",
+      "K-000784",
+      "K-001008"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "periodic-hessian-integral-zero",
+    "area": "解析学",
+    "treatise": "T-23",
+    "title": "周期函数のHessianの行列式",
+    "background": "具体的な数学的問題を通じて理論の役割を明らかにする．",
+    "question": "$f:\\mathbb R^2\\to\\mathbb R$ を各変数について周期1を持つ $C^3$ 級函数とする．\n(1) $\\int_0^1\\int_0^1\\det(\\operatorname{Hess}f(x,y))\\,dx\\,dy=0$ を示せ．\n(2) 全ての点で $\\det(\\operatorname{Hess}f)>0$ となる函数は存在するか．行列式が恒等的に零でなければ正値と負値の双方を取ることを示せ．",
+    "solution": "混合偏導函数の交換により $f_{xx}f_{yy}-f_{xy}^2=\\partial_x(f_xf_{yy})-\\partial_y(f_xf_{xy})$．反復積分と微積分の基本定理を用いると周期性によって各境界項が相殺される．(2) 連続な非負函数が一点で正ならその近傍の積分が正となる．非正の場合も同様であり，(1) から結論を得る．",
+    "purpose": "局所的な二階微分の符号が大域的な周期条件に制約される．発散形の積分，Stokesの定理及びMonge–Ampère方程式へつながる．",
+    "refs": [
+      "K-001079",
+      "K-001005",
+      "K-000901"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "volterra-operator-spectrum-norm",
+    "area": "解析学",
+    "treatise": "T-25",
+    "title": "Volterra作用素の固有値の不存在と最良定数",
+    "background": "具体的な数学的問題を通じて理論の役割を明らかにする．",
+    "question": "$L^2(0,1)$ 上で $(Vf)(x)=\\int_0^x f(t)\\,dt$ と定める．\n(1) $V$ がコンパクト作用素であり固有値を一つも持たないことを示せ．\n(2) $\\sup_{f\\ne0}\\frac{\\int_0^1|\\int_0^x f(t)\\,dt|^2dx}{\\int_0^1|f(x)|^2dx}$ を求めよ．",
+    "solution": "(1) 核 $k(x,t)=1_{\\{t<x\\}}$ を正方形の一辺を $1/m$ とする格子のうち対角線より完全に下にある矩形の指示函数の和で近似する．誤差の二乗積分は高々 $1/m$．核の $L^2$ ノルムはCauchy–Schwarzにより作用素ノルムを上から評価するので，$V$ は有限階数作用素のノルム極限でありコンパクト．$Vf=0$ なら積分函数の微分により $f=0$．$Vf=\\lambda f$，$\\lambda\\ne0$ なら $f$ は絶対連続な代表元を持ち，$\\lambda f'=f$，$f(0)=0$ から $f=0$．\n(2) Fubiniにより $V^*g(t)=\\int_t^1g(x)\\,dx$．$A=V^*V$ は非零コンパクト正自己随伴作用素で，$\\|V\\|^2=\\|A\\|$ は最大固有値である．$Af=\\lambda f$ ($\\lambda>0$) を微分すると $f$ は $C^2$ 級の代表元を持ち，$\\lambda f''+f=0$，$f'(0)=f(1)=0$．非零解の条件は $1/\\sqrt\\lambda=(n+1/2)\\pi$ ($n=0,1,\\ldots$)．逆にこれらの余弦函数は，微分方程式と境界条件から積分方程式を満たす．したがって最大値は $4/\\pi^2$ である．",
+    "purpose": "固有値のないコンパクト作用素と，随伴を組み合わせて得る正作用素のスペクトルの対比．積分作用素のノルムが境界値問題へ帰着する．",
+    "refs": [
+      "K-000875",
+      "K-000901",
+      "K-000907",
+      "K-001027",
+      "K-001029",
+      "K-001032",
+      "K-002756"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "continuous-fourier-unbounded-partial-sums",
+    "area": "解析学",
+    "treatise": "T-29",
+    "title": "連続周期函数のFourier部分和の非有界性",
+    "background": "具体的な数学的問題を通じて理論の役割を明らかにする．",
+    "question": "連続な $2\\pi$ 周期函数 $f:\\mathbb R\\to\\mathbb C$ に対し $\\widehat f(k)=(2\\pi)^{-1}\\int_{-\\pi}^{\\pi}f(t)e^{-ikt}\\,dt$ とおく．\n(1) $\\sup_{\\|f\\|_\\infty\\le1}|\\sum_{k=-n}^n\\widehat f(k)|=(2\\pi)^{-1}\\int_{-\\pi}^{\\pi}|\\frac{\\sin((n+1/2)t)}{\\sin(t/2)}|\\,dt$ を示せ．\n(2) $\\sup_{n\\ge1}|\\sum_{k=-n}^n\\widehat f(k)|=\\infty$ となる連続周期函数 $f$ が存在することを示せ．",
+    "solution": "(1) $D_n(t)=\\sum_{k=-n}^n e^{ikt}=\\sin((n+1/2)t)/\\sin(t/2)$ とおく（零点で連続延長）．線形汎函数 $T_nf=(2\\pi)^{-1}\\int fD_n$ のノルムは右辺以下．$f_\\varepsilon=D_n/(|D_n|+\\varepsilon)$ は連続周期函数でノルム1以下．優収束により $T_nf_\\varepsilon\\to(2\\pi)^{-1}\\int|D_n|$．\n(2) $0<t\\le\\pi$ で $\\sin(t/2)\\le t/2$ なので $\\int_0^\\pi |D_n|\\ge2\\int_0^{(n+1/2)\\pi}|\\sin u|/u\\,du$．各区間 $[j\\pi,(j+1)\\pi]$ ($1\\le j<n$) の積分は $2/((j+1)\\pi)$ 以上であり調和級数により発散する．連続周期函数空間は一様ノルムでBanach空間であるから，一様有界性原理の対偶で結論を得る．",
+    "purpose": "連続性だけではFourier級数の一点収束さえ保証されない．一様有界性原理が具体的反例を構成せずに存在を保証する．",
+    "refs": [
+      "K-000909",
+      "K-000858",
+      "K-001983"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "disk-zero-constraints-blaschke",
+    "area": "解析学",
+    "treatise": "T-26",
+    "title": "円板上の零点条件と正則函数の極値",
+    "background": "具体的な数学的問題を通じて理論の役割を明らかにする．",
+    "question": "$D=\\{z\\in\\mathbb C:|z|<1\\}$ とし，相異なる $a_1,\\ldots,a_n\\in D$ を固定する．\n(1) 正則函数 $f:D\\to D$ が $f(a_k)=0$ を満たすとき $|f(z)|\\le\\prod_{k=1}^n|\\frac{z-a_k}{1-\\overline{a_k}z}|$ を示せ．\n(2) 相異なる $a,b,c\\in D$ について $f(a)=f(b)=0$ を満たす正則函数 $f:D\\to D$ の $|f(c)|$ の最大値と，これを実現する函数を全て求めよ．",
+    "solution": "$B(z)=\\prod_k (z-a_k)/(1-\\overline{a_k}z)$ とおく．各因子は閉円板上で連続，単位円上で絶対値1，開円板内で絶対値1未満（分母と分子の絶対値の二乗の差は $(1-|a_k|^2)(1-|z|^2)>0$）．$h=f/B$ は零点で除去可能で正則に延長される．$\\max |a_k|<r<1$ に対し最大値原理から $|h(z)|\\le1/\\min_{|w|=r}|B(w)|$ ($|z|<r$)．分母は $r\\uparrow1$ で1に収束するため $|h|\\le1$．(2) $n=2$ として最大値は $|B(c)|$，$f=e^{i\\theta}B$ が実現する．$B(c)\\ne0$ なので等号を満たす函数では $|h(c)|=1$，最大値原理により $h$ は絶対値1の定数に限られる．",
+    "purpose": "有限個の零点条件が函数全体を鋭く制約する．有限Blaschke積と正則補間への入口．",
+    "refs": [
+      "K-002324",
+      "K-002337",
+      "K-002115"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ode-osgood-waiting-time",
+    "area": "解析学",
+    "treatise": "T-39",
+    "title": "微分方程式の非一意性と広義積分",
+    "background": "具体的な数学的問題を通じて理論の役割を明らかにする．",
+    "question": "$g:[0,\\infty)\\to[0,\\infty)$ を連続，$g(0)=0$，$g(x)>0$ ($x>0$) とする．初期値問題 $x'=g(x),x(0)=0$ の非負値の前方局所解を考える．\n(1) 零解以外の解が存在するための必要十分条件は $\\int_0^1 ds/g(s)<\\infty$ であることを示せ．\n(2) $g(x)=x^\\alpha$ ($\\alpha>0$) のとき全ての解を求めよ．",
+    "solution": "非負解は非減少である．非零解はある時刻 $a\\ge0$ まで零でその後正となる．$a<u<t$ で変数分離により $t-u=\\int_{x(u)}^{x(t)} ds/g(s)$．$u\\downarrow a$ から原点での積分の収束を得る（正の点から1までの積分は有限）．逆に収束すれば $G(y)=\\int_0^y ds/g(s)$ は連続狭義増加で $G(0)=0$．その逆函数は正の時刻で微分可能で $x'=g(x)$．右端点0での微分は平均値の定理と $g(x)\\to0$ から0であり，前方局所解となる．零の待機区間の後にこの解を接続しても $C^1$ 級である．(2) $\\alpha\\ge1$ なら零解のみ．$0<\\alpha<1$ なら零解及び $t\\le a$ で0，$t>a$ で $((1-\\alpha)(t-a))^{1/(1-\\alpha)}$ となる解の各局所区間への制限が全てである．",
+    "purpose": "Lipschitz条件を外れたときの一意性の正確な境界を広義積分で記述する．",
+    "refs": [
+      "K-000891",
+      "K-001005",
+      "K-001069"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "distribution-division-by-coordinate",
+    "area": "解析学",
+    "treatise": "T-40",
+    "title": "座標函数による分布の除法",
+    "background": "具体的な数学的問題を通じて理論の役割を明らかにする．",
+    "question": "実直線上の分布 $T$ に関する方程式 $xT=1$ を考える（右辺は定数函数1が定める分布）．\n(1) この方程式を満たす局所可積分函数は存在しないことを示せ．\n(2) この方程式を満たす分布 $T$ を全て求めよ．",
+    "solution": "(1) 局所可積分函数 $u$ が解なら $xu=1$ 概至る所なので $u=1/x$ 概至る所（$x\\ne0$）．これは原点近傍で絶対可積分でない．\n(2) $P=\\operatorname{pv}(1/x)$ を $\\langle P,\\varphi\\rangle=\\lim_{\\varepsilon\\downarrow0}\\int_{|x|>\\varepsilon}\\varphi(x)/x\\,dx$ で定める．試験函数の台が $[-R,R]$ に含まれるとき積分は $\\int_\\varepsilon^R(\\varphi(x)-\\varphi(-x))/x\\,dx$ に等しく，絶対値は $2R\\sup|\\varphi'|$ 以下．極限が存在し分布を定める．$\\langle xP,\\varphi\\rangle=\\int\\varphi$．$xS=0$ を満たす分布を考える．$\\chi\\in C_c^\\infty$，$\\chi(0)=1$ を固定すれば任意の試験函数は $\\varphi=\\varphi(0)\\chi+x\\psi$ と表せる．ここで商 $\\psi$ は原点の零点を滑らかに除去でき，コンパクト台を持つ．ゆえに $\\langle S,\\varphi\\rangle=\\varphi(0)\\langle S,\\chi\\rangle$，すなわち $S=c\\delta_0$．逆も明らかで，全解は $P+c\\delta_0$．",
+    "purpose": "通常の函数では解けない方程式が分布の範囲で可解となる．主値分布と特異積分の導入を動機づける．",
+    "refs": [
+      "K-002299",
+      "K-002300",
+      "K-002301",
+      "K-002302",
+      "K-002303",
+      "K-002308",
+      "K-002506"
+    ],
+    "status": "draft"
   }
 ]
