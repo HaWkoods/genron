@@ -23,19 +23,26 @@ try{
  // Hierarchy is generated from the canonical plan; planned nodes never point to nonexistent PDFs.
  await page.goto(origin);await page.locator(".part-group").first().waitFor();
  const planData=JSON.parse(fs.readFileSync(path.join(base,"data.json"),"utf8"));
+ const appT=t=>t?.note_type==="application"||(Number(t?.id?.slice(2))>=53&&Number(t?.id?.slice(2))<=62);
+ const appIds=new Set(planData.treatises.filter(appT).map(t=>t.id));
+ const appNotes=planData.notes.filter(n=>appIds.has(n.treatise));
+ const appNos=new Set(appNotes.map(n=>n.number));
+ const ordinaryPlan=planData.plan.filter(n=>!appIds.has(n.treatise));
+ const ordinaryEntries=planData.entries.filter(e=>!appNos.has(e.position[0]));
+ const exerciseItems=[...planData.problems,...planData.entries.filter(e=>appNos.has(e.position[0])).map(e=>({id:e.id,treatise:appNotes.find(n=>n.number===e.position[0]).treatise}))];
  assert.equal(await page.locator(".part-group").count(),planData.parts.length);
- assert.equal(await page.locator(".treatise-group").count(),planData.treatises.length);
+ assert.equal(await page.locator(".treatise-group").count(),planData.treatises.filter(t=>!appT(t)).length);
  assert.equal(await page.locator(".part-group[open],.treatise-group[open]").count(),0,"Classifications initially closed");
  await page.locator(".part-summary").first().click();
  assert.equal(await page.locator(".part-group[open]").count(),1);
  assert.equal(await page.locator(".treatise-group[open]").count(),0);
- assert.equal(await page.locator(".note-result").count(),planData.plan.length);
+ assert.equal(await page.locator(".note-result").count(),ordinaryPlan.length);
  // Test actual publication state, including the fully published plan.
  const publishedNumbers=new Set(planData.notes.map(n=>n.number));
- const plannedNotes=planData.plan.filter(n=>n.status==="planned"&&!publishedNumbers.has(n.number));
+ const plannedNotes=ordinaryPlan.filter(n=>n.status==="planned"&&!publishedNumbers.has(n.number));
  assert.equal(await page.locator('.note-result[data-status="planned"]').count(),plannedNotes.length);
  assert.equal(await page.locator('.note-result[data-status="planned"] > a[href*="note="]').count(),0);
- assert.equal(await page.locator('.note-result > a[href*="note="]').count(),publishedNumbers.size,"Every published note has a body link");
+ assert.equal(await page.locator('.note-result > a[href*="note="]').count(),publishedNumbers.size-appNotes.length,"Every ordinary published note has a body link");
  for(const n of plannedNotes){
   const row=page.locator('.note-result[data-note="'+n.number+'"]');
   const links=await row.locator('a[href*="note="]').evaluateAll(els=>els.map(e=>Number(new URL(e.href).searchParams.get("note"))));
@@ -53,12 +60,12 @@ try{
   assert.equal(await page.locator(".note-result").count(),0);
  }else{
   await page.getByRole("button",{name:"制作予定",exact:true}).click();
-  assert.equal(await page.locator(".note-result").count(),planData.plan.filter(n=>!publishedNumbers.has(n.number)).length);
+  assert.equal(await page.locator(".note-result").count(),ordinaryPlan.filter(n=>!publishedNumbers.has(n.number)).length);
   await page.getByRole("button",{name:"公開済み",exact:true}).click();
-  assert.equal(await page.locator(".note-result").count(),publishedNumbers.size);
+  assert.equal(await page.locator(".note-result").count(),publishedNumbers.size-appNotes.length);
  }
  // A newly published draft must be searchable and link to its Web body.
- const draftFixture=planData.notes.find(n=>n.review_status==="draft");
+ const draftFixture=planData.notes.find(n=>n.review_status==="draft"&&!appNos.has(n.number));
  if(draftFixture){
   await page.getByRole("searchbox").fill("N-"+draftFixture.number);
   const draft=page.locator('.note-result[data-note="'+draftFixture.number+'"]');
@@ -186,8 +193,8 @@ try{
  await page.goto(origin+"?note=problems");
  await page.locator(".exercise-part").first().waitFor();
  assert.equal(await page.locator(".theory-problems h1").innerText(),"演習問題");
- assert.equal(await page.locator(".exercise-part").count(),new Set(planData.problems.map(p=>planData.treatises.find(t=>t.id===p.treatise)?.part)).size);
- assert.equal(await page.locator(".exercise-treatise").count(),new Set(planData.problems.map(p=>p.treatise)).size);
+ assert.equal(await page.locator(".exercise-part").count(),new Set(exerciseItems.map(p=>planData.treatises.find(t=>t.id===p.treatise)?.part)).size);
+ assert.equal(await page.locator(".exercise-treatise").count(),new Set(exerciseItems.map(p=>p.treatise)).size);
  assert.equal(await page.locator(".exercise-part[open], .exercise-treatise[open]").count(),0);
  assert.equal(await page.locator(".theory-problem").count(),0);
  await page.locator("#exercises-P-01 > summary").click();
@@ -221,7 +228,7 @@ try{
  // Separate example catalogue: no theorem entries, and worked solutions are closed.
  await page.goto(origin+"?note=examples");
  await page.locator(".web-catalogue").waitFor();
- assert.equal(await page.locator(".catalogue-entry").count(),planData.entries.filter(e=>["example","worked_example"].includes(e.heading_kind)).length);
+ assert.equal(await page.locator(".catalogue-entry").count(),ordinaryEntries.filter(e=>["example","worked_example"].includes(e.heading_kind)).length);
  assert.equal(await page.locator("#catalogue-K-000315").count(),0);
  assert.match(await page.locator("#catalogue-K-000164 .web-statement-title").textContent(),/^例 /);
  assert.equal(await page.locator(".catalogue-group[open],.catalogue-treatise[open],.catalogue-note[open]").count(),0);
@@ -237,7 +244,7 @@ try{
  // Native catalogues are the default; explicit PDF routes are tested below.
  await page.goto(origin+"?note=statements");
  await page.locator(".web-catalogue").waitFor();
- assert.equal(await page.locator(".catalogue-entry").count(),planData.entries.filter(e=>!["example","worked_example"].includes(e.heading_kind)).length);
+ assert.equal(await page.locator(".catalogue-entry").count(),ordinaryEntries.filter(e=>!["example","worked_example"].includes(e.heading_kind)).length);
  for(const id of ["K-000047","K-000131","K-000289","K-000315"]){
   const e=planData.entries.find(e=>e.id===id);
   const heading=page.locator("#catalogue-"+id+" .web-statement-title");
@@ -376,7 +383,7 @@ try{
  const fullBrowser=process.env.GENRON_BROWSER_FULL==="1";
  const coveredNotes=new Set();
  const coveredFigures=new Set();
- for(const treatise of planData.treatises){
+ for(const treatise of planData.treatises.filter(t=>!appT(t))){
   const members=planData.notes.filter(n=>n.treatise===treatise.id);
   if(!members.length)continue;
   const representative=members[0];
@@ -422,6 +429,14 @@ try{
   await page.locator("#N-"+alternate.number+" .web-entry").first().waitFor();
   assert.deepEqual(await page.locator(".web-chapter").evaluateAll(els=>els.map(e=>Number(e.id.slice(2))).sort((a,b)=>a-b)),members.map(n=>n.number).sort((a,b)=>a-b),"Same T page from another note URL");
   assert.equal(await page.locator(".pdf-shell,.web-legacy").count(),0);
+ }
+ for(const n of appNotes){
+  const items=planData.entries.filter(e=>e.position[0]===n.number);
+  await page.goto(origin+"?note="+n.number);
+  await page.locator(".theory-problems h1").waitFor();
+  for(const e of items){await page.locator("#problem-"+e.id).waitFor();assert.equal(await page.locator("#problem-"+e.id+" .worked-answer[open]").count(),0);}
+  for(const e of items){await page.goto(origin+"?id="+e.id);await page.locator("#problem-"+e.id).waitFor();assert.match(page.url(),/note=problems/);}
+  coveredNotes.add(n.number);
  }
  assert.equal(coveredNotes.size,planData.notes.length,"Every public note covered");
  // Verify actual open/close behavior at a narrow viewport and in the related-note reader.
@@ -534,7 +549,7 @@ try{
   }
  }
  if(fullBrowser){
-  for(const n of planData.notes){
+  for(const n of planData.notes.filter(n=>!appNos.has(n.number))){
    for(const suffix of ["","&view=pdf&page=1"]){
     await page.goto(origin+"?note="+n.number+suffix);
     await page.locator("#N-"+n.number+" .web-entry").first().waitFor();
