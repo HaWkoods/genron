@@ -1,0 +1,132 @@
+% 研究論文の網羅性監査による増補初稿．未公開．
+\section{複素Banach空間におけるBanach極限と反射性}
+前篇では実Banach空間についてBanach極限による反射性の判定とJamesの基底定理を示した．本稿では複素数体の場合を扱う．閉凸包は実非負係数による凸結合の閉包であり，閉複素線形包とは区別する．
+
+% genron:begin K-003210
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003178
+% genron:use K-000716
+% genron:use K-000904
+\begin{prop}[複素スカラー値Banach極限]
+$m$ を正の実スカラー値Banach極限とする．複素有界列 $a$ に対し $m_{\mathbb C}(a)=m(\operatorname{Re}a)+i m(\operatorname{Im}a)$ と置けば，$m_{\mathbb C}$ は複素線形，シフト不変，定数保存であり，$\|m_{\mathbb C}\|=1$ である．逆に複素線形なBanach極限 $l$ で $\|l\|=l(\mathbf1)=1$ を満たすものは実数列に対し実数値かつ正であり，閉凸包条件を満たす．
+\end{prop}
+\begin{proof}
+複素線形性は実線形性と $m_{\mathbb C}(ia)=i m_{\mathbb C}(a)$ から従う．$z=m_{\mathbb C}(a)\ne0$ のとき $|\theta|=1$，$\theta z=|z|$ と取ると
+\[
+|z|=m(\operatorname{Re}(\theta a))\le \sup_n|a_n|
+\]
+である．$z=0$ の場合も評価は成立し，定数列で等号が成立する．シフト不変性と定数保存性は $m$ のそれらから従う．逆方向について実数列 $h$ に対し $l(h)=u+iv$ とする．任意の実数 $t$ について
+\[
+|1+it l(h)|^2=(1-tv)^2+t^2u^2\le \|\mathbf1+ith\|_\infty^2\le1+t^2\|h\|_\infty^2 .
+\]
+$t$ を正負から零に近づけると $v=0$ を得る．$0\le h_n\le C$ なら $\|C\mathbf1-h\|_\infty\le C$ より $|C-l(h)|\le C$，従って $l(h)\ge0$ である．任意の複素列について $\operatorname{Re}(\theta l(a))=l(\operatorname{Re}(\theta a))\le\sup_n\operatorname{Re}(\theta a_n)$ が全ての $|\theta|=1$ について成立する．複素平面上の閉凸集合の分離により $l(a)$ は値域の閉凸包に属する．
+\end{proof}
+% genron:end K-003210
+
+% genron:begin K-003211
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003177
+% genron:use K-000904
+% genron:use K-000984
+% genron:use K-001022
+\begin{prop}[複素空間の実化と反射性]
+$X$ を複素Banach空間とし，$X_{\mathbb R}$ をスカラーを実数に制限したBanach空間とする．対応 $f\mapsto\operatorname{Re}f$ は $X^*$ から $(X_{\mathbb R})^*$ への実線形等長全単射で，逆写像は $g\mapsto (x\mapsto g(x)-ig(ix))$ である．$X$ の弱収束と $X_{\mathbb R}$ の弱収束は一致し，両者の反射性も同値である．
+\end{prop}
+\begin{proof}
+実線形な $g$ に対し $f_g(x)=g(x)-ig(ix)$ と置けば $f_g(ix)=if_g(x)$ であり，複素線形である．$\operatorname{Re}f_g=g$ であり，複素線形な $f$ では $\operatorname{Im}f(x)=-\operatorname{Re}f(ix)$ なので逆写像となる．$x$ ごとに $|\theta|=1$ で $f_g(\theta x)=|f_g(x)|$ となるものを取れば $|f_g(x)|=g(\theta x)\le\|g\|\|x\|$ である．逆のノルム不等式は実部から従う．弱収束の同値性は実部・虚部を別々に評価すれば明らかである．
+
+$\Phi\in (X^*)^*$ に対し $\Psi(g)=\operatorname{Re}\Phi(f_g)$ とすれば $(X_{\mathbb R})^{**}$ の元を得る．逆に $\Psi\in(X_{\mathbb R})^{**}$ から $X^*$ 上の実線形汎函数 $f\mapsto\Psi(\operatorname{Re}f)$ を作り，上記の実線形汎函数の複素化を $X^*$ 上で行えば $\Phi$ を一意に復元する．この全単射は標準埋込みの像を対応させる．実際 $\Phi(f)=f(x)$ なら $\Psi(g)=g(x)$ であり，逆も実部の一意性による．従って標準埋込みの全射性は同値である．
+\end{proof}
+% genron:end K-003211
+
+% genron:begin K-003212
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003179
+% genron:use K-003180
+% genron:use K-003181
+% genron:use K-003183
+% genron:use K-003211
+% genron:use K-000984
+% genron:use K-000768
+\begin{prop}[複素ベクトル値Banach極限と弱部分列]
+複素Banach空間 $X$ 上で，複素線形かつ有界な写像 $M:\ell^\infty(X)\to X$ が定数保存・シフト不変性を満たし，任意の入力列の閉複素線形包に値を取るとする．このとき任意の有界列は弱収束部分列を持ち，$X$ は反射的である．
+\end{prop}
+\begin{proof}
+ノルム収束する列についてはシフトによって尾部を取れば $M$ は通常の極限と一致する．$f\in X^*$ が零でないとき $f(v)=1$ となる $v$ を取り，$f(x_n)\to c$ なら $x_n-f(x_n)v$ は閉複素部分空間 $\ker f$ に属する．従って $M((x_n-f(x_n)v))$ もそこに属し，$f(M((x_n)))=c$ を得る．
+
+有界列 $(x_n)$ の閉複素線形包 $Y$ は $\mathbb Q+i\mathbb Q$ 上の有限線形結合を用いれば可分である．$Y\ne0$ として単位球面の可算稠密集合 $(v_j)$ を取り，Hahn--Banachの定理により $f_j(v_j)=1$，$\|f_j\|=1$ となる複素線形汎函数 $f_j\in Y^*$ を選ぶ．$y\ne0$ に対し $y/\|y\|$ に十分近い $v_j$ を選べば $|f_j(y)|>\|y\|/2$ となるので，これらは点を分離する．$M$ は $\ell^\infty(Y)$ に制限できる．有界複素数列の部分列選択を実部と虚部に適用し，対角化によって全 $f_j(z_n)$ が収束する部分列 $(z_n)$ を得る．$z=M((z_n))$ と置く．任意の部分列に対する $M$ の値も各 $f_j$ で評価すれば $z$ と一致するので，点の分離性から $z$ に等しい．任意の $f\in Y^*$ に対し $f(z_n)$ の収束部分列の極限はすべて $f(z)$ に等しい．有界複素数列でこの性質を持つものは $f(z)$ に収束するから，$(z_n)$ は弱収束する．$X^*$ の制限により $X$ においても同じ弱収束が成立する．\GenronRef{K-003211} で実化し，\GenronRef{K-003183} を適用すれば反射性を得る．
+\end{proof}
+% genron:end K-003212
+
+% genron:begin K-003213
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003210
+% genron:use K-003211
+% genron:use K-003212
+% genron:use K-000986
+\begin{prop}[複素Banach空間の反射性とBanach極限]
+複素Banach空間 $X$ について次は同値である．(i) $X$ は反射的である．(ii) 閉凸包条件を満たす複素線形な $X$ 値Banach極限が存在する．(iii) 閉複素線形包条件を満たす複素線形な $X$ 値Banach極限が存在する．
+\end{prop}
+\begin{proof}
+(i) の下で \GenronRef{K-003210} のスカラー極限を用い，入力 $u=(x_n)$ に対し $U_u(f)=m_{\mathbb C}((f(x_n))_n)$ と置く．これは $X^{**}$ の元で $\|U_u\|\le\|u\|_\infty$ である．標準埋込みの全射性により一意に $f(Mu)=U_u(f)$ となる $Mu\in X$ が存在する．標準埋込みが等長であることとスカラー極限の性質から $M$ の有界複素線形性，定数保存及びシフト不変性を得る．閉凸包から $Mu$ が外れるなら \GenronRef{K-000986} によりある $f\in X^*$ について $\operatorname{Re}f(Mu)>\sup_n\operatorname{Re}f(x_n)$ となる．一方 $\operatorname{Re}f(Mu)=m((\operatorname{Re}f(x_n))_n)$ は右辺以下で矛盾する．従って (ii) が成立する．(ii) から (iii) は包含関係から明らかであり，(iii) から (i) は \GenronRef{K-003212} である．
+\end{proof}
+% genron:end K-003213
+
+% genron:begin K-003214
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003185
+% genron:use K-003186
+% genron:use K-003210
+% genron:use K-003213
+% genron:use K-000909
+% genron:use K-000984
+% genron:use K-000986
+\begin{prop}[Jamesの基底定理（複素Banach空間）]
+複素Banach空間 $X$ にSchauder基底 $(e_k)$ があるとする．座標汎函数を $e_k^*$，部分和射影を $P_n$ とする．$X$ が反射的であるための必要十分条件は，任意の $f\in X^*$ に対し $\|f-f\circ P_n\|\to0$ となり，かつ任意の複素数列 $(a_k)$ について $\sup_n\|\sum_{k\le n}a_ke_k\|<\infty$ ならば $\sum_ka_ke_k$ がノルム収束することである．
+\end{prop}
+\begin{proof}
+一様有界性の原理により $C=\sup_n\|P_n\|<\infty$ である．反射性の下で \GenronRef{K-003213} の $M$ を用いる．縮小性が成立しないとすれば，ある $f\in X^*$ と $\eta>0$，増加する $(n_j)$ と $\|x_j\|\le1$ に対し，必要なら $x_j$ に絶対値 $1$ の複素数を掛けることによって $\operatorname{Re}f((I-P_{n_j})x_j)>\eta$ とできる．$y_j=(I-P_{n_j})x_j$ は有界で，固定した $k$ に対する $e_k^*(y_j)$ は最終的に零である．従って $M((y_j))$ の全座標は零であり，基底展開の一意性から $M((y_j))=0$．しかし構成により $\operatorname{Re}f(M((y_j)))=m((\operatorname{Re}f(y_j))_j)\ge\eta$ で矛盾する．有界な部分和 $s_n=\sum_{k\le n}a_ke_k$ に対し $x=M((s_n))$ と置けば $e_k^*(x)=a_k$ であり，基底展開から $s_n\to x$ となる．
+
+逆に両条件を仮定する．$u=(x_j)\in\ell^\infty(X)$ に対して
+\[
+z_n=\sum_{k=1}^n m_{\mathbb C}((e_k^*(x_j))_j)e_k
+\]
+と置く．任意の $f\in X^*$ に対し $f(z_n)=m_{\mathbb C}((f(P_nx_j))_j)$ なので双対ノルムの表示より $\|z_n\|\le C\|u\|_\infty$ である．有界完備性で $z_n\to M(u)$ となり，縮小性によって
+\[
+|f(z_n)-m_{\mathbb C}((f(x_j))_j)|\le\|f\circ P_n-f\|\|u\|_\infty\to0.
+\]
+従って $f(M(u))=m_{\mathbb C}((f(x_j))_j)$．この等式により $M$ は複素線形，有界，定数保存，シフト不変であり，実部の分離によって閉凸包条件を満たす．\GenronRef{K-003213} によって $X$ は反射的である．
+\end{proof}
+% genron:end K-003214
+
+参考文献．W. Chojnacki, Reflexivity and James' Theorem via Vector-valued Banach Limits, Results in Mathematics 81 (2026), article 198, DOI: 10.1007/s00025-026-02744-y．出版社公開HTML第1–3節（Definitions 1.1–1.2, Lemma 2.2, Theorems 2.1, 3.1）に対応する複素版を補った．実化による反射性の同値性を独自に補足し，原著のEberlein–Šmulianの適用は前篇の弱部分列性から反射性への直接証明で代替した．原著の引用先すべての論証を本稿に収めたわけではなく，原著と全項目の最終照合及び独立査読は未了である．
