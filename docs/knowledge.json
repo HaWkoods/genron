@@ -91173,6 +91173,671 @@
       "status": "draft",
       "source": "volumes/N-391/web.tex",
       "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002984",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "AB5条件と生成対象",
+      "statement": "局所小Abel圏 $\\mathcal A$ がAB5条件を満たすとは，小さい余極限を持ち，小さい濾過圏上の短完全列の余極限が短完全列となることをいう．濾過圏とは空でなく，任意の二対象から共通の対象への射があり，任意の平行な二射を後合成によって等しくする射が存在する圏である．対象 $G$ が生成対象であるとは $\\operatorname{Hom}(G,-)$ が忠実であることをいう．AB5条件を満たし生成対象を持つ局所小Abel圏をGrothendieck圏という．集合の大きさは固定した宇宙を基準とする．",
+      "assumptions": [],
+      "position": [
+        497,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001247",
+        "K-001251",
+        "K-001253",
+        "K-000511",
+        "K-000402",
+        "K-000245"
+      ],
+      "status": "draft",
+      "source": "volumes/N-497/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002985",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "生成対象による全射表示と部分対象の集合性",
+      "statement": "小さい余積を持つAbel圏で $G$ が生成対象であることは，任意の $X$ への評価射 $\\bigoplus_{f:G\\to X}G\\to X$ が全射であることと同値である．生成対象を持つ局所小Abel圏では各対象 $X$ の部分対象の同値類は集合をなし，その濃度は $2^{|\\operatorname{Hom}(G,X)|}$ 以下である．",
+      "assumptions": [],
+      "position": [
+        497,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002984",
+        "K-000513",
+        "K-001253",
+        "K-000117",
+        "K-001583"
+      ],
+      "status": "draft",
+      "source": "volumes/N-497/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002986",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "部分対象の濾過合併と逆像",
+      "statement": "Grothendieck圏で $X$ の空でない小さい有向部分対象族 $(X_i)$ の余極限は $X$ の部分対象となり，その最小上界である．任意の射 $f:Y\\to X$ について\n\\[\nf^{-1}(\\varinjlim X_i)=\\varinjlim f^{-1}(X_i)\n\\]\nが部分対象として成り立つ．",
+      "assumptions": [],
+      "position": [
+        497,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002984",
+        "K-000515",
+        "K-001248",
+        "K-001249",
+        "K-001253"
+      ],
+      "status": "draft",
+      "source": "volumes/N-497/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002987",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "生成対象に関するBaer型入射判定",
+      "statement": "Grothendieck圏の対象 $J$ が入射対象であることは，生成対象 $G$ の任意の部分対象 $U\\subseteq G$ からの射 $U\\to J$ が $G\\to J$ に延長できることと同値である．",
+      "assumptions": [],
+      "position": [
+        497,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002985",
+        "K-002986",
+        "K-000131",
+        "K-001253",
+        "K-001544"
+      ],
+      "status": "draft",
+      "source": "volumes/N-497/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002988",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "延長を同時に付加する単射",
+      "statement": "任意の対象 $X$ に対し単射 $X\\to E(X)$ であって，全ての $U\\subset G$ と $U\\to X$ の合成 $U\\to E(X)$ が $G$ に延長できるものが存在する．",
+      "assumptions": [],
+      "position": [
+        497,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002985",
+        "K-002984",
+        "K-000513",
+        "K-000515",
+        "K-001248",
+        "K-001253"
+      ],
+      "status": "draft",
+      "source": "volumes/N-497/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002989",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "長い濾過鎖に対する射の因子化",
+      "statement": "$\\kappa$ を $|\\operatorname{Sub}(G)|$ 以上の無限基数，$\\lambda=\\kappa^+$ をその後続基数とする．単射からなる $\\lambda$ 長の鎖 $(X_\\alpha)_{\\alpha<\\lambda}$ の余極限 $X$ への任意の射 $U\\to X$（$U\\subseteq G$）はある $X_\\beta$ を通じて因子化する．",
+      "assumptions": [],
+      "position": [
+        497,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002985",
+        "K-002986",
+        "K-001581",
+        "K-001583"
+      ],
+      "status": "draft",
+      "source": "volumes/N-497/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002990",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Grothendieck圏の十分な入射対象",
+      "statement": "任意のGrothendieck圏の任意の対象 $X$ は入射対象に単射で埋め込まれる．従って入射分解が存在する．",
+      "assumptions": [],
+      "position": [
+        497,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002988",
+        "K-002989",
+        "K-002987",
+        "K-002986",
+        "K-001569",
+        "K-001550"
+      ],
+      "status": "draft",
+      "source": "volumes/N-497/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002991",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "加群圏のGrothendieck性",
+      "statement": "単位的環 $R$ 上の左加群の圏はGrothendieck圏であり，正則加群 $R$ を生成対象に取れる．",
+      "assumptions": [],
+      "position": [
+        497,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002984",
+        "K-002985",
+        "K-001252",
+        "K-000457",
+        "K-000340"
+      ],
+      "status": "draft",
+      "source": "volumes/N-497/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002992",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "基本閉路と交換可能性",
+      "statement": "独立集合 $I$ と $e\\notin I$ に対し $I+e$ が従属なら，その中に包含極小の従属集合（閉路）$C$ がただ一つ存在し $e\\in C$ である．$x\\in I$ について $I-x+e$ が独立であることは $x\\in C$ と同値である．ここで $I+e=I\\cup\\{e\\}$，$I-x=I\\setminus\\{x\\}$ と書く．",
+      "assumptions": [],
+      "position": [
+        508,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002936",
+        "K-002939",
+        "K-002940",
+        "K-000110"
+      ],
+      "status": "draft",
+      "source": "volumes/N-508/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002993",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "重み付き貪欲法",
+      "statement": "有限マトロイドの各元に順序環の重み $w(e)$ を与える．重みの非増加順に調べ独立性を保つ元を添加する算法は重みの和が最大の基底を与える．独立集合全体について最大化する場合には負の重みの元を除いて同じ算法を適用すればよい．",
+      "assumptions": [],
+      "position": [
+        508,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002936",
+        "K-002937",
+        "K-002938",
+        "K-000591",
+        "K-000593"
+      ],
+      "status": "draft",
+      "source": "volumes/N-508/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002994",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "二マトロイドの交換グラフ",
+      "statement": "同一有限台集合 $E$ 上の二マトロイド $M_1,M_2$ と共通独立集合 $I$ を取る．頂点集合 $E$ の有向グラフで $x\\in I,\\ y\\notin I$ に対して $I-x+y$ が $M_1$ で独立なら $x\\to y$，$M_2$ で独立なら $y\\to x$ を置く．$S=\\{y\\notin I\\mid I+y\\in\\mathcal I_1\\}$，$T=\\{y\\notin I\\mid I+y\\in\\mathcal I_2\\}$ とする．",
+      "assumptions": [],
+      "position": [
+        508,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002936",
+        "K-002992",
+        "K-001338"
+      ],
+      "status": "draft",
+      "source": "volumes/N-508/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002995",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "最短増加道による共通独立集合の拡大",
+      "statement": "交換グラフで $S$ から $T$ への最短有向道を $y_0,x_1,y_1,\\ldots,x_k,y_k$ とすると\n\\[\nJ=(I\\setminus\\{x_1,\\ldots,x_k\\})\\cup\\{y_0,\\ldots,y_k\\}\n\\]\nは共通独立集合であり $|J|=|I|+1$ である．",
+      "assumptions": [],
+      "position": [
+        508,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002994",
+        "K-002992",
+        "K-002936"
+      ],
+      "status": "draft",
+      "source": "volumes/N-508/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002996",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Edmondsのマトロイド交叉定理",
+      "statement": "有限マトロイド $M_1,M_2$ の階数函数を $r_1,r_2$ とすると\n\\[\n\\max_{I\\in\\mathcal I_1\\cap\\mathcal I_2}|I|=\\min_{A\\subseteq E}(r_1(A)+r_2(E\\setminus A)).\n\\]",
+      "assumptions": [],
+      "position": [
+        508,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002995",
+        "K-002992",
+        "K-002941",
+        "K-002938"
+      ],
+      "status": "draft",
+      "source": "volumes/N-508/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002997",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "独立性判定による交叉算法",
+      "statement": "二つの独立性判定を利用できるとき，空集合から交換グラフの最短増加道による拡大を反復すれば最大共通独立集合が得られる．台集合の濃度を $n$ とすると独立性判定の回数は $O(n^3)$ 以下である．",
+      "assumptions": [],
+      "position": [
+        508,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002994",
+        "K-002995",
+        "K-002996"
+      ],
+      "status": "draft",
+      "source": "volumes/N-508/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002998",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "分割マトロイドと二部マッチング",
+      "statement": "有限二部グラフの辺を台集合とし，各左頂点に接続する辺を高々一本ずつ選ぶ独立性と，各右頂点についての同様の独立性を与えれば二つのマトロイドとなる．共通独立集合はマッチングに一致する．",
+      "assumptions": [],
+      "position": [
+        508,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002936",
+        "K-002996"
+      ],
+      "status": "draft",
+      "source": "volumes/N-508/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002999",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "接続行列と重み付きLaplacian",
+      "statement": "有限無向単純グラフ $G=(V,E)$ の辺に任意の向きを付け，接続行列 $B=(b_{ve})$ を辺の終点で $1$，始点で $-1$，その他で $0$ とする．可換環 $R$ 上の重み $(w_e)$ に対し\n\\[\nL=B\\operatorname{diag}(w_e)B^{\\mathsf T}\n\\]\nを重み付きLaplacianという．重みが全て $1$ の場合を通常のLaplacianという．",
+      "assumptions": [],
+      "position": [
+        509,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001338",
+        "K-000687",
+        "K-000690"
+      ],
+      "status": "draft",
+      "source": "volumes/N-509/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003000",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Laplacianの成分と二次形式",
+      "statement": "Laplacianは辺の向きに依存せず，$L_{vv}=\\sum_{e\\ni v}w_e$，$L_{uv}=-w_{\\{u,v\\}}$（辺がなければ零）であり行和及び列和は零である．重み及び列 $x$ が順序体の元で，重みが全て正なら\n\\[\nx^{\\mathsf T}Lx=\\sum_{\\{u,v\\}\\in E}w_{\\{u,v\\}}(x_u-x_v)^2\n\\]\nであり $\\ker L$ は各連結成分上で定数の列全体である．",
+      "assumptions": [],
+      "position": [
+        509,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002999",
+        "K-001340",
+        "K-000690",
+        "K-000629",
+        "K-000593"
+      ],
+      "status": "draft",
+      "source": "volumes/N-509/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003001",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cauchy–Binetの公式",
+      "statement": "可換環上の $p\\times m$ 行列 $A$ と $m\\times p$ 行列 $C$ に対し\n\\[\n\\det(AC)=\\sum_{\\substack{S\\subseteq\\{1,\\ldots,m\\}\\\\|S|=p}}\\det A_{[:,S]}\\det C_{[S,:]}\n\\]\nが成り立つ．$S$ は昇順に並べ，空行列式は $1$ とする．",
+      "assumptions": [],
+      "position": [
+        509,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000687",
+        "K-000688"
+      ],
+      "status": "draft",
+      "source": "volumes/N-509/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003002",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "接続行列の全域木小行列式",
+      "statement": "$n=|V|\\geq1$，頂点 $r$ の行を除いた接続行列を $B_r$ とする．$|S|=n-1$ の辺集合 $S$ について整数行列式 $\\det B_{r,[:,S]}$ は $(V,S)$ が全域木なら $\\pm1$，それ以外なら零である．",
+      "assumptions": [],
+      "position": [
+        509,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002999",
+        "K-001461",
+        "K-001464",
+        "K-001460",
+        "K-000687",
+        "K-000691"
+      ],
+      "status": "draft",
+      "source": "volumes/N-509/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003003",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "重み付き行列木定理",
+      "statement": "$n=|V|\\geq1$ の有限無向単純グラフのLaplacianから頂点 $r$ の行と列を除いた行列を $L_r$ とする．任意の可換環上の重みに対し\n\\[\n\\det L_r=\\sum_{T:\\text{全域木}}\\prod_{e\\in T}w_e\n\\]\nとなる．空積は $1$，空和は零である．特に通常のLaplacianの主余因子を整数として計算すれば全域木の個数が得られる．",
+      "assumptions": [],
+      "position": [
+        509,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002999",
+        "K-003001",
+        "K-003002",
+        "K-000690"
+      ],
+      "status": "draft",
+      "source": "volumes/N-509/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003004",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Laplacianの全余因子の一致",
+      "statement": "Laplacianの任意の行 $i$ と列 $j$ を除いた小行列式に符号 $(-1)^{i+j}$ を掛けた余因子は全域木の重みの和に等しい．",
+      "assumptions": [],
+      "position": [
+        509,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003003",
+        "K-003001",
+        "K-000688"
+      ],
+      "status": "draft",
+      "source": "volumes/N-509/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003005",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "完全グラフとCayleyの公式",
+      "statement": "$n\\geq2$ の完全グラフ $K_n$ の全域木の個数は $n^{n-2}$ である．",
+      "assumptions": [],
+      "position": [
+        509,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003003",
+        "K-000600",
+        "K-000637",
+        "K-001509"
+      ],
+      "status": "draft",
+      "source": "volumes/N-509/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
     }
   ],
   "notes": [
@@ -100078,11 +100743,13 @@
       "number": 497,
       "title": "Grothendieck圏",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         211,
         352,
-        118
+        118,
+        334,
+        335
       ],
       "goals": [
         "AB5",
@@ -100309,7 +100976,7 @@
       "number": 508,
       "title": "マトロイド交叉と貪欲法",
       "area": "離散",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         507,
         271
@@ -100329,7 +100996,7 @@
       "number": 509,
       "title": "行列木定理",
       "area": "離散",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         99,
         115,

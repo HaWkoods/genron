@@ -1,0 +1,154 @@
+% 2026-12-01 未公開初稿．Diestel, Graph Theory, 5th ed., §1.5, §2.4 の木・全域木及び Encyclopedia of Mathematics, Matrix tree theorem の余因子公式を参照．可換環上の重み付き公式を直接証明する．
+\section{グラフのLaplacianと行列木定理}
+
+% genron:begin K-002999
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001338
+% genron:use K-000687
+% genron:use K-000690
+\begin{defn}[接続行列と重み付きLaplacian]
+有限無向単純グラフ $G=(V,E)$ の辺に任意の向きを付け，接続行列 $B=(b_{ve})$ を辺の終点で $1$，始点で $-1$，その他で $0$ とする．可換環 $R$ 上の重み $(w_e)$ に対し
+\[
+L=B\operatorname{diag}(w_e)B^{\mathsf T}
+\]
+を重み付きLaplacianという．重みが全て $1$ の場合を通常のLaplacianという．
+\end{defn}
+% genron:end K-002999
+
+% genron:begin K-003000
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002999
+% genron:use K-001340
+% genron:use K-000690
+% genron:use K-000629
+% genron:use K-000593
+\begin{prop}[Laplacianの成分と二次形式]
+Laplacianは辺の向きに依存せず，$L_{vv}=\sum_{e\ni v}w_e$，$L_{uv}=-w_{\{u,v\}}$（辺がなければ零）であり行和及び列和は零である．重み及び列 $x$ が順序体の元で，重みが全て正なら
+\[
+x^{\mathsf T}Lx=\sum_{\{u,v\}\in E}w_{\{u,v\}}(x_u-x_v)^2
+\]
+であり $\ker L$ は各連結成分上で定数の列全体である．
+\end{prop}
+\begin{proof}
+各辺の列 $b_e$ の寄与は $w_e b_e b_e^{\mathsf T}$ である．向きを逆にしても変化せず，非零成分 $1,-1$ を用いて成分公式を得る．二次形式はこの和を $x$ で挟めば従う．$Lx=0$ なら正の重みと順序体の性質によって各辺の差は零である．逆に各成分上で定数なら $B^{\mathsf T}x=0$ なので $Lx=0$ となる．
+\end{proof}
+% genron:end K-003000
+
+% genron:begin K-003001
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000687
+% genron:use K-000688
+\begin{prop}[Cauchy–Binetの公式]
+可換環上の $p\times m$ 行列 $A$ と $m\times p$ 行列 $C$ に対し
+\[
+\det(AC)=\sum_{\substack{S\subseteq\{1,\ldots,m\}\\|S|=p}}\det A_{[:,S]}\det C_{[S,:]}
+\]
+が成り立つ．$S$ は昇順に並べ，空行列式は $1$ とする．
+\end{prop}
+\begin{proof}
+行列式は置換による符号付き積の和として可換環上でも定義され，多重線形かつ交代的である（同じ二列がある場合は置換を対にして項を相殺する）．$AC$ の第 $j$ 列は $A$ の列 $a_i$ の係数 $c_{ij}$ による線形結合なので，多重線形性で展開すると添字選択の和となる．同じ添字を二度選ぶ項は交代性から零である．残りを添字集合 $S=\{s_1<\cdots<s_p\}$ ごとに集めると行列式は $\det A_{[:,S]}$ に選んだ順序の置換の符号を掛けたものになる．その係数と符号の和は $\det C_{[S,:]}$ の展開に等しい．
+\end{proof}
+% genron:end K-003001
+
+% genron:begin K-003002
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002999
+% genron:use K-001461
+% genron:use K-001464
+% genron:use K-001460
+% genron:use K-000687
+% genron:use K-000691
+\begin{prop}[接続行列の全域木小行列式]
+$n=|V|\geq1$，頂点 $r$ の行を除いた接続行列を $B_r$ とする．$|S|=n-1$ の辺集合 $S$ について整数行列式 $\det B_{r,[:,S]}$ は $(V,S)$ が全域木なら $\pm1$，それ以外なら零である．
+\end{prop}
+\begin{proof}
+非連結なら $r$ を含まない連結成分の頂点行の和が零となり非自明な行関係があるため行列式は零である（整数行列を有理数体上で考えてよい）．連結なら $n-1$ 辺の条件により木である．木について $n$ の帰納法を用いる．$n=1$ は空行列式である．$n\geq2$ なら最長の道の両端は葉なので $r$ 以外の葉 $v$ が存在する．その行には唯一の非零成分 $\pm1$ がある．その行で行列式を展開すると，葉とその辺を除いた木の小行列式に符号を掛けたものとなるため絶対値 $1$ を得る．
+\end{proof}
+% genron:end K-003002
+
+% genron:begin K-003003
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002999
+% genron:use K-003001
+% genron:use K-003002
+% genron:use K-000690
+\begin{prop}[重み付き行列木定理]
+$n=|V|\geq1$ の有限無向単純グラフのLaplacianから頂点 $r$ の行と列を除いた行列を $L_r$ とする．任意の可換環上の重みに対し
+\[
+\det L_r=\sum_{T:\text{全域木}}\prod_{e\in T}w_e
+\]
+となる．空積は $1$，空和は零である．特に通常のLaplacianの主余因子を整数として計算すれば全域木の個数が得られる．
+\end{prop}
+\begin{proof}
+$L_r=B_rWB_r^{\mathsf T}$，$W=\operatorname{diag}(w_e)$ にCauchy–Binetの公式を適用する．各辺集合 $S$ の項は $\det(B_{r,[:,S]})^2\prod_{e\in S}w_e$ である．接続行列の小行列式の命題により平方は全域木なら $1$，それ以外なら零である．整数の行列式を可換環に移しても値は保存されるので結論を得る．
+\end{proof}
+% genron:end K-003003
+
+% genron:begin K-003004
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003003
+% genron:use K-003001
+% genron:use K-000688
+\begin{prop}[Laplacianの全余因子の一致]
+Laplacianの任意の行 $i$ と列 $j$ を除いた小行列式に符号 $(-1)^{i+j}$ を掛けた余因子は全域木の重みの和に等しい．
+\end{prop}
+\begin{proof}
+接続行列の全行の和は零である．固定した $n-1$ 本の辺の列について行 $i$ を除いた行列式と行 $j$ を除いた行列式は符号 $(-1)^{i+j}$ を除いて等しい．実際一方に含まれ他方に含まれない行を負の他行の和で置き換えると交代性により一項だけが残り，行の移動の符号と合わせてこの符号を得る．$B_iWB_j^{\mathsf T}$ にCauchy–Binetを適用すると各項は主余因子の対応する項にこの符号を掛けたものとなる．
+\end{proof}
+% genron:end K-003004
+
+% genron:begin K-003005
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003003
+% genron:use K-000600
+% genron:use K-000637
+% genron:use K-001509
+\begin{example}[完全グラフとCayleyの公式]
+$n\geq2$ の完全グラフ $K_n$ の全域木の個数は $n^{n-2}$ である．
+\end{example}
+\begin{proof}
+Laplacianは $nI_n-J_n$（$J_n$ は全成分が $1$ の行列）なので主小行列は $nI_{n-1}-J_{n-1}$ である．有理数体上で全成分の等しい列の一次元空間と成分和が零の $n-2$ 次元空間への直和分解を取る．前者では作用は $1$ 倍，後者では $n$ 倍である．従って行列式は $n^{n-2}$ となり行列木定理から従う．$n=1$ の全域木は一つである．
+\end{proof}
+% genron:end K-003005
