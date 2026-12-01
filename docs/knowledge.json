@@ -95703,6 +95703,246 @@
       "status": "draft",
       "source": "volumes/N-575/web.tex",
       "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+    },
+    {
+      "id": "K-003134",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "内部冪根添加列と外部冪根添加列",
+      "statement": "標数 $0$ の体 $F$ の代数閉包を $\\Omega$ とする．$F=F_0\\subseteq F_1\\subseteq\\cdots\\subseteq F_m\\subseteq\\Omega$ において，各 $i$ について $F_i=F_{i-1}(b_i)$，$b_i^{d_i}\\in F_{i-1}$ ($d_i\\ge1$) であるとき，これを冪根添加列と呼ぶ．有限拡大 $E/F$ が冪根で可解であるとは，ある冪根添加列の終体が $E$ を含むこととする． 特に終体が $E$ に一致するとき内部冪根添加列と呼び，一般に終体が $E$ を含むことのみを要求するとき外部冪根添加列と呼ぶ．",
+      "assumptions": [],
+      "position": [
+        576,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001611",
+        "K-001411"
+      ],
+      "status": "draft",
+      "source": "volumes/N-576/web.tex",
+      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+    },
+    {
+      "id": "K-003135",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "冪根と自己同型の共通固有ベクトル",
+      "statement": "$E/F$ を有限Galois拡大，$F$ は全ての一の冪根を含む体とする．$a\\in E^\\times$ について，ある正整数 $d$ に対して $a^d\\in F$ であることと，$a$ が $G=\\operatorname{Aut}_F(E)$ の各元を $F$ 線形写像とみなしたときの共通固有ベクトルであることは同値である．",
+      "assumptions": [],
+      "position": [
+        576,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003134",
+        "K-003131",
+        "K-000841",
+        "K-000315"
+      ],
+      "status": "draft",
+      "source": "volumes/N-576/web.tex",
+      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+    },
+    {
+      "id": "K-003136",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "内部冪根添加列と共通固有ベクトルによる判定",
+      "statement": "$E/F$ を有限Galois拡大，$F$ は全ての一の冪根を含む体とする．$F$ から $E$ に至る冪根添加列が存在するための必要十分条件は，恒等写像以外の元を含む任意の部分集合 $S\\subseteq G=\\operatorname{Aut}_F(E)$ に対し，$E$ のある非零元 $a$ が $S$ の共通固有ベクトルであり，少なくとも一つの元によって固定されないことである．固有値は $F$ に属するものとする．",
+      "assumptions": [],
+      "position": [
+        576,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003135",
+        "K-003131",
+        "K-001513"
+      ],
+      "status": "draft",
+      "source": "volumes/N-576/web.tex",
+      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+    },
+    {
+      "id": "K-003137",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "三つの互いに素な位数による固有値の障害",
+      "statement": "$F$ は全ての一の冪根を含む標数 $0$ の体，$E/F$ は有限Galois拡大とする．$G=\\operatorname{Aut}_F(E)$ の元 $r,s,t$ が $rs=t$ を満たし，それぞれの位数 $u,v,w>1$ が対ごとに互いに素であるとする．このとき $r,s,t$ の任意の共通固有ベクトルは三つの元全てに固定される．従って $F$ から $E$ に至る内部冪根添加列は存在しない．",
+      "assumptions": [],
+      "position": [
+        576,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003136"
+      ],
+      "status": "draft",
+      "source": "volumes/N-576/web.tex",
+      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+    },
+    {
+      "id": "K-003138",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "外部冪根添加列から有限Galois塔への拡張",
+      "statement": "$F$ は全ての一の冪根を含む標数 $0$ の体とする．任意の冪根添加列 $F_i$ に対し，$F_i\\subseteq M_i$ となる有限Galois拡大の塔 $F=M_0\\subseteq M_1\\subseteq\\cdots\\subseteq M_m$ が存在し，各 $M_i/M_{i-1}$ の自己同型群は可換である．",
+      "assumptions": [],
+      "position": [
+        576,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003134",
+        "K-001512",
+        "K-001515",
+        "K-001415"
+      ],
+      "status": "draft",
+      "source": "volumes/N-576/web.tex",
+      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+    },
+    {
+      "id": "K-003139",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "外部での冪根添加にも成り立つ障害",
+      "statement": "$E/F$，$r,s,t$ が上記の互いに素な位数による障害の仮定を満たすとする．$E$ はいかなる外部冪根添加列の終体にも含まれない．",
+      "assumptions": [],
+      "position": [
+        576,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003138",
+        "K-003137",
+        "K-003131",
+        "K-003127",
+        "K-001408",
+        "K-001512"
+      ],
+      "status": "draft",
+      "source": "volumes/N-576/web.tex",
+      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+    },
+    {
+      "id": "K-003140",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一般多項式の分解体と対称群",
+      "statement": "$k$ を標数 $0$ の体，$x_1,\\ldots,x_n$ を代数的に独立な変数，$s_i$ をそれらの基本対称式とする．$E=k(x_1,\\ldots,x_n)$，$F=k(s_1,\\ldots,s_n)$ と置けば $E/F$ は次数 $n!$ の有限Galois拡大で，自己同型群は変数の置換によって $S_n$ と同型である．さらに $s_1,\\ldots,s_n$ は $k$ 上代数的に独立である．",
+      "assumptions": [],
+      "position": [
+        576,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003129",
+        "K-003128",
+        "K-001513",
+        "K-001309",
+        "K-001421",
+        "K-001422",
+        "K-001424",
+        "K-001425"
+      ],
+      "status": "draft",
+      "source": "volumes/N-576/web.tex",
+      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+    },
+    {
+      "id": "K-003141",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Abel–Ruffiniの定理（共通固有値による証明）",
+      "statement": "$n\\ge5$ とし，$c_1,\\ldots,c_n$ を $\\mathbb C$ 上代数的に独立な変数とする．一般多項式 $T^n+c_1T^{n-1}+\\cdots+c_n$ のいずれの根も，$\\mathbb C(c_1,\\ldots,c_n)$ から有限回の四則演算と冪根添加によって表すことはできない．",
+      "assumptions": [],
+      "position": [
+        576,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003140",
+        "K-003139",
+        "K-003138",
+        "K-001512"
+      ],
+      "status": "draft",
+      "source": "volumes/N-576/web.tex",
+      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
     }
   ],
   "notes": [
@@ -106274,6 +106514,36 @@
       ],
       "treatise": "T-63",
       "display_index": 7,
+      "web_only": true,
+      "web_preview": true,
+      "note_type": "unification"
+    },
+    {
+      "number": 576,
+      "title": "共通固有ベクトルによるAbel–Ruffiniの定理の証明",
+      "area": "統合理論",
+      "status": "draft",
+      "depends_on": [
+        1,
+        19,
+        101,
+        129,
+        130,
+        131,
+        132,
+        134,
+        135,
+        575
+      ],
+      "goals": [
+        "冪根と共通固有ベクトル",
+        "内部冪根添加の特徴づけ",
+        "互いに素な位数の障害",
+        "外部冪根添加の障害",
+        "一般多項式とAbel–Ruffiniの定理"
+      ],
+      "treatise": "T-63",
+      "display_index": 8,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
