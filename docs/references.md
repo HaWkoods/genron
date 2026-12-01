@@ -23,3 +23,13 @@
 - 既収録の理論から新しい帰結を導くものを優先する．未収録の結果を問うときは証明を与え，必要な補題は誘導又は解答中で論証する．後続理論を暗黙に要求しない．
 - 文献の問題をそのまま転載するのではなく，原論の記法・仮定・一般性・依存関係に合わせて独自に再構成する．複数文献の着想を組み合わせる場合も各出典を明示する．
 - 制作記録には，対象の問題ID，実際に閲覧した著者・書名・版・章節・頁・問題番号（確認可能な範囲），参考にした内容と改題の意図を記録する．文献本文を取得できない場合はその旨を明示する．参照知識の恒久IDは書誌情報と区別する．
+
+### 演習制作記録（2026-12-01）
+
+| 問題ID | 確認した文献・箇所 | 改題の内容 |
+|---|---|---|
+| `polynomial-units-nilpotence` | M. F. Atiyah and I. G. Macdonald, *Introduction to Commutative Algebra*, Addison-Wesley, 1969, Ch. 1, Exercises 1–2, pp. 10–11 | 単元判定を素イデアルによる還元で独自に証明し，有限剰余環での単元の個数と逆元を問う．N-70・N-72 の本文を照合． |
+| `distance-hyperplane-no-minimizer` | H. Brezis, *Functional Analysis, Sobolev Spaces and Partial Differential Equations*, Springer, 2011, Ch. 1, Exercise 1.17, p. 24 | 一般閉部分空間への距離の双対表示を導き，重み付き積分を用いて最良近似の非存在を示す．N-23・N-179 の本文を照合． |
+| `catalan-parentheses-trees` | M. Aigner, *A Course in Enumeration*, Springer, §3.1, pp. 101–102, Catalan Numbers | 括弧列と完全括弧付けの数を非線形母函数で決定する．形式平方根の計算を自己完結させる．N-267 の本文を照合． |
+
+上記は所蔵PDFの抽出本文を確認した記録である．組版画像との照合，台帳全体の機械検査及び独立査読は未実施．問題文・解答は独自に再構成した草稿であり，公開は別途指示に従う．
