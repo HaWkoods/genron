@@ -85948,6 +85948,478 @@
       "status": "draft",
       "source": "volumes/N-377/web.tex",
       "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002807",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "モナド",
+      "statement": "圏 $\\mathcal C$ 上のモナドとは自己函手 $T$ と自然変換 $\\eta:1_{\\mathcal C}\\to T,\\ \\mu:T^2\\to T$ の組で，各対象 $X$ について $\\mu_XT(\\eta_X)=1_{TX}=\\mu_X\\eta_{TX}$ および $\\mu_XT(\\mu_X)=\\mu_X\\mu_{TX}$ を満たすものをいう．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000245",
+        "K-000246",
+        "K-000277",
+        "K-000278"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002808",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "随伴から誘導されるモナド",
+      "statement": "随伴 $F:\\mathcal C\\to\\mathcal D,\\ G:\\mathcal D\\to\\mathcal C,\\ F\\dashv G$ の単位と余単位を $\\eta,\\epsilon$ とすると，$T=GF,\\ \\mu_X=G(\\epsilon_{FX})$ はモナドを定める．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002807",
+        "K-000520",
+        "K-000521",
+        "K-000522"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002809",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Eilenberg–Moore代数とその圏",
+      "statement": "$T$-代数とは対象 $X$ と射 $a:TX\\to X$ の組で $a\\eta_X=1_X,\\ aT(a)=a\\mu_X$ を満たすものをいう．代数射 $f:(X,a)\\to(Y,b)$ は $fa=bT(f)$ を満たす射 $X\\to Y$ とする．これらの圏を $\\mathcal C^T$ と書く．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002807",
+        "K-000245",
+        "K-000246"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002810",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "自由代数と忘却函手の随伴",
+      "statement": "忘却函手 $U:\\mathcal C^T\\to\\mathcal C$ は左随伴 $L$ を持つ．$LX=(TX,\\mu_X),\\ L(f)=T(f)$ と定める．この随伴が誘導するモナドは元のモナドに一致する．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002809",
+        "K-002807",
+        "K-000520",
+        "K-000521"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002811",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Kleisli圏",
+      "statement": "Kleisli圏 $\\mathcal C_T$ は $\\mathcal C$ と同じ対象を持ち，射 $X\\to Y$ は $\\mathcal C$ の射 $X\\to TY$ とする．恒等射は $\\eta_X$，合成は $g\\star f=\\mu_ZT(g)f$（$f:X\\to TY,\\ g:Y\\to TZ$）とする．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002807",
+        "K-000245",
+        "K-000246"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002812",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Kleisli随伴",
+      "statement": "函手 $J:\\mathcal C\\to\\mathcal C_T$ を対象上恒等，射上 $J(f)=\\eta_Yf$ とし，$V:\\mathcal C_T\\to\\mathcal C$ を $VY=TY,\\ V(g)=\\mu_ZT(g)$（$g:Y\\to TZ$）とすると $J\\dashv V$ であり元のモナドを誘導する．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002811",
+        "K-002808",
+        "K-000520",
+        "K-000522"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002813",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Kleisli圏と自由代数",
+      "statement": "Kleisli圏は Eilenberg–Moore圏の自由代数全体からなる充満部分圏と同値である．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002810",
+        "K-002811",
+        "K-002812"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002814",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "自由群モナド",
+      "statement": "自由群函手 $F$ と忘却函手 $U$ の随伴によるモナド $UF$ で，単位は生成元への挿入，乗法は語の中に現れる語の積への評価である．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002808",
+        "K-000525"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002815",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "フレームとlocale",
+      "statement": "完備束 $L$ が任意の $a\\in L,\\ S\\subseteq L$ に対して $a\\wedge\\bigvee S=\\bigvee_{s\\in S}(a\\wedge s)$ を満たすときフレームという．任意の結びと有限交わり（いずれも空を含む）を保存する写像をフレーム準同型という．フレームの圏の反対圏を locale の圏とする．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000085",
+        "K-000088",
+        "K-000401"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002816",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "開集合フレーム",
+      "statement": "位相空間 $X$ の開集合系 $\\mathcal O(X)$ は包含順序でフレームとなる．連続写像 $f:X\\to Y$ はフレーム準同型 $f^{-1}:\\mathcal O(Y)\\to\\mathcal O(X)$ を誘導する．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002815",
+        "K-000146",
+        "K-000085",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002817",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "フレームの点",
+      "statement": "フレーム $L$ の点とは二元フレーム $\\mathbf 2$ へのフレーム準同型 $p:L\\to\\mathbf 2$ をいう．点全体を $\\operatorname{Pt}(L)$ とし，$U_a=\\{p:p(a)=1\\}$ と書く．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002815",
+        "K-002780"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002818",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "点空間の位相",
+      "statement": "$U_0=\\varnothing,\\ U_1=\\operatorname{Pt}(L),\\ U_{a\\wedge b}=U_a\\cap U_b,\\ U_{\\bigvee S}=\\bigcup_{a\\in S}U_a$ である．$\\{U_a:a\\in L\\}$ は位相をなす．$\\theta_L:a\\mapsto U_a$ は $\\mathcal O(\\operatorname{Pt}(L))$ への全射フレーム準同型である．点空間は $T_0$ である．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002817",
+        "K-002815",
+        "K-000146",
+        "K-000293"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002819",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "空間とlocaleの随伴",
+      "statement": "開集合フレーム函手 $\\mathcal O:\\mathbf{Top}\\to\\mathbf{Loc}$ と点空間函手 $\\operatorname{Pt}:\\mathbf{Loc}\\to\\mathbf{Top}$ について $\\mathcal O\\dashv\\operatorname{Pt}$ である．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002816",
+        "K-002818",
+        "K-000520",
+        "K-000245",
+        "K-000246"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002820",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "空間的フレームとsober空間",
+      "statement": "$\\theta_L:L\\to\\mathcal O(\\operatorname{Pt}(L))$ が単射であるフレームを空間的という．標準写像 $\\eta_X:X\\to\\operatorname{Pt}(\\mathcal O(X))$（$\\eta_X(x)(U)=1$ と $x\\in U$ が同値）が同相である空間を sober 空間という．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002818",
+        "K-002819"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002821",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "空間性とsober空間の双対性",
+      "statement": "フレームが空間的であることと，ある位相空間の開集合フレームに同型であることは同値である．空間的フレームの圏と sober 空間の圏とは反変同値である．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002818",
+        "K-002819",
+        "K-002820",
+        "K-000293",
+        "K-002799"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002822",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "冪集合フレームの点",
+      "statement": "集合 $E$ の冪集合フレームの点は各元 $x\\in E$ への所属判定に限られる．点空間は $E$ の離散位相に同相である．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002817",
+        "K-002818",
+        "K-002784",
+        "K-000087"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
     }
   ],
   "notes": [
@@ -92395,7 +92867,7 @@
       "number": 378,
       "title": "フレームと点なし位相",
       "area": "基礎",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         4,
         8,
@@ -93186,7 +93658,8 @@
       "status": "planned",
       "depends_on": [
         58,
-        60
+        60,
+        13
       ],
       "goals": [
         "正規性",
@@ -94684,7 +95157,7 @@
       "number": 489,
       "title": "モナドと随伴",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         119,
         121
