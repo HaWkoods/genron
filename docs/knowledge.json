@@ -85129,6 +85129,396 @@
       "status": "draft",
       "source": "volumes/N-373/web.tex",
       "review": "2026-12-01 統合理論の公開プレビュー．初稿と直接依存候補の照合．独立査読・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002780",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Boolean代数と準同型",
+      "statement": "Boolean代数とは \\GenronRef{K-000089} の意味での Boolean 束 $B$ である．補元を $a^c$ と記す．Boolean準同型 $h:B\\to C$ は $0,1,\\vee,\\wedge,{}^c$ を保存する写像とする．一元代数を許す．",
+      "assumptions": [],
+      "position": [
+        374,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000089",
+        "K-000090",
+        "K-000084"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002781",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "イデアルとフィルター",
+      "statement": "Boolean代数 $B$ のイデアル $I$ は $0\\in I$ で，$a,b\\in I$ なら $a\\vee b\\in I$，$b\\le a\\in I$ なら $b\\in I$ となる部分集合である．フィルター $F$ は双対に $1\\in F$ で有限交わりと上方移行に閉じる部分集合である．$I\\ne B$，$F\\ne B$ のとき真という．",
+      "assumptions": [],
+      "position": [
+        374,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002780",
+        "K-000079",
+        "K-000085"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002782",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "生成イデアルと生成フィルター",
+      "statement": "$S\\subseteq B$ が生成する最小のイデアルは $\\{x:x\\le s_1\\vee\\cdots\\vee s_m,\\ s_i\\in S,\\ m\\ge0\\}$ である．双対に生成フィルターは $\\{x:s_1\\wedge\\cdots\\wedge s_m\\le x,\\ s_i\\in S,\\ m\\ge0\\}$ である．空の結びは $0$，空の交わりは $1$ とする．",
+      "assumptions": [],
+      "position": [
+        374,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002781",
+        "K-000080",
+        "K-000082"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002783",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "極大イデアルと素イデアル",
+      "statement": "真のイデアル $I$ について次は同値である．(i) 真のイデアルの中で極大．(ii) $a\\wedge b\\in I$ なら $a\\in I$ または $b\\in I$．(iii) 任意の $a\\in B$ に対し $a,a^c$ のちょうど一方が $I$ に属する．(ii) を満たす真のイデアルを素イデアルという．",
+      "assumptions": [],
+      "position": [
+        374,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002781",
+        "K-002782",
+        "K-000088",
+        "K-000090"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002784",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "超フィルターと二元Boolean代数",
+      "statement": "真のフィルター $F$ が極大であることと，任意の $a$ に対し $a,a^c$ のちょうど一方を含むこととは同値である．このような $F$ を超フィルターという．超フィルターは二元Boolean代数 $\\mathbf{2}=\\{0,1\\}$ への準同型 $h$ と $F=h^{-1}(\\{1\\})$ により一対一に対応する．",
+      "assumptions": [],
+      "position": [
+        374,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002780",
+        "K-002781",
+        "K-002783",
+        "K-000090"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002785",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Boolean素イデアル定理",
+      "statement": "任意の真のイデアルは極大イデアルに含まれ，任意の真のフィルターは超フィルターに含まれる．ここでは選択公理を仮定する．",
+      "assumptions": [
+        "選択公理"
+      ],
+      "position": [
+        374,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002781",
+        "K-002783",
+        "K-002784",
+        "K-000131"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002786",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二元準同型による分離",
+      "statement": "$a\\not\\le b$ ならば $h(a)=1,\\ h(b)=0$ となる準同型 $h:B\\to\\mathbf{2}$ が存在する．従って相異なる元は二元準同型で分離される．",
+      "assumptions": [
+        "選択公理"
+      ],
+      "position": [
+        374,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002782",
+        "K-002784",
+        "K-002785",
+        "K-000088",
+        "K-000090"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002787",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Galois接続の単位・余単位による判定",
+      "statement": "順序保存写像 $f:P\\to Q,\\ g:Q\\to P$ について $f\\dashv g$ であることと，$\\operatorname{id}_P\\le gf,\\ fg\\le\\operatorname{id}_Q$ が各点で成立することは同値である．この随伴は順序集合を圏とみなした随伴に等しい．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000093",
+        "K-000076",
+        "K-000520",
+        "K-000521"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002788",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "核作用素",
+      "statement": "順序集合 $Q$ 上の核作用素とは順序保存写像 $i:Q\\to Q$ で $i(y)\\le y$ かつ $i^2=i$ を満たすものをいう．ここでは位相論の内部作用素のような有限交わりの保存は要求しない．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000076",
+        "K-000091"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002789",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "随伴の固定元間の同型",
+      "statement": "$f\\dashv g$ なら $c=gf$ は閉包作用素，$i=fg$ は核作用素であり，$f,g$ の制限は $\\operatorname{Fix}(c)$ と $\\operatorname{Fix}(i)$ の互いに逆な順序同型を与える．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002787",
+        "K-002788",
+        "K-000091",
+        "K-000076"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002790",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉包作用素と反射部分順序集合",
+      "statement": "順序集合 $P$ の部分集合 $C$ に制限順序を入れる．包含 $j:C\\to P$ に左随伴が存在することは，各 $x\\in P$ に対し $x$ 以上の $C$ の元のうち最小のものが存在することと同値である．この場合 $C$ は閉包作用素の固定元集合である．逆に任意の閉包作用素はこの方法で得られる．核作用素についても順序双対が成立する．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002787",
+        "K-002788",
+        "K-002789",
+        "K-000091"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002791",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "完備束間の随伴の存在条件",
+      "statement": "完備束 $P,Q$ 間の順序保存写像 $f:P\\to Q$ が右随伴を持つための必要十分条件は，空集合を含む任意の上限を保存することである．そのとき $g(y)=\\sup\\{x\\in P:f(x)\\le y\\}$ である．双対に右随伴は任意の下限を保存する写像として特徴づけられる．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002787",
+        "K-000094",
+        "K-000085",
+        "K-000074"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002792",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉包系と完備束",
+      "statement": "完備束 $L$ の部分集合 $C$ が閉包作用素の固定元集合であるための必要十分条件は，空集合を含む任意の下限に関して閉じていることである．このとき $c(x)=\\inf\\{y\\in C:x\\le y\\}$ であり，$C$ の上限は $c(\\sup_L S)$，下限は $\\inf_L S$ である．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002790",
+        "K-000092",
+        "K-000085",
+        "K-000073"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
     }
   ],
   "notes": [
@@ -91492,7 +91882,7 @@
       "number": 374,
       "title": "Boolean代数とイデアル",
       "area": "基礎",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         4,
         6
@@ -91534,7 +91924,7 @@
       "number": 376,
       "title": "Galois接続と閉包作用素",
       "area": "基礎",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         4,
         119
