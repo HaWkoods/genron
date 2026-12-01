@@ -94713,6 +94713,406 @@
       "status": "draft",
       "source": "volumes/N-392/web.tex",
       "review": "2026-12-01 未公開初稿．整閉性・正規化・高さ1の局所化・Noether整閉整域のKrull性を論証．Atiyah–Macdonald (1969) Ch.5 Cor.5.5, Prop.5.12, Ch.9 のDVR・Dedekind整域の記述を参考に独自の証明を構成．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003102",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "埋込み次元と正則局所環",
+      "statement": "非零Noether局所環 $(A,\\mathfrak m)$ の剰余体を $k=A/\\mathfrak m$ とする．$\\operatorname{edim}A=\\dim_k(\\mathfrak m/\\mathfrak m^2)$ を埋込み次元といい，$\\operatorname{edim}A=\\dim A$ であるとき $A$ を正則局所環という．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001137",
+        "K-001246",
+        "K-001556",
+        "K-000466"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003103",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "埋込み次元とKrull次元",
+      "statement": "非零Noether局所環 $A$ に対して $\\dim A\\leq\\operatorname{edim}A$ である．正則性は極大イデアルが $\\dim A$ 個の元で生成されることと同値である．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003102",
+        "K-001246",
+        "K-003035",
+        "K-003037"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003104",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "極大イデアルに関する随伴次数環",
+      "statement": "非零Noether局所環 $(A,\\mathfrak m)$ に対し\n\\[\nG=\\operatorname{gr}_{\\mathfrak m} A=\\bigoplus_{n\\geq0}\\mathfrak m^n/\\mathfrak m^{n+1},\\qquad\\mathfrak m^0=A\n\\]\nとおく．次数 $r,s$ の元の積を $[a]_r[b]_s=[ab]_{r+s}$ と定める．これを随伴次数環という．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001137",
+        "K-001241",
+        "K-000351"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003105",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "随伴次数環の多項式表示",
+      "statement": "$\\mathfrak m=(x_1,\\ldots,x_e)$ ならば，$X_i\\mapsto[x_i]_1$ により次数を保つ全射\n\\[\nk[X_1,\\ldots,X_e]\\longrightarrow\\operatorname{gr}_{\\mathfrak m} A\n\\]\nが存在する．特に随伴次数環は有限生成可換 $k$ 代数である．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003104",
+        "K-000353",
+        "K-001246",
+        "K-000589"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003106",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "斉次パラメータの存在",
+      "statement": "$B=\\bigoplus_{n\\geq0}B_n$ を $B_0=k$ である非零有限生成次数付き可換 $k$ 代数（正次数の有限個の斉次元で生成）とする．$s=\\dim B$ とおくと，正次数の斉次元 $f_1,\\ldots,f_t$ ($t\\leq s$) が存在し，$B/(f_1,\\ldots,f_t)$ の十分大きい次数の成分は零となる．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000590",
+        "K-001556",
+        "K-001558",
+        "K-003031",
+        "K-001141",
+        "K-003039"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003107",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "随伴次数環による次元の下界",
+      "statement": "非零Noether局所環 $(A,\\mathfrak m)$ に対し\n\\[\n\\dim A\\leq\\dim\\operatorname{gr}_{\\mathfrak m}A\n\\]\nが成り立つ．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003105",
+        "K-003106",
+        "K-001244",
+        "K-000467",
+        "K-003035",
+        "K-001140"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003108",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則性の随伴次数環による特徴づけ",
+      "statement": "$d=\\dim A$ とする．$A$ が正則局所環であることと，次数付き $k$ 代数として\n\\[\n\\operatorname{gr}_{\\mathfrak m}A\\simeq k[X_1,\\ldots,X_d],\\qquad\\deg X_i=1\n\\]\nとなることは同値である．正則の場合，$\\mathfrak m/\\mathfrak m^2$ の任意の基底の持上げがこの同型を与える．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003102",
+        "K-003103",
+        "K-003105",
+        "K-003107",
+        "K-003039",
+        "K-001246",
+        "K-001556",
+        "K-001558"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003109",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則局所環の整域性",
+      "statement": "任意の正則局所環は整域である．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003108",
+        "K-002917",
+        "K-001137",
+        "K-000351"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003110",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則パラメータによる次元の低下",
+      "statement": "$A$ を次元 $d>0$ の正則局所環とし，$x\\in\\mathfrak m\\setminus\\mathfrak m^2$ とする．このとき $x$ は非零因子であり，$A/(x)$ は次元 $d-1$ の正則局所環である．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003109",
+        "K-003103",
+        "K-003037",
+        "K-001246",
+        "K-001558",
+        "K-000600",
+        "K-000602"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003111",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "正則列",
+      "statement": "可換環 $A$ 上の加群 $M$ と元 $x_1,\\ldots,x_r\\in A$ を取る．各 $i$ について $x_i$ の乗法が $M/(x_1,\\ldots,x_{i-1})M$ 上単射であり，かつ $M/(x_1,\\ldots,x_r)M\\ne0$ であるとき，この列を $M$ 正則列という．$M=A$ の場合は $A$ 正則列という．空列については $M\\ne0$ のみを要求する．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001241"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003112",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則局所環の極小生成系の正則性",
+      "statement": "正則局所環 $(A,\\mathfrak m)$ の極大イデアルの極小生成系 $x_1,\\ldots,x_d$ は任意の順序で $A$ 正則列となる．各 $0\\leq i\\leq d$ に対し $A/(x_1,\\ldots,x_i)$ は次元 $d-i$ の正則局所環であり，最後の商は $k$ である．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003110",
+        "K-003111",
+        "K-001246",
+        "K-000600"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003113",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "多項式環の原点における局所環",
+      "statement": "体 $k$ と $d\\geq0$ に対し $A=k[T_1,\\ldots,T_d]_{(T_1,\\ldots,T_d)}$ は次元 $d$ の正則局所環であり，$T_1,\\ldots,T_d$ は $A$ 正則列である．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        12
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003103",
+        "K-003112",
+        "K-000589",
+        "K-001557",
+        "K-001139",
+        "K-003039"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003114",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "双対数環の非正則性",
+      "statement": "体 $k$ に対し $A=k[T]/(T^2)$ は次元零，埋込み次元1のNoether局所環であり，正則ではない．",
+      "assumptions": [],
+      "position": [
+        394,
+        1,
+        1,
+        13
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003102",
+        "K-000589",
+        "K-001558",
+        "K-001137",
+        "K-001560"
+      ],
+      "status": "draft",
+      "source": "volumes/N-394/web.tex",
+      "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
     }
   ],
   "notes": [
@@ -101497,11 +101897,12 @@
       "number": 394,
       "title": "正則局所環",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         393,
         142,
-        214
+        214,
+        390
       ],
       "goals": [
         "正則性",
