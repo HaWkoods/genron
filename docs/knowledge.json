@@ -90690,6 +90690,486 @@
       "status": "draft",
       "source": "volumes/N-555/web.tex",
       "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002968",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Schurの補題",
+      "statement": "単位的環 $A$ の単純左加群 $S,T$ の間の非零準同型は同型である．従って $S\\not\\simeq T$ なら $\\operatorname{Hom}_A(S,T)=0$ であり，$\\operatorname{End}_A(S)$ は合成を積とする斜体である．",
+      "assumptions": [],
+      "position": [
+        387,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002900"
+      ],
+      "status": "draft",
+      "source": "volumes/N-387/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002969",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "半単純代数のArtin–Wedderburn構造定理",
+      "statement": "体 $k$ 上の有限次元単位的代数 $A$ に対して，次の二条件は同値である．\n\\[\n\\begin{gathered}\n{}_AA\\text{ は半単純加群である},\\\\\nA\\simeq\\prod_{i=1}^r M_{n_i}(D_i)\n\\end{gathered}\n\\]\nただし $n_i$ は正整数，$D_i$ は $k$ を中心に含む有限次元斜体であり，同型は $k$ 代数同型である．零代数を許す場合は空積として扱う．",
+      "assumptions": [],
+      "position": [
+        387,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002968",
+        "K-002907",
+        "K-002900",
+        "K-000457"
+      ],
+      "status": "draft",
+      "source": "volumes/N-387/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002970",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "行列環の単純左加群",
+      "statement": "斜体 $D$ と正整数 $n$ に対し $B=M_n(D)$ の任意の単純左加群は自然な列加群 $D^n$ と同型である．また $\\operatorname{End}_B(D^n)\\simeq D^{\\mathrm{op}}$ である．",
+      "assumptions": [],
+      "position": [
+        387,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002969",
+        "K-002968"
+      ],
+      "status": "draft",
+      "source": "volumes/N-387/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002971",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "単純加群の分類と構造表示の一意性",
+      "statement": "半単純代数 $A=\\prod_{i=1}^r M_{n_i}(D_i)$ の単純左加群は各成分の自然な列加群 $S_i$（他成分は零として作用する）に限られ，互いに非同型である．構造定理の組 $(n_i,D_i)$ は成分の置換と斜体の同型を除いて一意である．",
+      "assumptions": [],
+      "position": [
+        387,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002969",
+        "K-002970",
+        "K-002968",
+        "K-002907"
+      ],
+      "status": "draft",
+      "source": "volumes/N-387/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002972",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "代数閉体上の半単純代数",
+      "statement": "代数閉体 $k$ 上の有限次元半単純代数は $\\prod_i M_{n_i}(k)$ と同型である．その単純左加群 $S_i$ は $\\dim_k S_i=n_i$ を満たし，\n\\[\n\\dim_k A=\\sum_i(\\dim_k S_i)^2\n\\]\nとなる．",
+      "assumptions": [],
+      "position": [
+        387,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002969",
+        "K-002971",
+        "K-000110"
+      ],
+      "status": "draft",
+      "source": "volumes/N-387/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002973",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "任意の加群への半単純性の延長",
+      "statement": "有限次元半単純代数 $A$ の任意の単位的左加群は単純加群の直和である．",
+      "assumptions": [],
+      "position": [
+        387,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002969",
+        "K-002970",
+        "K-002971",
+        "K-000602",
+        "K-000457"
+      ],
+      "status": "draft",
+      "source": "volumes/N-387/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002974",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "群代数の構造と次元",
+      "statement": "有限群 $G$ と代数閉体 $k$ について標数が $|G|$ を割らなければ，単純 $k[G]$ 加群の同型類の代表 $S_1,\\ldots,S_r$ に対して $|G|=\\sum_i(\\dim_kS_i)^2$ が成り立つ．",
+      "assumptions": [],
+      "position": [
+        387,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002906",
+        "K-002898",
+        "K-002971",
+        "K-002972"
+      ],
+      "status": "draft",
+      "source": "volumes/N-387/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002975",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "完備化上の自然な加群構造",
+      "statement": "可換環 $A$ とイデアル $I$ に対し $\\widehat A=\\varprojlim A/I^n$ は単位的可換環であり，任意の $A$ 加群 $M$ の完備化 $\\widehat M$ は自然に $\\widehat A$ 加群となる．自然な $\\widehat A$ 線形写像\n\\[\n\\theta_M:\\widehat A\\otimes_A M\\longrightarrow\\widehat M,\\qquad\na\\otimes m\\longmapsto a\\iota_M(m)\n\\]\nが存在する．",
+      "assumptions": [],
+      "position": [
+        391,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002910",
+        "K-001225",
+        "K-001226",
+        "K-001229"
+      ],
+      "status": "draft",
+      "source": "volumes/N-391/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002976",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限生成加群の完備化とテンソル積",
+      "statement": "$A$ をNoether可換環，$I$ をそのイデアルとする．任意の有限生成 $A$ 加群 $M$ に対し $\\theta_M$ は同型である．",
+      "assumptions": [],
+      "position": [
+        391,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002975",
+        "K-000467",
+        "K-000584",
+        "K-002916",
+        "K-001448",
+        "K-001232"
+      ],
+      "status": "draft",
+      "source": "volumes/N-391/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002977",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限生成部分加群による平坦性の判定",
+      "statement": "可換環 $A$ 上の加群 $B$ について，任意の有限生成加群間の単射を $-\\otimes_A B$ が単射に移すならば $B$ は平坦である．",
+      "assumptions": [],
+      "position": [
+        391,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001227",
+        "K-001448",
+        "K-001450"
+      ],
+      "status": "draft",
+      "source": "volumes/N-391/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002978",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Noether環の完備化の平坦性",
+      "statement": "Noether可換環 $A$ の任意のイデアル $I$ に関する完備化 $\\widehat A$ は $A$ 上平坦である．",
+      "assumptions": [],
+      "position": [
+        391,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002976",
+        "K-002977",
+        "K-002916",
+        "K-001450",
+        "K-000467"
+      ],
+      "status": "draft",
+      "source": "volumes/N-391/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002979",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "完備化の有限段階の剰余",
+      "statement": "$n\\geq1$ に対し自然な環同型\n\\[\n\\widehat A/I^n\\widehat A\\simeq A/I^n\n\\]\nが存在する．さらに有限生成加群 $M$ について $\\widehat M/I^n\\widehat M\\simeq M/I^nM$ である．",
+      "assumptions": [],
+      "position": [
+        391,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002976",
+        "K-002978",
+        "K-002910",
+        "K-002916",
+        "K-001241"
+      ],
+      "status": "draft",
+      "source": "volumes/N-391/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002980",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "忠実平坦代数",
+      "statement": "単位的可換 $A$ 代数 $B$ が $A$ 上平坦であって，任意の $A$ 加群 $M$ に対し $M\\otimes_A B=0$ なら $M=0$ となるとき，$B$ は $A$ 上忠実平坦であるという．",
+      "assumptions": [],
+      "position": [
+        391,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001450",
+        "K-001226"
+      ],
+      "status": "draft",
+      "source": "volumes/N-391/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002981",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "忠実平坦性の極大イデアルによる判定",
+      "statement": "平坦 $A$ 代数 $B$ について忠実平坦であることと，全ての極大イデアル $\\mathfrak m\\subset A$ に対して $B/\\mathfrak m B\\ne0$ であることは同値である．このとき $-\\otimes_A B$ は列の完全性を反映する．",
+      "assumptions": [],
+      "position": [
+        391,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002980",
+        "K-000448",
+        "K-001448",
+        "K-001450",
+        "K-001229"
+      ],
+      "status": "draft",
+      "source": "volumes/N-391/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002982",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "完備化の忠実平坦性の条件",
+      "statement": "Noether可換環 $A$ とイデアル $I$ について $\\widehat A$ が $A$ 上忠実平坦であることは $I$ が $A$ のJacobson根基に含まれることと同値である．特にNoether局所環の極大イデアルによる完備化は忠実平坦である．",
+      "assumptions": [],
+      "position": [
+        391,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002976",
+        "K-002981",
+        "K-002978",
+        "K-002910",
+        "K-002917",
+        "K-000446"
+      ],
+      "status": "draft",
+      "source": "volumes/N-391/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002983",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "忠実でない平坦完備化",
+      "statement": "$A=\\mathbb Z$，素数 $p$ に対し $p$ 進完備化 $\\widehat A=\\varprojlim_n\\mathbb Z/p^n\\mathbb Z$ は平坦であるが忠実平坦ではない．",
+      "assumptions": [],
+      "position": [
+        391,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002978",
+        "K-002976",
+        "K-002980",
+        "K-000551",
+        "K-000467"
+      ],
+      "status": "draft",
+      "source": "volumes/N-391/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の該当箇所と比較し，論証及び直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
     }
   ],
   "notes": [
@@ -97328,7 +97808,7 @@
       "number": 387,
       "title": "半単純代数の構造定理",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         386,
         103
@@ -97411,7 +97891,7 @@
       "number": 391,
       "title": "完備化と平坦性",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         390,
         214
