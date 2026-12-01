@@ -97709,6 +97709,229 @@
       "status": "draft",
       "source": "volumes/N-600/web.tex",
       "review": "2026-12-02 初稿．Alon (1999) 第9節の Theorem 9.3, Propositions 9.4–9.5 と照合し独自に論証．独立査読未了．"
+    },
+    {
+      "id": "K-003202",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "パーマネント",
+      "statement": "$F$ を体，$A=(a_{ij})\\in M_n(F)$ とする．$S_n$ を $\\{1,\\ldots,n\\}$ 上の置換群として\n\\[\n\\operatorname{per} A=\\sum_{\\sigma\\in S_n}\\prod_{i=1}^n a_{i,\\sigma(i)}\n\\]\nと定め，これを $A$ のパーマネントと呼ぶ．",
+      "assumptions": [],
+      "position": [
+        601,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000658"
+      ],
+      "status": "draft",
+      "source": "volumes/N-601/web.tex",
+      "review": "2026-12-02 初稿．Alon (1999) 第8節の本文・頁画像と照合．独立査読未了．"
+    },
+    {
+      "id": "K-003203",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "パーマネント補題",
+      "statement": "$A\\in M_n(F)$，$\\operatorname{per} A\\ne0$ とする．任意の $b\\in F^n$ 及び二元集合 $S_1,\\ldots,S_n\\subset F$ に対して，ある $x\\in\\prod_j S_j$ が存在して，全ての $i$ について $(Ax)_i\\ne b_i$ となる．",
+      "assumptions": [],
+      "position": [
+        601,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003202",
+        "K-003144"
+      ],
+      "status": "draft",
+      "source": "volumes/N-601/web.tex",
+      "review": "2026-12-02 初稿．Alon (1999) 第8節の本文・頁画像と照合．独立査読未了．"
+    },
+    {
+      "id": "K-003204",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "列ベクトルの部分和の回避",
+      "statement": "$\\operatorname{per} A\\ne0$ ならば，任意の $b\\in F^n$ に対し，$A$ の列ベクトルの一部の和が $b$ と全ての座標で異なるように選べる．",
+      "assumptions": [],
+      "position": [
+        601,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003203"
+      ],
+      "status": "draft",
+      "source": "volumes/N-601/web.tex",
+      "review": "2026-12-02 初稿．Alon (1999) 第8節の本文・頁画像と照合．独立査読未了．"
+    },
+    {
+      "id": "K-003205",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Erdős–Ginzburg–Zivの定理（素数の場合）",
+      "statement": "$p$ を素数とする．$\\mathbb F_p$ の任意の $2p-1$ 項の列から，相異なる $p$ 個の添字を選んで，その項の和を $0$ とすることができる．",
+      "assumptions": [],
+      "position": [
+        601,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003203",
+        "K-000315",
+        "K-001239"
+      ],
+      "status": "draft",
+      "source": "volumes/N-601/web.tex",
+      "review": "2026-12-02 初稿．Alon (1999) 第8節の本文・頁画像と照合．独立査読未了．"
+    },
+    {
+      "id": "K-003206",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Erdős–Ginzburg–Zivの定理",
+      "statement": "正整数 $m$ に対し，任意の $2m-1$ 個の整数から $m$ 個の項を選び，その和を $m$ の倍数とすることができる．項数 $2m-1$ は最良である．",
+      "assumptions": [],
+      "position": [
+        601,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003205",
+        "K-001213",
+        "K-001239"
+      ],
+      "status": "draft",
+      "source": "volumes/N-601/web.tex",
+      "review": "2026-12-02 初稿．Alon (1999) 第8節の本文・頁画像と照合．独立査読未了．"
+    },
+    {
+      "id": "K-003207",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "有限体上の加法的基底",
+      "statement": "有限列 $v_1,\\ldots,v_N\\in\\mathbb F_p^d$ を考える．任意の $b\\in\\mathbb F_p^d$ がある添字集合 $I\\subset\\{1,\\ldots,N\\}$ により $b=\\sum_{i\\in I}v_i$ と書けるとき，この列を加法的基底と呼ぶ．空和を許す．",
+      "assumptions": [],
+      "position": [
+        601,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000315"
+      ],
+      "status": "draft",
+      "source": "volumes/N-601/web.tex",
+      "review": "2026-12-02 初稿．Alon (1999) 第8節の本文・頁画像と照合．独立査読未了．"
+    },
+    {
+      "id": "K-003208",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "パーマネントによる加法的基底の判定",
+      "statement": "$N=(p-1)d$ とする．$v_i^*$ を $v_i\\in\\mathbb F_p^d$ の $p-1$ 個のコピーを縦に連結した列ベクトルとし，$A=(v_1^*,\\ldots,v_N^*)$ と置く．$\\operatorname{per} A\\ne0$ ならば $(v_i)_{i=1}^N$ は加法的基底である．",
+      "assumptions": [],
+      "position": [
+        601,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003207",
+        "K-003203"
+      ],
+      "status": "draft",
+      "source": "volumes/N-601/web.tex",
+      "review": "2026-12-02 初稿．Alon (1999) 第8節の本文・頁画像と照合．独立査読未了．"
+    },
+    {
+      "id": "K-003209",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有向閉路被覆と頂点値の選択",
+      "statement": "有限有向グラフ $D=(V,E)$ が頂点を全て覆う互いに頂点素な有向閉路の族を持つとする．各 $v\\in V$ に相異なる二つの実数からなる集合 $S_v$ を与える．このとき $c(v)\\in S_v$ を，全ての $u\\in V$ に対して $\\sum_{v:(u,v)\\in E}c(v)\\ne0$ となるよう選べる．",
+      "assumptions": [],
+      "position": [
+        601,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003203",
+        "K-001337"
+      ],
+      "status": "draft",
+      "source": "volumes/N-601/web.tex",
+      "review": "2026-12-02 初稿．Alon (1999) 第8節の本文・頁画像と照合．独立査読未了．"
     }
   ],
   "notes": [
@@ -108971,6 +109194,32 @@
       ],
       "treatise": "T-63",
       "display_index": 32,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 601,
+      "title": "パーマネントと加法的組合せ論",
+      "area": "統合理論",
+      "status": "draft",
+      "depends_on": [
+        1,
+        98,
+        589,
+        19,
+        128,
+        76,
+        268
+      ],
+      "goals": [
+        "パーマネント補題",
+        "Erdős–Ginzburg–Zivの定理",
+        "加法的基底",
+        "有向閉路被覆"
+      ],
+      "treatise": "T-63",
+      "display_index": 33,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
