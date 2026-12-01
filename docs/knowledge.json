@@ -106933,6 +106933,215 @@
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
+    },
+    {
+      "number": 592,
+      "title": "Lorentzian多項式による組合せ論と凸幾何学の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        72,
+        99,
+        100,
+        103,
+        43,
+        156,
+        507
+      ],
+      "goals": [
+        "実安定多項式・双曲型多項式の準備",
+        "Lorentzian多項式とHessianの符号条件",
+        "対数凹性とマトロイドの特性多項式",
+        "凸錐上のLorentzian多項式",
+        "混合体積とAlexandrov–Fenchel不等式"
+      ],
+      "treatise": "T-63",
+      "display_index": 24,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 593,
+      "title": "Hardy・Rellich不等式の統一原理",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        156,
+        160,
+        167,
+        170,
+        279,
+        281
+      ],
+      "goals": [
+        "基本的代数恒等式と積分評価",
+        "古典的Hardy不等式と最良定数",
+        "Rellich型不等式と高階微分",
+        "重み・剰余項を伴う不等式",
+        "Heisenberg群・Carnot群での拡張条件"
+      ],
+      "treatise": "T-63",
+      "display_index": 25,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 594,
+      "title": "ベクトル値Banach極限と回帰性の特徴づけ",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        146,
+        154,
+        176,
+        179,
+        180
+      ],
+      "goals": [
+        "古典的Banach極限と平行移動不変性",
+        "ベクトル値Banach極限の存在と性質",
+        "Banach空間の回帰性との関係",
+        "Schauder基底を持つ空間におけるJamesの定理の別証明"
+      ],
+      "treatise": "T-63",
+      "display_index": 26,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 595,
+      "title": "質量転移原理によるDiophantus近似と測度論の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        81,
+        162,
+        164,
+        165,
+        168,
+        29
+      ],
+      "goals": [
+        "Hausdorff測度・次元・content",
+        "Diophantus近似とlimsup集合",
+        "質量転移原理",
+        "大交差性との統一的理解",
+        "近似集合の次元評価と仮定の比較"
+      ],
+      "treatise": "T-63",
+      "display_index": 27,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 596,
+      "title": "Manin三つ組によるLie双代数構造の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        17,
+        103,
+        114,
+        245,
+        247,
+        249,
+        250
+      ],
+      "goals": [
+        "Lie双代数と余括弧",
+        "不変双線形形式とManin三つ組",
+        "self-module Lie bialgebraの定義",
+        "異なるManin三つ組の対応関係",
+        "Poisson幾何・量子群との接続の範囲"
+      ],
+      "treatise": "T-63",
+      "display_index": 28,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 597,
+      "title": "時間尺度上の解析学による連続・離散解析の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        81,
+        146,
+        149,
+        150,
+        39,
+        274
+      ],
+      "goals": [
+        "時間尺度・前進跳躍・粒度函数",
+        "Δ微分と積分",
+        "微積分の基本定理",
+        "微分方程式と差分方程式の統一",
+        "周期性・遅延方程式と確率論への発展"
+      ],
+      "treatise": "T-63",
+      "display_index": 29,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 598,
+      "title": "離散凸解析による組合せ最適化と凸解析の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        43,
+        299,
+        302,
+        507,
+        508
+      ],
+      "goals": [
+        "劣モジュラ函数と交換公理",
+        "M凸函数・L凸函数と共役",
+        "離散Fenchel双対性",
+        "マトロイドと整数格子上の最適化",
+        "古典型ルート系への拡張"
+      ],
+      "treatise": "T-63",
+      "display_index": 30,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 599,
+      "title": "作用素スケーリングによる不等式・不変式論・計算理論の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        98,
+        99,
+        100,
+        103,
+        173,
+        181,
+        299,
+        303
+      ],
+      "goals": [
+        "行列スケーリングとSinkhorn反復",
+        "正写像の作用素スケーリングと容量",
+        "非可換階数と不変式論",
+        "Brascamp–Lieb不等式との対応",
+        "アルゴリズムの収束と高速化"
+      ],
+      "treatise": "T-63",
+      "display_index": 31,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
     }
   ],
   "parts": [
