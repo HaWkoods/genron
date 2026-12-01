@@ -146,3 +146,89 @@ Ekelandの仮定の下，$\lambda=\varepsilon/\delta$，$S=\{x:\lambda d(x_0,x)\
 % genron:end K-003159
 
 参考文献．H. Brézis and F. E. Browder, A General Principle on Ordered Sets in Nonlinear Functional Analysis, Advances in Mathematics 21 (1976), 355--364，第1節（Theorem 1, Corollary 1）．本稿は単調増加函数を単調減少函数に置き換えた形式で証明を再構成し，距離空間の三つの帰結とCaristiからEkelandへの逆向きの導出を補った．原論の完備束の不動点定理とは別の順序的原理である．
+
+\section{順序原理の一般形と位相的極大性}
+以下は原著第1節の未収録命題及び第3節の位相的帰結の補完である．
+
+% genron:begin K-003251
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000060
+% genron:use K-000068
+% genron:use K-000072
+% genron:use K-000073
+% genron:use K-000707
+% genron:use K-000708
+% genron:use K-003154
+\begin{prop}[有界な増加列に対する順序原理]
+$(X,\preceq)$ を半順序集合，$\phi:X\to\mathbb R$ を順序保存函数とする．$\phi$ の値が上に有界な任意の増加列が $X$ 内に上界を持ち，任意の $x\in X$ に対して $x\preceq y$ かつ $\phi(x)<\phi(y)$ なる $y$ が存在するなら，各 $a\in X$ に対し $\{\phi(y):a\preceq y\}$ は上に非有界である．
+\end{prop}
+\begin{proof}
+$S(x)=\{y:x\preceq y\}$ と置く．反対に $S(a)$ 上で $\phi$ が上に有界とする．$x_1=a$ とし，$x_n$ が選ばれたなら $s_n=\sup\phi(S(x_n))$ と置く．$S(x_n)\subset S(a)$ かつ $x_n\in S(x_n)$ なので $s_n$ は有限である．上限の近似により $x_{n+1}\in S(x_n)$ を $\phi(x_{n+1})>s_n-1/n$ となるように選ぶ．この逐次選択には選択公理を用いる．
+
+列 $(x_n)$ は増加し，$\phi(x_n)$ は上に有界であるから，共通上界 $z$ が存在する．仮定より $z\preceq w$ かつ $\phi(z)<\phi(w)$ なる $w$ を取れる．すべての $n$ に対し $w\in S(x_n)$ なので
+\[
+\phi(w)\le s_n<\phi(x_{n+1})+1/n\le\phi(z)+1/n.
+\]
+極限を取ると $\phi(w)\le\phi(z)$ となり矛盾する．
+
+既存の \GenronRef{K-003154} では全増加列に上界を要求したが，本命題は函数値の有界な列だけを要求する．また，本命題を上に有界な函数に適用し，厳密な増加が可能であるという仮定の否定を得れば，符号を反転して同じ極大性の結論を得る．
+\end{proof}
+% genron:end K-003251
+
+% genron:begin K-003252
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000068
+% genron:use K-000072
+% genron:use K-000713
+% genron:use K-003251
+% genron:use K-003154
+\begin{prop}[上方集合における函数値の連続的実現]
+$(X,\preceq)$ を半順序集合，$\phi:X\to\mathbb R$ を順序保存函数とする．$\phi(x_n)$ が上に有界な増加列 $(x_n)$ は，上界 $z$ で $\phi(z)=\lim_n\phi(x_n)$ を満たすものを持つとする．さらに任意の $x\in X$ と $\varepsilon>0$ に対し $x\preceq y$ かつ $0<\phi(y)-\phi(x)<\varepsilon$ なる $y$ が存在するとする．このとき各 $a\in X$ に対し $\phi(S(a))=[\phi(a),+\infty)$ である．
+\end{prop}
+\begin{proof}
+$T>\phi(a)$ を固定し，
+\[
+Y=\{x\in X:a\preceq x,\ \phi(x)\le T\}
+\]
+を考える．$a\in Y$ である．$Y$ の増加列 $(x_n)$ について $\phi(x_n)$ は単調有界である．仮定による上界 $z$ は $a\preceq z$ かつ $\phi(z)=\lim_n\phi(x_n)\le T$ を満たすから $Y$ に属する．従って $Y$ に対し \GenronRef{K-003154} を函数 $-\phi$ について適用できる．ある $u\in Y$ が存在して，$u\preceq v,\ v\in Y$ なら $\phi(u)=\phi(v)$ となる．もし $\phi(u)<T$ なら $\varepsilon=T-\phi(u)>0$ に対する仮定から $u\preceq v$ かつ $\phi(u)<\phi(v)<T$ なる $v$ が存在する．$v\in Y$ なので矛盾する．従って $\phi(u)=T$．$T=\phi(a)$ は $a$ 自身によって実現され，これより小さい値は順序保存性から実現されない．
+\end{proof}
+% genron:end K-003252
+
+% genron:begin K-003253
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000068
+% genron:use K-000072
+% genron:use K-000148
+% genron:use K-000293
+% genron:use K-000372
+% genron:use K-000373
+% genron:use K-003154
+\begin{prop}[閉上方集合と相対コンパクトな増加列]
+$X$ をHausdorff位相空間である半順序集合とし，各 $S(x)=\{y:x\preceq y\}$ は閉集合とする．任意の増加列の値域の閉包がコンパクトであると仮定する．下に有界な函数 $\psi:X\to\mathbb R$ が $x\preceq y,\ x\ne y$ なら $\psi(y)<\psi(x)$ を満たすとき，任意の $a\in X$ の上に極大元が存在する．
+\end{prop}
+\begin{proof}
+増加列 $(x_n)$ を任意に取り，その値域の閉包を $K$ とする．$F_n=K\cap S(x_n)$ は $K$ の閉集合で，$x_n\in F_n$ である．推移性より $F_{n+1}\subset F_n$ であるから，有限個の $F_n$ の交叉は空でない．$K$ のコンパクト性及び \GenronRef{K-000373} から $\bigcap_{n\ge1}F_n\ne\varnothing$ となる．この交叉の元は列の上界である．よって \GenronRef{K-003154} を $\psi$ について適用すれば主張を得る．
+
+ここでは点列コンパクト性を仮定せず，閉集合族の有限交叉性を用いた．一般のHausdorff空間ではコンパクト性から収束部分列の存在を直ちに結論できないためである．
+\end{proof}
+% genron:end K-003253
+
+原著照合記録．H. Brézis and F. E. Browder, Advances in Mathematics 21 (1976), 355--364, Theorem 1, Corollaries 1--3．公開版 https://sites.math.rutgers.edu/~brezis/PUBlications/54-journal.pdf の抽出本文を確認した．第1節は一般形と函数値実現を追記し，既存の極大性命題と併せて対応する．第2節の非線形半群（Lemma 1, Theorems 2--3）及び第3節の一様空間・幾何学的応用は未収録である．Corollaries 4, 6 は既存のEkeland及びCaristiの項目に対応する．原著の頁画像及び独立査読は未確認．
