@@ -630,3 +630,113 @@ $n\times n$ の各升目に任意の $n$ 元の有限集合を指定する．各
 % genron:end K-003245
 
 参考文献．F. Galvin, The list chromatic index of a bipartite multigraph, Journal of Combinatorial Theory, Series B 63 (1995), 153--158．本節はAlon第7節で引用される結果を核完全性と安定マッチングの方法で独立に論証したものであり，組合せ論的零点定理から導いたものではない．
+
+\section{和集合の最小濃度と桁上がり}
+
+% genron:begin K-003246
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001210
+\begin{prop}[Lucasの二項係数合同式]
+素数 $p$ に対し非負整数 $n,k$ の $p$ 進表示を $n=\sum_i n_i p^i$，$k=\sum_i k_i p^i$ とする．このとき
+\[
+\binom nk\equiv\prod_i\binom{n_i}{k_i}\pmod p
+\]
+が成り立つ．ここで $k>n$ の場合も二項係数を $0$ と約束する．特に合同式の左辺が非零となる必要十分条件は各 $i$ について $k_i\le n_i$ となることである．
+\end{prop}
+\begin{proof}
+$\mathbb F_p[T]$ では $(1+T)^p=1+T^p$ である．従って $(1+T)^n=\prod_i(1+T^{p^i})^{n_i}$ となる．各因子の展開に現れる指数の数字は $0$ 以上 $p-1$ 以下なので，$p$ 進表示の一意性により $T^k$ の係数を比較すれば公式を得る．各数字の階乗は $p$ で割り切れないことから最後の主張が従う．
+\end{proof}
+% genron:end K-003246
+
+% genron:begin K-003247
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003228
+% genron:use K-003246
+% genron:use K-003142
+\begin{prop}[Hopf–Stiefel数と桁上がりのない加法]
+非負整数 $u,v$ の $p$ 進数字の和が各桁で $p-1$ 以下となるとき，その加法を桁上がりなしという．正整数 $r,s$ に対し
+\[
+\beta_p(r,s)=1+\max\{u+v:0\le u<r,\ 0\le v<s,\ u+v\text{ は桁上がりなし}\}.
+\]
+\end{prop}
+\begin{proof}
+商環 $R=\mathbb F_p[X,Y]/(X^r,Y^s)$ を考える．単項式 $X^uY^v$ ($u<r,v<s$) は剰余類の基底となる．従って $(X+Y)^n=0$ が成立することは \GenronRef{K-003228} の条件に等しい．一度零となればそれ以後の冪も零である．$u+v=n$ とすると，\GenronRef{K-003246} により係数 $\binom nv$ が非零となることは $u,v$ の加法に桁上がりがないことと同値である．従って非零となる最大の冪指数に $1$ を加えた数が所望の最小指数である．
+\end{proof}
+% genron:end K-003247
+
+% genron:begin K-003248
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003247
+\begin{prop}[Hopf–Stiefel数の再帰計算]
+$M(R,S)=\beta_p(R+1,S+1)-1$ と置く．$R=S=0$ なら $M=0$ である．それ以外では $P=p^h$ を $\max(R,S)$ 以下の最大の $p$ の冪とし，$R=aP+u,S=bP+v$ ($0\le u,v<P$) と書けば
+\[
+M(R,S)=
+\begin{cases}
+pP-1 & a+b\ge p,\\
+(a+b)P+M(u,v)&a+b<p.
+\end{cases}
+\]
+\end{prop}
+\begin{proof}
+\GenronRef{K-003247} の最大値を考える．桁上がりを許さないので最高桁は $p-1$ 以下である．$a+b\ge p$ なら $a'\le a,b'\le b$ で $a'+b'=p-1$ となる数字を選べる．少なくとも一方は元の上限数字より真に小さい．その側の下位桁をすべて $p-1$ とし，他方の下位桁をすべて $0$ とすれば $pP-1$ が得られる．$a+b<p$ なら最高桁 $a+b$ を達成するには両方の最高桁を上限と等しくする必要があり，下位部分の最大値は $M(u,v)$ である．これより小さい最高桁を選んだ場合には値は $(a+b)P$ 未満なので最大値を更新しない．再帰の引数は $P$ 未満となり有限回で終了する．
+\end{proof}
+% genron:end K-003248
+
+% genron:begin K-003249
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003229
+% genron:use K-003248
+\begin{prop}[素体上の和集合の下界の達成]
+$p$ を素数，$r,s$ を正整数とする．$p^d\ge\max(r,s)$ なら $\mathbb F_p^d$ に $|A|=r,|B|=s$ かつ $|A+B|=\beta_p(r,s)$ を満たす部分集合が存在する．
+\end{prop}
+\begin{proof}
+整数 $0\le t<p^d$ の $p$ 進数字ベクトルを $\iota_d(t)$ と書く．$A=\{\iota_d(t):0\le t<r\}$，$B=\{\iota_d(t):0\le t<s\}$ と置く．以下，$R=r-1,S=s-1$ として，和集合が $0$ から $M(R,S)$ までの数字ベクトル全体であることを $d$ について帰納する．$d=0$ は自明である．$P=p^{d-1}$ とし $R=aP+u,S=bP+v$ と書く．$a+b\ge p$ の場合，任意の最高桁 $c\in\{0,\ldots,p-1\}$ に対し $a'\le a,b'\le b$ で $a'+b'=c$ かつ少なくとも一方が真に小さくなるように取れる．その側の下位ベクトルは任意で，他方の下位ベクトルを零とすればすべての下位ベクトルを得る．従って和集合は全空間である．$a+b<p$ の場合，最高桁の可能値は $0,\ldots,a+b$ である．$c<a+b$ については同様にすべての下位ベクトルが得られる．最高桁 $a+b$ に対しては両側の最高桁がそれぞれ $a,b$ に等しく，下位部分の和集合は帰納法により $0$ から $M(u,v)$ までの数字ベクトル全体となる．\GenronRef{K-003248} の再帰式（先頭の零桁を付しても値は変わらない）と比較すれば結論を得る．\GenronRef{K-003229} と合わせて最小値が確定する．
+\end{proof}
+% genron:end K-003249
+
+% genron:begin K-003250
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003224
+\begin{prop}[異なる大きさの制限付き和集合の鋭さ]
+ \GenronRef{K-003224} の下界は $p\ge b_0\ge\cdots\ge b_k>0$ かつ $d_k>0$ を満たすすべての場合に達成される．$d_k\le0$ の場合は制限付き和集合が空になる例がある．
+\end{prop}
+\begin{proof}
+各 $A_i$ を整数区間 $\{0,\ldots,b_i-1\}$ の法 $p$ による像とする．相異なる選択値を降順に並べ $z_0>\cdots>z_k$ とする．$z_i\le b_i-1$ である．実際，$z_i\ge b_i$ ならそのような値が少なくとも $i+1$ 個あるが，それを選べる集合は最初の高々 $i$ 個だけである．従って帰納的に $z_i\le d_i-1$ となる．また相異なる非負整数の和は $k(k+1)/2$ 以上なので，整数としての和は
+\[
+k(k+1)/2\le\sum_i z_i\le\sum_i(d_i-1)
+\]
+の範囲にある．この区間の整数の個数は $\sum_i d_i-(k+1)(k+2)/2+1$ である．法 $p$ による像の個数はこの数と $p$ の小さい方以下である．既存の下界により等号が成立する．$d_k\le0$ なら相異なる選択値の最後の値が負になることを強制するため選択は不可能である．
+\end{proof}
+% genron:end K-003250
+
+参考文献．Alon (1999), Theorems 4.5, 5.1及びその直後の記述．第5節で言及される計算と鋭さを具体的に証明した．

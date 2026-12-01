@@ -98958,6 +98958,144 @@
       "status": "draft",
       "source": "volumes/N-589/web.tex",
       "review": "Alon (1999) §7 の引用結果．Galvin (1995) の核・安定マッチング法を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003246",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lucasの二項係数合同式",
+      "statement": "素数 $p$ に対し非負整数 $n,k$ の $p$ 進表示を $n=\\sum_i n_i p^i$，$k=\\sum_i k_i p^i$ とする．このとき\n\\[\n\\binom nk\\equiv\\prod_i\\binom{n_i}{k_i}\\pmod p\n\\]\nが成り立つ．ここで $k>n$ の場合も二項係数を $0$ と約束する．特に合同式の左辺が非零となる必要十分条件は各 $i$ について $k_i\\le n_i$ となることである．",
+      "assumptions": [],
+      "position": [
+        589,
+        7,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001210"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §§4–5, 公開版8–10頁を照合．省略された鋭さ及び計算を独自に補完．独立査読未了．"
+    },
+    {
+      "id": "K-003247",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hopf–Stiefel数と桁上がりのない加法",
+      "statement": "非負整数 $u,v$ の $p$ 進数字の和が各桁で $p-1$ 以下となるとき，その加法を桁上がりなしという．正整数 $r,s$ に対し\n\\[\n\\beta_p(r,s)=1+\\max\\{u+v:0\\le u<r,\\ 0\\le v<s,\\ u+v\\text{ は桁上がりなし}\\}.\n\\]",
+      "assumptions": [],
+      "position": [
+        589,
+        7,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003228",
+        "K-003246",
+        "K-003142"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §§4–5, 公開版8–10頁を照合．省略された鋭さ及び計算を独自に補完．独立査読未了．"
+    },
+    {
+      "id": "K-003248",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hopf–Stiefel数の再帰計算",
+      "statement": "$M(R,S)=\\beta_p(R+1,S+1)-1$ と置く．$R=S=0$ なら $M=0$ である．それ以外では $P=p^h$ を $\\max(R,S)$ 以下の最大の $p$ の冪とし，$R=aP+u,S=bP+v$ ($0\\le u,v<P$) と書けば\n\\[\nM(R,S)=\n\\begin{cases}\npP-1 & a+b\\ge p,\\\\\n(a+b)P+M(u,v)&a+b<p.\n\\end{cases}\n\\]",
+      "assumptions": [],
+      "position": [
+        589,
+        7,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003247"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §§4–5, 公開版8–10頁を照合．省略された鋭さ及び計算を独自に補完．独立査読未了．"
+    },
+    {
+      "id": "K-003249",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "素体上の和集合の下界の達成",
+      "statement": "$p$ を素数，$r,s$ を正整数とする．$p^d\\ge\\max(r,s)$ なら $\\mathbb F_p^d$ に $|A|=r,|B|=s$ かつ $|A+B|=\\beta_p(r,s)$ を満たす部分集合が存在する．",
+      "assumptions": [],
+      "position": [
+        589,
+        7,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003229",
+        "K-003248"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §§4–5, 公開版8–10頁を照合．省略された鋭さ及び計算を独自に補完．独立査読未了．"
+    },
+    {
+      "id": "K-003250",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "異なる大きさの制限付き和集合の鋭さ",
+      "statement": " \\GenronRef{K-003224} の下界は $p\\ge b_0\\ge\\cdots\\ge b_k>0$ かつ $d_k>0$ を満たすすべての場合に達成される．$d_k\\le0$ の場合は制限付き和集合が空になる例がある．",
+      "assumptions": [],
+      "position": [
+        589,
+        7,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003224"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §§4–5, 公開版8–10頁を照合．省略された鋭さ及び計算を独自に補完．独立査読未了．"
     }
   ],
   "notes": [
