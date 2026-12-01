@@ -106705,6 +106705,234 @@
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
+    },
+    {
+      "number": 583,
+      "title": "Daniell積分による積分論の再構築",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        29,
+        161,
+        166,
+        167,
+        168,
+        170,
+        177
+      ],
+      "goals": [
+        "函数格子と正線形汎函数",
+        "単調連続性と積分の拡張",
+        "Daniell–Stone型表現",
+        "Lebesgue積分との比較とFubini型定理"
+      ],
+      "treatise": "T-63",
+      "display_index": 15,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 584,
+      "title": "順序原理による非線形解析学の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        4,
+        89,
+        153,
+        173,
+        373
+      ],
+      "goals": [
+        "Brézis–Browderの順序原理",
+        "Ekelandの変分原理",
+        "Caristiの不動点定理",
+        "Takahashiの最小化定理と仮定の比較"
+      ],
+      "treatise": "T-63",
+      "display_index": 16,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 585,
+      "title": "行列分解のLie理論的統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        98,
+        100,
+        103,
+        173,
+        35,
+        245,
+        246,
+        247,
+        248,
+        477
+      ],
+      "goals": [
+        "対称対とCartan分解",
+        "一般化Cartan分解",
+        "特異値分解・Takagi分解・CS分解の導出",
+        "各分解の実・複素条件と適用範囲"
+      ],
+      "treatise": "T-63",
+      "display_index": 17,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 586,
+      "title": "ホロノミック系と恒等式の自動証明",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        72,
+        128,
+        267,
+        274
+      ],
+      "goals": [
+        "超幾何項と差分作用素",
+        "消去とホロノミック性",
+        "Wilf–Zeilberger証明証明書",
+        "和・積分の恒等式と境界条件"
+      ],
+      "treatise": "T-63",
+      "display_index": 18,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 587,
+      "title": "有限要素外微分法による数値解析の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        30,
+        173,
+        234,
+        235,
+        279,
+        281,
+        282,
+        468,
+        475
+      ],
+      "goals": [
+        "Hilbert複体とHodge分解",
+        "有限次元部分複体と可換射影",
+        "安定性と誤差評価",
+        "Hodge LaplacianとMaxwell方程式への応用"
+      ],
+      "treatise": "T-63",
+      "display_index": 19,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 588,
+      "title": "単調作用素による最適化理論の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        299,
+        300,
+        302,
+        519,
+        520
+      ],
+      "goals": [
+        "鞍点函数に対応する単調作用素",
+        "最大単調性の条件",
+        "minimax問題・変分不等式との対応",
+        "凸最適化と非線形方程式の比較"
+      ],
+      "treatise": "T-63",
+      "display_index": 20,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 589,
+      "title": "組合せ論的零点定理による多項式的方法の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        72,
+        128,
+        266,
+        268
+      ],
+      "goals": [
+        "多変数多項式と係数公式",
+        "Combinatorial Nullstellensatz",
+        "有限体上の加法的組合せ論",
+        "グラフ彩色等への応用と仮定の限界"
+      ],
+      "treatise": "T-63",
+      "display_index": 21,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 590,
+      "title": "代数学の基本定理の代数的証明",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        81,
+        128,
+        130,
+        131,
+        132,
+        133,
+        379
+      ],
+      "goals": [
+        "実数体の順序的性質",
+        "実閉性に関する代数的条件",
+        "体拡大と有限群を用いる証明",
+        "複素解析的証明との前提の比較"
+      ],
+      "treatise": "T-63",
+      "display_index": 22,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 591,
+      "title": "剰余項付きFenchel–Young不等式と凸双対・最適輸送",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        174,
+        299,
+        302,
+        519,
+        521,
+        564
+      ],
+      "goals": [
+        "定量的Fenchel–Young不等式",
+        "Brøndsted–Rockafellarの定理の再証明",
+        "摂動を伴う主双対到達性",
+        "最適輸送への適用と追加仮定"
+      ],
+      "treatise": "T-63",
+      "display_index": 23,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
     }
   ],
   "parts": [
