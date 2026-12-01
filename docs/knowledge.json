@@ -87348,6 +87348,291 @@
       "status": "draft",
       "source": "volumes/N-494/web.tex",
       "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002854",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "有限群の逆系",
+      "statement": "空でない有向半順序集合 $I$ に対し，有限群 $G_i$ と準同型 $u_{ij}:G_j\\to G_i$ ($i\\leq j$) が $u_{ii}=1_{G_i}$，$u_{ij}u_{jk}=u_{ik}$ を満たすとき，有限群の逆系という．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000075",
+        "K-000282",
+        "K-000110"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002855",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "有限群の逆極限",
+      "statement": "各 $G_i$ に離散位相を与え，\n\\[\nG=\\varprojlim_{i\\in I}G_i=\\{(x_i)\\in\\prod_{i\\in I}G_i\\mid u_{ij}(x_j)=x_i\\ (i\\leq j)\\}\n\\]\nに成分ごとの群演算及び積空間の部分位相を与える．これを逆極限という．射影を $\\pi_i:G\\to G_i$ と記す．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002854",
+        "K-000256",
+        "K-000254",
+        "K-000391",
+        "K-000511"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002856",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "逆極限の位相群構造と普遍性",
+      "statement": "有限群の逆極限はコンパクトHausdorff位相群である．位相群 $H$ からの連続準同型 $f_i:H\\to G_i$ が $u_{ij}f_j=f_i$ を満たせば，$\\pi_i f=f_i$ を満たす連続準同型 $f:H\\to G$ がただ一つ存在する．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002855",
+        "K-000488",
+        "K-000375",
+        "K-000257",
+        "K-000302",
+        "K-000382",
+        "K-000387",
+        "K-000297"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002857",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "全射逆系の射影",
+      "statement": "逆系のすべての $u_{ij}$ が全射ならば，各 $\\pi_i$ は全射である．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002856",
+        "K-000373"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002858",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Profinite群",
+      "statement": "有限離散群の逆極限と位相群として同型な位相群をProfinite群という．連結部分空間が一元集合又は空集合に限られる空間を完全不連結という．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002855",
+        "K-000364",
+        "K-000382"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002859",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Profinite群の開正規部分群",
+      "statement": "Profinite群はコンパクトHausdorffかつ完全不連結であり，単位元の近傍基をなす開正規部分群を持つ．コンパクト位相群の開部分群は有限指数である．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002856",
+        "K-002858",
+        "K-000257",
+        "K-000499",
+        "K-000287",
+        "K-000366",
+        "K-000371",
+        "K-000372",
+        "K-000263"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002860",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限商からのProfinite群の復元",
+      "statement": "コンパクトHausdorff位相群 $G$ の単位元が開正規部分群からなる近傍基を持つとする．このとき自然な連続準同型\n\\[\nG\\longrightarrow\\varprojlim_{N}G/N,\\qquad g\\longmapsto(gN)_N\n\\]\nは位相群同型である．ここで $N$ はすべての開正規部分群を逆包含で順序づけたものを走る．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002859",
+        "K-002856",
+        "K-000267",
+        "K-000373",
+        "K-000378",
+        "K-000499",
+        "K-000293",
+        "K-000390"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002861",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト完全不連結群の特徴づけ",
+      "statement": "Hausdorff位相群がProfinite群であるための必要十分条件はコンパクトかつ完全不連結であることである．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002860",
+        "K-002859",
+        "K-000365",
+        "K-000369",
+        "K-000377",
+        "K-000375",
+        "K-000373",
+        "K-000383",
+        "K-000382"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002862",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "有限巡回群の逆極限",
+      "statement": "素数 $p$ に対し $G_n=\\mathbb Z/p^n\\mathbb Z$ ($n\\geq1$) を自然な剰余写像で結ぶ．逆極限は無限のコンパクト完全不連結可換群である．整数からの自然準同型の像は稠密であり，その準同型は単射である．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002857",
+        "K-002859",
+        "K-000201",
+        "K-001217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
     }
   ],
   "notes": [
@@ -94706,12 +94991,13 @@
       "number": 422,
       "title": "Profinite群と逆極限",
       "area": "位相",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         191,
         91,
         118,
-        123
+        123,
+        59
       ],
       "goals": [
         "有限群の逆極限",
