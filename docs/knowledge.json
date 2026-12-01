@@ -90688,6 +90688,4177 @@
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
+    },
+    {
+      "number": 374,
+      "title": "Boolean代数とイデアル",
+      "area": "基礎",
+      "status": "planned",
+      "depends_on": [
+        4,
+        6
+      ],
+      "goals": [
+        "Boolean準同型",
+        "素イデアル",
+        "極大フィルター"
+      ],
+      "treatise": "T-64",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 375,
+      "title": "Stoneの表現定理と双対性",
+      "area": "基礎",
+      "status": "planned",
+      "depends_on": [
+        374,
+        90,
+        60,
+        120
+      ],
+      "goals": [
+        "Stone空間",
+        "開閉集合代数",
+        "反変圏同値"
+      ],
+      "treatise": "T-64",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 376,
+      "title": "Galois接続と閉包作用素",
+      "area": "基礎",
+      "status": "planned",
+      "depends_on": [
+        4,
+        119
+      ],
+      "goals": [
+        "随伴",
+        "閉包と核作用素",
+        "完備束"
+      ],
+      "treatise": "T-64",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 377,
+      "title": "領域理論とScott位相",
+      "area": "基礎",
+      "status": "planned",
+      "depends_on": [
+        4,
+        14,
+        376
+      ],
+      "goals": [
+        "有向完備半順序",
+        "Scott連続性",
+        "再帰の最小不動点"
+      ],
+      "treatise": "T-64",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 378,
+      "title": "フレームと点なし位相",
+      "area": "基礎",
+      "status": "planned",
+      "depends_on": [
+        4,
+        8,
+        375,
+        376
+      ],
+      "goals": [
+        "フレーム準同型",
+        "locale",
+        "空間との随伴",
+        "空間性の条件"
+      ],
+      "treatise": "T-64",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 379,
+      "title": "形式的実体と順序の延長",
+      "area": "数体系",
+      "status": "planned",
+      "depends_on": [
+        79,
+        133,
+        6
+      ],
+      "goals": [
+        "平方和",
+        "Artin–Schreier順序付け定理"
+      ],
+      "treatise": "T-65",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 380,
+      "title": "実閉体と実閉包",
+      "area": "数体系",
+      "status": "planned",
+      "depends_on": [
+        379,
+        130,
+        131
+      ],
+      "goals": [
+        "実閉体の特徴づけ",
+        "実閉包の存在と一意性"
+      ],
+      "treatise": "T-65",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 381,
+      "title": "実代数幾何の初歩",
+      "area": "数体系",
+      "status": "planned",
+      "depends_on": [
+        380,
+        136,
+        141
+      ],
+      "goals": [
+        "半代数集合",
+        "Sturm列",
+        "実根の判定"
+      ],
+      "treatise": "T-65",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 382,
+      "title": "超実数と超積",
+      "area": "数体系",
+      "status": "planned",
+      "depends_on": [
+        82,
+        90,
+        327,
+        330
+      ],
+      "goals": [
+        "超冪",
+        "Łośの定理",
+        "移送原理"
+      ],
+      "treatise": "T-66",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 383,
+      "title": "超準解析",
+      "area": "数体系",
+      "status": "planned",
+      "depends_on": [
+        382,
+        146,
+        150
+      ],
+      "goals": [
+        "無限小",
+        "有限元",
+        "標準部",
+        "連続性と微積分"
+      ],
+      "treatise": "T-66",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 384,
+      "title": "超現実数の構成",
+      "area": "数体系",
+      "status": "planned",
+      "depends_on": [
+        79,
+        334,
+        336
+      ],
+      "goals": [
+        "順序数に沿う再帰",
+        "切断",
+        "順序体構造の初歩と真の類"
+      ],
+      "treatise": "T-66",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 385,
+      "title": "誘導表現と指標",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        125,
+        126,
+        127
+      ],
+      "goals": [
+        "誘導",
+        "制限",
+        "Frobenius相互律"
+      ],
+      "treatise": "T-67",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 386,
+      "title": "群環と半単純代数",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        126,
+        108,
+        143
+      ],
+      "goals": [
+        "単純加群",
+        "Jacobson根基",
+        "Wedderburn構造定理への導入"
+      ],
+      "treatise": "T-67",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 387,
+      "title": "半単純代数の構造定理",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        386,
+        103
+      ],
+      "goals": [
+        "Artin–Wedderburn",
+        "単純加群の分類",
+        "Schurの補題"
+      ],
+      "treatise": "T-67",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 388,
+      "title": "表現のテンソル積と指標環",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        385,
+        111,
+        387
+      ],
+      "goals": [
+        "テンソル積",
+        "双対表現",
+        "指標による分解"
+      ],
+      "treatise": "T-67",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 389,
+      "title": "有限群の指標理論の発展",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        385,
+        387
+      ],
+      "goals": [
+        "代数的整数と指標",
+        "Burnsideの二素数定理の論証"
+      ],
+      "treatise": "T-67",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 390,
+      "title": "I進完備化とArtin–Reesの補題",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        137,
+        142,
+        214
+      ],
+      "goals": [
+        "I進位相",
+        "Artin–Rees",
+        "Krullの共通部分定理"
+      ],
+      "treatise": "T-68",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 391,
+      "title": "完備化と平坦性",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        390,
+        214
+      ],
+      "goals": [
+        "Noether環の完備化の平坦性",
+        "忠実平坦性の条件"
+      ],
+      "treatise": "T-68",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 392,
+      "title": "正規環と正規化",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        139,
+        141,
+        258
+      ],
+      "goals": [
+        "整閉性",
+        "正規化",
+        "高さ1の局所化",
+        "Krull整域の基本例"
+      ],
+      "treatise": "T-68",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 393,
+      "title": "次元論とパラメータ系",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        141,
+        142,
+        136
+      ],
+      "goals": [
+        "Krull主イデアル定理",
+        "Noether正規化",
+        "パラメータ系"
+      ],
+      "treatise": "T-68",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 394,
+      "title": "正則局所環",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        393,
+        142,
+        214
+      ],
+      "goals": [
+        "正則性",
+        "正則局所環の基本性質",
+        "正則列"
+      ],
+      "treatise": "T-68",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 395,
+      "title": "正則列と深さ",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        394,
+        213
+      ],
+      "goals": [
+        "深さ",
+        "Extによる特徴づけ",
+        "Auslander–Buchsbaumの準備"
+      ],
+      "treatise": "T-68",
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 396,
+      "title": "Cohen–Macaulay環",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        395,
+        393
+      ],
+      "goals": [
+        "深さと次元",
+        "Cohen–Macaulay性",
+        "具体例"
+      ],
+      "treatise": "T-68",
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 397,
+      "title": "Gröbner基底と消去理論",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        72,
+        136,
+        141
+      ],
+      "goals": [
+        "単項式順序",
+        "Buchberger算法",
+        "消去定理"
+      ],
+      "treatise": "T-68",
+      "display_index": 8,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 398,
+      "title": "無限Galois理論",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        133,
+        422
+      ],
+      "goals": [
+        "Krull位相",
+        "閉部分群とのGalois対応"
+      ],
+      "treatise": "T-69",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 399,
+      "title": "群コホモロジー",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        212,
+        213,
+        125
+      ],
+      "goals": [
+        "不変元函手",
+        "群環上の分解",
+        "低次コホモロジー"
+      ],
+      "treatise": "T-69",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 400,
+      "title": "Galoisコホモロジー",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        398,
+        399
+      ],
+      "goals": [
+        "離散Galois加群",
+        "連続コホモロジー",
+        "Hilbertの定理90"
+      ],
+      "treatise": "T-69",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 401,
+      "title": "Kummer理論とArtin–Schreier理論",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        400,
+        131
+      ],
+      "goals": [
+        "根の添加",
+        "Kummer完全列",
+        "標数pの巡回拡大"
+      ],
+      "treatise": "T-69",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 402,
+      "title": "円分体と円分多項式",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        133,
+        76,
+        127
+      ],
+      "goals": [
+        "円分多項式の既約性",
+        "Galois群",
+        "分岐"
+      ],
+      "treatise": "T-70",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 403,
+      "title": "局所体の有限拡大",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        201,
+        264
+      ],
+      "goals": [
+        "惰性",
+        "不分岐拡大",
+        "完全分岐",
+        "局所ノルム"
+      ],
+      "treatise": "T-70",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 404,
+      "title": "分岐群と局所Galois群",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        403,
+        398
+      ],
+      "goals": [
+        "分岐群の上下番号付け",
+        "惰性群",
+        "分岐の比較"
+      ],
+      "treatise": "T-70",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 405,
+      "title": "局所類体論",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        404,
+        400
+      ],
+      "goals": [
+        "局所相互法則",
+        "ノルム部分群",
+        "存在定理（証明範囲明示）"
+      ],
+      "treatise": "T-70",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 406,
+      "title": "アデールとイデール",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        265,
+        201,
+        263,
+        202
+      ],
+      "goals": [
+        "制限直積",
+        "イデール類群",
+        "大域体の局所情報"
+      ],
+      "treatise": "T-70",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 407,
+      "title": "大域類体論",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        405,
+        406,
+        402
+      ],
+      "goals": [
+        "Artin相互法則",
+        "類体の存在定理",
+        "導手"
+      ],
+      "treatise": "T-70",
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 408,
+      "title": "算術函数とDirichlet畳込み",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        76,
+        144,
+        266
+      ],
+      "goals": [
+        "Möbius反転",
+        "乗法的函数",
+        "Dirichlet級数"
+      ],
+      "treatise": "T-71",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 409,
+      "title": "Riemannゼータ函数と素数",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        408,
+        185,
+        190
+      ],
+      "goals": [
+        "Euler積",
+        "解析接続の初歩",
+        "素数分布"
+      ],
+      "treatise": "T-71",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 410,
+      "title": "Dirichlet指標と算術級数の素数",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        409,
+        127,
+        402
+      ],
+      "goals": [
+        "L函数",
+        "非消滅の論証",
+        "Dirichletの定理"
+      ],
+      "treatise": "T-71",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 411,
+      "title": "素数定理",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        409,
+        410,
+        439
+      ],
+      "goals": [
+        "ゼータ函数の非消滅",
+        "Tauber型議論",
+        "素数定理"
+      ],
+      "treatise": "T-71",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 412,
+      "title": "楕円曲線と群法則",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        481,
+        482,
+        133
+      ],
+      "goals": [
+        "非特異三次曲線",
+        "群法則",
+        "Weierstrass形"
+      ],
+      "treatise": "T-72",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 413,
+      "title": "楕円曲線の局所性と還元",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        412,
+        403
+      ],
+      "goals": [
+        "良還元",
+        "悪還元",
+        "局所体上の点"
+      ],
+      "treatise": "T-72",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 414,
+      "title": "楕円曲線の有理点",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        413,
+        401,
+        261
+      ],
+      "goals": [
+        "降下法",
+        "高さ",
+        "Mordell–Weil定理の基本的証明"
+      ],
+      "treatise": "T-72",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 415,
+      "title": "数論的スキームと局所大域原理",
+      "area": "代数",
+      "status": "planned",
+      "depends_on": [
+        413,
+        407,
+        485
+      ],
+      "goals": [
+        "整数環上のスキーム",
+        "局所点",
+        "局所大域原理と反例"
+      ],
+      "treatise": "T-72",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 416,
+      "title": "正規空間とUrysohnの補題",
+      "area": "位相",
+      "status": "planned",
+      "depends_on": [
+        58,
+        60
+      ],
+      "goals": [
+        "正規性",
+        "分離函数",
+        "Urysohnの補題"
+      ],
+      "treatise": "T-73",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 417,
+      "title": "Tietzeの拡張定理",
+      "area": "位相",
+      "status": "planned",
+      "depends_on": [
+        416,
+        146
+      ],
+      "goals": [
+        "連続函数の延長",
+        "有界版と一般版"
+      ],
+      "treatise": "T-73",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 418,
+      "title": "距離化定理",
+      "area": "位相",
+      "status": "planned",
+      "depends_on": [
+        416,
+        61,
+        87
+      ],
+      "goals": [
+        "Urysohn距離化",
+        "可算基と埋込み"
+      ],
+      "treatise": "T-73",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 419,
+      "title": "Stone–Čechコンパクト化",
+      "area": "位相",
+      "status": "planned",
+      "depends_on": [
+        417,
+        91,
+        88
+      ],
+      "goals": [
+        "完全正則空間",
+        "普遍性",
+        "超フィルター表示"
+      ],
+      "treatise": "T-73",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 420,
+      "title": "函数空間とコンパクト開位相",
+      "area": "位相",
+      "status": "planned",
+      "depends_on": [
+        56,
+        60,
+        61
+      ],
+      "goals": [
+        "コンパクト開位相",
+        "評価写像",
+        "指数法則の仮定"
+      ],
+      "treatise": "T-73",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 421,
+      "title": "Arzelà–Ascoliの定理",
+      "area": "位相",
+      "status": "planned",
+      "depends_on": [
+        420,
+        87,
+        146
+      ],
+      "goals": [
+        "同程度連続性",
+        "相対コンパクト性",
+        "函数空間"
+      ],
+      "treatise": "T-73",
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 422,
+      "title": "Profinite群と逆極限",
+      "area": "位相",
+      "status": "planned",
+      "depends_on": [
+        191,
+        91,
+        118,
+        123
+      ],
+      "goals": [
+        "有限群の逆極限",
+        "開正規部分群",
+        "完全不連結性"
+      ],
+      "treatise": "T-74",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 423,
+      "title": "局所コンパクト群の構造",
+      "area": "位相",
+      "status": "planned",
+      "depends_on": [
+        195,
+        422
+      ],
+      "goals": [
+        "連結成分",
+        "全不連結群",
+        "van Dantzigの定理"
+      ],
+      "treatise": "T-74",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 424,
+      "title": "コンパクト群と表現",
+      "area": "位相",
+      "status": "planned",
+      "depends_on": [
+        423,
+        202,
+        388
+      ],
+      "goals": [
+        "不変内積",
+        "有限次元表現",
+        "Peter–Weylへの準備"
+      ],
+      "treatise": "T-74",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 425,
+      "title": "測度の弱収束と緊密性",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        29,
+        172,
+        421
+      ],
+      "goals": [
+        "弱収束",
+        "Portmanteau型定理",
+        "Prokhorovの定理の条件"
+      ],
+      "treatise": "T-75",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 426,
+      "title": "一様可積分性とVitaliの収束定理",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        168,
+        25
+      ],
+      "goals": [
+        "一様可積分性",
+        "測度収束",
+        "L1収束"
+      ],
+      "treatise": "T-75",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 427,
+      "title": "Lebesgueの微分定理",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        164,
+        172
+      ],
+      "goals": [
+        "Vitali被覆",
+        "最大函数",
+        "Lebesgue点"
+      ],
+      "treatise": "T-75",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 428,
+      "title": "Banach代数とスペクトル",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        154,
+        187,
+        188
+      ],
+      "goals": [
+        "単位的Banach代数",
+        "resolvent",
+        "スペクトル半径"
+      ],
+      "treatise": "T-76",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 429,
+      "title": "連続函数計算とスペクトル測度",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        428,
+        181,
+        182,
+        29
+      ],
+      "goals": [
+        "正規作用素",
+        "連続函数計算",
+        "スペクトル測度"
+      ],
+      "treatise": "T-76",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 430,
+      "title": "有界自己随伴・正規作用素のスペクトル定理",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        429
+      ],
+      "goals": [
+        "射影値測度",
+        "積分表示",
+        "乘法作用素表示"
+      ],
+      "treatise": "T-76",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 431,
+      "title": "非有界閉作用素と随伴",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        176,
+        181
+      ],
+      "goals": [
+        "稠密定義域",
+        "閉作用素",
+        "随伴",
+        "自己随伴性"
+      ],
+      "treatise": "T-76",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 432,
+      "title": "非有界自己随伴作用素のスペクトル定理",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        431,
+        430
+      ],
+      "goals": [
+        "resolvent",
+        "可測函数計算",
+        "自己随伴作用素のスペクトル表示"
+      ],
+      "treatise": "T-76",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 433,
+      "title": "強連続作用素半群と生成作用素",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        431,
+        274
+      ],
+      "goals": [
+        "C0半群",
+        "生成作用素",
+        "resolvent"
+      ],
+      "treatise": "T-76",
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 434,
+      "title": "Hille–YosidaとLumer–Phillipsの定理",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        433,
+        179
+      ],
+      "goals": [
+        "生成定理",
+        "縮小半群",
+        "発展方程式"
+      ],
+      "treatise": "T-76",
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 435,
+      "title": "C*代数とGelfand表現",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        428,
+        430
+      ],
+      "goals": [
+        "C*恒等式",
+        "可換C*代数とコンパクト空間の双対"
+      ],
+      "treatise": "T-77",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 436,
+      "title": "状態とGNS構成",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        435,
+        173
+      ],
+      "goals": [
+        "正値汎函数",
+        "巡回表現",
+        "忠実表現"
+      ],
+      "treatise": "T-77",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 437,
+      "title": "von Neumann環と二重可換子定理",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        436,
+        180
+      ],
+      "goals": [
+        "弱作用素位相",
+        "強閉性",
+        "二重可換子"
+      ],
+      "treatise": "T-77",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 438,
+      "title": "作用素代数のK理論",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        435,
+        466
+      ],
+      "goals": [
+        "射影",
+        "ユニタリ",
+        "K0とK1",
+        "完全列の基本"
+      ],
+      "treatise": "T-77",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 439,
+      "title": "緩増加分布とFourier解析の発展",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        278,
+        206
+      ],
+      "goals": [
+        "Schwartz空間",
+        "基本解",
+        "Fourier乗数"
+      ],
+      "treatise": "T-78",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 440,
+      "title": "Peter–Weylの定理",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        424,
+        202,
+        182
+      ],
+      "goals": [
+        "行列係数",
+        "正則表現",
+        "L2分解"
+      ],
+      "treatise": "T-78",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 441,
+      "title": "最大函数と特異積分",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        427,
+        439
+      ],
+      "goals": [
+        "Hardy–Littlewood最大作用素",
+        "Calderón–Zygmund分解"
+      ],
+      "treatise": "T-78",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 442,
+      "title": "Calderón–Zygmund作用素",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        441,
+        25
+      ],
+      "goals": [
+        "Hilbert変換",
+        "特異積分のL^p評価"
+      ],
+      "treatise": "T-78",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 443,
+      "title": "Littlewood–Paley理論",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        442
+      ],
+      "goals": [
+        "周波数局在",
+        "平方函数評価",
+        "Besov空間の初歩"
+      ],
+      "treatise": "T-78",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 444,
+      "title": "楕円型方程式の正則性",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        282,
+        439
+      ],
+      "goals": [
+        "弱解の内部正則性",
+        "Sobolev評価",
+        "境界の仮定"
+      ],
+      "treatise": "T-79",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 445,
+      "title": "非線形偏微分方程式",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        444,
+        308,
+        434
+      ],
+      "goals": [
+        "単調作用素",
+        "弱解",
+        "コンパクト性と非線形項"
+      ],
+      "treatise": "T-79",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 446,
+      "title": "擬微分作用素",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        439,
+        444
+      ],
+      "goals": [
+        "記号類",
+        "合成公式",
+        "楕円性とパラメトリックス"
+      ],
+      "treatise": "T-79",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 447,
+      "title": "超局所解析",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        446
+      ],
+      "goals": [
+        "波面集合",
+        "特異性の伝播の基本"
+      ],
+      "treatise": "T-79",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 448,
+      "title": "放物型方程式と半群",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        283,
+        434,
+        444
+      ],
+      "goals": [
+        "熱半群",
+        "正則化",
+        "最大値原理"
+      ],
+      "treatise": "T-79",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 449,
+      "title": "幾何解析の基本",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        444,
+        467,
+        244
+      ],
+      "goals": [
+        "Laplace–Beltrami作用素",
+        "調和函数",
+        "幾何とPDE"
+      ],
+      "treatise": "T-79",
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 450,
+      "title": "等角写像とRiemann写像定理",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        187,
+        190,
+        421
+      ],
+      "goals": [
+        "正規族",
+        "Montelの定理",
+        "Riemann写像定理"
+      ],
+      "treatise": "T-80",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 451,
+      "title": "Riemann面と有理型函数",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        190,
+        33,
+        220
+      ],
+      "goals": [
+        "複素座標",
+        "有理型函数",
+        "被覆と分岐"
+      ],
+      "treatise": "T-80",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 452,
+      "title": "多変数正則函数",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        185,
+        186,
+        155
+      ],
+      "goals": [
+        "多重冪級数",
+        "Hartogs現象",
+        "正則領域"
+      ],
+      "treatise": "T-80",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 453,
+      "title": "多変数複素解析と層",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        452,
+        353
+      ],
+      "goals": [
+        "正則函数層",
+        "Cousin問題",
+        "Stein空間の基本"
+      ],
+      "treatise": "T-80",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 454,
+      "title": "分岐理論",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        277,
+        156
+      ],
+      "goals": [
+        "平衡点分岐",
+        "中心多様体の基本",
+        "Hopf分岐の条件"
+      ],
+      "treatise": "T-81",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 455,
+      "title": "測度保存系とエルゴード定理",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        172,
+        430,
+        275
+      ],
+      "goals": [
+        "不変測度",
+        "平均エルゴード定理",
+        "Birkhoff定理"
+      ],
+      "treatise": "T-81",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 456,
+      "title": "双曲力学系",
+      "area": "解析",
+      "status": "planned",
+      "depends_on": [
+        277,
+        454
+      ],
+      "goals": [
+        "双曲性",
+        "安定多様体",
+        "双曲集合"
+      ],
+      "treatise": "T-81",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 457,
+      "title": "CW複体と細胞ホモロジー",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        223,
+        224,
+        227
+      ],
+      "goals": [
+        "細胞付着",
+        "相対ホモロジー",
+        "細胞鎖複体"
+      ],
+      "treatise": "T-82",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 458,
+      "title": "高次ホモトピー群",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        216,
+        457
+      ],
+      "goals": [
+        "高次ホモトピー群",
+        "相対ホモトピー",
+        "Hurewiczへの準備"
+      ],
+      "treatise": "T-82",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 459,
+      "title": "ファイブレーションとホモトピー長完全列",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        458,
+        220
+      ],
+      "goals": [
+        "持上げ性",
+        "ファイバー列",
+        "長完全列"
+      ],
+      "treatise": "T-82",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 460,
+      "title": "Hurewiczの定理とWhiteheadの定理",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        459,
+        457
+      ],
+      "goals": [
+        "連結性",
+        "ホモトピー群とホモロジーの比較"
+      ],
+      "treatise": "T-82",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 461,
+      "title": "障害理論",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        460,
+        226
+      ],
+      "goals": [
+        "細胞上の延長",
+        "障害コサイクル",
+        "Eilenberg–Mac Lane空間"
+      ],
+      "treatise": "T-82",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 462,
+      "title": "Sardの定理と横断性",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        159,
+        230,
+        233
+      ],
+      "goals": [
+        "臨界値の測度零",
+        "横断性",
+        "横断近似の条件"
+      ],
+      "treatise": "T-83",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 463,
+      "title": "Morse理論",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        462,
+        457,
+        156
+      ],
+      "goals": [
+        "Morse補題",
+        "ハンドル付着",
+        "Morse不等式"
+      ],
+      "treatise": "T-83",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 464,
+      "title": "主束と随伴束",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        231,
+        248,
+        220
+      ],
+      "goals": [
+        "主G束",
+        "局所自明化",
+        "随伴束",
+        "分類空間の準備"
+      ],
+      "treatise": "T-83",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 465,
+      "title": "特性類",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        464,
+        226,
+        461
+      ],
+      "goals": [
+        "Stiefel–Whitney類",
+        "Chern類",
+        "Euler類",
+        "自然性"
+      ],
+      "treatise": "T-83",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 466,
+      "title": "位相的K理論",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        465,
+        231
+      ],
+      "goals": [
+        "ベクトル束のGrothendieck群",
+        "相対K理論",
+        "Bott周期性への導入"
+      ],
+      "treatise": "T-83",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 467,
+      "title": "Riemann多様体上の体積と微分作用素",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        240,
+        237,
+        241
+      ],
+      "goals": [
+        "体積形式",
+        "勾配",
+        "発散",
+        "Laplace–Beltrami"
+      ],
+      "treatise": "T-84",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 468,
+      "title": "de Rhamコホモロジーとde Rhamの定理",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        235,
+        238,
+        228,
+        356
+      ],
+      "goals": [
+        "Poincaré補題",
+        "de Rham複体",
+        "特異コホモロジーとの比較"
+      ],
+      "treatise": "T-84",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 469,
+      "title": "主束の接続とホロノミー",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        464,
+        239,
+        246
+      ],
+      "goals": [
+        "接続形式",
+        "曲率",
+        "平行移動",
+        "ホロノミー"
+      ],
+      "treatise": "T-84",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 470,
+      "title": "Chern–Weil理論",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        469,
+        465,
+        468
+      ],
+      "goals": [
+        "不変多項式",
+        "特性形式",
+        "接続からの独立性"
+      ],
+      "treatise": "T-84",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 471,
+      "title": "Gauss–Bonnetの定理",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        470,
+        243,
+        463
+      ],
+      "goals": [
+        "曲率積分とEuler標数",
+        "曲面の場合と高次元への展望"
+      ],
+      "treatise": "T-84",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 472,
+      "title": "Riemann比較幾何",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        244,
+        243
+      ],
+      "goals": [
+        "Jacobi場",
+        "Rauch比較",
+        "Bonnet–Myers定理"
+      ],
+      "treatise": "T-84",
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 473,
+      "title": "複素多様体とHermite幾何",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        452,
+        231,
+        469
+      ],
+      "goals": [
+        "複素構造",
+        "Dolbeault複体",
+        "Hermite計量"
+      ],
+      "treatise": "T-84",
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 474,
+      "title": "Kähler幾何",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        473,
+        470,
+        467
+      ],
+      "goals": [
+        "Kähler形式",
+        "Kähler恒等式の準備"
+      ],
+      "treatise": "T-84",
+      "display_index": 8,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 475,
+      "title": "Hodge分解とHodge理論",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        449,
+        468,
+        432,
+        474
+      ],
+      "goals": [
+        "調和形式",
+        "Hodge分解",
+        "Kählerの場合の型分解"
+      ],
+      "treatise": "T-84",
+      "display_index": 9,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 476,
+      "title": "楕円型作用素の指数定理",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        446,
+        466,
+        470,
+        475
+      ],
+      "goals": [
+        "Fredholm指数",
+        "記号のK類",
+        "Atiyah–Singer定理の証明計画と主要場合"
+      ],
+      "treatise": "T-84",
+      "display_index": 10,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 477,
+      "title": "半単純Lie環とルート系",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        249,
+        250,
+        387
+      ],
+      "goals": [
+        "Cartan部分環",
+        "ルート分解",
+        "Weyl群"
+      ],
+      "treatise": "T-85",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 478,
+      "title": "最高ウェイト理論",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        477,
+        388
+      ],
+      "goals": [
+        "最高ウェイト加群",
+        "有限次元既約表現の分類"
+      ],
+      "treatise": "T-85",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 479,
+      "title": "線形代数群",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        254,
+        255,
+        477
+      ],
+      "goals": [
+        "代数群",
+        "代数群の作用",
+        "トーラス",
+        "Borel部分群"
+      ],
+      "treatise": "T-85",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 480,
+      "title": "簡約代数群の構造と表現",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        479,
+        478
+      ],
+      "goals": [
+        "根データ",
+        "Weyl群",
+        "簡約群の表現"
+      ],
+      "treatise": "T-85",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 481,
+      "title": "射影スキームとProj",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        254,
+        257,
+        113
+      ],
+      "goals": [
+        "次数付き環",
+        "Proj",
+        "射影空間",
+        "閉部分スキーム"
+      ],
+      "treatise": "T-86",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 482,
+      "title": "因子と可逆層",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        481,
+        392,
+        256
+      ],
+      "goals": [
+        "Weil因子",
+        "Cartier因子",
+        "Picard群"
+      ],
+      "treatise": "T-86",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 483,
+      "title": "分離射・固有射・射影射",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        481,
+        255
+      ],
+      "goals": [
+        "対角射",
+        "付値判定法",
+        "固有性"
+      ],
+      "treatise": "T-86",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 484,
+      "title": "平坦射と基底変換",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        214,
+        255,
+        391
+      ],
+      "goals": [
+        "平坦性",
+        "ファイバー",
+        "平坦基底変換の基本"
+      ],
+      "treatise": "T-86",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 485,
+      "title": "微分と滑らかな射",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        484,
+        394
+      ],
+      "goals": [
+        "Kähler微分",
+        "非分岐射",
+        "滑らかな射",
+        "Jacobi判定"
+      ],
+      "treatise": "T-86",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 486,
+      "title": "準連接層のコホモロジー",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        481,
+        356
+      ],
+      "goals": [
+        "アフィン消滅",
+        "射影空間のコホモロジー",
+        "Serre消滅"
+      ],
+      "treatise": "T-86",
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 487,
+      "title": "代数曲線のRiemann–Roch定理",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        482,
+        486,
+        485
+      ],
+      "goals": [
+        "曲線の種数",
+        "Serre双対",
+        "Riemann–Roch"
+      ],
+      "treatise": "T-86",
+      "display_index": 7,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 488,
+      "title": "交叉理論",
+      "area": "幾何",
+      "status": "planned",
+      "depends_on": [
+        482,
+        483,
+        485,
+        465
+      ],
+      "goals": [
+        "代数サイクル",
+        "合理同値",
+        "Chow群",
+        "交叉積の基本"
+      ],
+      "treatise": "T-86",
+      "display_index": 8,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 489,
+      "title": "モナドと随伴",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        119,
+        121
+      ],
+      "goals": [
+        "モナド",
+        "Eilenberg–Moore圏",
+        "Kleisli圏"
+      ],
+      "treatise": "T-87",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 490,
+      "title": "モノイド圏と閉構造",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        111,
+        119
+      ],
+      "goals": [
+        "結合制約",
+        "対称モノイド圏",
+        "内部Hom"
+      ],
+      "treatise": "T-87",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 491,
+      "title": "豊穣圏と豊穣函手",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        490,
+        120
+      ],
+      "goals": [
+        "豊穣Hom",
+        "豊穣Yoneda",
+        "例"
+      ],
+      "treatise": "T-87",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 492,
+      "title": "降下理論とGrothendieck位相",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        347,
+        349,
+        255
+      ],
+      "goals": [
+        "サイト",
+        "被覆",
+        "降下データ",
+        "層"
+      ],
+      "treatise": "T-87",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 493,
+      "title": "トポス理論",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        492,
+        489,
+        120
+      ],
+      "goals": [
+        "Grothendieckトポス",
+        "部分対象分類子",
+        "内部論理"
+      ],
+      "treatise": "T-87",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 494,
+      "title": "二重複体とフィルター付き複体",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        208,
+        211
+      ],
+      "goals": [
+        "全複体",
+        "フィルトレーション",
+        "鎖ホモトピー"
+      ],
+      "treatise": "T-88",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 495,
+      "title": "スペクトル系列",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        494
+      ],
+      "goals": [
+        "ページ",
+        "微分",
+        "収束",
+        "フィルター付き複体"
+      ],
+      "treatise": "T-88",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 496,
+      "title": "導来函手の合成とスペクトル系列",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        495,
+        212,
+        353
+      ],
+      "goals": [
+        "Grothendieckスペクトル系列",
+        "Leray系列"
+      ],
+      "treatise": "T-88",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 497,
+      "title": "Grothendieck圏",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        211,
+        352,
+        118
+      ],
+      "goals": [
+        "AB5",
+        "生成対象",
+        "十分な入射対象"
+      ],
+      "treatise": "T-88",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 498,
+      "title": "三角圏と局所化",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        208,
+        118
+      ],
+      "goals": [
+        "三角圏",
+        "Verdier局所化",
+        "完全三角"
+      ],
+      "treatise": "T-88",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 499,
+      "title": "導来圏と導来函手",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        498,
+        497,
+        212
+      ],
+      "goals": [
+        "擬同型の反転",
+        "分解",
+        "導来Homとテンソル積"
+      ],
+      "treatise": "T-88",
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 500,
+      "title": "モデル圏とホモトピー代数",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        459,
+        118
+      ],
+      "goals": [
+        "弱同値",
+        "ファイブレーション",
+        "コファイブレーション",
+        "ホモトピー圏"
+      ],
+      "treatise": "T-89",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 501,
+      "title": "単体集合とKan複体",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        500,
+        458
+      ],
+      "goals": [
+        "単体集合",
+        "Kan条件",
+        "幾何学的実現"
+      ],
+      "treatise": "T-89",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 502,
+      "title": "高次圏と∞圏の基礎",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        501,
+        491,
+        499
+      ],
+      "goals": [
+        "擬圏",
+        "写像空間",
+        "高次の極限と随伴"
+      ],
+      "treatise": "T-89",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 503,
+      "title": "導来代数幾何の初歩",
+      "area": "構造",
+      "status": "planned",
+      "depends_on": [
+        502,
+        499,
+        485,
+        492
+      ],
+      "goals": [
+        "導来環",
+        "導来スキーム",
+        "導来交叉",
+        "接複体"
+      ],
+      "treatise": "T-89",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 504,
+      "title": "半順序集合とMöbius反転",
+      "area": "離散",
+      "status": "planned",
+      "depends_on": [
+        4,
+        266
+      ],
+      "goals": [
+        "入射代数",
+        "Möbius函数",
+        "反転公式"
+      ],
+      "treatise": "T-90",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 505,
+      "title": "対称函数とYoung図形",
+      "area": "離散",
+      "status": "planned",
+      "depends_on": [
+        113,
+        267,
+        388
+      ],
+      "goals": [
+        "分割",
+        "Schur函数",
+        "Young図形",
+        "対称群の表現"
+      ],
+      "treatise": "T-90",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 506,
+      "title": "Pólyaの数え上げ定理",
+      "area": "離散",
+      "status": "planned",
+      "depends_on": [
+        270,
+        127
+      ],
+      "goals": [
+        "巡回指標",
+        "生成函数",
+        "軌道数"
+      ],
+      "treatise": "T-90",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 507,
+      "title": "マトロイド理論",
+      "area": "離散",
+      "status": "planned",
+      "depends_on": [
+        97,
+        269
+      ],
+      "goals": [
+        "独立集合公理",
+        "階数",
+        "閉包",
+        "表現可能性"
+      ],
+      "treatise": "T-90",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 508,
+      "title": "マトロイド交叉と貪欲法",
+      "area": "離散",
+      "status": "planned",
+      "depends_on": [
+        507,
+        271
+      ],
+      "goals": [
+        "重み付き貪欲法",
+        "交叉定理",
+        "離散最適化"
+      ],
+      "treatise": "T-90",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 509,
+      "title": "行列木定理",
+      "area": "離散",
+      "status": "planned",
+      "depends_on": [
+        99,
+        115,
+        269
+      ],
+      "goals": [
+        "接続行列",
+        "Laplacian",
+        "余因子と全域木"
+      ],
+      "treatise": "T-91",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 510,
+      "title": "マッチングと二部グラフ",
+      "area": "離散",
+      "status": "planned",
+      "depends_on": [
+        271,
+        269
+      ],
+      "goals": [
+        "Hallの定理",
+        "Königの定理",
+        "最大マッチング"
+      ],
+      "treatise": "T-91",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 511,
+      "title": "スペクトルグラフ理論",
+      "area": "離散",
+      "status": "planned",
+      "depends_on": [
+        509,
+        430
+      ],
+      "goals": [
+        "Laplacianスペクトル",
+        "連結性",
+        "Cheeger型評価"
+      ],
+      "treatise": "T-91",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 512,
+      "title": "極値組合せ論とRamsey理論",
+      "area": "離散",
+      "status": "planned",
+      "depends_on": [
+        266,
+        268
+      ],
+      "goals": [
+        "Turánの定理",
+        "Ramseyの定理",
+        "極値評価"
+      ],
+      "treatise": "T-91",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 513,
+      "title": "確率的組合せ論とランダムグラフ",
+      "area": "離散",
+      "status": "planned",
+      "depends_on": [
+        512,
+        288
+      ],
+      "goals": [
+        "確率的方法",
+        "二次モーメント法",
+        "閾値現象"
+      ],
+      "treatise": "T-91",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 514,
+      "title": "Markov連鎖とMarkov過程",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        290,
+        42
+      ],
+      "goals": [
+        "遷移核",
+        "Chapman–Kolmogorov",
+        "定常分布"
+      ],
+      "treatise": "T-92",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 515,
+      "title": "Markov半群と生成作用素",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        514,
+        434
+      ],
+      "goals": [
+        "Feller半群",
+        "生成作用素",
+        "Kolmogorov方程式"
+      ],
+      "treatise": "T-92",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 516,
+      "title": "確率測度の弱収束と確率過程の緊密性",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        425,
+        286,
+        292
+      ],
+      "goals": [
+        "分布収束",
+        "緊密性",
+        "連続写像定理",
+        "過程の収束"
+      ],
+      "treatise": "T-92",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 517,
+      "title": "大偏差理論",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        516,
+        289,
+        299
+      ],
+      "goals": [
+        "Cramérの定理",
+        "速度函数",
+        "大偏差原理"
+      ],
+      "treatise": "T-92",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 518,
+      "title": "最適停止とSnell包絡",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        290,
+        293,
+        514
+      ],
+      "goals": [
+        "停止時刻",
+        "任意抽出",
+        "Snell包絡"
+      ],
+      "treatise": "T-92",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 519,
+      "title": "単調作用素と最大単調性",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        299,
+        304,
+        174
+      ],
+      "goals": [
+        "単調性",
+        "resolvent",
+        "Minty型定理"
+      ],
+      "treatise": "T-93",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 520,
+      "title": "無限次元凸最適化",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        519,
+        180,
+        302
+      ],
+      "goals": [
+        "弱下半連続性",
+        "双対性",
+        "制約と最適性条件"
+      ],
+      "treatise": "T-93",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 521,
+      "title": "最適輸送のKantorovich理論",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        425,
+        302
+      ],
+      "goals": [
+        "輸送計画",
+        "双対性",
+        "Wasserstein距離"
+      ],
+      "treatise": "T-93",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 522,
+      "title": "Wasserstein空間と変分",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        521,
+        308,
+        449
+      ],
+      "goals": [
+        "測地線",
+        "勾配流",
+        "Benamou–Brenier公式"
+      ],
+      "treatise": "T-93",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 523,
+      "title": "緩和とΓ収束",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        308,
+        425
+      ],
+      "goals": [
+        "下半連続包",
+        "Γ下極限と回復列",
+        "最小化問題の収束"
+      ],
+      "treatise": "T-93",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 524,
+      "title": "幾何学的変分問題",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        523,
+        309,
+        467
+      ],
+      "goals": [
+        "面積",
+        "調和写像",
+        "第一第二変分",
+        "最小曲面の基本"
+      ],
+      "treatise": "T-93",
+      "display_index": 6,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 525,
+      "title": "線形制御と可制御性",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        274,
+        98
+      ],
+      "goals": [
+        "状態方程式",
+        "可制御性",
+        "可観測性",
+        "Kalman判定"
+      ],
+      "treatise": "T-94",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 526,
+      "title": "最適制御とPontryagin最大原理",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        525,
+        305,
+        302
+      ],
+      "goals": [
+        "制御の変分",
+        "随伴方程式",
+        "最大原理"
+      ],
+      "treatise": "T-94",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 527,
+      "title": "動的計画法とHamilton–Jacobi方程式",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        526,
+        343
+      ],
+      "goals": [
+        "価値函数",
+        "Bellman原理",
+        "粘性解の準備"
+      ],
+      "treatise": "T-94",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 528,
+      "title": "非線形制御と安定化",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        525,
+        277,
+        232
+      ],
+      "goals": [
+        "Lie括弧",
+        "到達可能性",
+        "Lyapunov安定化"
+      ],
+      "treatise": "T-94",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 529,
+      "title": "確率制御とHJB方程式",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        527,
+        296,
+        515
+      ],
+      "goals": [
+        "確率制御",
+        "確率的動的計画法",
+        "検証定理"
+      ],
+      "treatise": "T-94",
+      "display_index": 5,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 530,
+      "title": "シンプレクティック幾何と運動量写像",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        314,
+        464,
+        310
+      ],
+      "goals": [
+        "Hamilton作用",
+        "運動量写像",
+        "シンプレクティック簡約"
+      ],
+      "treatise": "T-95",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 531,
+      "title": "可積分系と作用角変数",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        530,
+        313
+      ],
+      "goals": [
+        "完全可積分性",
+        "Liouville–Arnold定理"
+      ],
+      "treatise": "T-95",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 532,
+      "title": "不完備市場の価格付け",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        315,
+        316,
+        520
+      ],
+      "goals": [
+        "同値マルチンゲール測度",
+        "上限下限価格",
+        "スーパー複製の条件"
+      ],
+      "treatise": "T-96",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 533,
+      "title": "American型オプションと最適停止",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        317,
+        518
+      ],
+      "goals": [
+        "Snell包絡",
+        "早期行使",
+        "自由境界の基本"
+      ],
+      "treatise": "T-96",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 534,
+      "title": "確率ボラティリティと数値価格付け",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        532,
+        296,
+        297
+      ],
+      "goals": [
+        "確率ボラティリティモデル",
+        "価格方程式",
+        "モデルリスク"
+      ],
+      "treatise": "T-96",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 535,
+      "title": "連続時間ポートフォリオ最適化",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        529,
+        318,
+        532
+      ],
+      "goals": [
+        "Merton問題",
+        "効用最大化",
+        "動的計画法"
+      ],
+      "treatise": "T-96",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 536,
+      "title": "情報理論と符号化",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        285,
+        299
+      ],
+      "goals": [
+        "エントロピー",
+        "相互情報量",
+        "KLダイバージェンス",
+        "符号化定理"
+      ],
+      "treatise": "T-97",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 537,
+      "title": "数理統計学の基礎",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        340,
+        287,
+        289
+      ],
+      "goals": [
+        "十分統計量",
+        "推定",
+        "検定",
+        "最尤法"
+      ],
+      "treatise": "T-97",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 538,
+      "title": "漸近統計理論",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        537,
+        516
+      ],
+      "goals": [
+        "一致性",
+        "漸近正規性",
+        "Fisher情報",
+        "効率性"
+      ],
+      "treatise": "T-97",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 539,
+      "title": "情報幾何",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        538,
+        536,
+        240
+      ],
+      "goals": [
+        "統計多様体",
+        "Fisher計量",
+        "双対接続"
+      ],
+      "treatise": "T-97",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 540,
+      "title": "ゲーム理論と均衡",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        298,
+        300,
+        343
+      ],
+      "goals": [
+        "混合戦略",
+        "Nash均衡",
+        "minimax定理と固定点"
+      ],
+      "treatise": "T-98",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 541,
+      "title": "数理経済学と均衡理論",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        540,
+        302
+      ],
+      "goals": [
+        "選好",
+        "需要",
+        "一般均衡",
+        "厚生定理の条件"
+      ],
+      "treatise": "T-98",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 542,
+      "title": "ネットワーク科学と拡散",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        511,
+        513,
+        341
+      ],
+      "goals": [
+        "中心性",
+        "コミュニティ",
+        "拡散",
+        "ネットワークモデルの検証"
+      ],
+      "treatise": "T-98",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 543,
+      "title": "平均場ゲーム",
+      "area": "応用",
+      "status": "planned",
+      "depends_on": [
+        529,
+        540,
+        522
+      ],
+      "goals": [
+        "多数主体極限",
+        "HJBとFokker–Planck",
+        "均衡の基本"
+      ],
+      "treatise": "T-98",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 544,
+      "title": "モデル理論と初等埋込み",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        330,
+        329
+      ],
+      "goals": [
+        "初等同値",
+        "初等部分構造",
+        "Löwenheim–Skolem"
+      ],
+      "treatise": "T-99",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 545,
+      "title": "量化消去とモデル完全性",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        544,
+        380,
+        130
+      ],
+      "goals": [
+        "量化消去",
+        "代数閉体",
+        "実閉体のTarski定理"
+      ],
+      "treatise": "T-99",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 546,
+      "title": "型と飽和モデル",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        544,
+        335
+      ],
+      "goals": [
+        "型空間",
+        "飽和性",
+        "安定性への準備"
+      ],
+      "treatise": "T-99",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 547,
+      "title": "安定性理論の初歩",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        546,
+        545
+      ],
+      "goals": [
+        "安定性",
+        "順序性質",
+        "独立性の基礎"
+      ],
+      "treatise": "T-99",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 548,
+      "title": "シークエント計算とカット除去",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        328
+      ],
+      "goals": [
+        "Gentzen体系",
+        "カット除去",
+        "部分式性質"
+      ],
+      "treatise": "T-100",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 549,
+      "title": "直観主義論理と構成的数学",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        548,
+        5
+      ],
+      "goals": [
+        "直観主義体系",
+        "Brouwer–Heyting–Kolmogorov解釈",
+        "構成的解析の例"
+      ],
+      "treatise": "T-100",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 550,
+      "title": "型理論とCurry–Howard対応",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        549,
+        324
+      ],
+      "goals": [
+        "単純型",
+        "依存型",
+        "正規化",
+        "命題と型"
+      ],
+      "treatise": "T-100",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 551,
+      "title": "ホモトピー型理論",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        550,
+        458,
+        502
+      ],
+      "goals": [
+        "同一視型",
+        "高次帰納型",
+        "univalenceの意味と公理性"
+      ],
+      "treatise": "T-100",
+      "display_index": 4,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 552,
+      "title": "強制法と独立性",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        339,
+        338
+      ],
+      "goals": [
+        "強制定理",
+        "generic拡大",
+        "連続体仮説の独立性の相対的論証"
+      ],
+      "treatise": "T-101",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 553,
+      "title": "巨大基数と相対的無矛盾性",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        335,
+        337,
+        552
+      ],
+      "goals": [
+        "到達不能基数",
+        "可測基数",
+        "初等埋込み",
+        "無矛盾性強度"
+      ],
+      "treatise": "T-101",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 554,
+      "title": "記述集合論",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        418,
+        335,
+        161
+      ],
+      "goals": [
+        "Polish空間",
+        "Borel階層",
+        "解析集合",
+        "分離定理"
+      ],
+      "treatise": "T-101",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 555,
+      "title": "計算量とP・NP",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        322,
+        324,
+        320
+      ],
+      "goals": [
+        "時間計算量",
+        "多項式還元",
+        "PとNP"
+      ],
+      "treatise": "T-102",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 556,
+      "title": "NP完全性とCook–Levinの定理",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        555,
+        325
+      ],
+      "goals": [
+        "SAT",
+        "Cook–Levin",
+        "代表的完全問題"
+      ],
+      "treatise": "T-102",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 557,
+      "title": "確率的計算量と近似算法",
+      "area": "数学の研究",
+      "status": "planned",
+      "depends_on": [
+        556,
+        288,
+        508
+      ],
+      "goals": [
+        "BPP",
+        "乱択算法",
+        "近似比",
+        "限界"
+      ],
+      "treatise": "T-102",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "development"
+    },
+    {
+      "number": 558,
+      "title": "双対性と反変圏同値",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        375,
+        207,
+        435,
+        120
+      ],
+      "goals": [
+        "Stone",
+        "Pontryagin",
+        "Gelfand双対性の仮定と比較"
+      ],
+      "treatise": "T-103",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 559,
+      "title": "随伴と双対構造",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        558,
+        490,
+        179
+      ],
+      "goals": [
+        "Galois接続",
+        "線形双対",
+        "凸共役",
+        "双対性の限界"
+      ],
+      "treatise": "T-103",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 560,
+      "title": "コホモロジーの共通構造",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        399,
+        468,
+        499,
+        353
+      ],
+      "goals": [
+        "群",
+        "特異",
+        "de Rham",
+        "層のコホモロジーを複体と導来函手から比較"
+      ],
+      "treatise": "T-104",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 561,
+      "title": "コホモロジーの比較と計算",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        560,
+        496,
+        475
+      ],
+      "goals": [
+        "比較定理",
+        "スペクトル系列",
+        "各理論の適用条件"
+      ],
+      "treatise": "T-104",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 562,
+      "title": "スペクトルと対角化の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        430,
+        432,
+        511,
+        369
+      ],
+      "goals": [
+        "有限次元",
+        "Hilbert空間",
+        "グラフ",
+        "微分作用素のスペクトル"
+      ],
+      "treatise": "T-105",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 563,
+      "title": "スペクトルと空間の再構成",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        562,
+        435,
+        253
+      ],
+      "goals": [
+        "環の素スペクトルとBanach代数のスペクトルの異同",
+        "Gelfand表現"
+      ],
+      "treatise": "T-105",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 564,
+      "title": "変分原理と双対性",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        520,
+        524,
+        526,
+        521,
+        281
+      ],
+      "goals": [
+        "変分方程式",
+        "凸双対",
+        "弱解",
+        "最適輸送"
+      ],
+      "treatise": "T-106",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 565,
+      "title": "確率・制御と変分原理",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        564,
+        529,
+        517
+      ],
+      "goals": [
+        "動的計画",
+        "確率制御",
+        "大偏差の変分表示"
+      ],
+      "treatise": "T-106",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 566,
+      "title": "群作用と不変量の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        388,
+        478,
+        440,
+        310
+      ],
+      "goals": [
+        "表現",
+        "調和解析",
+        "保存量",
+        "軌道と不変量"
+      ],
+      "treatise": "T-107",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 567,
+      "title": "対称性と保存則の幾何学",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        566,
+        530
+      ],
+      "goals": [
+        "Noetherの定理",
+        "運動量写像",
+        "対称性による簡約"
+      ],
+      "treatise": "T-107",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 568,
+      "title": "局所化・層化・降下の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        390,
+        492,
+        357,
+        483
+      ],
+      "goals": [
+        "局所環",
+        "茎",
+        "局所解の貼り合わせ",
+        "降下"
+      ],
+      "treatise": "T-108",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 569,
+      "title": "局所大域原理とその障害",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        568,
+        415,
+        560
+      ],
+      "goals": [
+        "数論",
+        "幾何における局所大域原理",
+        "成立条件と反例"
+      ],
+      "treatise": "T-108",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 570,
+      "title": "ホモロジー・特性類・K理論",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        465,
+        466,
+        372,
+        560
+      ],
+      "goals": [
+        "函手的不変量",
+        "Euler標数",
+        "特性類",
+        "Grothendieck群"
+      ],
+      "treatise": "T-109",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 571,
+      "title": "指数による幾何と解析の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        476,
+        570,
+        562
+      ],
+      "goals": [
+        "Fredholm指数",
+        "位相的指数",
+        "指数定理の各側面"
+      ],
+      "treatise": "T-109",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 572,
+      "title": "非可換空間と作用素代数",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        437,
+        438,
+        563
+      ],
+      "goals": [
+        "非可換空間の考え方",
+        "状態",
+        "K理論",
+        "可換の場合との比較"
+      ],
+      "treatise": "T-110",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 573,
+      "title": "巡回コホモロジーと非可換幾何",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        572,
+        560,
+        490
+      ],
+      "goals": [
+        "Hochschild",
+        "巡回コホモロジー",
+        "Chern指標の基本"
+      ],
+      "treatise": "T-110",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 574,
+      "title": "非可換幾何と指数",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        573,
+        571
+      ],
+      "goals": [
+        "スペクトル三つ組",
+        "K理論とのペアリング",
+        "指数の基本例"
+      ],
+      "treatise": "T-110",
+      "display_index": 3,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
     }
   ],
   "parts": [
@@ -91267,6 +95438,583 @@
         "抽象定理から複数分野の既知の結果を再導出する",
         "仮定・適用対象・論理的帰結・限界を明示する"
       ]
+    },
+    {
+      "id": "T-64",
+      "part": "P-01",
+      "title": "順序構造と束の発展",
+      "goals": [
+        "Boolean代数とイデアル",
+        "Stoneの表現定理と双対性",
+        "Galois接続と閉包作用素",
+        "領域理論とScott位相",
+        "フレームと点なし位相"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-65",
+      "part": "P-02",
+      "title": "順序体と実代数",
+      "goals": [
+        "形式的実体と順序の延長",
+        "実閉体と実閉包",
+        "実代数幾何の初歩"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-66",
+      "part": "P-02",
+      "title": "拡張された数体系",
+      "goals": [
+        "超実数と超積",
+        "超準解析",
+        "超現実数の構成"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-67",
+      "part": "P-03",
+      "title": "群と表現論の発展",
+      "goals": [
+        "誘導表現と指標",
+        "群環と半単純代数",
+        "半単純代数の構造定理",
+        "表現のテンソル積と指標環",
+        "有限群の指標理論の発展"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-68",
+      "part": "P-03",
+      "title": "可換環論と局所代数",
+      "goals": [
+        "I進完備化とArtin–Reesの補題",
+        "完備化と平坦性",
+        "正規環と正規化",
+        "次元論とパラメータ系",
+        "正則局所環",
+        "正則列と深さ",
+        "Cohen–Macaulay環",
+        "Gröbner基底と消去理論"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-69",
+      "part": "P-03",
+      "title": "Galois理論の発展",
+      "goals": [
+        "無限Galois理論",
+        "群コホモロジー",
+        "Galoisコホモロジー",
+        "Kummer理論とArtin–Schreier理論"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-70",
+      "part": "P-03",
+      "title": "局所体・大域体と類体論",
+      "goals": [
+        "円分体と円分多項式",
+        "局所体の有限拡大",
+        "分岐群と局所Galois群",
+        "局所類体論",
+        "アデールとイデール",
+        "大域類体論"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-71",
+      "part": "P-03",
+      "title": "解析的整数論",
+      "goals": [
+        "算術函数とDirichlet畳込み",
+        "Riemannゼータ函数と素数",
+        "Dirichlet指標と算術級数の素数",
+        "素数定理"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-72",
+      "part": "P-03",
+      "title": "数論幾何",
+      "goals": [
+        "楕円曲線と群法則",
+        "楕円曲線の局所性と還元",
+        "楕円曲線の有理点",
+        "数論的スキームと局所大域原理"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-73",
+      "part": "P-04",
+      "title": "一般位相空間論の発展",
+      "goals": [
+        "正規空間とUrysohnの補題",
+        "Tietzeの拡張定理",
+        "距離化定理",
+        "Stone–Čechコンパクト化",
+        "函数空間とコンパクト開位相",
+        "Arzelà–Ascoliの定理"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-74",
+      "part": "P-04",
+      "title": "位相群の構造",
+      "goals": [
+        "Profinite群と逆極限",
+        "局所コンパクト群の構造",
+        "コンパクト群と表現"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-75",
+      "part": "P-05",
+      "title": "実解析と測度論の発展",
+      "goals": [
+        "測度の弱収束と緊密性",
+        "一様可積分性とVitaliの収束定理",
+        "Lebesgueの微分定理"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-76",
+      "part": "P-05",
+      "title": "作用素論とスペクトル理論",
+      "goals": [
+        "Banach代数とスペクトル",
+        "連続函数計算とスペクトル測度",
+        "有界自己随伴・正規作用素のスペクトル定理",
+        "非有界閉作用素と随伴",
+        "非有界自己随伴作用素のスペクトル定理",
+        "強連続作用素半群と生成作用素",
+        "Hille–YosidaとLumer–Phillipsの定理"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-77",
+      "part": "P-05",
+      "title": "作用素代数と非可換解析",
+      "goals": [
+        "C*代数とGelfand表現",
+        "状態とGNS構成",
+        "von Neumann環と二重可換子定理",
+        "作用素代数のK理論"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-78",
+      "part": "P-05",
+      "title": "調和解析の発展",
+      "goals": [
+        "緩増加分布とFourier解析の発展",
+        "Peter–Weylの定理",
+        "最大函数と特異積分",
+        "Calderón–Zygmund作用素",
+        "Littlewood–Paley理論"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-79",
+      "part": "P-05",
+      "title": "偏微分方程式と幾何解析",
+      "goals": [
+        "楕円型方程式の正則性",
+        "非線形偏微分方程式",
+        "擬微分作用素",
+        "超局所解析",
+        "放物型方程式と半群",
+        "幾何解析の基本"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-80",
+      "part": "P-05",
+      "title": "複素函数論の発展",
+      "goals": [
+        "等角写像とRiemann写像定理",
+        "Riemann面と有理型函数",
+        "多変数正則函数",
+        "多変数複素解析と層"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-81",
+      "part": "P-05",
+      "title": "力学系とエルゴード理論",
+      "goals": [
+        "分岐理論",
+        "測度保存系とエルゴード定理",
+        "双曲力学系"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-82",
+      "part": "P-06",
+      "title": "ホモトピー論の発展",
+      "goals": [
+        "CW複体と細胞ホモロジー",
+        "高次ホモトピー群",
+        "ファイブレーションとホモトピー長完全列",
+        "Hurewiczの定理とWhiteheadの定理",
+        "障害理論"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-83",
+      "part": "P-06",
+      "title": "微分位相と特性類",
+      "goals": [
+        "Sardの定理と横断性",
+        "Morse理論",
+        "主束と随伴束",
+        "特性類",
+        "位相的K理論"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-84",
+      "part": "P-06",
+      "title": "Riemann幾何と複素幾何",
+      "goals": [
+        "Riemann多様体上の体積と微分作用素",
+        "de Rhamコホモロジーとde Rhamの定理",
+        "主束の接続とホロノミー",
+        "Chern–Weil理論",
+        "Gauss–Bonnetの定理",
+        "Riemann比較幾何",
+        "複素多様体とHermite幾何",
+        "Kähler幾何",
+        "Hodge分解とHodge理論",
+        "楕円型作用素の指数定理"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-85",
+      "part": "P-06",
+      "title": "Lie理論と代数群",
+      "goals": [
+        "半単純Lie環とルート系",
+        "最高ウェイト理論",
+        "線形代数群",
+        "簡約代数群の構造と表現"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-86",
+      "part": "P-06",
+      "title": "代数幾何の発展",
+      "goals": [
+        "射影スキームとProj",
+        "因子と可逆層",
+        "分離射・固有射・射影射",
+        "平坦射と基底変換",
+        "微分と滑らかな射",
+        "準連接層のコホモロジー",
+        "代数曲線のRiemann–Roch定理",
+        "交叉理論"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-87",
+      "part": "P-07",
+      "title": "圏論の発展",
+      "goals": [
+        "モナドと随伴",
+        "モノイド圏と閉構造",
+        "豊穣圏と豊穣函手",
+        "降下理論とGrothendieck位相",
+        "トポス理論"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-88",
+      "part": "P-07",
+      "title": "ホモロジー代数の発展",
+      "goals": [
+        "二重複体とフィルター付き複体",
+        "スペクトル系列",
+        "導来函手の合成とスペクトル系列",
+        "Grothendieck圏",
+        "三角圏と局所化",
+        "導来圏と導来函手"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-89",
+      "part": "P-07",
+      "title": "高次圏・導来幾何",
+      "goals": [
+        "モデル圏とホモトピー代数",
+        "単体集合とKan複体",
+        "高次圏と∞圏の基礎",
+        "導来代数幾何の初歩"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-90",
+      "part": "P-08",
+      "title": "代数的組合せ論",
+      "goals": [
+        "半順序集合とMöbius反転",
+        "対称函数とYoung図形",
+        "Pólyaの数え上げ定理",
+        "マトロイド理論",
+        "マトロイド交叉と貪欲法"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-91",
+      "part": "P-08",
+      "title": "グラフ理論の発展",
+      "goals": [
+        "行列木定理",
+        "マッチングと二部グラフ",
+        "スペクトルグラフ理論",
+        "極値組合せ論とRamsey理論",
+        "確率的組合せ論とランダムグラフ"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-92",
+      "part": "P-09",
+      "title": "確率論の発展",
+      "goals": [
+        "Markov連鎖とMarkov過程",
+        "Markov半群と生成作用素",
+        "確率測度の弱収束と確率過程の緊密性",
+        "大偏差理論",
+        "最適停止とSnell包絡"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-93",
+      "part": "P-09",
+      "title": "最適化・変分学の発展",
+      "goals": [
+        "単調作用素と最大単調性",
+        "無限次元凸最適化",
+        "最適輸送のKantorovich理論",
+        "Wasserstein空間と変分",
+        "緩和とΓ収束",
+        "幾何学的変分問題"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-94",
+      "part": "P-09",
+      "title": "制御理論",
+      "goals": [
+        "線形制御と可制御性",
+        "最適制御とPontryagin最大原理",
+        "動的計画法とHamilton–Jacobi方程式",
+        "非線形制御と安定化",
+        "確率制御とHJB方程式"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-95",
+      "part": "P-09",
+      "title": "幾何学的力学の発展",
+      "goals": [
+        "シンプレクティック幾何と運動量写像",
+        "可積分系と作用角変数"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-96",
+      "part": "P-09",
+      "title": "数理金融の発展",
+      "goals": [
+        "不完備市場の価格付け",
+        "American型オプションと最適停止",
+        "確率ボラティリティと数値価格付け",
+        "連続時間ポートフォリオ最適化"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-97",
+      "part": "P-09",
+      "title": "情報理論・統計・情報幾何",
+      "goals": [
+        "情報理論と符号化",
+        "数理統計学の基礎",
+        "漸近統計理論",
+        "情報幾何"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-98",
+      "part": "P-09",
+      "title": "数理経済学と社会システム",
+      "goals": [
+        "ゲーム理論と均衡",
+        "数理経済学と均衡理論",
+        "ネットワーク科学と拡散",
+        "平均場ゲーム"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-99",
+      "part": "P-10",
+      "title": "モデル理論の発展",
+      "goals": [
+        "モデル理論と初等埋込み",
+        "量化消去とモデル完全性",
+        "型と飽和モデル",
+        "安定性理論の初歩"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-100",
+      "part": "P-10",
+      "title": "証明論・構成的数学",
+      "goals": [
+        "シークエント計算とカット除去",
+        "直観主義論理と構成的数学",
+        "型理論とCurry–Howard対応",
+        "ホモトピー型理論"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-101",
+      "part": "P-10",
+      "title": "集合論の発展",
+      "goals": [
+        "強制法と独立性",
+        "巨大基数と相対的無矛盾性",
+        "記述集合論"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-102",
+      "part": "P-10",
+      "title": "計算量理論",
+      "goals": [
+        "計算量とP・NP",
+        "NP完全性とCook–Levinの定理",
+        "確率的計算量と近似算法"
+      ],
+      "note_type": "development"
+    },
+    {
+      "id": "T-103",
+      "part": "P-11",
+      "title": "双対性の統合理論",
+      "goals": [
+        "双対性と反変圏同値",
+        "随伴と双対構造"
+      ],
+      "note_type": "unification"
+    },
+    {
+      "id": "T-104",
+      "part": "P-11",
+      "title": "コホモロジーの統合理論",
+      "goals": [
+        "コホモロジーの共通構造",
+        "コホモロジーの比較と計算"
+      ],
+      "note_type": "unification"
+    },
+    {
+      "id": "T-105",
+      "part": "P-11",
+      "title": "スペクトルの統合理論",
+      "goals": [
+        "スペクトルと対角化の統一",
+        "スペクトルと空間の再構成"
+      ],
+      "note_type": "unification"
+    },
+    {
+      "id": "T-106",
+      "part": "P-11",
+      "title": "変分原理の統合理論",
+      "goals": [
+        "変分原理と双対性",
+        "確率・制御と変分原理"
+      ],
+      "note_type": "unification"
+    },
+    {
+      "id": "T-107",
+      "part": "P-11",
+      "title": "対称性の統合理論",
+      "goals": [
+        "群作用と不変量の統一",
+        "対称性と保存則の幾何学"
+      ],
+      "note_type": "unification"
+    },
+    {
+      "id": "T-108",
+      "part": "P-11",
+      "title": "局所と大域の統合理論",
+      "goals": [
+        "局所化・層化・降下の統一",
+        "局所大域原理とその障害"
+      ],
+      "note_type": "unification"
+    },
+    {
+      "id": "T-109",
+      "part": "P-11",
+      "title": "不変量の統合理論",
+      "goals": [
+        "ホモロジー・特性類・K理論",
+        "指数による幾何と解析の統一"
+      ],
+      "note_type": "unification"
+    },
+    {
+      "id": "T-110",
+      "part": "P-11",
+      "title": "非可換幾何",
+      "goals": [
+        "非可換空間と作用素代数",
+        "巡回コホモロジーと非可換幾何",
+        "非可換幾何と指数"
+      ],
+      "note_type": "unification"
     }
   ],
   "note_aliases": {
