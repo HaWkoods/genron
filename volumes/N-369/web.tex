@@ -1,0 +1,116 @@
+% 統合理論ノート初稿．公開プレビュー．独立査読・所蔵文献照合未了．
+\section{抽象定理とその応用}
+
+% genron:begin K-002756
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001027
+% genron:use K-001028
+% genron:use K-001031
+% genron:use K-001032
+% genron:use K-000879
+% genron:use K-000875
+\begin{prop}[コンパクト自己随伴作用素の直交固有展開]
+コンパクト自己随伴作用素 $T:H\to H$ に対し，非零固有値に属する正規直交固有ベクトル族 $(e_j)_{j\in J}$（有限又は可算）を，固有空間ごとの基底を合わせて取れる．$Te_j=\lambda_j e_j$，$\lambda_j\in\mathbb R\setminus\{0\}$ とすると
+\[
+H=\ker T\oplus\overline{\operatorname{span}}\{e_j:j\in J\},\qquad Tx=\sum_{j\in J}\lambda_j\langle x,e_j\rangle e_j.
+\]
+無限の場合には $|\lambda_j|$ の非増加順に並べることができ，$\lambda_j\to0$．級数はノルム収束する．
+\end{prop}
+\begin{proof}
+自己随伴性から固有値は実数で，異なる固有値の固有空間は直交する．非零固有空間は有限次元であり，各 $\varepsilon>0$ に対して $|\lambda|\ge\varepsilon$ なる固有値は有限個である（\GenronRef{K-001031}，\GenronRef{K-001032}）．従って族は高々可算である．$M$ をその閉線形包とすると $M$ と $M^\perp$ は $T$ によって不変である．$T|_{M^\perp}$ が非零ならコンパクト自己随伴作用素の非零固有値存在定理を適用でき，$M^\perp$ に非零固有ベクトルが存在して矛盾する．従って $M^\perp\subseteq\ker T$．逆の包含は直交性から従う．射影定理と正規直交族の展開により $x=z+\sum_j\langle x,e_j\rangle e_j$ であり，$T$ の連続性から表示を得る．
+\end{proof}
+% genron:end K-002756
+
+% genron:begin K-002757
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001029
+% genron:use K-001032
+% genron:use K-000676
+% genron:use K-000600
+% genron:use K-002756
+\begin{example}[実対称行列の直交対角化]
+任意の実対称 $n$ 次正方行列 $A$ に対し，実直交行列 $Q$ と実対角行列 $D$ が存在して $Q^{\mathsf T}AQ=D$ となる．
+\end{example}
+\begin{proof}
+$A$ を $\mathbb C^n$ 上の自己随伴作用素とする．有限次元性によりコンパクトであり，前命題から全ての固有値は実数で，零固有空間を含む固有空間の直交分解が得られる．各実固有値 $\lambda$ に対して複素固有空間は実固有空間の複素化である．実固有空間ごとに実正規直交基底を取り合わせれば $Q$ が得られる．
+\end{proof}
+% genron:end K-002757
+
+% genron:begin K-002758
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000901
+% genron:use K-000875
+% genron:use K-000936
+% genron:use K-001029
+% genron:use K-002122
+% genron:use K-001989
+% genron:use K-002756
+% genron:use K-002757
+\begin{example}[対称積分核の固有函数展開]
+$k\in L^2([0,1]^2,\mathbb C)$ が $k(s,t)=\overline{k(t,s)}$ をほとんど至る所で満たすとする．
+\[
+(Tf)(s)=\int_0^1 k(s,t)f(t)\,dt
+\]
+は $L^2([0,1])$ 上のコンパクト自己随伴作用素であり，
+\[
+k(s,t)=\sum_j\lambda_j e_j(s)\overline{e_j(t)}
+\]
+が $L^2([0,1]^2)$ において成立する．特に $\sum_j|\lambda_j|^2=\|k\|_2^2$．
+\end{example}
+\begin{proof}
+Cauchy–SchwarzとFubiniから $\|T\|\le\|k\|_2$ を得る．矩形の指示函数の有限線形結合は積空間の $L^2$ に稠密であり，これらの核の積分作用素は有限階数である．従って $T$ は有限階数作用素の作用素ノルム極限としてコンパクトである．核の対称性とFubiniから自己随伴性が従う．
+
+$L^2([0,1])$ の正規直交基底 $(u_i)$ を，非零固有ベクトル族と核の基底を合わせて取る．$u_i(s)\overline{u_l(t)}$ は積空間の正規直交基底である（矩形単函数の稠密性と各因子での基底展開から従う）．そのFourier係数は
+\[
+\langle k,u_i\otimes\overline{u_l}\rangle=\langle Tu_l,u_i\rangle.
+\]
+従って非零なのは同じ非零固有ベクトルに対応する対角成分のみである．Parsevalの等式から主張が従う．点ごと又は一様な収束はここでは主張しない．
+\end{proof}
+% genron:end K-002758
+
+% genron:begin K-002759
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001032
+% genron:use K-001033
+% genron:use K-000879
+% genron:use K-000936
+% genron:use K-001005
+% genron:use K-001938
+% genron:use K-002756
+% genron:use K-002757
+% genron:use K-002758
+\begin{example}[Fredholm型の方程式]
+上記の一般のコンパクト自己随伴作用素 $T$ と実数 $\alpha$ に対し，$(I-\alpha T)x=b$ が可解である必要十分条件は $b\perp\ker(I-\alpha T)$ である．可解なら解は一つの解と核との和をなす．
+\end{example}
+\begin{proof}
+$\alpha=0$ は明らか．$b=b_0+\sum_j b_j e_j$（$b_0\in\ker T$）と展開する．解の係数は $(1-\alpha\lambda_j)x_j=b_j$ でなければならない．$1-\alpha\lambda_j=0$ の添字における $b_j=0$ が必要である．逆にその条件が満たされれば，その他の添字で $x_j=b_j/(1-\alpha\lambda_j)$ と置く．非零の分母の絶対値は正の定数で一様に下から抑えられる（有限の場合は明らか，無限の場合は $\lambda_j\to0$）．従ってこの係数列は二乗可和であり，$x=b_0+\sum_{1-\alpha\lambda_j\ne0}x_j e_j$ が解となる．
+
+例．$k(s,t)=\min(s,t)$ に対する積分作用素では，$Tf=\lambda f$（$\lambda\ne0$）を二度微分して $f''=-f/\lambda$，$f(0)=0,f'(1)=0$ を得る．実際 $Tf$ は $C^1$ 級で，固有函数はまず $C^1$ 級となり，さらに $C^2$ 級となる．$\lambda<0$ のとき双曲線函数による解は境界条件から零となる．$\lambda>0$ のとき $\lambda_j=((j-\tfrac12)\pi)^{-2}$，$e_j(t)=\sqrt2\sin((j-\tfrac12)\pi t)$（$j\ge1$）を得る．逆にこれらは二階微分と二つの境界条件の一致から積分方程式を満たす．$Tf=0$ なら弱微分又は絶対連続函数の微分により $f=0$ なので，固有函数は完全系となる．
+\end{proof}
+
+統一の内容と限界．有限次元の対角化，積分方程式の固有函数展開，線形方程式の可解条件は同じ直交分解の帰結である．コンパクト性を除いた自己随伴作用素には連続スペクトルが現れる．例えば $L^2([0,1])$ 上の $(Tf)(t)=tf(t)$ は固有値を持たず，正規直交固有ベクトルによる対角化はできない．一般のスペクトル測度による定理とは区別する．
+% genron:end K-002759
