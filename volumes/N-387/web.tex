@@ -1,0 +1,159 @@
+% 2026-12-01 未公開初稿．J.-P. Serre, Linear Representations of Finite Groups, §2.2 Prop.4, §6.1 Prop.9・Corollary (pp.46–47) を参照．一般の有限次元単位的代数について N-386 の正則加群の分解から論証する．
+\section{半単純代数の構造と単純加群}
+
+% genron:begin K-002968
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002900
+\begin{prop}[Schurの補題]
+単位的環 $A$ の単純左加群 $S,T$ の間の非零準同型は同型である．従って $S\not\simeq T$ なら $\operatorname{Hom}_A(S,T)=0$ であり，$\operatorname{End}_A(S)$ は合成を積とする斜体である．
+\end{prop}
+\begin{proof}
+準同型 $f:S\to T$ の核は $S$ の部分加群，像は $T$ の部分加群である．$f\ne0$ なら単純性から核は零，像は $T$ なので $f$ は同型である．特に自己準同型環の非零元は逆写像を持ち，単位元は恒等写像である．
+\end{proof}
+% genron:end K-002968
+
+% genron:begin K-002969
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002968
+% genron:use K-002907
+% genron:use K-002900
+% genron:use K-000457
+\begin{prop}[半単純代数のArtin–Wedderburn構造定理]
+体 $k$ 上の有限次元単位的代数 $A$ に対して，次の二条件は同値である．
+\[
+\begin{gathered}
+{}_AA\text{ は半単純加群である},\\
+A\simeq\prod_{i=1}^r M_{n_i}(D_i)
+\end{gathered}
+\]
+ただし $n_i$ は正整数，$D_i$ は $k$ を中心に含む有限次元斜体であり，同型は $k$ 代数同型である．零代数を許す場合は空積として扱う．
+\end{prop}
+\begin{proof}
+半単純正則加群は有限次元性によって有限個の単純加群の直和である．相異なる同型類の代表を $S_i$，その重複度を $n_i$ とする．右乗法によって $A^{\mathrm{op}}\simeq\operatorname{End}_A(A)$ であり，Schurの補題によって異なる同型類間の準同型は零であるから
+\[
+A^{\mathrm{op}}\simeq\prod_i M_{n_i}(\operatorname{End}_A(S_i)).
+\]
+各自己準同型環は $k$ 線形写像環の部分環なので有限次元であり，$k$ のスカラー倍はその中心に入る．反対環を取り，転置による同型 $M_n(D)^{\mathrm{op}}\simeq M_n(D^{\mathrm{op}})$ を用いれば主張の表示を得る．逆に行列環 $B=M_n(D)$ は各列のみが非零となり得る左イデアル $BE_{jj}$ の直和である．各 $BE_{jj}$ は列加群 $D^n$ に同型であり単純である．実際非零列 $v$ に対し $v_j\ne0$ なら，任意の列 $w$ に対し第 $j$ 列を $wv_j^{-1}$，他の列を零とする行列は $v$ を $w$ に移す．有限積の場合も各成分の列加群の直和なので半単純である．
+\end{proof}
+% genron:end K-002969
+
+% genron:begin K-002970
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002969
+% genron:use K-002968
+\begin{prop}[行列環の単純左加群]
+斜体 $D$ と正整数 $n$ に対し $B=M_n(D)$ の任意の単純左加群は自然な列加群 $D^n$ と同型である．また $\operatorname{End}_B(D^n)\simeq D^{\mathrm{op}}$ である．
+\end{prop}
+\begin{proof}
+単純加群 $S$ の非零元 $s$ に対し $\sum_j E_{jj}s=s$ だからある $j$ で $E_{jj}s\ne0$ である．写像 $BE_{jj}\to S$，$bE_{jj}\mapsto bE_{jj}s$ は非零準同型であり，前命題の列加群の単純性と Schur の補題により同型である．自己準同型 $f$ は $E_{11}$ と可換なので標準列 $e_1$ の像は $e_1a$ と書ける．任意の列 $v$ を第一列とする行列 $C$ を取れば $v=Ce_1$ より $f(v)=Cf(e_1)=va$ となる．逆に右からのスカラー倍は全て自己準同型である．合成は積の順序を逆にするので反対環との同型を得る．
+\end{proof}
+% genron:end K-002970
+
+% genron:begin K-002971
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002969
+% genron:use K-002970
+% genron:use K-002968
+% genron:use K-002907
+\begin{prop}[単純加群の分類と構造表示の一意性]
+半単純代数 $A=\prod_{i=1}^r M_{n_i}(D_i)$ の単純左加群は各成分の自然な列加群 $S_i$（他成分は零として作用する）に限られ，互いに非同型である．構造定理の組 $(n_i,D_i)$ は成分の置換と斜体の同型を除いて一意である．
+\end{prop}
+\begin{proof}
+各成分の単位元を $e_i$ とすればこれらは中心に属する互いに直交した冪等元で，和が $1$ である．任意の単位的左加群 $M$ は $\bigoplus_i e_iM$ に分かれる．単純ならただ一つの成分のみ非零であり，前命題に帰着する．$e_i$ の作用を比較すれば異なる成分の単純加群は非同型である．$D_i$ は $\operatorname{End}_A(S_i)^{\mathrm{op}}$ から復元される．また正則加群における重複度は
+\[
+n_i=\dim_{D_i}\operatorname{Hom}_A(S_i,A)
+\]
+である．ここで $\operatorname{Hom}_A(S_i,A)$ は $\operatorname{End}_A(S_i)$ の右加群（前合成），従ってその反対環 $D_i$ の左線形空間とする．正則加群の列分解と Schur の補題によりこの空間は自由階数 $n_i$ を持つ．有限次元斜体上の自由加群の階数は，$k$ 上の次元を比較することによっても一意に定まる．
+\end{proof}
+% genron:end K-002971
+
+% genron:begin K-002972
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002969
+% genron:use K-002971
+% genron:use K-000110
+% genron:use K-001410
+\begin{prop}[代数閉体上の半単純代数]
+代数閉体 $k$ 上の有限次元半単純代数は $\prod_i M_{n_i}(k)$ と同型である．その単純左加群 $S_i$ は $\dim_k S_i=n_i$ を満たし，
+\[
+\dim_k A=\sum_i(\dim_k S_i)^2
+\]
+となる．
+\end{prop}
+\begin{proof}
+構造定理の各斜体 $D$ の任意の元 $a$ に対し，有限次元性により $1,a,a^2,\ldots$ の有限個は線形従属である．従ってある非零多項式 $p\in k[t]$ が $p(a)=0$ を満たす．$k$ は中心に含まれるので代入は環準同型であり，代数閉性から $p(a)=c\prod_j(a-\lambda_j)=0$ となる．斜体には零因子がないため $a=\lambda_j$ となる因子が存在する．従って $D=k$ である．後半は行列環と列加群の次元を数えればよい．
+\end{proof}
+% genron:end K-002972
+
+% genron:begin K-002973
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002969
+% genron:use K-002970
+% genron:use K-002971
+% genron:use K-000602
+% genron:use K-000457
+% genron:use K-000131
+\begin{prop}[任意の加群への半単純性の延長]
+有限次元半単純代数 $A$ の任意の単位的左加群は単純加群の直和である．
+\end{prop}
+\begin{proof}
+構造定理の中心冪等元によって行列環一成分の場合に帰着する．$B=M_n(D)$，$M$ を左 $B$ 加群とし $U=E_{11}M$ とおく．$U$ は角環 $E_{11}BE_{11}\simeq D$ 上の左線形空間である．斜体上でも線形独立集合の包含順序に Zorn の補題を適用できる．鎖の合併は任意の有限部分集合が鎖の一元に含まれるため独立であり，極大独立集合は全空間を張る（張らない元を一つ加えれば独立性が保たれる）．従って左基底 $(u_\lambda)$ を取れる．各 $\lambda$ に対し $D^n\to M$ を $(d_i)\mapsto\sum_i(d_iE_{i1})u_\lambda$ と定めると $B$ 線形であり，$E_{1i}$ を作用させればその単射性及び異なる $\lambda$ にわたる独立性が従う．任意の $m\in M$ は $\sum_i E_{i1}(E_{1i}m)$ と書け，$E_{1i}m\in U$ は基底の有限線形結合であるからこれらの像の和に入る．従って $M$ は列加群の直和である．
+\end{proof}
+% genron:end K-002973
+
+% genron:begin K-002974
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002906
+% genron:use K-002898
+% genron:use K-002971
+% genron:use K-002972
+% genron:use K-001410
+\begin{example}[群代数の構造と次元]
+有限群 $G$ と代数閉体 $k$ について標数が $|G|$ を割らなければ，単純 $k[G]$ 加群の同型類の代表 $S_1,\ldots,S_r$ に対して $|G|=\sum_i(\dim_kS_i)^2$ が成り立つ．
+\end{example}
+\begin{proof}
+Maschkeの定理により $k[G]$ は半単純である．群環の基底は $G$ であるからその次元は $|G|$ であり，代数閉体上の構造定理を適用すればよい．
+\end{proof}
+% genron:end K-002974

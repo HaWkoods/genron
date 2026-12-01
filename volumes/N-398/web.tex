@@ -1,0 +1,273 @@
+% 2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．
+\section{無限Galois理論}
+
+有限Galois対応を無限代数拡大へ延長するためには，自己同型群を単なる群としてではなく位相群として扱う必要がある．その位相は有限部分拡大への制限によって自然に定まる．
+
+% genron:begin K-003115
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001511
+% genron:use K-001415
+% genron:use K-001515
+\begin{defn}[Galois拡大]
+代数拡大 $L/K$ が正規かつ分離的であるとき，これをGalois拡大という．拡大次数は有限とは限らない．$K$ を各点で固定する $L$ の自己同型全体の群を $G=\operatorname{Gal}(L/K)$ と書く．中間体 $E$ に対しても同様に $\operatorname{Gal}(L/E)$ を定める．
+\end{defn}
+% genron:end K-003115
+
+% genron:begin K-003116
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003115
+% genron:use K-001406
+% genron:use K-001413
+% genron:use K-001513
+% genron:use K-001194
+% genron:use K-001514
+% genron:use K-002854
+\begin{prop}[有限Galois部分拡大の有向性]
+Galois拡大 $L/K$ の有限Galois中間体全体を $\mathcal F$ とする．$\mathcal F$ は包含関係について有向であり，
+\[
+L=\bigcup_{F\in\mathcal F}F
+\]
+となる．特に $L$ の任意の有限部分集合はある $F\in\mathcal F$ に含まれる．
+\end{prop}
+\begin{proof}
+有限個の元 $a_1,\ldots,a_r\in L$ に対し，その $K$ 上の最小多項式の積を $f$ とする．正規性により $f$ は $L$ 内で完全に分解する．全ての根で生成された $K$ の拡大 $F$ は有限次であり，分解体なので正規である．$L/K$ の分離性により $F/K$ も分離的である．従って $F\in\mathcal F$ である．特に一元集合にこれを適用すると合併の等式を得る．$F_1,F_2\in\mathcal F$ のそれぞれの有限生成系を合わせた有限集合に適用すると有向性を得る．
+\end{proof}
+% genron:end K-003116
+
+% genron:begin K-003117
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003115
+% genron:use K-001411
+% genron:use K-001412
+% genron:use K-001512
+\begin{prop}[Galois自己同型の制限と延長]
+$L/K$ をGalois拡大とする．中間体 $E$ の任意の $K$ 埋込み $\sigma:E\to L$ は $G$ の元に延長される．従って $F\in\mathcal F$ に対する制限写像 $\rho_F:G\to\operatorname{Gal}(F/K)$ は全射準同型である．
+\end{prop}
+\begin{proof}
+$L$ の代数閉包 $\Omega$ を取れば $L/K$ が代数拡大なので $\Omega$ は $K$ の代数閉包でもある．\GenronRef{K-001412} により $\sigma$ を埋込み $\widetilde\sigma:L\to\Omega$ に延長できる．これは $K$ を固定するから \GenronRef{K-001512} と正規性により $\widetilde\sigma(L)=L$ である．従って $\widetilde\sigma\in G$ である．また $F/K$ の正規性から任意の $g\in G$ が $F$ を保つので制限は準同型となり，延長によって全射性が従う．
+\end{proof}
+% genron:end K-003117
+
+% genron:begin K-003118
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003116
+% genron:use K-003117
+% genron:use K-002854
+% genron:use K-002855
+\begin{prop}[Galois群の逆極限表示]
+Galois拡大 $L/K$ に対して自然な群同型
+\[
+G\simeq\varprojlim_{F\in\mathcal F}\operatorname{Gal}(F/K),\qquad
+g\longmapsto(g|_F)_F
+\]
+がある．逆系の写像は包含 $F\subseteq F'$ に対する制限写像である．
+\end{prop}
+\begin{proof}
+各制限写像が定義できるのは $F/K$ の正規性による．制限は合成と両立するので右辺は有限群の逆極限であり，表示された写像は準同型である．各 $F$ 上で恒等である自己同型は \GenronRef{K-003116} により $L$ 上恒等であるから単射である．逆に整合的な族 $(g_F)_F$ に対し $a\in L$ を含む $F$ を選んで $g(a)=g_F(a)$ と定める．二つの選択はそれらを含む有限Galois中間体の存在と整合性によって一致する．二元を同時に含む中間体を選ぶことにより加法・乗法が保存される．逆元の族 $(g_F^{-1})_F$ も整合的であり，同じ構成で $g$ の逆を与える．従って $g\in G$ である．
+\end{proof}
+% genron:end K-003118
+
+% genron:begin K-003119
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003118
+% genron:use K-002855
+% genron:use K-002856
+% genron:use K-002859
+\begin{defn}[Krull位相]
+前命題の群同型により $G$ に有限離散群の逆極限の位相を移す．これをKrull位相という．$N_F=\operatorname{Gal}(L/F)$ とおくと，$gN_F$ ($F\in\mathcal F$) が $g$ の近傍基をなす．
+\end{defn}
+% genron:end K-003119
+
+% genron:begin K-003120
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003119
+% genron:use K-003117
+% genron:use K-002858
+% genron:use K-002856
+% genron:use K-002859
+% genron:use K-000201
+\begin{prop}[Krull位相の基本性質]
+Krull位相を備えた $G$ はProfinite群である．各 $N_F$ は開閉正規部分群であり，$\rho_F$ は連続全射で $G/N_F\simeq\operatorname{Gal}(F/K)$ を与える．任意の部分群 $H\subseteq G$ について
+\[
+\overline H=\bigcap_{F\in\mathcal F}\rho_F^{-1}(\rho_F(H)).
+\]
+
+\end{prop}
+\begin{proof}
+逆極限表示からProfinite性及び制限写像の連続性を得る．$\rho_F$ の核は $N_F$ であり，有限離散群の単位元の逆像なので開閉である．全射性より商群の同型が従う．$gN_F$ は $g$ の近傍基をなすので $g\in\overline H$ であることと，任意の $F$ について $gN_F\cap H\ne\varnothing$ であることは同値である．後者は $\rho_F(g)\in\rho_F(H)$ と同値であり，等式が従う．
+\end{proof}
+% genron:end K-003120
+
+% genron:begin K-003121
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003115
+% genron:use K-003117
+% genron:use K-003116
+% genron:use K-003120
+% genron:use K-001551
+% genron:use K-001408
+% genron:use K-001412
+% genron:use K-001512
+\begin{prop}[中間体に対する固定体の復元]
+Galois拡大 $L/K$ の任意の中間体 $E$ に対し $L/E$ はGalois拡大であり，
+\[
+L^{\operatorname{Gal}(L/E)}=E
+\]
+が成り立つ．また $\operatorname{Gal}(L/E)$ は $G$ の閉部分群である．
+\end{prop}
+\begin{proof}
+$a\in L$ の $E$ 上の最小多項式は $K$ 上の最小多項式を $E[X]$ で割り切る．従って $K$ 上の正規性と分離性によって $L$ で相異なる一次式の積に分解する．これが $L/E$ の正規性・分離性を示す．$a\notin E$ ならば $E$ 上の最小多項式の次数は少なくとも2であり，他の根 $b\ne a$ が $L$ に存在する．\GenronRef{K-001408} により $a\mapsto b$ となる $E$ 埋込み $E(a)\to L$ を得る．$L/E$ に \GenronRef{K-003117} を適用すると $a$ を動かす $E$ 自己同型が存在する．よって固定体は $E$ である．
+
+閉性については，各 $a\in E$ に対し $a$ を含む $F\in\mathcal F$ を取れば $\{g\in G\mid g(a)=a\}$ は有限群の部分集合の $\rho_F$ による逆像であり開閉である．$\operatorname{Gal}(L/E)$ はこれらの共通部分なので閉である．
+\end{proof}
+% genron:end K-003121
+
+% genron:begin K-003122
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003120
+% genron:use K-003121
+% genron:use K-001554
+% genron:use K-001551
+\begin{prop}[固定体と部分群の閉包]
+$G$ の任意の部分群 $H$ に対し
+\[
+\operatorname{Gal}(L/L^H)=\overline H,\qquad L^H=L^{\overline H}
+\]
+である．
+\end{prop}
+\begin{proof}
+$H$ の各元が $L^H$ を固定し，\GenronRef{K-003121} により $\operatorname{Gal}(L/L^H)$ は閉なので $\overline H\subseteq\operatorname{Gal}(L/L^H)$ である．逆に $g\in\operatorname{Gal}(L/L^H)$ とする．各 $F\in\mathcal F$ について $H_F=\rho_F(H)$ とおけば $F^{H_F}\subseteq L^H$ であるから $\rho_F(g)$ は $F^{H_F}$ を固定する．有限Galois対応（\GenronRef{K-001554}）によって $\rho_F(g)\in H_F$ となる．\GenronRef{K-003120} により $g\in\overline H$ である．最初の等式が示された．$H\subseteq\overline H$ なので $L^{\overline H}\subseteq L^H$ であり，逆包含は最初の等式から従う．
+\end{proof}
+% genron:end K-003122
+
+% genron:begin K-003123
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003121
+% genron:use K-003122
+\begin{prop}[無限Galois対応の基本定理]
+Galois拡大 $L/K$ の中間体全体とKrull位相に関して閉な $G$ の部分群全体との間に
+\[
+E\longmapsto\operatorname{Gal}(L/E),\qquad H\longmapsto L^H
+\]
+という互いに逆な包含反転全単射が存在する．
+\end{prop}
+\begin{proof}
+\GenronRef{K-003121} によって中間体は閉部分群に対応し，その固定体は元の中間体である．閉部分群 $H$ に対しては \GenronRef{K-003122} により $\operatorname{Gal}(L/L^H)=\overline H=H$ である．包含反転性は固定する元の集合を増やすと自己同型群が小さくなること，固定する自己同型の集合を増やすと固定体が小さくなることから明らかである．
+\end{proof}
+% genron:end K-003123
+
+% genron:begin K-003124
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003116
+% genron:use K-003117
+% genron:use K-003120
+% genron:use K-003123
+% genron:use K-001554
+% genron:use K-002859
+\begin{prop}[有限中間拡大と開部分群]
+無限Galois対応において中間体 $E$ と閉部分群 $H=\operatorname{Gal}(L/E)$ が対応するとき，
+\[
+[E:K]<\infty\quad\Longleftrightarrow\quad H\text{ は開部分群}
+\]
+であり，この場合 $[E:K]=[G:H]$ である．閉部分群が有限指数であることもこれらと同値である．
+\end{prop}
+\begin{proof}
+$[E:K]<\infty$ なら有限個の生成元があるので \GenronRef{K-003116} から $E\subseteq F$ となる $F\in\mathcal F$ がある．よって $N_F\subseteq H$ である．$H$ は開集合 $N_F$ の剰余類の合併であり開である．逆に $H$ が開ならばある $N_F$ を含む．無限Galois対応より $E=L^H\subseteq L^{N_F}=F$ となるから有限次である．このとき $H=\rho_F^{-1}(\operatorname{Gal}(F/E))$ であり $\rho_F$ は全射なので有限Galois対応から
+\[
+[G:H]=[\operatorname{Gal}(F/K):\operatorname{Gal}(F/E)]=[E:K].
+\]
+開部分群が有限指数となることは \GenronRef{K-002859} による．逆に閉部分群 $H$ が有限指数なら，その補集合は有限個の閉な剰余類の合併であるから $H$ は開である．
+\end{proof}
+% genron:end K-003124
+
+% genron:begin K-003125
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003117
+% genron:use K-003119
+% genron:use K-003120
+% genron:use K-003123
+% genron:use K-001512
+% genron:use K-001415
+% genron:use K-000390
+% genron:use K-000378
+% genron:use K-000501
+\begin{prop}[正規閉部分群とGalois中間拡大]
+無限Galois対応において $E/K$ がGalois拡大であることと $H=\operatorname{Gal}(L/E)$ が $G$ の正規部分群であることは同値である．この場合，自然な制限写像は位相群同型
+\[
+G/H\simeq\operatorname{Gal}(E/K)
+\]
+を誘導する．右辺にはKrull位相，左辺には商位相を与える．
+\end{prop}
+\begin{proof}
+各 $g\in G$ について $gHg^{-1}=\operatorname{Gal}(L/g(E))$ である．従って無限Galois対応により $H$ の正規性は任意の $g$ について $g(E)=E$ となることと同値である．$\Omega$ を $L$ の代数閉包とすると，任意の $K$ 埋込み $E\to\Omega$ は $L$ に延長され，正規性から $L$ の自己同型となる．従って $g(E)=E$ という条件は \GenronRef{K-001512} により $E/K$ の正規性と同値である．分離性は $L/K$ から従う．
+
+$E/K$ がGaloisなら制限写像 $r:G\to\operatorname{Gal}(E/K)$ は \GenronRef{K-003117} により全射であり，核は $H$ である．$E/K$ の任意の有限Galois中間体 $F$ に対する射影との合成は $\rho_F$ である．Krull位相の定義から $r$ は連続である．商位相の普遍性によって誘導写像 $G/H\to\operatorname{Gal}(E/K)$ は連続であり，群として全単射である．$G/H$ はコンパクト空間の連続像なのでコンパクトであり，右辺はProfinite群なのでHausdorffである．\GenronRef{K-000378} により誘導写像は同相写像となる．
+\end{proof}
+% genron:end K-003125
+

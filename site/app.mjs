@@ -664,7 +664,7 @@ function showCatalogue(info,restore){
 
 
 function showTheoryProblems(restore){
- const params=new URL(location.href).searchParams, parts=data.parts??[], ts=(data.treatises??[]).filter(t=>Number(t.id.slice(2))<=52||isApplicationTreatise(t)), byT=new Map(ts.map(t=>[t.id,t])), byP=new Map(parts.map(p=>[p.id,p]));
+ const params=new URL(location.href).searchParams, parts=data.parts??[], ts=(data.treatises??[]).filter(t=>Number(t.id.slice(2))<=52||isApplicationTreatise(t)||(data.problems??[]).some(p=>p.treatise===t.id)), byT=new Map(ts.map(t=>[t.id,t])), byP=new Map(parts.map(p=>[p.id,p]));
  const applicationEntries=data.entries.filter(e=>isApplicationNote(noteByNumber(e.position[0])));
  const all=[...(data.problems??[]),...applicationEntries.map(e=>{const n=noteByNumber(e.position[0]),t=byT.get(n.treatise);return {id:e.id,title:e.title,area:byP.get(t.part)?.title,treatise:t.id,question:e.problem_tex??e.statement,purpose:"",refs:e.depends_on??[],entry:e}})];
  const article=node("section","web-article theory-problems");
