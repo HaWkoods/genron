@@ -506,6 +506,7 @@ function renderEntryBody(section,e){
 
 function renderEntryContent(section,e){
  renderEntryBody(section,e);
+ const edit=node("a","meta web-editor-link","編集");edit.href="./editor.html?id="+encodeURIComponent(e.id);edit.rel="noopener noreferrer";section.append(edit);
  // Supplementary figures and mathematical diagrams are independently collapsible.
  const figures=e.figures??[];
  for(const [i,f] of figures.entries()){

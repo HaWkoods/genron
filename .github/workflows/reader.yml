@@ -41,6 +41,8 @@ jobs:
         run: |
           node scripts/test-viewer-tex.mjs
           node scripts/test-knowledge.mjs
+          node scripts/test-editor-core.mjs
+          node --check site/editor.mjs
           node scripts/test-statements-tex.mjs
           node scripts/test-figure-math.mjs
           node scripts/build-site.mjs

@@ -26,7 +26,8 @@ if(check.status!==0)throw Error("Ledger validation failed (exit "+check.status+"
 const unexpected=(check.stderr??"").split(/\r?\n/).filter(Boolean).filter(line=>!/^WARNING UNVERIFIED_DEPENDENCY: K-\d+ -> K-\d+ \(draft\)$/.test(line));
 if(unexpected.length)throw Error("Unexpected ledger warnings: "+unexpected.join("\n"));
 fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
-for(const name of ["index.html","style.css","app.mjs"])fs.copyFileSync(path.join(root,"site",name),path.join(out,name));
+for(const name of ["index.html","style.css","app.mjs","editor.html","editor.css","editor.mjs"])fs.copyFileSync(path.join(root,"site",name),path.join(out,name));
+for(const name of ["editor-core.mjs","knowledge-core.mjs"])fs.copyFileSync(path.join(root,"scripts",name),path.join(out,name));
 fs.mkdirSync(path.join(out,"vendor"),{recursive:true});
 const cp=(src,dest)=>{if(!fs.existsSync(src))throw Error("Missing "+src+"; install viewer dependencies");fs.cpSync(src,dest,{recursive:true})};
 const modules=path.join(root,"node_modules");
