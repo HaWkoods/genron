@@ -95113,6 +95113,349 @@
       "status": "draft",
       "source": "volumes/N-394/web.tex",
       "review": "2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003115",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Galois拡大",
+      "statement": "代数拡大 $L/K$ が正規かつ分離的であるとき，これをGalois拡大という．拡大次数は有限とは限らない．$K$ を各点で固定する $L$ の自己同型全体の群を $G=\\operatorname{Gal}(L/K)$ と書く．中間体 $E$ に対しても同様に $\\operatorname{Gal}(L/E)$ を定める．",
+      "assumptions": [],
+      "position": [
+        398,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001511",
+        "K-001415",
+        "K-001515"
+      ],
+      "status": "draft",
+      "source": "volumes/N-398/web.tex",
+      "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003116",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限Galois部分拡大の有向性",
+      "statement": "Galois拡大 $L/K$ の有限Galois中間体全体を $\\mathcal F$ とする．$\\mathcal F$ は包含関係について有向であり，\n\\[\nL=\\bigcup_{F\\in\\mathcal F}F\n\\]\nとなる．特に $L$ の任意の有限部分集合はある $F\\in\\mathcal F$ に含まれる．",
+      "assumptions": [],
+      "position": [
+        398,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003115",
+        "K-001406",
+        "K-001413",
+        "K-001513",
+        "K-001194",
+        "K-001514",
+        "K-002854"
+      ],
+      "status": "draft",
+      "source": "volumes/N-398/web.tex",
+      "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003117",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Galois自己同型の制限と延長",
+      "statement": "$L/K$ をGalois拡大とする．中間体 $E$ の任意の $K$ 埋込み $\\sigma:E\\to L$ は $G$ の元に延長される．従って $F\\in\\mathcal F$ に対する制限写像 $\\rho_F:G\\to\\operatorname{Gal}(F/K)$ は全射準同型である．",
+      "assumptions": [],
+      "position": [
+        398,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003115",
+        "K-001411",
+        "K-001412",
+        "K-001512"
+      ],
+      "status": "draft",
+      "source": "volumes/N-398/web.tex",
+      "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003118",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Galois群の逆極限表示",
+      "statement": "Galois拡大 $L/K$ に対して自然な群同型\n\\[\nG\\simeq\\varprojlim_{F\\in\\mathcal F}\\operatorname{Gal}(F/K),\\qquad\ng\\longmapsto(g|_F)_F\n\\]\nがある．逆系の写像は包含 $F\\subseteq F'$ に対する制限写像である．",
+      "assumptions": [],
+      "position": [
+        398,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003116",
+        "K-003117",
+        "K-002854",
+        "K-002855"
+      ],
+      "status": "draft",
+      "source": "volumes/N-398/web.tex",
+      "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003119",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Krull位相",
+      "statement": "前命題の群同型により $G$ に有限離散群の逆極限の位相を移す．これをKrull位相という．$N_F=\\operatorname{Gal}(L/F)$ とおくと，$gN_F$ ($F\\in\\mathcal F$) が $g$ の近傍基をなす．",
+      "assumptions": [],
+      "position": [
+        398,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003118",
+        "K-002855",
+        "K-002856",
+        "K-002859"
+      ],
+      "status": "draft",
+      "source": "volumes/N-398/web.tex",
+      "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003120",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Krull位相の基本性質",
+      "statement": "Krull位相を備えた $G$ はProfinite群である．各 $N_F$ は開閉正規部分群であり，$\\rho_F$ は連続全射で $G/N_F\\simeq\\operatorname{Gal}(F/K)$ を与える．任意の部分群 $H\\subseteq G$ について\n\\[\n\\overline H=\\bigcap_{F\\in\\mathcal F}\\rho_F^{-1}(\\rho_F(H)).\n\\]\n",
+      "assumptions": [],
+      "position": [
+        398,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003119",
+        "K-003117",
+        "K-002858",
+        "K-002856",
+        "K-002859",
+        "K-000201"
+      ],
+      "status": "draft",
+      "source": "volumes/N-398/web.tex",
+      "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003121",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "中間体に対する固定体の復元",
+      "statement": "Galois拡大 $L/K$ の任意の中間体 $E$ に対し $L/E$ はGalois拡大であり，\n\\[\nL^{\\operatorname{Gal}(L/E)}=E\n\\]\nが成り立つ．また $\\operatorname{Gal}(L/E)$ は $G$ の閉部分群である．",
+      "assumptions": [],
+      "position": [
+        398,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003115",
+        "K-003117",
+        "K-003116",
+        "K-003120",
+        "K-001551",
+        "K-001408",
+        "K-001412",
+        "K-001512"
+      ],
+      "status": "draft",
+      "source": "volumes/N-398/web.tex",
+      "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003122",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "固定体と部分群の閉包",
+      "statement": "$G$ の任意の部分群 $H$ に対し\n\\[\n\\operatorname{Gal}(L/L^H)=\\overline H,\\qquad L^H=L^{\\overline H}\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        398,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003120",
+        "K-003121",
+        "K-001554",
+        "K-001551"
+      ],
+      "status": "draft",
+      "source": "volumes/N-398/web.tex",
+      "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003123",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "無限Galois対応の基本定理",
+      "statement": "Galois拡大 $L/K$ の中間体全体とKrull位相に関して閉な $G$ の部分群全体との間に\n\\[\nE\\longmapsto\\operatorname{Gal}(L/E),\\qquad H\\longmapsto L^H\n\\]\nという互いに逆な包含反転全単射が存在する．",
+      "assumptions": [],
+      "position": [
+        398,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003121",
+        "K-003122"
+      ],
+      "status": "draft",
+      "source": "volumes/N-398/web.tex",
+      "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003124",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限中間拡大と開部分群",
+      "statement": "無限Galois対応において中間体 $E$ と閉部分群 $H=\\operatorname{Gal}(L/E)$ が対応するとき，\n\\[\n[E:K]<\\infty\\quad\\Longleftrightarrow\\quad H\\text{ は開部分群}\n\\]\nであり，この場合 $[E:K]=[G:H]$ である．閉部分群が有限指数であることもこれらと同値である．",
+      "assumptions": [],
+      "position": [
+        398,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003116",
+        "K-003117",
+        "K-003120",
+        "K-003123",
+        "K-001554",
+        "K-002859"
+      ],
+      "status": "draft",
+      "source": "volumes/N-398/web.tex",
+      "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003125",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正規閉部分群とGalois中間拡大",
+      "statement": "無限Galois対応において $E/K$ がGalois拡大であることと $H=\\operatorname{Gal}(L/E)$ が $G$ の正規部分群であることは同値である．この場合，自然な制限写像は位相群同型\n\\[\nG/H\\simeq\\operatorname{Gal}(E/K)\n\\]\nを誘導する．右辺にはKrull位相，左辺には商位相を与える．",
+      "assumptions": [],
+      "position": [
+        398,
+        1,
+        1,
+        11
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003117",
+        "K-003119",
+        "K-003120",
+        "K-003123",
+        "K-001512",
+        "K-001415",
+        "K-000390",
+        "K-000378",
+        "K-000501"
+      ],
+      "status": "draft",
+      "source": "volumes/N-398/web.tex",
+      "review": "2026-12-01 未公開初稿．Neukirch, Algebraic Number Theory, Ch. IV §1 (pp.261–265) の無限Galois理論を所蔵文献で確認．有限Galois対応と逆極限を用いて論証．独立査読・全原稿CLI検査未了．"
     }
   ],
   "notes": [
@@ -101980,7 +102323,7 @@
       "number": 398,
       "title": "無限Galois理論",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         133,
         422
