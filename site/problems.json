@@ -1998,7 +1998,7 @@
   },
   {
     "id": "catalan-parentheses-trees",
-    "area": "組合せ論",
+    "area": "離散数学",
     "treatise": "T-38",
     "title": "括弧列の数え上げと非線形母函数",
     "background": "非線形の漸化式でも形式冪級数の積が解法を与える．",
