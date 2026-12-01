@@ -95943,6 +95943,533 @@
       "status": "draft",
       "source": "volumes/N-576/web.tex",
       "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+    },
+    {
+      "id": "K-003142",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限格子上の多項式と消滅イデアル",
+      "statement": "$F$ を体，$S_i\\subset F$ ($1\\le i\\le n$) を空でない有限集合とし，$g_i(X_i)=\\prod_{s\\in S_i}(X_i-s)$ と置く．任意の $P\\in F[X_1,\\ldots,X_n]$ は\n\\[\nP=R+\\sum_{i=1}^n Q_i g_i,\\qquad \\deg_{X_i}R<|S_i|\n\\]\nと表され，$R$ は一意である．$P$ が $\\prod_i S_i$ 上で恒等的に零であるための必要十分条件は $R=0$ である．更に $P\\ne0$ なら各非零 $Q_i$ について $\\deg Q_i+\\deg g_i\\le\\deg P$ とできる．",
+      "assumptions": [],
+      "position": [
+        589,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000351",
+        "K-000352",
+        "K-000354",
+        "K-001234",
+        "K-001237"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003143",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限集合による係数抽出公式",
+      "statement": "$t_1,\\ldots,t_n$ を非負整数とし $|S_i|=t_i+1$ とする．$\\deg P\\le\\sum_i t_i$ ならば\n\\[\n[X_1^{t_1}\\cdots X_n^{t_n}]P\n=\\sum_{s\\in\\prod_i S_i}\n\\frac{P(s)}{\\prod_i g_i'(s_i)}.\n\\]\nここで $g_i'(s_i)=\\prod_{u\\in S_i\\setminus\\{s_i\\}}(s_i-u)$ であり，空積は $1$ とする．",
+      "assumptions": [],
+      "position": [
+        589,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003142"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003144",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "組合せ論的零点定理",
+      "statement": "$P\\in F[X_1,\\ldots,X_n]$，$\\deg P\\le\\sum_i t_i$，$[X_1^{t_1}\\cdots X_n^{t_n}]P\\ne0$ とする．各 $S_i\\subset F$ が $|S_i|>t_i$ を満たすならば，ある $s\\in\\prod_i S_i$ に対し $P(s)\\ne0$ である．",
+      "assumptions": [],
+      "position": [
+        589,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003143"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003145",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cauchy–Davenportの定理",
+      "statement": "$p$ を素数，$A,B$ を $\\mathbb F_p$ の空でない部分集合とする．\n\\[\n|A+B|\\ge\\min(p,|A|+|B|-1).\n\\]",
+      "assumptions": [],
+      "position": [
+        589,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003144",
+        "K-000315",
+        "K-001273"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003146",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Chevalley–Warningの定理",
+      "statement": "$q=p^r$ を有限体 $\\mathbb F_q$ の位数，$P_1,\\ldots,P_m$ を $n$ 変数の多項式とする．零多項式は除いてよい．$\\sum_j\\deg P_j<n$ なら，共通零点の個数は $p$ の倍数である．",
+      "assumptions": [],
+      "position": [
+        589,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003142",
+        "K-000315"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003147",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "グラフ多項式によるリスト彩色判定",
+      "statement": "有限単純グラフ $G=(V,E)$ の各辺に向きを与え，\n\\[\nP_G(X)=\\prod_{u\\to v}(X_u-X_v)\n\\]\nと置く．$D$ をこの向き付け，$t_v$ を頂点 $v$ の出次数とする．辺の部分集合 $H\\subset E$ で各頂点の入次数と出次数が一致するものを平衡部分グラフとする．\n\\[\n[\\prod_v X_v^{t_v}]P_G\n=\\sum_{H\\ {\\rm balanced}}(-1)^{|H|}.\n\\]\nこの整数の $F$ における像が非零なら，各頂点の色リスト $S_v\\subset F$ が $|S_v|\\ge t_v+1$ を満たす限り，リストから隣接頂点で異なる色を選べる．",
+      "assumptions": [],
+      "position": [
+        589,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003144",
+        "K-001337"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003148",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Euclid順序体",
+      "statement": "順序体 $F$ の任意の非負元が $F$ の元の平方であるとき，$F$ をEuclid順序体と呼ぶ．",
+      "assumptions": [],
+      "position": [
+        590,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000705"
+      ],
+      "status": "draft",
+      "source": "volumes/N-590/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003149",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Euclid順序体への虚数単位の添加",
+      "statement": "$F$ をEuclid順序体とする．$C_F=F[T]/(T^2+1)$ と置き，$i$ を $T$ の像とする．$C_F$ は体であり，各元は $C_F$ の元の平方である．従って $C_F$ の正次数2の既約多項式は存在しない．",
+      "assumptions": [],
+      "position": [
+        590,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003148",
+        "K-001238",
+        "K-001240"
+      ],
+      "status": "draft",
+      "source": "volumes/N-590/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003150",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "奇数次拡大が存在しないための根の条件",
+      "statement": "標数0の体 $F$ について，任意の奇数次多項式が $F$ 内に根を持つことと，$F$ の非自明な有限奇数次拡大が存在しないことは同値である．",
+      "assumptions": [],
+      "position": [
+        590,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001234",
+        "K-001238",
+        "K-001415",
+        "K-001417"
+      ],
+      "status": "draft",
+      "source": "volumes/N-590/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003151",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Sylow部分群による代数閉性の判定",
+      "statement": "$F$ をEuclid順序体とし，$F$ の任意の奇数次多項式は $F$ に根を持つと仮定する．このとき $F(i)$ は代数閉体である．",
+      "assumptions": [],
+      "position": [
+        590,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003149",
+        "K-003150",
+        "K-001407",
+        "K-001411",
+        "K-001515",
+        "K-001554",
+        "K-001294",
+        "K-001292",
+        "K-001293",
+        "K-000315"
+      ],
+      "status": "draft",
+      "source": "volumes/N-590/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003152",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "実閉性と虚数単位の添加",
+      "statement": "上の二条件を満たす順序体 $F$ は真の代数的形式的実拡大を持たない．従って形式的実拡大の極大性で定義した意味で実閉体である．",
+      "assumptions": [],
+      "position": [
+        590,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003151",
+        "K-003060",
+        "K-001408",
+        "K-001191"
+      ],
+      "status": "draft",
+      "source": "volumes/N-590/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003153",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "代数学の基本定理（順序体とGalois理論による証明）",
+      "statement": "$\\mathbb C$ は代数閉体である．",
+      "assumptions": [],
+      "position": [
+        590,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003151",
+        "K-000709",
+        "K-000890",
+        "K-000716"
+      ],
+      "status": "draft",
+      "source": "volumes/N-590/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003154",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Brézis–Browderの順序原理",
+      "statement": "$(M,\\preceq)$ を空でない半順序集合とし，任意の増加列が上界を持つと仮定する．$\\phi:M\\to\\mathbb R$ を下に有界な順序反転函数とする．任意の $a\\in M$ に対し，$a\\preceq z$ かつ\n\\[\nz\\preceq y\\Longrightarrow\\phi(y)=\\phi(z)\n\\]\nとなる $z\\in M$ が存在する．特に $x\\preceq y,\\ x\\ne y$ なら $\\phi(y)<\\phi(x)$ である場合，$z$ は極大元である．",
+      "assumptions": [],
+      "position": [
+        584,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000068",
+        "K-000072",
+        "K-000073",
+        "K-000060",
+        "K-000707"
+      ],
+      "status": "draft",
+      "source": "volumes/N-584/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003155",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "距離と汎函数によって定まる順序",
+      "statement": "$(X,d)$ を距離空間，$f:X\\to\\mathbb R\\cup\\{+\\infty\\}$ を下に有界で有効定義域 $M=\\{x:f(x)<+\\infty\\}$ が空でない函数とする．$\\lambda>0$ とし，$M$ 上で\n\\[\nx\\preceq y\\quad\\Longleftrightarrow\\quad\n\\lambda d(x,y)\\le f(x)-f(y)\n\\]\nと定める．これは半順序であり $x\\prec y$ なら $f(y)<f(x)$ である．$X$ が完備で $f$ が下半連続（$x_n\\to x$ なら $f(x)\\le\\liminf_n f(x_n)$）なら，任意の増加列は上界を持つ．",
+      "assumptions": [],
+      "position": [
+        584,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000068",
+        "K-000769",
+        "K-000713"
+      ],
+      "status": "draft",
+      "source": "volumes/N-584/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003156",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Ekelandの変分原理",
+      "statement": "$(X,d)$ を空でない完備距離空間，$f:X\\to\\mathbb R\\cup\\{+\\infty\\}$ を下に有界な真下半連続函数（有限値を少なくとも一つ取る）とする．$\\varepsilon,\\delta>0$，$f(x_0)\\le\\inf_X f+\\varepsilon$ と仮定する．このときある $z\\in X$ について\n\\[\nf(z)\\le f(x_0),\\qquad d(z,x_0)\\le\\delta,\n\\qquad f(y)>f(z)-(\\varepsilon/\\delta)d(z,y)\\quad(y\\ne z)\n\\]\nが成立する．",
+      "assumptions": [],
+      "position": [
+        584,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003154",
+        "K-003155"
+      ],
+      "status": "draft",
+      "source": "volumes/N-584/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003157",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Caristiの不動点定理",
+      "statement": "$(X,d)$ を空でない完備距離空間とし，$f:X\\to\\mathbb R$ を下に有界な下半連続函数とする．$T:X\\to X$ が\n\\[\nd(x,T(x))\\le f(x)-f(T(x))\\qquad(x\\in X)\n\\]\nを満たすなら $T$ は不動点を持つ．",
+      "assumptions": [],
+      "position": [
+        584,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003154",
+        "K-003155"
+      ],
+      "status": "draft",
+      "source": "volumes/N-584/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003158",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Takahashiの最小化定理",
+      "statement": "$(X,d)$ を空でない完備距離空間，$f:X\\to\\mathbb R\\cup\\{+\\infty\\}$ を下に有界な真下半連続函数とする．任意の $x$ で $\\inf_X f<f(x)<+\\infty$ なら，ある $y\\ne x$ について\n\\[\nd(x,y)\\le f(x)-f(y)\n\\]\nとなると仮定する．このとき $f$ は最小値を取る．",
+      "assumptions": [],
+      "position": [
+        584,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003154",
+        "K-003155"
+      ],
+      "status": "draft",
+      "source": "volumes/N-584/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003159",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "変分原理とCaristi型条件の関係",
+      "statement": "選択公理の下，実数値の下に有界な下半連続函数を対象とするCaristiの不動点定理から，拡張実数値函数に対するEkelandの変分原理が従う．",
+      "assumptions": [],
+      "position": [
+        584,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003155",
+        "K-003156",
+        "K-003157",
+        "K-000060",
+        "K-000771"
+      ],
+      "status": "draft",
+      "source": "volumes/N-584/web.tex",
+      "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
     }
   ],
   "notes": [
@@ -106736,13 +107263,18 @@
       "number": 584,
       "title": "順序原理による非線形解析学の統一",
       "area": "統合理論",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         4,
         89,
         153,
         173,
-        373
+        373,
+        1,
+        3,
+        81,
+        85,
+        82
       ],
       "goals": [
         "Brézis–Browderの順序原理",
@@ -106753,7 +107285,7 @@
       "treatise": "T-63",
       "display_index": 16,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification"
     },
     {
@@ -106864,12 +107396,15 @@
       "number": 589,
       "title": "組合せ論的零点定理による多項式的方法の統一",
       "area": "統合理論",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         72,
         128,
         266,
-        268
+        268,
+        1,
+        19,
+        77
       ],
       "goals": [
         "多変数多項式と係数公式",
@@ -106880,14 +107415,14 @@
       "treatise": "T-63",
       "display_index": 21,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification"
     },
     {
       "number": 590,
       "title": "代数学の基本定理の代数的証明",
       "area": "統合理論",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         81,
         128,
@@ -106895,7 +107430,13 @@
         131,
         132,
         133,
-        379
+        379,
+        1,
+        123,
+        19,
+        20,
+        145,
+        83
       ],
       "goals": [
         "実数体の順序的性質",
@@ -106906,7 +107447,7 @@
       "treatise": "T-63",
       "display_index": 22,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification"
     },
     {

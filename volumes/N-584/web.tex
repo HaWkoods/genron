@@ -1,0 +1,148 @@
+% 研究論文に基づく統合理論初稿．未公開．独立査読未了．
+\section{順序原理による非線形解析学の統一}
+完備距離空間における不動点の存在と汎函数の近似的極小性は，距離で制御された順序の極大元を求める同一の問題に帰着する．以下ではBrézis--Browderの順序原理を独立に証明し，そこから変分原理及び最小化定理を導く．
+
+% genron:begin K-003154
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000068
+% genron:use K-000072
+% genron:use K-000073
+% genron:use K-000060
+% genron:use K-000707
+\begin{prop}[Brézis–Browderの順序原理]
+$(M,\preceq)$ を空でない半順序集合とし，任意の増加列が上界を持つと仮定する．$\phi:M\to\mathbb R$ を下に有界な順序反転函数とする．任意の $a\in M$ に対し，$a\preceq z$ かつ
+\[
+z\preceq y\Longrightarrow\phi(y)=\phi(z)
+\]
+となる $z\in M$ が存在する．特に $x\preceq y,\ x\ne y$ なら $\phi(y)<\phi(x)$ である場合，$z$ は極大元である．
+\end{prop}
+\begin{proof}
+$m(x)=\inf\{\phi(y):x\preceq y\}$ と置く．$x_1=a$ とし，逐次 $x_n\preceq x_{n+1}$ かつ $\phi(x_{n+1})<m(x_n)+2^{-n}$ となる元を選ぶ．この選択には選択公理から従う可算の従属選択を用いる．仮定により列の上界 $z$ が存在する．$z\preceq y$ なら $x_n\preceq y$ なので
+\[
+\phi(z)\ge\phi(y)\ge m(x_n)>\phi(x_{n+1})-2^{-n}\ge\phi(z)-2^{-n}.
+\]
+$n\to\infty$ として等号を得る．狭義の順序反転性の下では $z$ より真に大きい元は存在しない．本命題は全ての鎖の上界を仮定するZornの補題とは異なり，増加列だけに対する仮定を用いる．
+\end{proof}
+% genron:end K-003154
+
+% genron:begin K-003155
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000068
+% genron:use K-000769
+% genron:use K-000713
+\begin{prop}[距離と汎函数によって定まる順序]
+$(X,d)$ を距離空間，$f:X\to\mathbb R\cup\{+\infty\}$ を下に有界で有効定義域 $M=\{x:f(x)<+\infty\}$ が空でない函数とする．$\lambda>0$ とし，$M$ 上で
+\[
+x\preceq y\quad\Longleftrightarrow\quad
+\lambda d(x,y)\le f(x)-f(y)
+\]
+と定める．これは半順序であり $x\prec y$ なら $f(y)<f(x)$ である．$X$ が完備で $f$ が下半連続（$x_n\to x$ なら $f(x)\le\liminf_n f(x_n)$）なら，任意の増加列は上界を持つ．
+\end{prop}
+\begin{proof}
+反射性は $d(x,x)=0$，反対称性は二つの不等式を加えると $2\lambda d(x,y)\le0$ となること，推移性は三角不等式による．$x\ne y$ なら距離は正なので $f(y)<f(x)$ である．
+
+増加列 $(x_n)$ に対し $f(x_n)$ は減少し下に有界であるから有限値 $c$ に収束する．$m\ge n$ なら $\lambda d(x_n,x_m)\le f(x_n)-f(x_m)$ なので $(x_n)$ はCauchy列である．完備性により $x_n\to z$．下半連続性により $f(z)\le c<+\infty$ であり $z\in M$．$m\to\infty$ とすると $\lambda d(x_n,z)\le f(x_n)-c\le f(x_n)-f(z)$，従って $z$ は上界である．
+\end{proof}
+% genron:end K-003155
+
+% genron:begin K-003156
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003154
+% genron:use K-003155
+\begin{prop}[Ekelandの変分原理]
+$(X,d)$ を空でない完備距離空間，$f:X\to\mathbb R\cup\{+\infty\}$ を下に有界な真下半連続函数（有限値を少なくとも一つ取る）とする．$\varepsilon,\delta>0$，$f(x_0)\le\inf_X f+\varepsilon$ と仮定する．このときある $z\in X$ について
+\[
+f(z)\le f(x_0),\qquad d(z,x_0)\le\delta,
+\qquad f(y)>f(z)-(\varepsilon/\delta)d(z,y)\quad(y\ne z)
+\]
+が成立する．
+\end{prop}
+\begin{proof}
+$\lambda=\varepsilon/\delta$ として \GenronRef{K-003155} の順序を入れる．\GenronRef{K-003154} により $x_0\preceq z$ なる極大元 $z$ を取る．順序の定義から $\lambda d(x_0,z)\le f(x_0)-f(z)\le\varepsilon$，従って初めの二式を得る．有限値を取る $y\ne z$ について $z\preceq y$ は成立しないので第三式を得る．$f(y)=+\infty$ の場合も第三式は明らかである．$z$ は一般には $f$ 自身の最小点ではなく，距離の摂動を加えた函数の狭義最小点である．
+\end{proof}
+% genron:end K-003156
+
+% genron:begin K-003157
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003154
+% genron:use K-003155
+\begin{prop}[Caristiの不動点定理]
+$(X,d)$ を空でない完備距離空間とし，$f:X\to\mathbb R$ を下に有界な下半連続函数とする．$T:X\to X$ が
+\[
+d(x,T(x))\le f(x)-f(T(x))\qquad(x\in X)
+\]
+を満たすなら $T$ は不動点を持つ．
+\end{prop}
+\begin{proof}
+$\lambda=1$ とした \GenronRef{K-003155} の順序に関し各 $x$ は $T(x)$ 以下である．\GenronRef{K-003154} により極大元 $z$ が存在する．従って $z=T(z)$ である．写像 $T$ の連続性は必要なく，不動点の一意性も一般には成立しない（恒等写像を考えればよい）．Banachの不動点定理との相違はこの点にある．
+\end{proof}
+% genron:end K-003157
+
+% genron:begin K-003158
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003154
+% genron:use K-003155
+\begin{prop}[Takahashiの最小化定理]
+$(X,d)$ を空でない完備距離空間，$f:X\to\mathbb R\cup\{+\infty\}$ を下に有界な真下半連続函数とする．任意の $x$ で $\inf_X f<f(x)<+\infty$ なら，ある $y\ne x$ について
+\[
+d(x,y)\le f(x)-f(y)
+\]
+となると仮定する．このとき $f$ は最小値を取る．
+\end{prop}
+\begin{proof}
+有限値を取る点から始め，\GenronRef{K-003154} と \GenronRef{K-003155} により $\lambda=1$ に関する極大元 $z$ を得る．もし $f(z)>\inf_X f$ なら仮定によって $z\prec y$ なる元が存在し，極大性に反する．従って $f(z)=\inf_X f$ である．逆に最小点 $z$ が存在するだけでは仮定の距離評価は従わない．例えば通常の距離を入れた二点集合 $\{0,1\}$ 上で $f(0)=0,f(1)=1/2$ とすれば $1$ における距離評価は破れる．
+\end{proof}
+% genron:end K-003158
+
+% genron:begin K-003159
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003155
+% genron:use K-003156
+% genron:use K-003157
+% genron:use K-000060
+% genron:use K-000771
+\begin{prop}[変分原理とCaristi型条件の関係]
+選択公理の下，実数値の下に有界な下半連続函数を対象とするCaristiの不動点定理から，拡張実数値函数に対するEkelandの変分原理が従う．
+\end{prop}
+\begin{proof}
+Ekelandの仮定の下，$\lambda=\varepsilon/\delta$，$S=\{x:\lambda d(x_0,x)\le f(x_0)-f(x)\}$ と置く．$x_0\in S$ であり，下半連続性により $S$ は閉集合で完備である．$f$ は $S$ 上で有限値である．もし $S$ に極大元が存在しなければ，各 $x\in S$ に対して $x\prec T(x)$ となる元を選択公理で選べる．推移性により $T(x)\in S$．$g=f/\lambda$ を $S$ 上に制限すると $d(x,T(x))\le g(x)-g(T(x))$ である．Caristiの定理は不動点を与えるが，$T(x)\ne x$ に反する．従って極大元 $z$ が存在する．$x_0\preceq z$ である．$z\preceq y$ なら推移性から $y\in S$ であるので $S$ 内の極大性は有効定義域全体の極大性を意味する．\GenronRef{K-003156} の証明の最後と同じ評価で結論を得る．
+\end{proof}
+% genron:end K-003159
+
+参考文献．H. Brézis and F. E. Browder, A General Principle on Ordered Sets in Nonlinear Functional Analysis, Advances in Mathematics 21 (1976), 355--364，第1節（Theorem 1, Corollary 1）．本稿は単調増加函数を単調減少函数に置き換えた形式で証明を再構成し，距離空間の三つの帰結とCaristiからEkelandへの逆向きの導出を補った．原論の完備束の不動点定理とは別の順序的原理である．
