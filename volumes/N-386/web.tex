@@ -1,0 +1,194 @@
+% 2026-12-01 未公開初稿．Serre, Linear Representations of Finite Groups, §6.1, pp.45–47（群代数，加群，平均化及び標数条件）を参照．根基及び有限次元半単純性を独立に論証する．
+\section{群環と半単純加群}
+
+% genron:begin K-002898
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000249
+% genron:use K-000251
+% genron:use K-000580
+% genron:use K-000581
+\begin{defn}[群環と増大準同型]
+単位元を持つ可換環 $R$ と群 $G$ に対し，$G$ を基底とする自由 $R$ 加群 $R[G]$ に積
+\[
+(\sum_g a_g g)(\sum_h b_h h)=\sum_{g,h}a_gb_h(gh)
+\]
+を入れたものを群環という．係数は有限台とする．$R$ が体なら群代数ともいう．$\varepsilon:R[G]\to R$，$\sum_g a_g g\mapsto\sum_g a_g$ を増大準同型，その核を増大イデアルという．
+\end{defn}
+% genron:end K-002898
+
+% genron:begin K-002899
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002898
+% genron:use K-000338
+% genron:use K-000442
+% genron:use K-000460
+\begin{prop}[群環の普遍性と加群]
+群環は単位元 $1_G$ を持つ $R$ 代数である．単位的 $R$ 代数 $B$ に対し群準同型 $G\to B^\times$ は一意に $R$ 代数準同型 $R[G]\to B$ に延長する．左 $R[G]$ 加群を与えることと，$R$ 加群 $M$ 及び $R$ 線形自己同型群への準同型 $G\to\operatorname{Aut}_R(M)$ を与えることは同値である．
+\end{prop}
+\begin{proof}
+積の結合律は基底元上で群の結合律に帰着し，双線形性から有限和に拡張される．増大写像は積を保存する．群準同型の線形延長 $\sum a_g g\mapsto\sum a_g\rho(g)$ は積と単位元を保存し，基底上の値により一意である．左加群の作用を $G$ に制限すれば各 $g$ の作用は逆元の作用を逆に持ち，$R$ が中心に入るため $R$ 線形である．逆に群作用を線形に延長すれば群環の加群作用が得られる．準同型についても群環線形性は $R$ 線形性及び全ての $g$ の作用との可換性に等しい．
+\end{proof}
+% genron:end K-002899
+
+% genron:begin K-002900
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000337
+% genron:use K-000343
+% genron:use K-000457
+\begin{defn}[単純加群と半単純加群]
+単位的環 $A$ の非零左加群で部分加群が零及び自身に限られるものを単純加群という．単純加群の直和と同型な加群を半単純加群という．零加群は空の直和とみなす．左正則加群 $A$ が半単純であるとき $A$ を左半単純環という．
+\end{defn}
+% genron:end K-002900
+
+% genron:begin K-002901
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002900
+% genron:use K-000461
+% genron:use K-000604
+\begin{prop}[有限次元半単純加群の特徴づけ]
+体 $k$ 上の単位的代数 $A$ と有限次元左 $A$ 加群 $M$ に対し，$M$ が半単純であることと任意の部分加群が直和因子であることは同値である．半単純な有限次元加群の部分加群と商加群も半単純である．
+\end{prop}
+\begin{proof}
+$M=\bigoplus_{i=1}^r S_i$ を単純加群の直和とする．部分加群 $N$ に対し $N\cap\bigoplus_{i\in J}S_i=0$ を満たす添字集合 $J$ を極大に取る．$C=\bigoplus_{i\in J}S_i$ と置く．$N+C\ne M$ ならばある $S_i$ が $N+C$ に含まれず，単純性から $S_i\cap(N+C)=0$ である．$i$ を $J$ に追加できるから矛盾する．従って $M=N\oplus C$ であり $M/N\simeq C$ は半単純である．$N\simeq M/C$ も半単純となる．逆に全ての部分加群が直和因子なら，正の次元が最小の部分加群 $S$ を取って $M=S\oplus C$ と書く．$D\subseteq C$ に対して $M=D\oplus E$ なら $C=D\oplus(C\cap E)$ である．従って $C$ も仮定を満たすので次元についての帰納法を適用できる．
+\end{proof}
+% genron:end K-002901
+
+% genron:begin K-002902
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002900
+\begin{defn}[非可換環のJacobson根基]
+単位的環 $A$ の全ての単純左加群を零化する元の集合を $J(A)$ と記し，Jacobson根基という．すなわち $a\in J(A)$ とは任意の単純左加群 $S$ に対して $aS=0$ となることをいう．
+\end{defn}
+% genron:end K-002902
+
+% genron:begin K-002903
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002902
+% genron:use K-000339
+% genron:use K-000340
+% genron:use K-000341
+\begin{prop}[Jacobson根基の左イデアル表示]
+$J(A)$ は両側イデアルであり，全ての極大左イデアルの共通部分に等しい．可換環においては極大イデアルによる定義と一致する．
+\end{prop}
+\begin{proof}
+各単純加群の零化イデアルは両側イデアルである．実際 $aS=0$ なら $(ba)S=0$，$(ab)S=0$ である．その共通部分も両側イデアルである．極大左イデアル $L$ に対し $A/L$ は単純であるため $a\in J(A)$ なら $a(1+L)=0$，従って $a\in L$ である．逆に全ての極大左イデアルに属する $a$ と任意の単純加群 $S$ の非零元 $s$ を取る．全射 $A\to S,\ b\mapsto bs$ の核は極大左イデアルなので $as=0$ である．
+\end{proof}
+% genron:end K-002903
+
+% genron:begin K-002904
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002903
+% genron:use K-000604
+\begin{prop}[有限次元代数の根基の冪零性]
+有限次元単位的代数 $A$ の根基 $J=J(A)$ は冪零である．
+\end{prop}
+\begin{proof}
+降鎖 $J^n$ は次元の有限性から停止する．$M=J^n=J^{n+1}$ とすれば $JM=M$ である．$M\ne0$ なら次元が最大の真部分加群 $L$ を取り，非零単純加群 $M/L$ を得る．$J$ はこれを零化するが $JM=M$ から $J(M/L)=M/L$ でもある．矛盾するので $J^n=0$ である．
+\end{proof}
+% genron:end K-002904
+
+% genron:begin K-002905
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002901
+% genron:use K-002903
+% genron:use K-000340
+% genron:use K-000584
+\begin{prop}[半単純代数と根基]
+有限次元単位的代数 $A$ について左半単純性と $J(A)=0$ は同値である．このとき任意の有限生成左 $A$ 加群は半単純である．一般に $A/J(A)$ は左半単純である．
+\end{prop}
+\begin{proof}
+正則加群が単純加群の直和なら $J(A)$ は $A$ を零化するので $J(A)=0$ である．逆に $J(A)=0$ なら有限次元性により有限個の極大左イデアル $L_i$ の共通部分を零にできる．共通部分が非零ならその非零元を含まない極大左イデアルを追加するたびに次元が減る．従って $A\to\bigoplus_i A/L_i$ は単射であり，前命題より $A$ は半単純である．有限生成加群は有限個の $A$ の直和の商である．また $A/J(A)$ の極大左イデアルは $A$ の極大左イデアルを $J(A)$ で割ったものに対応するのでその根基は零である．
+\end{proof}
+% genron:end K-002905
+
+% genron:begin K-002906
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002899
+% genron:use K-002901
+% genron:use K-000602
+% genron:use K-001404
+\begin{prop}[群代数の半単純性（Maschkeの定理）]
+有限群 $G$ と体 $k$ に対し $k[G]$ が左半単純であることは $|G|\cdot1_k\ne0$ と同値である．
+\end{prop}
+\begin{proof}
+$|G|\cdot1_k$ が可逆なら有限次元群環加群 $M$ の部分加群 $N$ への $k$ 線形射影 $p$ を取り，$p_0=|G|^{-1}\sum_{g\in G}gpg^{-1}$ と置く．これは $N$ に値を取り $N$ 上で恒等である．添字の置換から全ての $h\in G$ と可換であるため，核は部分加群であり $M=N\oplus\ker p_0$ である．正則加群に適用する．逆に $|G|\cdot1_k=0$ とする．半単純なら増大全射 $k[G]\to k$ は分裂し，不変元 $v$ で $\varepsilon(v)=1$ となるものが存在する．正則作用の不変元は $v=c\sum_{g\in G}g$ の形に限られるが，$\varepsilon(v)=c|G|=0$ であり矛盾する．
+\end{proof}
+% genron:end K-002906
+
+% genron:begin K-002907
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002900
+% genron:use K-002905
+% genron:use K-000460
+% genron:use K-000338
+\begin{prop}[半単純正則加群と行列環への帰着]
+有限次元左半単純代数 $A$ の正則加群を相異なる同型類の単純加群 $S_i$ により $\bigoplus_i S_i^{m_i}$ と表すと
+\[
+A^{\mathrm{op}}\simeq\prod_i M_{m_i}(\operatorname{End}_A S_i)
+\]
+であり，各 $\operatorname{End}_A S_i$ は斜体である．反対環 $A^{\mathrm{op}}$ は積の順序を逆にした環である．
+\end{prop}
+\begin{proof}
+単純加群間の非零準同型は核が零，像が全体なので同型である．異なる同型類間のHomは零であり，各単純加群の自己準同型環は斜体となる．正則加群の自己準同型は $f(a)=af(1)$ によって決まり，右乗法の合成は積の順序を逆にするため $\operatorname{End}_A(A)\simeq A^{\mathrm{op}}$ である．一方，直和の自己準同型を成分で表せば異なる同型類を結ぶ成分は零であり，各同型類の成分は自己準同型を係数とする行列になる．合成が行列積となることから結論を得る．次ノートでは反対環を取り直し単純加群の分類を扱う．
+\end{proof}
+% genron:end K-002907

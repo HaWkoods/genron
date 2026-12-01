@@ -1,0 +1,209 @@
+% 2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra (1969), Ch.10, Prop.10.9, Cor.10.10, Thm.10.11（pp.106–107）を参照．Hilbert基底定理及び位相空間を前提に追加．
+\section{I進フィルトレーションと完備化}
+
+% genron:begin K-002908
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000146
+% genron:use K-000337
+% genron:use K-001241
+\begin{defn}[I進位相]
+可換環 $A$，イデアル $I$，$A$ 加群 $M$ を取る．$I^0=A$ とし，$U\subseteq M$ が開であるとは各 $x\in U$ に対してある $n\geq0$ が存在し $x+I^nM\subseteq U$ となることをいう．これを $I$ 進位相という．
+\end{defn}
+% genron:end K-002908
+
+% genron:begin K-002909
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002908
+% genron:use K-000148
+% genron:use K-000340
+\begin{prop}[I進位相の分離性]
+上の定義は位相を与える．$I^nM$ は開閉集合であり零の閉包は $\bigcap_n I^nM$ である．この位相がHausdorffであることは $\bigcap_n I^nM=0$ と同値である．
+\end{prop}
+\begin{proof}
+基本部分加群が降鎖をなすので有限交叉の条件が成り立ち，任意和の条件は明らかである．各剰余類は開であり補集合は他の剰余類の合併なので閉でもある．$x$ が零の閉包に属することは全ての $x+I^nM$ が零を含むことに等しい．異なる二点 $x,y$ はある $n$ に対し $x-y\notin I^nM$ なら互いに素な剰余類によって分離され，そうでなければ分離できない．
+\end{proof}
+% genron:end K-002909
+
+% genron:begin K-002910
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002908
+% genron:use K-000456
+% genron:use K-000340
+\begin{defn}[I進完備化]
+加群 $M$ の $I$ 進完備化を
+\[
+\widehat M=\varprojlim_{n\geq1}M/I^nM
+=\{(x_n)_n\mid x_n\in M/I^nM,\ x_{n+1}\bmod I^nM=x_n\}
+\]
+と定める．演算は成分ごととする．自然写像 $\iota_M:M\to\widehat M$ は $x\mapsto(x+I^nM)_n$ である．完備化には座標の核 $F_n=\ker(\widehat M\to M/I^nM)$ を基本近傍とする位相を与える．
+\end{defn}
+% genron:end K-002910
+
+% genron:begin K-002911
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002909
+% genron:use K-002910
+\begin{prop}[完備化の基本性質]
+$\ker\iota_M=\bigcap_n I^nM$ であり，$\iota_M(M)$ は $\widehat M$ で稠密である．$\widehat M$ は座標の核による位相に関して分離的かつ完備である．すなわち各 $n$ で十分大きな二添字 $r,s$ に対し $x_r-x_s\in F_n$ となる列は一意の極限を持つ．
+\end{prop}
+\begin{proof}
+核の表示は定義による．第 $n$ 座標を指定する近傍に対してはその座標の代表元を $M$ から取ればよいので像は稠密である．全座標の核の共通部分は零である．Cauchy列の各座標はある添字以降一定となり，その最終値は整合条件を満たす．この整合列は元の列の極限であり，分離性より一意である．なおここでは $F_n=I^n\widehat M$ は一般には仮定しない．
+\end{proof}
+% genron:end K-002911
+
+% genron:begin K-002912
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001241
+\begin{defn}[安定なIフィルトレーション]
+$M=M_0\supseteq M_1\supseteq\cdots$ が部分加群の降鎖で $IM_n\subseteq M_{n+1}$ を満たすとき $I$ フィルトレーションという．ある $c$ 以降 $IM_n=M_{n+1}$ が成り立つとき安定という．この場合 $n\geq c$ について $M_n=I^{n-c}M_c$ である．
+\end{defn}
+% genron:end K-002912
+
+% genron:begin K-002913
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002912
+% genron:use K-000351
+% genron:use K-000353
+% genron:use K-000466
+% genron:use K-000467
+% genron:use K-000463
+% genron:use K-000589
+% genron:use K-000330
+\begin{prop}[Rees環とRees加群]
+Noether環 $A$，イデアル $I$，有限生成加群 $M$ に対し
+\[
+\mathcal R(I)=\bigoplus_{n\geq0} I^nt^n\subseteq A[t],
+\qquad\mathcal R(M_\bullet)=\bigoplus_{n\geq0} M_nt^n
+\]
+と置く．$\mathcal R(I)$ はNoether環である．$I$ フィルトレーションが安定であることと $\mathcal R(M_\bullet)$ が有限生成 $\mathcal R(I)$ 加群であることは同値である．
+\end{prop}
+\begin{proof}
+$I=(a_1,\ldots,a_d)$ とすればRees環は $A$ と $a_it$ で生成され，多項式環の商であるからHilbert基底定理よりNoetherである．Rees加群の作用は $I^iM_j\subseteq M_{i+j}$ により定まる．各 $M_n$ は有限生成である．安定なら $c$ 以下の次数の有限生成元をまとめれば全体が生成される．逆に有限生成なら生成元を斉次成分に分解し最大次数を $c$ とする．$n\geq c$ のとき次数 $n+1$ の元は次数 $d\leq c$ の生成元に $I^{n+1-d}$ を作用させた和であり，$I^{n+1-d}=II^{n-d}$ なので $M_{n+1}\subseteq IM_n$ となる．逆包含は仮定による．
+\end{proof}
+% genron:end K-002913
+
+% genron:begin K-002914
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002912
+% genron:use K-002913
+% genron:use K-000467
+\begin{prop}[Artin–Reesの補題]
+Noether環 $A$ 上の有限生成加群 $M$ と部分加群 $N$ に対し，$M_\bullet$ が安定な $I$ フィルトレーションなら $(N\cap M_n)_n$ も安定である．特にある $c\geq0$ が存在し，$n\geq c$ に対し
+\[
+N\cap I^nM=I^{n-c}(N\cap I^cM)
+\]
+となる．
+\end{prop}
+\begin{proof}
+$(N\cap M_n)_n$ は $I$ フィルトレーションであり，そのRees加群は $\mathcal R(M_\bullet)$ の部分加群である．後者は前命題よりNoether環上の有限生成加群であるのでNoetherであり，部分加群も有限生成である．前命題の逆向きを適用すれば安定性が従う．$M_n=I^nM$ は安定なので特殊形も成立する．
+\end{proof}
+% genron:end K-002914
+
+% genron:begin K-002915
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002908
+% genron:use K-002914
+\begin{prop}[部分加群に誘導されるI進位相]
+Artin–Reesの補題の仮定の下で $N$ 自身の $I$ 進位相と $M$ から誘導される位相は等しい．
+\end{prop}
+\begin{proof}
+常に $I^nN\subseteq N\cap I^nM$ である．Artin–Reesの $c$ を取れば $N\cap I^{n+c}M=I^n(N\cap I^cM)\subseteq I^nN$ である．従って二つの基本近傍族は互いに共終であり同じ位相を定める．
+\end{proof}
+% genron:end K-002915
+
+% genron:begin K-002916
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002910
+% genron:use K-002915
+% genron:use K-000535
+% genron:use K-000060
+\begin{prop}[有限生成加群に対する完備化の完全性]
+Noether環上の有限生成加群の短完全列 $0\to N\to M\to Q\to0$ に対し $0\to\widehat N\to\widehat M\to\widehat Q\to0$ は完全である．
+\end{prop}
+\begin{proof}
+各 $n$ に対し
+\[
+0\to N/(N\cap I^nM)\to M/I^nM\to Q/I^nQ\to0
+\]
+は完全である．三つの逆系の遷移写像は全射である．逆極限の左側での完全性は各成分での完全性及び左端への一意な持上げから従う．整合する $(q_n)$ を持ち上げるため $m_1$ を選び，$m_n$ まで選んだとする．$q_{n+1}$ の任意の持上げの第 $n$ 座標と $m_n$ の差は左端の加群に属する．左端の遷移写像の全射性からこの差を第 $n+1$ 成分で補正できる．従って整合する持上げが存在する．最後に二つのフィルトレーションの共終性により左端の逆極限は $\widehat N$ と同型である．実際 $N/(N\cap I^{n+c}M)\to N/I^nN$ と $N/I^nN\to N/(N\cap I^nM)$ の自然写像から互いに逆の写像を得る．
+\end{proof}
+% genron:end K-002916
+
+% genron:begin K-002917
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002914
+% genron:use K-001242
+% genron:use K-001243
+% genron:use K-001244
+% genron:use K-000463
+% genron:use K-000445
+% genron:use K-001129
+% genron:use K-001130
+% genron:use K-001133
+\begin{prop}[Krullの共通部分定理]
+Noether環 $A$，有限生成加群 $M$，イデアル $I$ に対し $N=\bigcap_n I^nM$ と置くと $IN=N$ であり，ある $a\in I$ について $(1-a)N=0$ となる．特に $I\subseteq J(A)$ なら $N=0$ である．また $A$ が整域で $I$ が真イデアルなら $\bigcap_n I^n=0$ である．
+\end{prop}
+\begin{proof}
+$N$ は有限生成でありArtin–Reesの補題で $n=c+1$ とすれば $N=IN$ である．一般に有限生成加群 $L$ が $IL=L$ を満たすとき $I$ を法として $1$ である零化元が存在することを生成元の個数について帰納的に示す．零個の場合は $1$ でよい．$L=(x_1,\ldots,x_r)$ とし $x_i=\sum_j b_{ij}x_j$，$b_{ij}\in I$ と書く．$u=1-b_{rr}$ とすれば $ux_r=\sum_{j<r}b_{rj}x_j$ である．$u$ の冪で局所化すると $L_u$ は $r-1$ 個の元で生成され，$I_uL_u=L_u$ である．帰納法によって $1-b/u^m$（$b\in I$）が $L_u$ を零化する．従って $u^m-b$ は局所化後に $L$ を零化し，有限生成性からある $\ell$ に対して $u^\ell(u^m-b)L=0$ となる．この係数は $I$ を法として $1$ に等しい．これを $N$ に適用する．$I\subseteq J(A)$ なら $1-a$ は単元なので $N=0$ である．$M=A$ が整域で $I$ が真なら $1-a\ne0$ であり，零因子でないから $N=0$ である．
+\end{proof}
+% genron:end K-002917

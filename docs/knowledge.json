@@ -88630,6 +88630,597 @@
       "status": "draft",
       "source": "volumes/N-548/web.tex",
       "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002898",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "群環と増大準同型",
+      "statement": "単位元を持つ可換環 $R$ と群 $G$ に対し，$G$ を基底とする自由 $R$ 加群 $R[G]$ に積\n\\[\n(\\sum_g a_g g)(\\sum_h b_h h)=\\sum_{g,h}a_gb_h(gh)\n\\]\nを入れたものを群環という．係数は有限台とする．$R$ が体なら群代数ともいう．$\\varepsilon:R[G]\\to R$，$\\sum_g a_g g\\mapsto\\sum_g a_g$ を増大準同型，その核を増大イデアルという．",
+      "assumptions": [],
+      "position": [
+        386,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000249",
+        "K-000251",
+        "K-000580",
+        "K-000581"
+      ],
+      "status": "draft",
+      "source": "volumes/N-386/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002899",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "群環の普遍性と加群",
+      "statement": "群環は単位元 $1_G$ を持つ $R$ 代数である．単位的 $R$ 代数 $B$ に対し群準同型 $G\\to B^\\times$ は一意に $R$ 代数準同型 $R[G]\\to B$ に延長する．左 $R[G]$ 加群を与えることと，$R$ 加群 $M$ 及び $R$ 線形自己同型群への準同型 $G\\to\\operatorname{Aut}_R(M)$ を与えることは同値である．",
+      "assumptions": [],
+      "position": [
+        386,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002898",
+        "K-000338",
+        "K-000442",
+        "K-000460"
+      ],
+      "status": "draft",
+      "source": "volumes/N-386/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002900",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "単純加群と半単純加群",
+      "statement": "単位的環 $A$ の非零左加群で部分加群が零及び自身に限られるものを単純加群という．単純加群の直和と同型な加群を半単純加群という．零加群は空の直和とみなす．左正則加群 $A$ が半単純であるとき $A$ を左半単純環という．",
+      "assumptions": [],
+      "position": [
+        386,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000337",
+        "K-000343",
+        "K-000457"
+      ],
+      "status": "draft",
+      "source": "volumes/N-386/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002901",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限次元半単純加群の特徴づけ",
+      "statement": "体 $k$ 上の単位的代数 $A$ と有限次元左 $A$ 加群 $M$ に対し，$M$ が半単純であることと任意の部分加群が直和因子であることは同値である．半単純な有限次元加群の部分加群と商加群も半単純である．",
+      "assumptions": [],
+      "position": [
+        386,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002900",
+        "K-000461",
+        "K-000604"
+      ],
+      "status": "draft",
+      "source": "volumes/N-386/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002902",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "非可換環のJacobson根基",
+      "statement": "単位的環 $A$ の全ての単純左加群を零化する元の集合を $J(A)$ と記し，Jacobson根基という．すなわち $a\\in J(A)$ とは任意の単純左加群 $S$ に対して $aS=0$ となることをいう．",
+      "assumptions": [],
+      "position": [
+        386,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002900"
+      ],
+      "status": "draft",
+      "source": "volumes/N-386/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002903",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Jacobson根基の左イデアル表示",
+      "statement": "$J(A)$ は両側イデアルであり，全ての極大左イデアルの共通部分に等しい．可換環においては極大イデアルによる定義と一致する．",
+      "assumptions": [],
+      "position": [
+        386,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002902",
+        "K-000339",
+        "K-000340",
+        "K-000341"
+      ],
+      "status": "draft",
+      "source": "volumes/N-386/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002904",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限次元代数の根基の冪零性",
+      "statement": "有限次元単位的代数 $A$ の根基 $J=J(A)$ は冪零である．",
+      "assumptions": [],
+      "position": [
+        386,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002903",
+        "K-000604"
+      ],
+      "status": "draft",
+      "source": "volumes/N-386/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002905",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "半単純代数と根基",
+      "statement": "有限次元単位的代数 $A$ について左半単純性と $J(A)=0$ は同値である．このとき任意の有限生成左 $A$ 加群は半単純である．一般に $A/J(A)$ は左半単純である．",
+      "assumptions": [],
+      "position": [
+        386,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002901",
+        "K-002903",
+        "K-000340",
+        "K-000584"
+      ],
+      "status": "draft",
+      "source": "volumes/N-386/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002906",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "群代数の半単純性（Maschkeの定理）",
+      "statement": "有限群 $G$ と体 $k$ に対し $k[G]$ が左半単純であることは $|G|\\cdot1_k\\ne0$ と同値である．",
+      "assumptions": [],
+      "position": [
+        386,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002899",
+        "K-002901",
+        "K-000602",
+        "K-001404"
+      ],
+      "status": "draft",
+      "source": "volumes/N-386/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002907",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "半単純正則加群と行列環への帰着",
+      "statement": "有限次元左半単純代数 $A$ の正則加群を相異なる同型類の単純加群 $S_i$ により $\\bigoplus_i S_i^{m_i}$ と表すと\n\\[\nA^{\\mathrm{op}}\\simeq\\prod_i M_{m_i}(\\operatorname{End}_A S_i)\n\\]\nであり，各 $\\operatorname{End}_A S_i$ は斜体である．反対環 $A^{\\mathrm{op}}$ は積の順序を逆にした環である．",
+      "assumptions": [],
+      "position": [
+        386,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002900",
+        "K-002905",
+        "K-000460",
+        "K-000338"
+      ],
+      "status": "draft",
+      "source": "volumes/N-386/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002908",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "I進位相",
+      "statement": "可換環 $A$，イデアル $I$，$A$ 加群 $M$ を取る．$I^0=A$ とし，$U\\subseteq M$ が開であるとは各 $x\\in U$ に対してある $n\\geq0$ が存在し $x+I^nM\\subseteq U$ となることをいう．これを $I$ 進位相という．",
+      "assumptions": [],
+      "position": [
+        390,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000146",
+        "K-000337",
+        "K-001241"
+      ],
+      "status": "draft",
+      "source": "volumes/N-390/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002909",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "I進位相の分離性",
+      "statement": "上の定義は位相を与える．$I^nM$ は開閉集合であり零の閉包は $\\bigcap_n I^nM$ である．この位相がHausdorffであることは $\\bigcap_n I^nM=0$ と同値である．",
+      "assumptions": [],
+      "position": [
+        390,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002908",
+        "K-000148",
+        "K-000340"
+      ],
+      "status": "draft",
+      "source": "volumes/N-390/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002910",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "I進完備化",
+      "statement": "加群 $M$ の $I$ 進完備化を\n\\[\n\\widehat M=\\varprojlim_{n\\geq1}M/I^nM\n=\\{(x_n)_n\\mid x_n\\in M/I^nM,\\ x_{n+1}\\bmod I^nM=x_n\\}\n\\]\nと定める．演算は成分ごととする．自然写像 $\\iota_M:M\\to\\widehat M$ は $x\\mapsto(x+I^nM)_n$ である．完備化には座標の核 $F_n=\\ker(\\widehat M\\to M/I^nM)$ を基本近傍とする位相を与える．",
+      "assumptions": [],
+      "position": [
+        390,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002908",
+        "K-000456",
+        "K-000340"
+      ],
+      "status": "draft",
+      "source": "volumes/N-390/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002911",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "完備化の基本性質",
+      "statement": "$\\ker\\iota_M=\\bigcap_n I^nM$ であり，$\\iota_M(M)$ は $\\widehat M$ で稠密である．$\\widehat M$ は座標の核による位相に関して分離的かつ完備である．すなわち各 $n$ で十分大きな二添字 $r,s$ に対し $x_r-x_s\\in F_n$ となる列は一意の極限を持つ．",
+      "assumptions": [],
+      "position": [
+        390,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002909",
+        "K-002910"
+      ],
+      "status": "draft",
+      "source": "volumes/N-390/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002912",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "安定なIフィルトレーション",
+      "statement": "$M=M_0\\supseteq M_1\\supseteq\\cdots$ が部分加群の降鎖で $IM_n\\subseteq M_{n+1}$ を満たすとき $I$ フィルトレーションという．ある $c$ 以降 $IM_n=M_{n+1}$ が成り立つとき安定という．この場合 $n\\geq c$ について $M_n=I^{n-c}M_c$ である．",
+      "assumptions": [],
+      "position": [
+        390,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001241"
+      ],
+      "status": "draft",
+      "source": "volumes/N-390/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002913",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Rees環とRees加群",
+      "statement": "Noether環 $A$，イデアル $I$，有限生成加群 $M$ に対し\n\\[\n\\mathcal R(I)=\\bigoplus_{n\\geq0} I^nt^n\\subseteq A[t],\n\\qquad\\mathcal R(M_\\bullet)=\\bigoplus_{n\\geq0} M_nt^n\n\\]\nと置く．$\\mathcal R(I)$ はNoether環である．$I$ フィルトレーションが安定であることと $\\mathcal R(M_\\bullet)$ が有限生成 $\\mathcal R(I)$ 加群であることは同値である．",
+      "assumptions": [],
+      "position": [
+        390,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002912",
+        "K-000351",
+        "K-000353",
+        "K-000466",
+        "K-000467",
+        "K-000463",
+        "K-000589",
+        "K-000330"
+      ],
+      "status": "draft",
+      "source": "volumes/N-390/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002914",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Artin–Reesの補題",
+      "statement": "Noether環 $A$ 上の有限生成加群 $M$ と部分加群 $N$ に対し，$M_\\bullet$ が安定な $I$ フィルトレーションなら $(N\\cap M_n)_n$ も安定である．特にある $c\\geq0$ が存在し，$n\\geq c$ に対し\n\\[\nN\\cap I^nM=I^{n-c}(N\\cap I^cM)\n\\]\nとなる．",
+      "assumptions": [],
+      "position": [
+        390,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002912",
+        "K-002913",
+        "K-000467"
+      ],
+      "status": "draft",
+      "source": "volumes/N-390/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002915",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "部分加群に誘導されるI進位相",
+      "statement": "Artin–Reesの補題の仮定の下で $N$ 自身の $I$ 進位相と $M$ から誘導される位相は等しい．",
+      "assumptions": [],
+      "position": [
+        390,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002908",
+        "K-002914"
+      ],
+      "status": "draft",
+      "source": "volumes/N-390/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002916",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限生成加群に対する完備化の完全性",
+      "statement": "Noether環上の有限生成加群の短完全列 $0\\to N\\to M\\to Q\\to0$ に対し $0\\to\\widehat N\\to\\widehat M\\to\\widehat Q\\to0$ は完全である．",
+      "assumptions": [],
+      "position": [
+        390,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002910",
+        "K-002915",
+        "K-000535",
+        "K-000060"
+      ],
+      "status": "draft",
+      "source": "volumes/N-390/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002917",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Krullの共通部分定理",
+      "statement": "Noether環 $A$，有限生成加群 $M$，イデアル $I$ に対し $N=\\bigcap_n I^nM$ と置くと $IN=N$ であり，ある $a\\in I$ について $(1-a)N=0$ となる．特に $I\\subseteq J(A)$ なら $N=0$ である．また $A$ が整域で $I$ が真イデアルなら $\\bigcap_n I^n=0$ である．",
+      "assumptions": [],
+      "position": [
+        390,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002914",
+        "K-001242",
+        "K-001243",
+        "K-001244",
+        "K-000463",
+        "K-000445",
+        "K-001129",
+        "K-001130",
+        "K-001133"
+      ],
+      "status": "draft",
+      "source": "volumes/N-390/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
     }
   ],
   "notes": [
@@ -95247,7 +95838,7 @@
       "number": 386,
       "title": "群環と半単純代数",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         126,
         108,
@@ -95261,7 +95852,7 @@
       "treatise": "T-67",
       "display_index": 2,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -95328,11 +95919,13 @@
       "number": 390,
       "title": "I進完備化とArtin–Reesの補題",
       "area": "代数",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         137,
         142,
-        214
+        214,
+        136,
+        8
       ],
       "goals": [
         "I進位相",
@@ -95342,7 +95935,7 @@
       "treatise": "T-68",
       "display_index": 1,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
