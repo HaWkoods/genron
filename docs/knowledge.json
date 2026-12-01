@@ -98624,6 +98624,173 @@
       "status": "draft",
       "source": "volumes/N-589/web.tex",
       "review": "Alon (1999) 定理1.1，§5–6の公開版本文・頁画像を照合．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003234",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "彩色数とリスト彩色数",
+      "statement": "有限単純グラフ $G$ の適正頂点彩色とは隣接頂点に異なる色を割り当てる写像である．必要な色の最小数を $\\chi(G)$ とする．正整数値函数 $f$ に対し，各頂点 $v$ に任意の $f(v)$ 元の色集合を指定しても適正彩色が可能なら $G$ は $f$ リスト彩色可能という．定数函数 $k$ に対する最小の $k$ を $\\operatorname{ch}(G)$ とする．線グラフ $L(G)$ は辺を頂点とし端点を共有する異なる辺を隣接させたグラフである．$\\chi'(G)=\\chi(L(G))$，$\\operatorname{ch}'(G)=\\operatorname{ch}(L(G))$ と定める．",
+      "assumptions": [],
+      "position": [
+        589,
+        5,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001337"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §7 公開版12–16頁に対応．独自証明．独立査読未了．"
+    },
+    {
+      "id": "K-003235",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二部グラフのリスト彩色数の非有界性",
+      "statement": "$\\chi(G)=2$ であっても $\\operatorname{ch}(G)$ は任意に大きくなり得る．特に $\\operatorname{ch}(K_{3,3})=3$ である．",
+      "assumptions": [],
+      "position": [
+        589,
+        5,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003234"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §7 公開版12–16頁に対応．独自証明．独立査読未了．"
+    },
+    {
+      "id": "K-003236",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "出次数制約を満たす向き付け",
+      "statement": "有限単純グラフ $G=(V,E)$ と非負整数 $b(v)$ に対し，すべての $U\\subset V$ について $|E(G[U])|\\le\\sum_{v\\in U}b(v)$ なら，各頂点の出次数が $b(v)$ 以下となる向き付けが存在する．逆も成立する．",
+      "assumptions": [],
+      "position": [
+        589,
+        5,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001337",
+        "K-002950"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §7 公開版12–16頁に対応．独自証明．独立査読未了．"
+    },
+    {
+      "id": "K-003237",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二部グラフの出次数によるリスト彩色",
+      "statement": "二部グラフの向き付け $D$ における各頂点の出次数を $d_v$ とすれば，$G$ は $(d_v+1)$ リスト彩色可能である．",
+      "assumptions": [],
+      "position": [
+        589,
+        5,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003147",
+        "K-003234"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §7 公開版12–16頁に対応．独自証明．独立査読未了．"
+    },
+    {
+      "id": "K-003238",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "平面的二部グラフのリスト彩色",
+      "statement": "有限単純平面的二部グラフ $G$ は $\\operatorname{ch}(G)\\le3$ を満たす．この上界は最良である．",
+      "assumptions": [],
+      "position": [
+        589,
+        5,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003236",
+        "K-003237"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §7 公開版12–16頁に対応．独自証明．独立査読未了．"
+    },
+    {
+      "id": "K-003239",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則グラフの辺彩色と符号和",
+      "statement": "有限 $d$ 正則単純グラフ ($d\\ge1$) の各頂点で接続する辺に順序を定める．$P=\\prod_v\\prod_{i<j}(X_{e_j(v)}-X_{e_i(v)})$ と置く．色集合 $S=\\{1,\\ldots,d\\}$ による適正辺彩色 $c$ の各頂点における色の順列の符号の積を $\\epsilon(c)$ とする．このとき\n\\[\n|[\\prod_e X_e^{d-1}]P|=|\\sum_c\\epsilon(c)|.\n\\]\n特に符号和が非零なら $\\operatorname{ch}'(G)=d$ である．",
+      "assumptions": [],
+      "position": [
+        589,
+        5,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003143",
+        "K-003144",
+        "K-003234"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §7 公開版12–16頁に対応．独自証明．独立査読未了．"
     }
   ],
   "notes": [
@@ -109574,7 +109741,8 @@
         268,
         1,
         19,
-        77
+        77,
+        510
       ],
       "goals": [
         "多変数多項式と係数公式",
