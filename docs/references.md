@@ -44,3 +44,19 @@
 | `binomial-evaluation-determinant` | 同書 §8.1 の後の演習 8.1・8.3, p. 349（Vandermonde型・二項係数行列式） | 二項係数多項式の評価行列へ改題し，Newton型基底による行列式の計算．N-98・N-99 を照合． |
 
 独自出題：`hermite-interpolation-dimension`，`cyclic-lights-rank`，`graph-even-subgraphs-dimension`，`minimal-polynomial-resolvent`，`quadratic-ellipsoid-extremum`，`dual-basis-quadrature`，`tensor-rank-polynomial-separation`．これらは原論の N-96・N-97・N-98・N-99・N-100・N-101・N-103・N-17・N-111 の対応する命題を確認して独自に構成した．所蔵文献の直接的な出典は付していない．全11題について完全解答と参照知識を site/problems.json に登録した．T-15 は12題，T-17 は3題となり，通常の1〜3題の目安を応用の多様性により超える．全体の機械検査・独立査読・ブラウザ確認は未実施であり，公開は別途明示指示に従う．
+
+### 代数学演習の増補（2026-12-01）
+
+| 問題ID | 実際に確認した文献 | 再構成の内容 |
+|---|---|---|
+| `idempotents-ring-decomposition` | Atiyah–Macdonald, *Introduction to Commutative Algebra*, 1969, Ch. 1, Exercises 12, 22；Ch. 2, Direct Sum and Product | 冪等元による分解から合同式の全解へ進む． |
+| `localization-zero-divisor-components` | 同書 Ch. 1, Exercise 22（冪等元と直積分解） | 零因子を持つ具体的な環の三通りの局所化に応用． |
+| `idempotent-projective-nonfree-module` | 同書 Ch. 2, Direct Sum and Product, pp. 20–21 | 自由加群の直和因子が自由でない例を法6で具体化． |
+| `module-local-global-equality` | 同書 Ch. 3, Propositions 3.8–3.9, pp. 40–41 | 加群の局所的零判定から一つの連立方程式の整数可解性を導く． |
+| `artin-roots-of-unity` | 同書 Ch. 8, Artin Rings（構造の導入）及び Ch. 1 の冪等元に関する演習 | 原論のArtin局所環分解から平方根の個数を計算する． |
+| `integral-closure-localization` | 同書 Ch. 5, Proposition 5.12 | 零因子を許す場合の分母消去を明示し，二次整域の正規化を具体化．原論N-392の既収録命題の応用を主眼とする． |
+| `character-two-transitive` | J.-P. Serre, *Linear Representations of Finite Groups*, §§1.2(c), 2.3 | 置換表現の指標と直交関係を用いて二重推移性を特徴づける． |
+| `group-algebra-s3-decomposition` | 同書 §§2.3–2.4 | 指標の自己内積と正則表現の次元を原論のArtin–Wedderburnの定理と結合し，群代数を具体的に分解する． |
+| `class-number-minus-six` | J. Neukirch, *Algebraic Number Theory*, Ch. I §§5–6, §5 Exercise 3, §6 Exercise 3, (6.1), (6.3) | Minkowskiのノルム評価を虚二次体の円板で直接導き，実際のイデアル類群を計算する． |
+
+上記以外の11題は，原論の該当ノートの命題から構成した独自出題であり，直接の文献出典は未特定である．20題すべてに解答・考察・参照知識IDを登録した．T-15は直前の増補で12題を収録済みなので今回の増補対象から除き，T-09・10・16・17・19・20・21・37および本文のある発展篇T-67・68・69を増補した．未執筆理論のみで構成されるT-70〜72には出題していない．文献は抽出本文を確認したもので，PDF組版画像との照合・台帳全件機械検査・独立査読は未実施．問題IDの一意性・解答と参照IDの存在は確認した．公開は別途指示に従う．
