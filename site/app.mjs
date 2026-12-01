@@ -12,6 +12,8 @@ const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
 let data, entries, notes, figureIndex, disposeReader=null, closeTimer=0, active=null, pinned=false;
 const noteNumber=n=>n?.display_number??("N-"+(n?.number??""));
 const noteByNumber=n=>notes.get(n)??data.plan?.find(x=>x.number===n);
+const isApplicationTreatise=t=>t?.note_type==="application"||(/^T-\d+$/.test(t?.id??"")&&Number(t.id.slice(2))>=53&&Number(t.id.slice(2))<=62);
+const isApplicationNote=n=>isApplicationTreatise(data.treatises?.find(t=>t.id===n?.treatise));
 const entryNumber=e=>e.display_number??[noteNumber(noteByNumber(e.position[0])),...e.position.slice(1)].join(".");
 const isTouch=()=>matchMedia("(hover: none)").matches;
 const defaults={width:580,padding:28};
@@ -289,8 +291,8 @@ function showKnowledgePath(){
 }
 
 function showHome(){
- const plan=data.plan??data.notes.map(n=>({...n,status:"verified"})),byNumber=new Map(plan.map(n=>[n.number,n]));
- const parts=data.parts??[],treatises=data.treatises??[],byTreatise=new Map(treatises.map(t=>[t.id,t])),byPart=new Map(parts.map(p=>[p.id,p]));
+ const fullPlan=data.plan??data.notes.map(n=>({...n,status:"verified"})),plan=fullPlan.filter(n=>!isApplicationNote(n)),byNumber=new Map(fullPlan.map(n=>[n.number,n]));
+ const parts=data.parts??[],treatises=(data.treatises??[]).filter(t=>!isApplicationTreatise(t)),byTreatise=new Map(treatises.map(t=>[t.id,t])),byPart=new Map(parts.map(p=>[p.id,p]));
  const h=node("h1","","数学原論");const intro=node("p","muted",parts.length+"部・"+treatises.length+"篇・"+"数学の諸構造");
  const search=node("input","search");search.type="search";search.placeholder="部・篇・ノート名・定義・命題・IDを検索";search.setAttribute("aria-label","検索");search.value=new URL(location.href).searchParams.get("q")??"";
  const filters=node("div","filters"),count=node("span","meta result-count"),list=node("div","results");
@@ -345,6 +347,7 @@ function showHome(){
    total+=found.length
   }else{for(const n of found){list.append(noteCard(n));total++}}
   if((mode==="all"&&terms.length)||mode==="entry"||mode==="examples")for(const e of entries.values()){
+   if(isApplicationNote(byNumber.get(e.position[0])))continue;
    if(mode==="entry"&&isExample(e)||mode==="examples"&&!isExample(e))continue;
    const n=byNumber.get(e.position[0]),t=byTreatise.get(n?.treatise),p=n&&partOf(n);
    if(!match([e.id,entryNumber(e),noteNumber(n),e.title,e.statement,...e.assumptions,n?.title,"N-"+e.position[0],t?.title,t?.id,p?.title,p?.id].join(" ")))continue;
@@ -538,7 +541,7 @@ function showWeb(info,restore){
  const selected=notes.get(info.n);
  const treatise=data.treatises.find(t=>t.id===selected.treatise);
  const part=data.parts.find(p=>p.id===treatise?.part);
- const group=part?data.treatises.filter(t=>t.part===part.id):[];
+ const group=part?data.treatises.filter(t=>t.part===part.id&&isApplicationTreatise(t)===isApplicationNote(selected)):[];
  const plan=data.plan??data.notes;
  const members=(group.length?group.flatMap(t=>plan.filter(n=>n.treatise===t.id)):[selected]).filter(n=>notes.has(n.number));
  const pageGroups=[...new Set(members.map(n=>n.treatise))];
@@ -620,12 +623,12 @@ function showCatalogue(info,restore){
    groups.push({el:section,items});
   }
  }else{
-  const all=data.entries.filter(e=>isExample(e)===examplesOnly);
+  const all=data.entries.filter(e=>isExample(e)===examplesOnly&&!isApplicationNote(noteByNumber(e.position[0])));
   for(const p of data.parts){
    const section=node("details","catalogue-group");section.id="catalogue-"+p.id;
    section.append(node("summary","web-treatise",p.id+"　"+p.title));
    const subgroups=[];
-   for(const t of data.treatises.filter(t=>t.part===p.id)){
+   for(const t of data.treatises.filter(t=>t.part===p.id&&!isApplicationTreatise(t))){
     const treatise=node("details","catalogue-treatise");treatise.append(node("summary","web-section-title",t.id+"　"+t.title));const items=[];
     for(const n of data.notes.filter(n=>n.treatise===t.id).sort((a,b)=>noteNumber(a).localeCompare(noteNumber(b),undefined,{numeric:true}))){
      const chapter=node("details","catalogue-note");chapter.id="catalogue-N-"+n.number;chapter.append(node("summary","web-note-title",noteNumber(n)+"　"+n.title));
@@ -661,7 +664,9 @@ function showCatalogue(info,restore){
 
 
 function showTheoryProblems(restore){
- const params=new URL(location.href).searchParams, all=data.problems??[], parts=data.parts??[], ts=(data.treatises??[]).filter(t=>Number(t.id.slice(2))<=52), byT=new Map(ts.map(t=>[t.id,t])), byP=new Map(parts.map(p=>[p.id,p]));
+ const params=new URL(location.href).searchParams, parts=data.parts??[], ts=(data.treatises??[]).filter(t=>Number(t.id.slice(2))<=52||isApplicationTreatise(t)), byT=new Map(ts.map(t=>[t.id,t])), byP=new Map(parts.map(p=>[p.id,p]));
+ const applicationEntries=data.entries.filter(e=>isApplicationNote(noteByNumber(e.position[0])));
+ const all=[...(data.problems??[]),...applicationEntries.map(e=>{const n=noteByNumber(e.position[0]),t=byT.get(n.treatise);return {id:e.id,title:e.title,area:byP.get(t.part)?.title,treatise:t.id,question:e.problem_tex??e.statement,purpose:"",refs:e.depends_on??[],entry:e}})];
  const article=node("section","web-article theory-problems");
  article.append(node("h1","web-part-title","演習問題"),node("p","muted","各部・篇に対応する演習問題を収録する．問題文を先に示し，参照知識と解答・考察は必要に応じて開く．"));
  const tools=node("div","path-tools"),search=node("input","search theory-search"),area=node("select","theory-area"),treatise=node("select","theory-area"),count=node("p","meta"),list=node("div","theory-list");
@@ -672,7 +677,7 @@ function showTheoryProblems(restore){
  treatise.setAttribute("aria-label","篇");
  function setTreatises(selected=""){
   treatise.replaceChildren(opt("","全篇"));
-  for(const t of ts)if((!area.value||t.part===area.value)&&all.some(p=>p.treatise===t.id))treatise.append(opt(t.id,t.id+"　"+t.title));
+  for(const t of ts)if((!area.value||t.part===area.value)&&all.some(p=>p.treatise===t.id))treatise.append(opt(t.id,isApplicationTreatise(t)?"応用・例題":t.id+"　"+t.title));
   treatise.value=[...treatise.options].some(o=>o.value===selected)?selected:"";
  }
  setTreatises(params.get("treatise")??"");
@@ -683,6 +688,7 @@ function showTheoryProblems(restore){
  function makeCard(p){
   const card=node("section","theory-problem");card.id="problem-"+p.id;
   card.append(node("p","meta","問題 "+numbers.get(p.id)+"（初稿）"));
+  if(p.entry){renderEntryContent(card,p.entry);appendKnowledgeDependencies(card,p.entry);return card}
   const question=node("div","theory-question");renderBookText(question,p.question,{});card.append(question);
   const hint=node("details","theory-hint");hint.append(node("summary","","参照する知識"));const refs=node("ul");
   for(const id of p.refs){const e=entries.get(id);if(!e)continue;const li=node("li"),a=anchor(e.title,webUrl("id",id),"web-citation");bindPreview(a,e);li.append(a);if(notes.get(e.position[0])?.review_status==="draft")li.append(node("span","meta","（草稿）"));refs.append(li)}hint.append(refs);card.append(hint);
@@ -785,7 +791,7 @@ async function render(restore=null){
   if(p.searchParams.get("view")==="map"){showMap();return}
   if(p.searchParams.get("view")==="knowledge-path"){showKnowledgePath();if(restore!==null)window.scrollTo(0,restore);return}
   const info=routeInfo();
-  if(info){if(info.n==="problems")showTheoryProblems(restore);else if(info.n==="figures")showFigureCatalogue(restore);else if(typeof info.n==="string")showCatalogue(info,restore);else showWeb(info,restore)}
+  if(info){if(info.n==="problems")showTheoryProblems(restore);else if(info.n==="figures")showFigureCatalogue(restore);else if(typeof info.n==="string")showCatalogue(info,restore);else if(isApplicationNote(notes.get(info.n))&&!info.figure){const t=data.treatises.find(t=>t.id===notes.get(info.n).treatise),e=info.id??data.entries.find(e=>e.position[0]===info.n)?.id;const u=new URL(url("note","problems"));u.searchParams.set("area",t.part);u.searchParams.set("treatise",t.id);if(e)u.hash="problem-"+e;history.replaceState(history.state,"",u);showTheoryProblems(null)}else showWeb(info,restore)}
   else{showHome();if(restore!==null)window.scrollTo(0,restore)}
  }catch(e){showError(e)}
 }
