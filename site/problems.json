@@ -278,6 +278,24 @@
     "status": "draft"
   },
   {
+    "id": "three-proper-subgroups-klein-quotient",
+    "area": "代数学",
+    "treatise": "T-09",
+    "title": "三つの真部分群による被覆とKlein四元群",
+    "background": "集合としての被覆から群の商構造を決定する．",
+    "question": "群 $G$ について，次の二条件が同値であることを示せ．\n(i) $G$ は三つの真部分群の和集合である．\n(ii) ある正規部分群 $N$ が存在して $G/N\\simeq\\mathbb Z/2\\mathbb Z\\times\\mathbb Z/2\\mathbb Z$ となる．",
+    "solution": "(i) $G=H_1\\cup H_2\\cup H_3$ とする．群は二つの真部分群の和集合にはならない．実際，二部分群のいずれも他方に含まれなければそれぞれの差集合から $a,b$ を取ると $ab$ はどちらにも属さず，包含関係があれば和集合は真部分群である．従って各 $H_i$ に他の二部分群に属さない元が存在する．\n$x\\in H_1\\cap H_2$ が $H_3$ に属さないと仮定し，$c\\in H_3\\setminus(H_1\\cup H_2)$ を取る．$xc$ は $H_1,H_2$ に属さないので $H_3$ に属し，$x=(xc)c^{-1}\\in H_3$ となり矛盾する．添字を入れ替えれば二部分群の共通部分はすべて $N=H_1\\cap H_2\\cap H_3$ に一致する．\n$a\\in H_1\\setminus N$ と $b\\in H_2\\setminus N$ を選ぶ．任意の $a'\\in H_1\\setminus N$ に対して $ab,a'b$ は $H_1,H_2$ に属さず $H_3$ に属する．従って $a'a^{-1}=(a'b)(ab)^{-1}\\in H_1\\cap H_3=N$．ゆえに $H_1=N\\sqcup Na$ である．他の二部分群にも同じ論証を適用すると $N$ の右剰余類は全体で四つであり，各 $H_i$ は $G$ で指数2を持つ．指数2の部分群は正規である（非自明な左右剰余類はいずれも補集合）から $N$ も正規である．商群は位数4で，三つの非単位元はいずれも位数2を持つ．異なる非単位元 $u,v$ の積は残りの非単位元であり $uv=vu$，よってKlein四元群と同型である．\n(ii) Klein四元群は三つの位数2の部分群の和集合である．商写像によるそれらの逆像を取れば $G$ は三つの真部分群の和集合となる．",
+    "purpose": "Scorzaの定理．群の位数に制限を置かず，部分群による有限被覆が具体的な商群を強制することを示す．",
+    "refs": [
+      "K-000263",
+      "K-000264",
+      "K-000265",
+      "K-000267",
+      "K-000288"
+    ],
+    "status": "draft"
+  },
+  {
     "id": "valuation",
     "area": "代数学",
     "title": "局所化と局所的な環の判定",
@@ -555,6 +573,24 @@
     "status": "draft"
   },
   {
+    "id": "compact-nonexpansive-surjection-isometry",
+    "area": "位相と一様構造",
+    "treatise": "T-13",
+    "title": "コンパクト距離空間の非拡大全射の等距離性",
+    "background": "コンパクト性が距離の減少をも排除する．",
+    "question": "$(X,d)$ をコンパクト距離空間とし，$f:X\\to X$ は任意の $x,y\\in X$ に対して $d(f(x),f(y))\\le d(x,y)$ を満たすとする．次の二条件が同値であることを示せ．\n(i) $f$ は全射である．\n(ii) 任意の $x,y\\in X$ に対して $d(f(x),f(y))=d(x,y)$ が成り立つ．",
+    "solution": "(i) $x_0,y_0\\in X$ を取り，全射性により $f(x_{k+1})=x_k$，$f(y_{k+1})=y_k$ となる列を選ぶ．非拡大性により $d(x_k,y_k)$ は単調非減少である．任意の $\\varepsilon>0$ に対して，点列コンパクト性を二回用いて $i<j$ で $d(x_i,x_j)<\\varepsilon$ かつ $d(y_i,y_j)<\\varepsilon$ となるものを選べる．$f^i$ の非拡大性から $d(x_0,x_{j-i})<\\varepsilon$，$d(y_0,y_{j-i})<\\varepsilon$ である．さらに $f$ を作用させて $d(f(x_0),x_{j-i-1})<\\varepsilon$，$d(f(y_0),y_{j-i-1})<\\varepsilon$ を得る．ゆえに $d(x_0,y_0)\\le d(x_{j-i-1},y_{j-i-1})\\le d(f(x_0),f(y_0))+2\\varepsilon$．$\\varepsilon$ の任意性と非拡大性より等号が従う．\n(ii) $f$ は連続であり，コンパクトな像 $f(X)$ は閉である．全射でないなら $x\\in X\\setminus f(X)$ を選び，$d(x,f(X))>0$ を $\\delta$ とする．$0\\le i<j$ について等距離性から $d(f^i(x),f^j(x))=d(x,f^{j-i}(x))\\ge\\delta$．これは点列コンパクト性に反する．空空間の場合は両条件とも成り立つ．",
+    "purpose": "Freudenthal–Hurewicz型の剛性．コンパクト距離空間上の非拡大な自己写像では，全射性と距離保存性が同値になる．",
+    "refs": [
+      "K-000375",
+      "K-000376",
+      "K-000797",
+      "K-000800",
+      "K-000802"
+    ],
+    "status": "draft"
+  },
+  {
     "id": "uncountable-product-sequences",
     "treatise": "T-14",
     "area": "位相と一様構造",
@@ -818,6 +854,24 @@
       "K-001608",
       "K-001610",
       "K-001237"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "equiangular-lines-gerzon-bound",
+    "area": "代数学",
+    "treatise": "T-15",
+    "title": "等角直線の本数に対するGerzonの上界",
+    "background": "ベクトルの配置を対称行列空間の線形独立性に移す．",
+    "question": "$n,m\\ge1$，$0\\le\\alpha<1$ とし，$\\mathbb R^n$ の単位ベクトル $v_1,\\ldots,v_m$ が任意の相異なる $i,j$ に対して $|\\langle v_i,v_j\\rangle|=\\alpha$ を満たすとする．ここで内積はEuclid内積である．\n(1) 対称行列 $v_1v_1^{\\mathrm t},\\ldots,v_mv_m^{\\mathrm t}$ は一次独立であることを示せ．\n(2) $m\\le n(n+1)/2$ を示せ．",
+    "solution": "(1) $P_i=v_iv_i^{\\mathrm t}$ とおく．$\\sum_i c_iP_i=0$ ($c_i\\in\\mathbb R$) と仮定する．両辺の左から $v_j^{\\mathrm t}$，右から $v_j$ を掛けると $0=c_j+\\alpha^2\\sum_{i\\ne j}c_i=(1-\\alpha^2)c_j+\\alpha^2 S$ ($S=\\sum_i c_i$) となる．これを $j$ について加えると $(1+(m-1)\\alpha^2)S=0$ なので $S=0$．さらに $1-\\alpha^2>0$ より全ての $c_j$ が零である．\n(2) 実対称 $n$ 次行列全体の空間は $E_{ii}$ ($1\\le i\\le n$) と $E_{ij}+E_{ji}$ ($1\\le i<j\\le n$) を基底として持つ（$E_{ij}$ は $(i,j)$ 成分のみ1の行列）．その次元は $n+n(n-1)/2=n(n+1)/2$ である．(1)の一次独立な行列の本数はこの次元以下である．",
+    "purpose": "等角直線の幾何学的配置に対する上界を，対称行列の次元という線形代数的量から得る．",
+    "refs": [
+      "K-000604",
+      "K-000605",
+      "K-000658",
+      "K-000664",
+      "K-000673"
     ],
     "status": "draft"
   },
@@ -1098,6 +1152,24 @@
     "status": "draft"
   },
   {
+    "id": "transitive-action-derangement-bound",
+    "area": "代数学",
+    "treatise": "T-19",
+    "title": "推移的群作用における固定点のない元の割合",
+    "background": "軌道数を数えることによって固定点のない元の割合を評価する．",
+    "question": "有限群 $G$ が濃度 $n\\ge2$ の有限集合 $X$ に推移的に作用しているとする．$g\\in G$ に対し $F(g)=|\\{x\\in X:gx=x\\}|$ と定める．\n(1) $\\frac1{|G|}\\sum_{g\\in G}F(g)=1$ 及び $\\frac1{|G|}\\sum_{g\\in G}F(g)^2\\ge2$ を示せ．\n(2) $\\frac{|\\{g\\in G:F(g)=0\\}|}{|G|}\\ge\\frac1n$ を示せ．",
+    "solution": "(1) 集合 $\\{(g,x):gx=x\\}$ を二通りに数えると $\\sum_g F(g)=\\sum_{x\\in X}|G_x|$ となる．各軌道 $C$ に対して軌道・安定化群の公式より $\\sum_{x\\in C}|G_x|=|G|$ であるから，平均固定点数は軌道数に等しい．推移性から第一式を得る．対角的な作用 $g(x,y)=(gx,gy)$ を $X\\times X$ に入れると固定点数は $F(g)^2$ であり，対角集合とその補集合はいずれも空でない不変集合であるから軌道は少なくとも二つある．従って第二式を得る．\n(2) $D=\\{g:F(g)=0\\}$ とする．第一式から $\\sum_{F(g)>0}(F(g)-1)=|D|$．他方，$F(g)\\le n$ より $\\sum_g F(g)(F(g)-1)\\le n\\sum_{F(g)>0}(F(g)-1)=n|D|$．(1)の二式の差を取れば左辺は $|G|$ 以上である．従って $|D|/|G|\\ge1/n$．上界の鋭さではなく下界の鋭さについては，例えば素数 $q$ に対する $\\mathbb F_q$ 上の全アフィン変換 $x\\mapsto ax+b$ ($a\\ne0$) の作用で，固定点のない元は $a=1,b\\ne0$ の $q-1$ 個に限るため割合は $1/q$ となる．",
+    "purpose": "Cameron–Cohenの下界．固定点を持たない元の存在だけでなく，推移的作用の次数による一様な割合の下限が得られる．",
+    "refs": [
+      "K-000304",
+      "K-000307",
+      "K-000309",
+      "K-000359",
+      "K-000360"
+    ],
+    "status": "draft"
+  },
+  {
     "id": "galois",
     "area": "代数学",
     "title": "二次拡大の合成体と中間体の分類",
@@ -1306,6 +1378,24 @@
     "status": "draft"
   },
   {
+    "id": "reduced-artin-product-fields",
+    "area": "代数学",
+    "treatise": "T-21",
+    "title": "被約Artin環の体の直積による特徴付け",
+    "background": "降鎖条件と冪零元の不存在から環の構造を決定する．",
+    "question": "$A$ を非零の単位元を持つ可換環とする．次の二条件が同値であることを示せ．\n(i) $A$ は有限個（少なくとも一個）の体の直積と同型である．\n(ii) $A$ は非零冪零元を持たないArtin環である．",
+    "solution": "(i) 体の有限直積 $\\prod_{i=1}^r K_i$ の冪零元は各成分が冪零となるので零に限る．任意のイデアル $I$ は $\\prod_i I_i$ の形となる：第 $i$ 成分のみ1の元 $e_i$ によって $I$ の元から各成分を取り出せ，その和で元を復元できるからである．各 $I_i$ は $K_i$ のイデアルなので $0$ 又は $K_i$ であり，イデアルの個数は有限である．従ってArtin環である．\n(ii) Artin環の極大イデアルは有限個 $\\mathfrak m_1,\\ldots,\\mathfrak m_r$ であり，非零性から $r\\ge1$．Jacobson根基 $J=\\bigcap_i\\mathfrak m_i$ は冪零イデアルである．従って $J$ の各元は冪零であり，被約性から $J=0$．相異なる極大イデアルは互いに素なので，中国剰余定理より自然な写像 $A\\to\\prod_i A/\\mathfrak m_i$ は全射で核は $J=0$ である．各商は体であるから主張を得る．",
+    "purpose": "Artin環の根基の冪零性と中国剰余定理から，局所分解が体の直積にまで簡約される条件を特徴づける．",
+    "refs": [
+      "K-001433",
+      "K-001435",
+      "K-001436",
+      "K-001276",
+      "K-000447"
+    ],
+    "status": "draft"
+  },
+  {
     "id": "frullani",
     "area": "解析学",
     "title": "Frullaniの積分公式",
@@ -1334,6 +1424,22 @@
       "K-000892",
       "K-000953",
       "K-000955"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "landau-derivative-interpolation-bound",
+    "area": "解析学",
+    "treatise": "T-22",
+    "title": "有界函数の一階導函数に対するLandauの不等式",
+    "background": "函数と二階導函数の情報から一階導函数を評価する．",
+    "question": "$f:\\mathbb R\\to\\mathbb R$ を $C^2$ 級函数とし，$f,f''$ は有界であるとする．このとき $f'$ も有界であり，$\\|f'\\|_\\infty^2\\le2\\|f\\|_\\infty\\|f''\\|_\\infty$ が成り立つことを示せ．",
+    "solution": "$M=\\sup_x|f(x)|$，$K=\\sup_x|f''(x)|$ とおく．任意の $x\\in\\mathbb R$ と $h>0$ に対しTaylorの定理を $x+h,x-h$ に適用すると $f(x+h)=f(x)+hf'(x)+R_+$，$f(x-h)=f(x)-hf'(x)+R_-$ であり，$|R_\\pm|\\le Kh^2/2$．差を取ると $2h|f'(x)|\\le2M+Kh^2$，すなわち $|f'(x)|\\le M/h+Kh/2$．$M=0$ なら $f=0$ である．$K=0$ なら $h\\to\\infty$ として $f'=0$ を得る．$M,K>0$ の場合は $h=\\sqrt{2M/K}$ を選ぶと $|f'(x)|\\le\\sqrt{2MK}$ となる．$x$ について上限を取って結論を得る．",
+    "purpose": "二階微分の情報と函数の有界性を組み合わせ，低階微分を制御する補間不等式を得る．全実直線上の評価であり片側区間の場合とは定数が異なる．",
+    "refs": [
+      "K-000959",
+      "K-001000",
+      "K-001002"
     ],
     "status": "draft"
   },
@@ -1479,6 +1585,23 @@
       "K-000830",
       "K-000857",
       "K-000935"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "poincare-recurrence-finite-measure",
+    "area": "解析学",
+    "treatise": "T-24",
+    "title": "有限測度空間におけるPoincaréの回帰",
+    "background": "可算加法性と測度保存性から軌道の回帰を導く．",
+    "question": "$(X,\\mathcal A,\\mu)$ を有限測度空間，$T:X\\to X$ を可測写像とする．任意の $A\\in\\mathcal A$ について $\\mu(T^{-1}(A))=\\mu(A)$ と仮定する．任意の $A\\in\\mathcal A$ に対して，ほとんどすべての $x\\in A$ は $T^n(x)\\in A$ を無限個の正整数 $n$ に対して満たすことを示せ．",
+    "solution": "$B=A\\setminus\\bigcup_{n\\ge1}T^{-n}(A)$ とおく．これは $A$ から出発して二度と $A$ に戻らない点の可測集合である．$0\\le i<j$ について $x\\in T^{-i}(B)\\cap T^{-j}(B)$ なら $T^i(x)\\in B$ でありながら $T^{j-i}(T^i(x))=T^j(x)\\in B\\subseteq A$ となるので矛盾する．従って $T^{-n}(B)$ ($n\\ge0$) は互いに素であり，測度保存性の反復によりいずれも測度 $\\mu(B)$ を持つ．可算加法性と $\\mu(X)<\\infty$ から $\\mu(B)=0$ である．\n$A$ に属し，正の時刻に有限回しか $A$ に戻らない点 $x$ は，時刻0も含めた最後の訪問時刻 $k\\ge0$ を持ち，$T^k(x)\\in B$ となる．ゆえにそのような点は零集合 $\\bigcup_{k\\ge0}T^{-k}(B)$ に含まれる（例外集合自体も可測である：$A\\cap\\bigcup_{N\\ge1}\\bigcap_{n\\ge N}T^{-n}(X\\setminus A)$）．よって主張が成り立つ．$T^{-n}$ は反復写像の逆像を表し，逆写像の存在は仮定しない．",
+    "purpose": "有限測度と不変性から無限回の回帰を得る．後続の力学系理論に向かう測度論的な入口であり，可逆性は不要である．",
+    "refs": [
+      "K-000748",
+      "K-000749",
+      "K-000755",
+      "K-000751"
     ],
     "status": "draft"
   },
@@ -2294,6 +2417,27 @@
       "K-001008",
       "K-000960",
       "K-002049"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "finite-dimensional-translation-invariant-functions",
+    "area": "解析学",
+    "treatise": "T-39",
+    "title": "有限次元平行移動不変函数空間の構造",
+    "background": "平行移動不変性から微分作用素の有限次元性を導く．",
+    "question": "$V$ を $C^\\infty(\\mathbb R,\\mathbb C)$ の有限次元線形部分空間とする．任意の $f\\in V$ と $h\\in\\mathbb R$ に対し，$x\\mapsto f(x+h)$ は $V$ に属すると仮定する．\n(1) 任意の $f\\in V$ に対して $f'\\in V$ であることを示せ．\n(2) 任意の $f\\in V$ は適当な多項式 $p_1,\\ldots,p_r\\in\\mathbb C[X]$ と複素数 $\\lambda_1,\\ldots,\\lambda_r$ によって $f(x)=\\sum_{j=1}^r p_j(x)e^{\\lambda_jx}$ と表されることを示せ．",
+    "solution": "$V=0$ の場合は零多項式で表示できるので $d=\\dim V>0$ とする．\n(1) 評価汎函数 $e_t:V\\to\\mathbb C$，$e_t(f)=f(t)$ は双対空間 $V^*$ を生成する．実際，生成する部分空間が真なら有限次元の双対性により全ての $e_t$ で消える非零 $f\\in V$ が存在するが，これは全ての点で零となるため矛盾する．そこで $e_{t_1},\\ldots,e_{t_d}$ を $V^*$ の基底に取ると評価写像 $J:V\\to\\mathbb C^d$，$J(f)=(f(t_1),\\ldots,f(t_d))$ は線形同型である．$h\\ne0$ の差商 $q_h=(f(\\cdot+h)-f)/h$ は $V$ に属し，$J(q_h)\\to(f'(t_1),\\ldots,f'(t_d))$ である．その極限に対応する $g\\in V$ を取る．任意の $t$ について $e_t$ は $e_{t_i}$ の線形結合だから $q_h(t)\\to g(t)$ であり，同時に微分の定義から $q_h(t)\\to f'(t)$ となる．従って $f'=g\\in V$．\n(2) 微分 $D:V\\to V$ は線形自己準同型となる．Jordan標準形により $V$ は $D-\\lambda_j I$ の一般固有空間の直和に分解し，任意の $f$ は $f=\\sum_j f_j$，$(D-\\lambda_j I)^{m_j}f_j=0$ と書ける．$g_j(x)=e^{-\\lambda_jx}f_j(x)$ と置けば積の微分と帰納法から $g_j^{(m_j)}(x)=e^{-\\lambda_jx}(D-\\lambda_j I)^{m_j}f_j(x)=0$ である．Taylorの定理（又は逐次積分）により $g_j$ は次数 $m_j-1$ 以下の多項式となる．従って主張の表示を得る．",
+    "purpose": "Anselone–Korevaarの定理の滑らかな函数の場合．平行移動不変な空間の函数が指数多項式に限られる．線形代数篇の双対・Jordan標準形を用いる．",
+    "refs": [
+      "K-000604",
+      "K-000654",
+      "K-000638",
+      "K-001608",
+      "K-001605",
+      "K-000959",
+      "K-001000",
+      "K-001936"
     ],
     "status": "draft"
   },
