@@ -33,3 +33,14 @@
 | `catalan-parentheses-trees` | M. Aigner, *A Course in Enumeration*, Springer, §3.1, pp. 101–102, Catalan Numbers | 括弧列と完全括弧付けの数を非線形母函数で決定する．形式平方根の計算を自己完結させる．N-267 の本文を照合． |
 
 上記は所蔵PDFの抽出本文を確認した記録である．組版画像との照合，台帳全体の機械検査及び独立査読は未実施．問題文・解答は独自に再構成した草稿であり，公開は別途指示に従う．
+
+### 線形代数演習の増補（2026-12-01）
+
+| 問題ID | 確認した文献・箇所 | 再構成・照合 |
+|---|---|---|
+| `discrete-antiderivative-power-sums` | M. Aigner, *A Course in Enumeration*, §5.2, p. 195（差分作用素と離散積分） | 多項式空間の次元と線形同型による存在一意性，5乗和への適用．N-96・N-97 を照合． |
+| `grid-independent-transfer-matrix` | 同書 §10.3, pp. 484–485（転送行列法） | 2行格子に特殊化し，対称な不変部分空間での2次行列，Cayley–Hamiltonによる一般項と成長率．N-98・N-100・N-101 を照合． |
+| `discrete-dirichlet-spectrum` | 同書 §3.1, pp. 97–98（三重対角行列の固有値の例） | 境界値問題として出題し，三角函数による固有ベクトルと基底まで求める．N-99・N-100 を照合． |
+| `binomial-evaluation-determinant` | 同書 §8.1 の後の演習 8.1・8.3, p. 349（Vandermonde型・二項係数行列式） | 二項係数多項式の評価行列へ改題し，Newton型基底による行列式の計算．N-98・N-99 を照合． |
+
+独自出題：`hermite-interpolation-dimension`，`cyclic-lights-rank`，`graph-even-subgraphs-dimension`，`minimal-polynomial-resolvent`，`quadratic-ellipsoid-extremum`，`dual-basis-quadrature`，`tensor-rank-polynomial-separation`．これらは原論の N-96・N-97・N-98・N-99・N-100・N-101・N-103・N-17・N-111 の対応する命題を確認して独自に構成した．所蔵文献の直接的な出典は付していない．全11題について完全解答と参照知識を site/problems.json に登録した．T-15 は12題，T-17 は3題となり，通常の1〜3題の目安を応用の多様性により超える．全体の機械検査・独立査読・ブラウザ確認は未実施であり，公開は別途明示指示に従う．
