@@ -1,0 +1,209 @@
+% 2026-12-01 未公開初稿．Rotman, An Introduction to Homological Algebra, 2nd ed., §§10.5–10.6, pp.647–660（Theorem 10.47）を参照．既出の加群値スペクトル系列を用いるため終域は加群の圏とする．
+\section{導来函手の合成}
+
+% genron:begin K-003051
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001251
+% genron:use K-001253
+% genron:use K-001254
+% genron:use K-001320
+% genron:use K-000548
+\begin{defn}[非輪状対象]
+十分な入射対象を持つAbel圏 $\mathcal A$ からAbel圏 $\mathcal B$ への左完全な加法函手 $F$ を取る．入射分解 $I^\bullet$ を用いて $R^qF(X)=H^q(FI^\bullet)$ と定める．全ての $q>0$ に対し $R^qF(X)=0$ となる対象 $X$ を $F$ 非輪状という．入射対象は非輪状である．
+\end{defn}
+% genron:end K-003051
+
+% genron:begin K-003052
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003051
+% genron:use K-001146
+% genron:use K-001318
+% genron:use K-001248
+% genron:use K-000548
+\begin{prop}[入射分解の馬蹄形補題]
+十分な入射対象を持つAbel圏の短完全列 $0\to A\to B\to C\to0$ と両端の入射分解に対し，中央の入射分解を各次数で $I_B^p=I_A^p\oplus I_C^p$ と取り，三つの分解が次数ごとに分裂する短完全列をなすようにできる．
+\end{prop}
+\begin{proof}
+$A\to I_A^0$ を入射性により $B\to I_A^0$ に延長し，$B\to C\to I_C^0$ と組み合わせる．得られた射 $B\to I_A^0\oplus I_C^0$ の核は第二成分の核すなわち $A$ を経由するが，第一成分は $A$ 上単射であるから零である．この射を中央とする短完全列の図式に蛇の補題を適用すると三つの余核も短完全列となる．両端の分解の次の単射を用いて同じ操作を繰り返す．余核への射と次段の単射の合成で微分を定めれば分解が得られる．有限直和の入射性は成分ごとの延長から従う．
+\end{proof}
+% genron:end K-003052
+
+% genron:begin K-003053
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003052
+% genron:use K-001253
+% genron:use K-002846
+\begin{prop}[Cartan–Eilenberg入射分解]
+十分な入射対象を持つAbel圏の非負次数余鎖複体 $K^\bullet$ には可換な第一象限二重余鎖複体 $J^{p,q}$ があり，$K^q\to J^{\bullet,q}$ は入射分解となる．さらに $q$ 方向の境界，サイクル，コホモロジーの $p$ 方向の複体はそれぞれ $B^q(K),Z^q(K),H^q(K)$ の入射分解となり，対応する基本短完全列は各 $p$ で分裂する．
+\end{prop}
+\begin{proof}
+$B^q,H^q$ の入射分解 $U_q^\bullet,V_q^\bullet$ を取る．$B^0=0$ には零分解を取る．短完全列
+\[
+0\to B^q\to Z^q\to H^q\to0,\qquad
+0\to Z^q\to K^q\to B^{q+1}\to0
+\]
+に馬蹄形補題を順に適用する．$Z^q$ の分解を $W_q^\bullet$ とすれば $W_q^p=U_q^p\oplus V_q^p$，$J^{p,q}=W_q^p\oplus U_{q+1}^p$ とできる．$q$ 方向の微分は $J^{p,q}\to U_{q+1}^p\to W_{q+1}^p\to J^{p,q+1}$ の合成とする．全て $p$ 方向の複体の射であるから可換性を得る．二乗は零であり，各 $p$ で境界，サイクル，コホモロジーはそれぞれ $U_q^p,W_q^p,V_q^p$ となる．よって主張が成立する．
+\end{proof}
+% genron:end K-003053
+
+% genron:begin K-003054
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002871
+% genron:use K-002874
+% genron:use K-002875
+% genron:use K-002876
+% genron:use K-002847
+\begin{prop}[二重余鎖複体のスペクトル系列]
+加群の圏の第一象限可換二重余鎖複体 $D^{p,q}$ の全微分を $d_p+(-1)^pd_q$ とする．二つのスペクトル系列の第2ページはそれぞれ
+\[
+{}'E_2^{p,q}=H^p(H^q(D,d_q),d_p),\quad
+{}''E_2^{p,q}=H^q(H^p(D,d_p),d_q)
+\]
+であり，全複体のコホモロジーの有限フィルトレーションに収束する．第一の系列の微分は $(p,q)\mapsto(p+r,q-r+1)$ の次数を持つ．
+\end{prop}
+\begin{proof}
+添字を $(-p,-q)$ に変えると鎖複体の添字となる．第一の系列では降フィルトレーション $F^a\operatorname{Tot}^nD=\bigoplus_{p+q=n,\ p\geq a}D^{p,q}$ を取る．既出のページの構成をこの添字に適用すれば随伴次数の微分は $(-1)^pd_q$ であり，第1ページの微分は $d_p$ から誘導される．各全次数でフィルトレーションは有限なので収束の命題が適用できる．二方向の交換は各成分に $(-1)^{pq}$ を掛ける全複体の同型と両立し，第二の系列も同様に得られる．
+\end{proof}
+% genron:end K-003054
+
+% genron:begin K-003055
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003051
+% genron:use K-003053
+% genron:use K-003054
+% genron:use K-001320
+% genron:use K-001254
+\begin{prop}[Grothendieckのスペクトル系列]
+十分な入射対象を持つAbel圏 $\mathcal A,\mathcal B$ と加群の圏 $\mathcal C$ の間の左完全な共変加法函手 $F:\mathcal A\to\mathcal B$，$G:\mathcal B\to\mathcal C$ を取る．$\mathcal A$ の任意の入射対象 $I$ について $F(I)$ が $G$ 非輪状なら
+\[
+E_2^{p,q}=R^pG(R^qF(X))\Longrightarrow R^{p+q}(GF)(X)
+\]
+という第一象限スペクトル系列が存在する．矢印は有限フィルトレーションへの収束を表す．
+\end{prop}
+\begin{proof}
+$X$ の入射分解 $I^\bullet$ を取り $K^\bullet=FI^\bullet$ にCartan–Eilenberg入射分解 $J^{p,q}$ を取る．$D^{p,q}=GJ^{p,q}$ とおく．加法函手は分裂短完全列を保存するから $H^q(D^{p,\bullet})=G(V_q^p)$ であり，$p$ 方向の誘導微分は $H^q(K)$ の入射分解 $V_q^\bullet$ の微分に $G$ を施したものである．従って第一の系列の第2ページは $H^p(GV_q^\bullet)=R^pG(R^qF(X))$ となる．一方，各 $q$ で $J^{\bullet,q}$ は $FI^q$ の入射分解なので $H^p(D^{\bullet,q})=R^pG(FI^q)$ である．仮定により $p>0$ では零，$p=0$ では $GFI^q$ となる．第二の系列は一列に集中して退化し，全次数ごとの唯一の非零となり得る随伴次数成分から $H^n(\operatorname{Tot}D)\simeq H^n(GFI^\bullet)=R^n(GF)(X)$ を得る．ここでは対象ごとの存在と収束を示した．第2ページ以降の自然性のための比較写像の詳細は別途扱う．
+\end{proof}
+% genron:end K-003055
+
+% genron:begin K-003056
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003055
+% genron:use K-003054
+% genron:use K-002875
+\begin{prop}[五項完全列]
+前命題の仮定の下で
+\[
+\begin{split}
+0\to R^1G(FX)\to R^1(GF)(X)\to G(R^1F(X))\\
+\to R^2G(FX)\to R^2(GF)(X)
+\end{split}
+\]
+が完全である．
+\end{prop}
+\begin{proof}
+第一象限性から $E_\infty^{1,0}=E_2^{1,0}$，$E_\infty^{0,1}=\ker(d_2:E_2^{0,1}\to E_2^{2,0})$，$E_\infty^{2,0}=\operatorname{coker}d_2$ となる．全次数1のフィルトレーションから $0\to E_2^{1,0}\to H^1\to\ker d_2\to0$ を得る．全次数2の最深部分は $\operatorname{coker}d_2$ であり $H^2$ に単射する．これらを $d_2$ でつなげればよい．
+\end{proof}
+% genron:end K-003056
+
+% genron:begin K-003057
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003055
+% genron:use K-003051
+% genron:use K-001254
+\begin{prop}[合成の導来函手の簡約]
+前述のGrothendieckの定理の仮定に加え $G$ が完全なら $R^n(GF)(X)\simeq G(R^nF(X))$ である．また $X$ が $F$ 非輪状なら $R^n(GF)(X)\simeq R^nG(FX)$ である．
+\end{prop}
+\begin{proof}
+第一の場合 $G$ の高次右導来函手は零であり，第二の場合 $R^qF(X)$ は $q>0$ で零である．それぞれ第2ページは一列又は一行に集中し，全次数ごとの唯一の非零となり得る随伴次数成分が全コホモロジーと同型である．
+\end{proof}
+% genron:end K-003057
+
+% genron:begin K-003058
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001359
+% genron:use K-001364
+% genron:use K-001365
+% genron:use K-001386
+% genron:use K-001544
+% genron:use K-000520
+\begin{prop}[順像函手による入射層の保存]
+連続写像 $f:X\to Y$ について可換群の層の逆像 $f^{-1}$ は完全であり，順像 $f_*$ は左完全で入射層を入射層に移す．
+\end{prop}
+\begin{proof}
+逆像の茎は $(f^{-1}A)_x=A_{f(x)}$ と同型なので茎における完全性から逆像は完全である．順像は開集合上の核を保存するので左完全である．逆像と順像の随伴は可換群の演算と両立する．従って $I$ を入射層とし，単射 $A\to B$ と射 $A\to f_*I$ があれば，対応する $f^{-1}A\to I$ を単射 $f^{-1}A\to f^{-1}B$ に沿って延長し，再び随伴により $B\to f_*I$ を得る．
+\end{proof}
+% genron:end K-003058
+
+% genron:begin K-003059
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003055
+% genron:use K-003058
+% genron:use K-001549
+% genron:use K-001585
+% genron:use K-001586
+% genron:use K-001589
+\begin{prop}[Lerayのスペクトル系列]
+連続写像 $f:X\to Y$ と $X$ 上の可換群の層 $A$ について
+\[
+E_2^{p,q}=H^p(Y,R^q f_*A)\Longrightarrow H^{p+q}(X,A)
+\]
+という第一象限スペクトル系列が存在する．
+\end{prop}
+\begin{proof}
+可換群の層は定数環 $\mathbb Z$ の層上の加群の層と同じであるから十分な入射層が存在する．$F=f_*$，$G=\Gamma(Y,-)$ とする．順像は入射層を入射層に移すため $G$ 非輪状対象に移す．また $\Gamma(Y,f_*A)=\Gamma(X,A)$ である．大域切断は左完全であり，Grothendieckの定理の合成の右導来函手が層係数コホモロジーに一致することから結論を得る．
+\end{proof}
+% genron:end K-003059

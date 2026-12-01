@@ -93178,6 +93178,281 @@
       "status": "draft",
       "source": "volumes/N-397/web.tex",
       "review": "2026-12-01 未公開初稿．文献該当箇所を確認し直接依存と論証を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003051",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "非輪状対象",
+      "statement": "十分な入射対象を持つAbel圏 $\\mathcal A$ からAbel圏 $\\mathcal B$ への左完全な加法函手 $F$ を取る．入射分解 $I^\\bullet$ を用いて $R^qF(X)=H^q(FI^\\bullet)$ と定める．全ての $q>0$ に対し $R^qF(X)=0$ となる対象 $X$ を $F$ 非輪状という．入射対象は非輪状である．",
+      "assumptions": [],
+      "position": [
+        496,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001251",
+        "K-001253",
+        "K-001254",
+        "K-001320",
+        "K-000548"
+      ],
+      "status": "draft",
+      "source": "volumes/N-496/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献との照合，直接依存の点検済．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003052",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "入射分解の馬蹄形補題",
+      "statement": "十分な入射対象を持つAbel圏の短完全列 $0\\to A\\to B\\to C\\to0$ と両端の入射分解に対し，中央の入射分解を各次数で $I_B^p=I_A^p\\oplus I_C^p$ と取り，三つの分解が次数ごとに分裂する短完全列をなすようにできる．",
+      "assumptions": [],
+      "position": [
+        496,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003051",
+        "K-001146",
+        "K-001318",
+        "K-001248",
+        "K-000548"
+      ],
+      "status": "draft",
+      "source": "volumes/N-496/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献との照合，直接依存の点検済．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003053",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cartan–Eilenberg入射分解",
+      "statement": "十分な入射対象を持つAbel圏の非負次数余鎖複体 $K^\\bullet$ には可換な第一象限二重余鎖複体 $J^{p,q}$ があり，$K^q\\to J^{\\bullet,q}$ は入射分解となる．さらに $q$ 方向の境界，サイクル，コホモロジーの $p$ 方向の複体はそれぞれ $B^q(K),Z^q(K),H^q(K)$ の入射分解となり，対応する基本短完全列は各 $p$ で分裂する．",
+      "assumptions": [],
+      "position": [
+        496,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003052",
+        "K-001253",
+        "K-002846"
+      ],
+      "status": "draft",
+      "source": "volumes/N-496/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献との照合，直接依存の点検済．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003054",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二重余鎖複体のスペクトル系列",
+      "statement": "加群の圏の第一象限可換二重余鎖複体 $D^{p,q}$ の全微分を $d_p+(-1)^pd_q$ とする．二つのスペクトル系列の第2ページはそれぞれ\n\\[\n{}'E_2^{p,q}=H^p(H^q(D,d_q),d_p),\\quad\n{}''E_2^{p,q}=H^q(H^p(D,d_p),d_q)\n\\]\nであり，全複体のコホモロジーの有限フィルトレーションに収束する．第一の系列の微分は $(p,q)\\mapsto(p+r,q-r+1)$ の次数を持つ．",
+      "assumptions": [],
+      "position": [
+        496,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002871",
+        "K-002874",
+        "K-002875",
+        "K-002876",
+        "K-002847"
+      ],
+      "status": "draft",
+      "source": "volumes/N-496/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献との照合，直接依存の点検済．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003055",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Grothendieckのスペクトル系列",
+      "statement": "十分な入射対象を持つAbel圏 $\\mathcal A,\\mathcal B$ と加群の圏 $\\mathcal C$ の間の左完全な共変加法函手 $F:\\mathcal A\\to\\mathcal B$，$G:\\mathcal B\\to\\mathcal C$ を取る．$\\mathcal A$ の任意の入射対象 $I$ について $F(I)$ が $G$ 非輪状なら\n\\[\nE_2^{p,q}=R^pG(R^qF(X))\\Longrightarrow R^{p+q}(GF)(X)\n\\]\nという第一象限スペクトル系列が存在する．矢印は有限フィルトレーションへの収束を表す．",
+      "assumptions": [],
+      "position": [
+        496,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003051",
+        "K-003053",
+        "K-003054",
+        "K-001320",
+        "K-001254"
+      ],
+      "status": "draft",
+      "source": "volumes/N-496/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献との照合，直接依存の点検済．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003056",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "五項完全列",
+      "statement": "前命題の仮定の下で\n\\[\n\\begin{split}\n0\\to R^1G(FX)\\to R^1(GF)(X)\\to G(R^1F(X))\\\\\n\\to R^2G(FX)\\to R^2(GF)(X)\n\\end{split}\n\\]\nが完全である．",
+      "assumptions": [],
+      "position": [
+        496,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003055",
+        "K-003054",
+        "K-002875"
+      ],
+      "status": "draft",
+      "source": "volumes/N-496/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献との照合，直接依存の点検済．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003057",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "合成の導来函手の簡約",
+      "statement": "前述のGrothendieckの定理の仮定に加え $G$ が完全なら $R^n(GF)(X)\\simeq G(R^nF(X))$ である．また $X$ が $F$ 非輪状なら $R^n(GF)(X)\\simeq R^nG(FX)$ である．",
+      "assumptions": [],
+      "position": [
+        496,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003055",
+        "K-003051",
+        "K-001254"
+      ],
+      "status": "draft",
+      "source": "volumes/N-496/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献との照合，直接依存の点検済．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003058",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "順像函手による入射層の保存",
+      "statement": "連続写像 $f:X\\to Y$ について可換群の層の逆像 $f^{-1}$ は完全であり，順像 $f_*$ は左完全で入射層を入射層に移す．",
+      "assumptions": [],
+      "position": [
+        496,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001359",
+        "K-001364",
+        "K-001365",
+        "K-001386",
+        "K-001544",
+        "K-000520"
+      ],
+      "status": "draft",
+      "source": "volumes/N-496/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献との照合，直接依存の点検済．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003059",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lerayのスペクトル系列",
+      "statement": "連続写像 $f:X\\to Y$ と $X$ 上の可換群の層 $A$ について\n\\[\nE_2^{p,q}=H^p(Y,R^q f_*A)\\Longrightarrow H^{p+q}(X,A)\n\\]\nという第一象限スペクトル系列が存在する．",
+      "assumptions": [],
+      "position": [
+        496,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003055",
+        "K-003058",
+        "K-001549",
+        "K-001585",
+        "K-001586",
+        "K-001589"
+      ],
+      "status": "draft",
+      "source": "volumes/N-496/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献との照合，直接依存の点検済．独立査読・全原稿CLI検査未了．"
     }
   ],
   "notes": [
@@ -102063,11 +102338,12 @@
       "number": 496,
       "title": "導来函手の合成とスペクトル系列",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         495,
         212,
-        353
+        353,
+        349
       ],
       "goals": [
         "Grothendieckスペクトル系列",
