@@ -186,7 +186,7 @@ try{
  await page.goto(origin+"?note=problems");
  await page.locator(".exercise-part").first().waitFor();
  assert.equal(await page.locator(".theory-problems h1").innerText(),"演習問題");
- assert.equal(await page.locator(".exercise-part").count(),planData.parts.length);
+ assert.equal(await page.locator(".exercise-part").count(),new Set(planData.problems.map(p=>planData.treatises.find(t=>t.id===p.treatise)?.part)).size);
  assert.equal(await page.locator(".exercise-treatise").count(),new Set(planData.problems.map(p=>p.treatise)).size);
  assert.equal(await page.locator(".exercise-part[open], .exercise-treatise[open]").count(),0);
  assert.equal(await page.locator(".theory-problem").count(),0);
