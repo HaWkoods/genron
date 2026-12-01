@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src https://api.github.com https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>原論 — 制作管理室</title><link rel="stylesheet" href="./editor.css"></head>
+<body><header><a href="./">数学原論・閲覧室</a><h1>制作管理室</h1><span>原稿専用ブランチ（公開されません）</span></header>
+<main>
+<section id="login"><h2>GitHub 認証</h2><p>対象リポジトリ HaWkoods/genron に限定し、Contents の読み取り・書き込みを許可した fine-grained personal access token を入力してください。トークンはこのページのメモリのみに保持し、保存や外部送信は行いません（GitHub API への認証を除く）。</p><p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub でトークンを作成</a></p><label>アクセストークン<input id="token" type="password" autocomplete="off" spellcheck="false"></label><button id="connect">接続</button></section>
+<p id="status" role="status" aria-live="polite"></p>
+<div id="workspace" hidden>
+<div class="toolbar"><button id="reload">最新原稿を再取得</button><button id="logout">切断</button><a href="https://github.com/HaWkoods/genron/commits/analysis-manuscripts/" target="_blank" rel="noopener noreferrer">GitHub変更履歴</a></div>
+<p id="snapshot"></p>
+<nav aria-label="編集機能" id="tabs"><button data-tab="knowledge">知識編集</button><button data-tab="note">ノート管理</button><button data-tab="review">再査読台帳</button><button data-tab="batch">一括編集</button><button data-tab="history">変更履歴</button></nav>
+<section id="knowledge" class="pane"><h2>知識編集</h2><label>名称・K-ID・ノート番号で検索<input id="query" type="search"></label><label>知識を選択<select id="results" size="7"></select></label><button id="new-knowledge">新規知識</button>
+<div id="knowledge-form" hidden><h3 id="knowledge-id"></h3><label>見出し種別<select id="kind"><option value="proposition">命題</option><option value="definition">定義</option><option value="axiom">公理</option><option value="example">例</option><option value="worked_example">例題</option></select></label>
+<label>名称<input id="title"></label><label>所属ノート（移動先）<select id="owner"></select></label>
+<label>台帳上の主張<textarea id="statement" rows="4"></textarea></label><label>仮定（1行1項目）<textarea id="assumptions" rows="2"></textarea></label><label>例題の問題文（必要な場合）<textarea id="problem" rows="3"></textarea></label>
+<label>TeX原稿（命題本文・証明・説明。管理マーカーは自動生成）<textarea id="body" rows="13" spellcheck="false"></textarea></label><button id="template">新規項目のTeX雛形を生成</button>
+<h3>全直接参照知識</h3><div id="dependencies"></div><label>参照先を検索<input id="ref-query" type="search"></label><select id="ref-results" size="5" aria-label="参照先候補"></select><button id="add-ref">参照先を追加</button>
+<div class="toolbar"><button id="queue-entry">変更をキューへ追加</button><button id="retire-entry">知識を廃止（要検査）</button></div></div></section>
+<section id="note" class="pane" hidden><h2>ノート管理</h2><label>既存ノート<select id="note-select"></select></label><button id="new-note">新規ノート</button><label>名称<input id="note-title"></label><label>分野<input id="note-area"></label><label>篇<select id="treatise"></select></label><label>到達目標（1行1項目）<textarea id="goals" rows="3"></textarea></label><label>計画上の直接前提（N-ID、空白または改行区切り）<textarea id="note-deps" rows="3"></textarea></label><button id="queue-note">ノート変更をキューへ追加</button>
+<h3>分割・統合・移動</h3><p>分割は新規ノートをキューへ追加し、知識の移動先としてそのノートを選びます。移動は原稿の記述順を維持して末尾へ追加します。全項目を移す場合は統合操作を使用してください。</p><label>統合元<select id="merge-from"></select></label><label>統合先<select id="merge-to"></select></label><button id="merge">統合をキューへ追加</button></section>
+<section id="review" class="pane" hidden><h2>再査読台帳</h2><label>検索<input id="review-query" type="search"></label><div id="reviews"></div></section>
+<section id="batch" class="pane" hidden><h2>一括編集</h2><p>キューは JSON 配列として直接編集できます。操作は追加順に評価され、全件の検査を通過した場合に限って一つのコミットとして保存します。新規IDは候補表示に従って指定してください。</p><label>変更キュー<textarea id="queue-json" rows="16" spellcheck="false"></textarea></label><button id="apply-json">JSONをキューに反映</button><details><summary>操作仕様</summary><pre id="examples"></pre></details></section>
+<section id="history" class="pane" hidden><h2>変更履歴</h2><button id="history-load">最新履歴を取得</button><div id="commits"></div></section>
+<section><h2>変更キュー</h2><ol id="queue-list"></ol><button id="clear">キューを空にする</button><button id="validate">全件検査・差分確認</button><div id="report" role="status"></div><label>コミットメッセージ<input id="message" value="原論：制作管理室からの編集"></label><button id="save" disabled>検査済み変更を原稿に保存</button><p>保存は公開とは独立しています。GitHub の main には書き込みません。数学的な正当性は別途査読が必要です。</p></section>
+</div></main><script type="module" src="./editor.mjs"></script></body></html>
