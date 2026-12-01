@@ -95191,7 +95191,7 @@
       "treatise": "T-73",
       "display_index": 5,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -95235,7 +95235,7 @@
       "treatise": "T-74",
       "display_index": 1,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -96632,7 +96632,7 @@
       "treatise": "T-87",
       "display_index": 2,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -96652,7 +96652,7 @@
       "treatise": "T-87",
       "display_index": 3,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -96715,7 +96715,7 @@
       "treatise": "T-88",
       "display_index": 1,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -96797,7 +96797,7 @@
       "treatise": "T-88",
       "display_index": 5,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
