@@ -1,0 +1,134 @@
+% 未公開初稿．既存の順序・有向集合・位相を基に独自に論証．所蔵文献との個別照合は未了．
+\section{領域理論とScott位相}
+
+% genron:begin K-002800
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000075
+% genron:use K-000073
+% genron:use K-000068
+\begin{definition}[有向完備半順序集合]
+任意の非空な上向き有向部分集合 $D$ が上限を持つ半順序集合 $P$ を有向完備半順序集合（dcpo）という．最小元を持つ場合は pointed dcpo といい，最小元を $\bot$ と書く．
+\end{definition}
+% genron:end K-002800
+
+% genron:begin K-002801
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002800
+% genron:use K-000085
+% genron:use K-000075
+\begin{example}[有向完備半順序集合の例]
+完備束は dcpo である．集合 $A,B$ 間の部分写像全体はグラフの包含順序で pointed dcpo をなし，有向族の上限はグラフの和集合である．
+\end{example}
+\begin{proof}
+完備束の場合は定義から従う．有向族の二グラフが同一入力に値を持つなら，両者を含む族内のグラフが存在するので値は一致する．従って和集合も部分写像のグラフであり，包含に関する最小上界である．空グラフは最小元である．
+\end{proof}
+% genron:end K-002801
+
+% genron:begin K-002802
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002800
+% genron:use K-000075
+% genron:use K-000073
+\begin{definition}[Scott開集合]
+dcpo $P$ の部分集合 $U$ が上方閉で，任意の非空有向集合 $D\subseteq P$ に対し $\sup D\in U$ なら $D\cap U\ne\varnothing$ となるとき Scott開集合という．
+\end{definition}
+% genron:end K-002802
+
+% genron:begin K-002803
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002802
+% genron:use K-000146
+% genron:use K-000075
+% genron:use K-000073
+\begin{prop}[Scott位相]
+Scott開集合全体は $P$ 上の位相 $\mathcal{O}_{\mathrm{Sc}}$ をなす．特殊化順序 $x\preceq y$（$x$ を含む全開集合が $y$ を含むこと）は元の順序に一致する．
+\end{prop}
+\begin{proof}
+空集合，全体集合及び任意の和集合は条件を満たす．$\sup D\in U\cap V$ なら $d\in D\cap U,\ e\in D\cap V$ が存在する．有向性により両者以上の $z\in D$ を取り，上方閉性より $z\in U\cap V$ を得る．従って位相である．$x\le y$ なら上方閉性より $x\preceq y$．$x\not\le y$ なら $P\setminus\{z:z\le y\}$ は $x$ を含み $y$ を含まない Scott開集合である．実際 $D$ の全元が $y$ 以下なら上限も $y$ 以下となる．
+\end{proof}
+% genron:end K-002803
+
+% genron:begin K-002804
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002800
+% genron:use K-002802
+% genron:use K-002803
+% genron:use K-000217
+% genron:use K-000076
+\begin{prop}[Scott連続性の順序的特徴づけ]
+dcpo $P,Q$ 間の写像 $f$ が Scott位相に関して連続であることと，順序保存であって任意の非空な有向集合 $D\subseteq P$ に対し $f(\sup D)=\sup f(D)$ を満たすこととは同値である．
+\end{prop}
+\begin{proof}
+順序保存かつ有向上限保存なら Scott開集合の逆像は上方閉であり，有向上限の条件も保存式から従う．逆に連続写像は開集合の逆像が開集合であることから特殊化順序を保存する．$s=\sup D,\ t=\sup f(D)$ とおくと $t\le f(s)$．もし $f(s)\not\le t$ なら $Q\setminus\{z:z\le t\}$ は $f(s)$ を含む Scott開集合である．逆像に Scott開性を適用すれば，ある $d\in D$ について $f(d)\not\le t$ となるが，これは上限の定義に反する．
+\end{proof}
+% genron:end K-002804
+
+% genron:begin K-002805
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002800
+% genron:use K-002804
+% genron:use K-000075
+% genron:use K-000073
+\begin{prop}[Kleeneの最小不動点定理]
+最小元 $\bot$ を持つ dcpo 上の Scott連続写像 $f:P\to P$ について $\mu f=\sup_{n\ge0}f^n(\bot)$ は最小不動点である．さらに $f(x)\le x$ なら $\mu f\le x$．
+\end{prop}
+\begin{proof}
+$\bot\le f(\bot)$ と単調性より反復列は増大し，上限 $a$ が存在する．有向上限保存性により $f(a)=\sup_{n\ge0}f^{n+1}(\bot)=a$．$f(x)\le x$ なら帰納的に $f^n(\bot)\le x$ であり，従って $a\le x$．不動点は特にこの条件を満たす．
+\end{proof}
+% genron:end K-002805
+
+% genron:begin K-002806
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002804
+% genron:use K-002805
+% genron:use K-000085
+\begin{example}[単調性のみでは可算反復で不動点に達しない例]
+全順序集合 $P=\{0,1,2,\ldots,\omega,\omega+1\}$ を表示順に並べる．有限元 $n$ に $f(n)=n+1$，また $f(\omega)=f(\omega+1)=\omega+1$ と定める．$f$ は順序保存だが Scott連続でなく，最小元からの有限反復の上限は不動点でない．
+\end{example}
+\begin{proof}
+$P$ は任意の部分集合の上限を持つ完備束である．有限元全体の上限は $\omega$ であるが，像の上限も $\omega$，上限の像は $\omega+1$ で一致しない．従って最小不動点定理の Scott連続性は単調性だけでは置き換えられない．
+\end{proof}
+% genron:end K-002806
+

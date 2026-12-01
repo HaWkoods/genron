@@ -1,0 +1,118 @@
+% 未公開初稿．既存の順序的Galois接続・圏論的随伴を拡張．所蔵文献本文との個別照合は未了．
+\section{Galois接続と閉包作用素}
+
+% genron:begin K-002787
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000093
+% genron:use K-000076
+% genron:use K-000520
+% genron:use K-000521
+\begin{prop}[Galois接続の単位・余単位による判定]
+順序保存写像 $f:P\to Q,\ g:Q\to P$ について $f\dashv g$ であることと，$\operatorname{id}_P\le gf,\ fg\le\operatorname{id}_Q$ が各点で成立することは同値である．この随伴は順序集合を圏とみなした随伴に等しい．
+\end{prop}
+\begin{proof}
+随伴の定義で $y=f(x)$ および $x=g(y)$ と置くと二つの不等式を得る．逆に $f(x)\le y$ なら $x\le gf(x)\le g(y)$，$x\le g(y)$ なら $f(x)\le fg(y)\le y$．順序集合の圏では射集合は順序関係が成立するとき一元集合，そうでなければ空集合である．ゆえに二射集合の自然な全単射の条件はまさにこの同値であり，自然性は射の一意性から従う．
+\end{proof}
+% genron:end K-002787
+
+% genron:begin K-002788
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000076
+% genron:use K-000091
+\begin{definition}[核作用素]
+順序集合 $Q$ 上の核作用素とは順序保存写像 $i:Q\to Q$ で $i(y)\le y$ かつ $i^2=i$ を満たすものをいう．ここでは位相論の内部作用素のような有限交わりの保存は要求しない．
+\end{definition}
+% genron:end K-002788
+
+% genron:begin K-002789
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002787
+% genron:use K-002788
+% genron:use K-000091
+% genron:use K-000076
+\begin{prop}[随伴の固定元間の同型]
+$f\dashv g$ なら $c=gf$ は閉包作用素，$i=fg$ は核作用素であり，$f,g$ の制限は $\operatorname{Fix}(c)$ と $\operatorname{Fix}(i)$ の互いに逆な順序同型を与える．
+\end{prop}
+\begin{proof}
+単位と余単位から $f\le fgf\le f$ および $g\le gfg\le g$ を得る．従って $c^2=c,\ i^2=i$．また $if=f,\ cg=g$ なので像はそれぞれの固定元に入る．固定元上では $gf$ と $fg$ は恒等写像であり，双方の制限は順序保存である．
+\end{proof}
+% genron:end K-002789
+
+% genron:begin K-002790
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002787
+% genron:use K-002788
+% genron:use K-002789
+% genron:use K-000091
+\begin{prop}[閉包作用素と反射部分順序集合]
+順序集合 $P$ の部分集合 $C$ に制限順序を入れる．包含 $j:C\to P$ に左随伴が存在することは，各 $x\in P$ に対し $x$ 以上の $C$ の元のうち最小のものが存在することと同値である．この場合 $C$ は閉包作用素の固定元集合である．逆に任意の閉包作用素はこの方法で得られる．核作用素についても順序双対が成立する．
+\end{prop}
+\begin{proof}
+左随伴 $r$ があれば $r(x)\le y$ と $x\le j(y)$ が同値なので $r(x)$ は所要の最小元である．逆にこの最小元を $r(x)$ とすれば $x\le x'$ のとき $r(x')$ は $x$ 以上の候補だから $r(x)\le r(x')$．随伴の同値も最小性から従う．$y\in C$ なら $r(j(y))=y$ なので $jr$ の固定元は $C$ に一致する．閉包作用素 $c$ の場合は $c(x)$ が $x$ 以上の固定元の最小元であるから同じ議論を適用する．
+\end{proof}
+% genron:end K-002790
+
+% genron:begin K-002791
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002787
+% genron:use K-000094
+% genron:use K-000085
+% genron:use K-000074
+\begin{prop}[完備束間の随伴の存在条件]
+完備束 $P,Q$ 間の順序保存写像 $f:P\to Q$ が右随伴を持つための必要十分条件は，空集合を含む任意の上限を保存することである．そのとき $g(y)=\sup\{x\in P:f(x)\le y\}$ である．双対に右随伴は任意の下限を保存する写像として特徴づけられる．
+\end{prop}
+\begin{proof}
+必要性は \GenronRef{K-000094} による．十分性を示す．$S_y=\{x:f(x)\le y\}$ とおくと $f(\sup S_y)=\sup f(S_y)\le y$ なので $\sup S_y\in S_y$．従って $f(x)\le y$ なら $x\le\sup S_y$，逆に $x\le\sup S_y$ なら $f(x)\le f(\sup S_y)\le y$．$y\le y'$ なら $S_y\subseteq S_{y'}$ なので $g$ は順序保存である．空上限の保存が必要なことに注意する．
+\end{proof}
+% genron:end K-002791
+
+% genron:begin K-002792
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002790
+% genron:use K-000092
+% genron:use K-000085
+% genron:use K-000073
+\begin{prop}[閉包系と完備束]
+完備束 $L$ の部分集合 $C$ が閉包作用素の固定元集合であるための必要十分条件は，空集合を含む任意の下限に関して閉じていることである．このとき $c(x)=\inf\{y\in C:x\le y\}$ であり，$C$ の上限は $c(\sup_L S)$，下限は $\inf_L S$ である．
+\end{prop}
+\begin{proof}
+必要性は \GenronRef{K-000092} による．十分性について，$C$ は空下限すなわち $1$ を含む．表示した下限は $C$ に属し $x$ 以上であり，$x$ 以上の $C$ の元の最小元である．従って反射部分順序集合についての前命題により閉包作用素を得る．$S\subseteq C$ について $c(\sup_L S)$ は $C$ 内の上界であり，任意の $C$ 内の上界 $u$ に対して単調性より $c(\sup_L S)\le c(u)=u$．下限は仮定より $C$ に属する．
+\end{proof}
+% genron:end K-002792
+

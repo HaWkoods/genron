@@ -1,0 +1,44 @@
+% 応用・例題ノート初稿．所蔵文献候補検索済み（本文未照合）．独立査読・正式CLI検査未了．
+\section{具体的な問題と解答}
+既存の理論を具体的な問題に適用する．問題を先に提示し，解答で使用する理論とその役割を明らかにする．
+
+% genron:begin K-002731
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000100
+% genron:use K-000117
+% genron:use K-000135
+% genron:use K-000138
+\begin{example}[有限部分集合の全体]
+$\mathbb N$ の有限部分集合全体が可算無限集合であることを示せ．
+\end{example}
+\begin{proof}
+有限部分集合 $F$ に対して $b(F)=\sum_{n\in F}2^n$ と置く（自然数は零から始める）．異なる $F,G$ について対称差の最大元を $m$ とすると，$2^m>\sum_{k=0}^{m-1}2^k=2^m-1$ なので $b(F)\ne b(G)$ である．従って $b$ は単射である．一方 $n\mapsto\{n\}$ も単射である．\GenronRef{K-000135} より求める集合は可算無限である．この例は有限個の情報からなる対象を一つの自然数で符号化できることを示す．
+\end{proof}
+% genron:end K-002731
+
+% genron:begin K-002732
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000104
+% genron:use K-000105
+% genron:use K-000120
+% genron:use K-000140
+\begin{example}[無限集合上の二色問題]
+自然数の相異なる二元からなる各集合を赤又は青で彩色する．全ての二元部分集合が同じ色となる無限部分集合が存在することを示せ．
+\end{example}
+\begin{proof}
+$A_0=\mathbb N$ とする．無限集合 $A_i$ の最小元 $a_i$ を選ぶ．$A_i\setminus\{a_i\}$ を $a_i$ との組の色で二分すれば少なくとも一方は無限である（両方が無限なら赤を選ぶ）．その集合を $A_{i+1}$，その色を $c_i$ と定める．\GenronRef{K-000105} によりこの操作を反復できる．有限集合の合併は有限なので，色列 $(c_i)$ のいずれか一色は無限回現れる．その添字の集合を $I$ とすると，$i<j$ が $I$ に属する場合 $a_j\in A_{i+1}$ であり，$\{a_i,a_j\}$ の色は $c_i$ である．従って $\{a_i:i\in I\}$ が求める集合である．これは有限選択と自然数上の再帰から得られる無限 Ramsey 型の結論である．
+\end{proof}
+% genron:end K-002732
+

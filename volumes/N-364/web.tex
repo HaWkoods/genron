@@ -1,0 +1,46 @@
+% 応用・例題ノート初稿．所蔵文献候補検索済み（本文未照合）．独立査読・正式CLI検査未了．
+\section{具体的な問題と解答}
+既存の理論を具体的な問題に適用する．問題を先に提示し，解答で使用する理論とその役割を明らかにする．
+
+% genron:begin K-002743
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001152
+% genron:use K-001444
+% genron:use K-001447
+\begin{example}[整数加群の拡大群の計算]
+$\operatorname{Ext}^1_{\mathbb Z}(\mathbb Z/4\mathbb Z,\mathbb Z/6\mathbb Z)$ を求めよ．
+\end{example}
+\begin{proof}
+$M=\mathbb Z/4\mathbb Z$，$N=\mathbb Z/6\mathbb Z$ とする．\GenronRef{K-001447} により一次 Ext の元を短完全列 $0\to N\xrightarrow{i}E\xrightarrow{q}M\to0$ の同値類として数える．$q(e)=1$ となる $e\in E$ を取れば $4e=i(a)$ となる $a\in N$ が一意に定まる．$e$ を $e+i(b)$ に取り替えると $a$ は $a+4b$ に変わるから，剰余類 $a+4N$ は拡大の同値類の不変量である．逆に任意の $a\in N$ から
+\[
+ E_a=(N\oplus\mathbb Z)/\langle(-a,4)\rangle
+\]
+を作る．$n\mapsto[(n,0)]$ は単射（第二成分が零の関係は零のみ），$[(n,k)]\mapsto k\bmod4$ は全射で，その核は第一成分の像に等しい．任意の拡大は $[(n,k)]\mapsto i(n)+ke$ により $E_a$ と同型である．実際この写像は全射であり，核では $k=4l$，$n=-la$ なので商における零元のみとなる．$a'=a+4b$ の場合，$E_a$ で持上げを $e+i(b)$ に選び直せば $E_{a'}$ と同型になる．従って拡大の同値類は $N/4N$ に一対一に対応する．$4N=\{0,2,4\}$ なので Ext は二元の Abel 群，従って $\mathbb Z/2\mathbb Z$ に同型である．分裂拡大と非分裂拡大が一つずつ存在する．整数の合同計算が拡大の分類を与える．
+\end{proof}
+% genron:end K-002743
+
+% genron:begin K-002744
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001152
+% genron:use K-001449
+% genron:use K-001448
+\begin{example}[係数変更による情報の消失]
+$\operatorname{Tor}_1^{\mathbb Z}(\mathbb Z/4\mathbb Z,\mathbb Z/6\mathbb Z)$ を求めよ．
+\end{example}
+\begin{proof}
+射影分解 $0\to\mathbb Z\xrightarrow{4}\mathbb Z\to\mathbb Z/4\mathbb Z\to0$ に $-\otimes_{\mathbb Z}\mathbb Z/6\mathbb Z$ を施す．\GenronRef{K-001449} により一次 Tor は $\mathbb Z/6\mathbb Z$ 上の四倍写像の核である．$4x=0\pmod6$ は $x=0,3$ に限るので $\operatorname{Tor}_1^{\mathbb Z}(\mathbb Z/4\mathbb Z,\mathbb Z/6\mathbb Z)\simeq\mathbb Z/2\mathbb Z$ である．この非零群はテンソル積によって単射性が失われ得ることを測る．
+\end{proof}
+% genron:end K-002744
+

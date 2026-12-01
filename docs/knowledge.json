@@ -83589,6 +83589,613 @@
       "review": "2026-12-01 初稿・直接依存照合．Øksendal 第6版 §12.3 系12.3.8（298–299頁）本文照合．独立査読・正式CLI検査・生成目次同期未了．"
     },
     {
+      "id": "K-002731",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "有限部分集合の全体",
+      "statement": "$\\mathbb N$ の有限部分集合全体が可算無限集合であることを示せ．",
+      "assumptions": [],
+      "position": [
+        358,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000100",
+        "K-000117",
+        "K-000135",
+        "K-000138"
+      ],
+      "status": "draft",
+      "source": "volumes/N-358/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\mathbb N$ の有限部分集合全体が可算無限集合であることを示せ．"
+    },
+    {
+      "id": "K-002732",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "無限集合上の二色問題",
+      "statement": "自然数の相異なる二元からなる各集合を赤又は青で彩色する．全ての二元部分集合が同じ色となる無限部分集合が存在することを示せ．",
+      "assumptions": [],
+      "position": [
+        358,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000104",
+        "K-000105",
+        "K-000120",
+        "K-000140"
+      ],
+      "status": "draft",
+      "source": "volumes/N-358/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "自然数の相異なる二元からなる各集合を赤又は青で彩色する．全ての二元部分集合が同じ色となる無限部分集合が存在することを示せ．"
+    },
+    {
+      "id": "K-002733",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "有理平方根の判定",
+      "statement": "$\\sqrt{12/5}$ が有理数でないことを示せ．",
+      "assumptions": [],
+      "position": [
+        359,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001214",
+        "K-001216",
+        "K-000709",
+        "K-000623"
+      ],
+      "status": "draft",
+      "source": "volumes/N-359/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\sqrt{12/5}$ が有理数でないことを示せ．"
+    },
+    {
+      "id": "K-002734",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "有理数による根の近似",
+      "statement": "$\\sqrt3$ を含む有理端点の区間を幅 $2^{-10}$ 以下で一つ求めよ．また任意の精度で同様の近似が可能であることを示せ．",
+      "assumptions": [],
+      "position": [
+        359,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000709",
+        "K-000713",
+        "K-000706",
+        "K-000641"
+      ],
+      "status": "draft",
+      "source": "volumes/N-359/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\sqrt3$ を含む有理端点の区間を幅 $2^{-10}$ 以下で一つ求めよ．また任意の精度で同様の近似が可能であることを示せ．"
+    },
+    {
+      "id": "K-002735",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "位数35の群の分類",
+      "statement": "位数 $35$ の群はすべて互いに同型であることを示せ．",
+      "assumptions": [],
+      "position": [
+        360,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001296",
+        "K-001297",
+        "K-000315",
+        "K-000317",
+        "K-000265",
+        "K-000316"
+      ],
+      "status": "draft",
+      "source": "volumes/N-360/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "位数 $35$ の群はすべて互いに同型であることを示せ．"
+    },
+    {
+      "id": "K-002736",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "行列の冪の厳密計算",
+      "statement": "$A=\\begin{pmatrix}3&1\\\\-1&1\\end{pmatrix}$ とするとき $A^n$ を $n$ の式で表せ．",
+      "assumptions": [],
+      "position": [
+        360,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000839",
+        "K-000840",
+        "K-001210"
+      ],
+      "status": "draft",
+      "source": "volumes/N-360/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$A=\\begin{pmatrix}3&1\\\\-1&1\\end{pmatrix}$ とするとき $A^n$ を $n$ の式で表せ．"
+    },
+    {
+      "id": "K-002737",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "閉区間と円周の非同相性",
+      "statement": "$[0,1]$ と単位円周 $S^1$ が同相でないことを示せ．",
+      "assumptions": [],
+      "position": [
+        361,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000365",
+        "K-000366",
+        "K-000223",
+        "K-000890"
+      ],
+      "status": "draft",
+      "source": "volumes/N-361/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$[0,1]$ と単位円周 $S^1$ が同相でないことを示せ．"
+    },
+    {
+      "id": "K-002738",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "五進体における三乗根",
+      "statement": "$x^3=2$ は $\\mathbb Q$ では解を持たないが，五進体 $\\mathbb Q_5$ では $x\\equiv3\\pmod5$ を満たす解を持つことを示せ．",
+      "assumptions": [],
+      "position": [
+        361,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001760",
+        "K-001735",
+        "K-001214",
+        "K-001216"
+      ],
+      "status": "draft",
+      "source": "volumes/N-361/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$x^3=2$ は $\\mathbb Q$ では解を持たないが，五進体 $\\mathbb Q_5$ では $x\\equiv3\\pmod5$ を満たす解を持つことを示せ．"
+    },
+    {
+      "id": "K-002739",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "四次分母の広義積分",
+      "statement": "$\\displaystyle\\int_{-\\infty}^{\\infty}\\frac{dx}{1+x^4}$ を求めよ．",
+      "assumptions": [],
+      "position": [
+        362,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002426",
+        "K-002429",
+        "K-000927"
+      ],
+      "status": "draft",
+      "source": "volumes/N-362/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\displaystyle\\int_{-\\infty}^{\\infty}\\frac{dx}{1+x^4}$ を求めよ．"
+    },
+    {
+      "id": "K-002740",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "四乗逆数の総和",
+      "statement": "$\\displaystyle\\sum_{n=1}^{\\infty}n^{-4}$ の値を求めよ．",
+      "assumptions": [],
+      "position": [
+        362,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001983",
+        "K-001989",
+        "K-001008"
+      ],
+      "status": "draft",
+      "source": "volumes/N-362/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\displaystyle\\sum_{n=1}^{\\infty}n^{-4}$ の値を求めよ．"
+    },
+    {
+      "id": "K-002741",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "円板から円周へのレトラクションの不存在",
+      "statement": "閉単位円板 $D^2$ からその境界 $S^1$ への連続写像 $r$ で $r|_{S^1}=\\operatorname{id}_{S^1}$ を満たすものは存在しないことを示せ．",
+      "assumptions": [],
+      "position": [
+        363,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001857",
+        "K-001858",
+        "K-001996",
+        "K-001945"
+      ],
+      "status": "draft",
+      "source": "volumes/N-363/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "閉単位円板 $D^2$ からその境界 $S^1$ への連続写像 $r$ で $r|_{S^1}=\\operatorname{id}_{S^1}$ を満たすものは存在しないことを示せ．"
+    },
+    {
+      "id": "K-002742",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "楕円の境界積分",
+      "statement": "$a,b>0$ とし，楕円 $x^2/a^2+y^2/b^2\\le1$ の境界を反時計回りに一周する．$\\displaystyle\\int_{\\partial E}(x\\,dy-y\\,dx)$ を求めよ．",
+      "assumptions": [],
+      "position": [
+        363,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002540",
+        "K-002439"
+      ],
+      "status": "draft",
+      "source": "volumes/N-363/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$a,b>0$ とし，楕円 $x^2/a^2+y^2/b^2\\le1$ の境界を反時計回りに一周する．$\\displaystyle\\int_{\\partial E}(x\\,dy-y\\,dx)$ を求めよ．"
+    },
+    {
+      "id": "K-002743",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "整数加群の拡大群の計算",
+      "statement": "$\\operatorname{Ext}^1_{\\mathbb Z}(\\mathbb Z/4\\mathbb Z,\\mathbb Z/6\\mathbb Z)$ を求めよ．",
+      "assumptions": [],
+      "position": [
+        364,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001152",
+        "K-001444",
+        "K-001447"
+      ],
+      "status": "draft",
+      "source": "volumes/N-364/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\operatorname{Ext}^1_{\\mathbb Z}(\\mathbb Z/4\\mathbb Z,\\mathbb Z/6\\mathbb Z)$ を求めよ．"
+    },
+    {
+      "id": "K-002744",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "係数変更による情報の消失",
+      "statement": "$\\operatorname{Tor}_1^{\\mathbb Z}(\\mathbb Z/4\\mathbb Z,\\mathbb Z/6\\mathbb Z)$ を求めよ．",
+      "assumptions": [],
+      "position": [
+        364,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001152",
+        "K-001449",
+        "K-001448"
+      ],
+      "status": "draft",
+      "source": "volumes/N-364/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$\\operatorname{Tor}_1^{\\mathbb Z}(\\mathbb Z/4\\mathbb Z,\\mathbb Z/6\\mathbb Z)$ を求めよ．"
+    },
+    {
+      "id": "K-002745",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "上限制約付き整数解の数",
+      "statement": "$x_1+x_2+x_3+x_4=12$，$0\\le x_i\\le5$ を満たす整数四つ組の個数を求めよ．",
+      "assumptions": [],
+      "position": [
+        365,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001206",
+        "K-001327"
+      ],
+      "status": "draft",
+      "source": "volumes/N-365/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "$x_1+x_2+x_3+x_4=12$，$0\\le x_i\\le5$ を満たす整数四つ組の個数を求めよ．"
+    },
+    {
+      "id": "K-002746",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "長さの異なる敷詰め",
+      "statement": "長さ $1,2,3$ のタイルを順序付きで並べ，長さ $10$ の区間を隙間なく敷き詰める方法は何通りか．",
+      "assumptions": [],
+      "position": [
+        365,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001335",
+        "K-001204"
+      ],
+      "status": "draft",
+      "source": "volumes/N-365/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "長さ $1,2,3$ のタイルを順序付きで並べ，長さ $10$ の区間を隙間なく敷き詰める方法は何通りか．"
+    },
+    {
+      "id": "K-002747",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "条件付き比率の逆転",
+      "statement": "二群における成功数と総数が，方法 A では $(9,10),(20,100)$，方法 B では $(80,100),(1,10)$ である．各群と全体で成功率を比較せよ．",
+      "assumptions": [],
+      "position": [
+        366,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001838",
+        "K-001837"
+      ],
+      "status": "draft",
+      "source": "volumes/N-366/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "二群における成功数と総数が，方法 A では $(9,10),(20,100)$，方法 B では $(80,100),(1,10)$ である．各群と全体で成功率を比較せよ．"
+    },
+    {
+      "id": "K-002748",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "欧州型オプションの価格関係",
+      "statement": "無配当株式の現在価格が $100$，満期の行使価格 $100$ の確定支払の現在価値が $95$ である．同一満期・行使価格の欧州型コールが $12$ なら，対応するプットの無裁定価格を求めよ．",
+      "assumptions": [],
+      "position": [
+        366,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002730",
+        "K-002721"
+      ],
+      "status": "draft",
+      "source": "volumes/N-366/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "無配当株式の現在価格が $100$，満期の行使価格 $100$ の確定支払の現在価値が $95$ である．同一満期・行使価格の欧州型コールが $12$ なら，対応するプットの無裁定価格を求めよ．"
+    },
+    {
+      "id": "K-002749",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "二進表記と有限オートマトン",
+      "statement": "二進文字列が表す非負整数が $3$ の倍数であるかを判定する有限オートマトンを構成せよ．先頭の零と空語（値零）を許す．",
+      "assumptions": [],
+      "position": [
+        367,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001472",
+        "K-001473",
+        "K-001272",
+        "K-000100"
+      ],
+      "status": "draft",
+      "source": "volumes/N-367/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "二進文字列が表す非負整数が $3$ の倍数であるかを判定する有限オートマトンを構成せよ．先頭の零と空語（値零）を許す．"
+    },
+    {
+      "id": "K-002750",
+      "kind": "worked_example",
+      "heading_kind": "worked_example",
+      "title": "標準自然数以外の算術モデル",
+      "statement": "標準自然数構造で真となる一階算術の文をすべて満たしながら，標準自然数構造と同型でないモデルが存在することを示せ．",
+      "assumptions": [],
+      "position": [
+        367,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001485",
+        "K-001486",
+        "K-001488",
+        "K-001489"
+      ],
+      "status": "draft",
+      "source": "volumes/N-367/web.tex",
+      "review": "2026-12-01 応用初稿・既存知識ID照合・自己点検．所蔵文献候補検索済み，本文照合・独立査読・正式CLI検査未了．",
+      "problem_tex": "標準自然数構造で真となる一階算術の文をすべて満たしながら，標準自然数構造と同型でないモデルが存在することを示せ．"
+    },
+    {
       "id": "K-002751",
       "kind": "example",
       "heading_kind": "example",
@@ -84522,6 +85129,1297 @@
       "status": "draft",
       "source": "volumes/N-373/web.tex",
       "review": "2026-12-01 統合理論の公開プレビュー．初稿と直接依存候補の照合．独立査読・所蔵文献本文照合未了．"
+    },
+    {
+      "id": "K-002780",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Boolean代数と準同型",
+      "statement": "Boolean代数とは \\GenronRef{K-000089} の意味での Boolean 束 $B$ である．補元を $a^c$ と記す．Boolean準同型 $h:B\\to C$ は $0,1,\\vee,\\wedge,{}^c$ を保存する写像とする．一元代数を許す．",
+      "assumptions": [],
+      "position": [
+        374,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000089",
+        "K-000090",
+        "K-000084"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002781",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "イデアルとフィルター",
+      "statement": "Boolean代数 $B$ のイデアル $I$ は $0\\in I$ で，$a,b\\in I$ なら $a\\vee b\\in I$，$b\\le a\\in I$ なら $b\\in I$ となる部分集合である．フィルター $F$ は双対に $1\\in F$ で有限交わりと上方移行に閉じる部分集合である．$I\\ne B$，$F\\ne B$ のとき真という．",
+      "assumptions": [],
+      "position": [
+        374,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002780",
+        "K-000079",
+        "K-000085"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002782",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "生成イデアルと生成フィルター",
+      "statement": "$S\\subseteq B$ が生成する最小のイデアルは $\\{x:x\\le s_1\\vee\\cdots\\vee s_m,\\ s_i\\in S,\\ m\\ge0\\}$ である．双対に生成フィルターは $\\{x:s_1\\wedge\\cdots\\wedge s_m\\le x,\\ s_i\\in S,\\ m\\ge0\\}$ である．空の結びは $0$，空の交わりは $1$ とする．",
+      "assumptions": [],
+      "position": [
+        374,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002781",
+        "K-000080",
+        "K-000082"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002783",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "極大イデアルと素イデアル",
+      "statement": "真のイデアル $I$ について次は同値である．(i) 真のイデアルの中で極大．(ii) $a\\wedge b\\in I$ なら $a\\in I$ または $b\\in I$．(iii) 任意の $a\\in B$ に対し $a,a^c$ のちょうど一方が $I$ に属する．(ii) を満たす真のイデアルを素イデアルという．",
+      "assumptions": [],
+      "position": [
+        374,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002781",
+        "K-002782",
+        "K-000088",
+        "K-000090"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002784",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "超フィルターと二元Boolean代数",
+      "statement": "真のフィルター $F$ が極大であることと，任意の $a$ に対し $a,a^c$ のちょうど一方を含むこととは同値である．このような $F$ を超フィルターという．超フィルターは二元Boolean代数 $\\mathbf{2}=\\{0,1\\}$ への準同型 $h$ と $F=h^{-1}(\\{1\\})$ により一対一に対応する．",
+      "assumptions": [],
+      "position": [
+        374,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002780",
+        "K-002781",
+        "K-002783",
+        "K-000090"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002785",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Boolean素イデアル定理",
+      "statement": "任意の真のイデアルは極大イデアルに含まれ，任意の真のフィルターは超フィルターに含まれる．ここでは選択公理を仮定する．",
+      "assumptions": [
+        "選択公理"
+      ],
+      "position": [
+        374,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002781",
+        "K-002783",
+        "K-002784",
+        "K-000131"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002786",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二元準同型による分離",
+      "statement": "$a\\not\\le b$ ならば $h(a)=1,\\ h(b)=0$ となる準同型 $h:B\\to\\mathbf{2}$ が存在する．従って相異なる元は二元準同型で分離される．",
+      "assumptions": [
+        "選択公理"
+      ],
+      "position": [
+        374,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002782",
+        "K-002784",
+        "K-002785",
+        "K-000088",
+        "K-000090"
+      ],
+      "status": "draft",
+      "source": "volumes/N-374/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002787",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Galois接続の単位・余単位による判定",
+      "statement": "順序保存写像 $f:P\\to Q,\\ g:Q\\to P$ について $f\\dashv g$ であることと，$\\operatorname{id}_P\\le gf,\\ fg\\le\\operatorname{id}_Q$ が各点で成立することは同値である．この随伴は順序集合を圏とみなした随伴に等しい．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000093",
+        "K-000076",
+        "K-000520",
+        "K-000521"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002788",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "核作用素",
+      "statement": "順序集合 $Q$ 上の核作用素とは順序保存写像 $i:Q\\to Q$ で $i(y)\\le y$ かつ $i^2=i$ を満たすものをいう．ここでは位相論の内部作用素のような有限交わりの保存は要求しない．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000076",
+        "K-000091"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002789",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "随伴の固定元間の同型",
+      "statement": "$f\\dashv g$ なら $c=gf$ は閉包作用素，$i=fg$ は核作用素であり，$f,g$ の制限は $\\operatorname{Fix}(c)$ と $\\operatorname{Fix}(i)$ の互いに逆な順序同型を与える．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002787",
+        "K-002788",
+        "K-000091",
+        "K-000076"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002790",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉包作用素と反射部分順序集合",
+      "statement": "順序集合 $P$ の部分集合 $C$ に制限順序を入れる．包含 $j:C\\to P$ に左随伴が存在することは，各 $x\\in P$ に対し $x$ 以上の $C$ の元のうち最小のものが存在することと同値である．この場合 $C$ は閉包作用素の固定元集合である．逆に任意の閉包作用素はこの方法で得られる．核作用素についても順序双対が成立する．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002787",
+        "K-002788",
+        "K-002789",
+        "K-000091"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002791",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "完備束間の随伴の存在条件",
+      "statement": "完備束 $P,Q$ 間の順序保存写像 $f:P\\to Q$ が右随伴を持つための必要十分条件は，空集合を含む任意の上限を保存することである．そのとき $g(y)=\\sup\\{x\\in P:f(x)\\le y\\}$ である．双対に右随伴は任意の下限を保存する写像として特徴づけられる．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002787",
+        "K-000094",
+        "K-000085",
+        "K-000074"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002792",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉包系と完備束",
+      "statement": "完備束 $L$ の部分集合 $C$ が閉包作用素の固定元集合であるための必要十分条件は，空集合を含む任意の下限に関して閉じていることである．このとき $c(x)=\\inf\\{y\\in C:x\\le y\\}$ であり，$C$ の上限は $c(\\sup_L S)$，下限は $\\inf_L S$ である．",
+      "assumptions": [],
+      "position": [
+        376,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002790",
+        "K-000092",
+        "K-000085",
+        "K-000073"
+      ],
+      "status": "draft",
+      "source": "volumes/N-376/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002793",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Stone空間と超フィルター空間",
+      "statement": "コンパクトHausdorff空間で開閉集合からなる開基を持つものを Stone 空間という．Boolean代数 $B$ の超フィルター全体を $S(B)$ とし，$\\widehat a=\\{F\\in S(B):a\\in F\\}$ と書く．",
+      "assumptions": [],
+      "position": [
+        375,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002784",
+        "K-000293",
+        "K-000372",
+        "K-000208"
+      ],
+      "status": "draft",
+      "source": "volumes/N-375/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002794",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "超フィルター空間の位相",
+      "statement": "$\\widehat 0=\\varnothing,\\ \\widehat 1=S(B),\\ \\widehat{a\\wedge b}=\\widehat a\\cap\\widehat b,\\ \\widehat{a\\vee b}=\\widehat a\\cup\\widehat b,\\ \\widehat{a^c}=S(B)\\setminus\\widehat a$ が成り立つ．$\\{\\widehat a:a\\in B\\}$ は開基をなし，各 $\\widehat a$ は開閉集合である．この位相で $S(B)$ は Hausdorff である．",
+      "assumptions": [],
+      "position": [
+        375,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002793",
+        "K-002784",
+        "K-000210",
+        "K-000293"
+      ],
+      "status": "draft",
+      "source": "volumes/N-375/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002795",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "超フィルター空間のコンパクト性",
+      "statement": "選択公理の下で $S(B)$ はコンパクトである．従って Stone 空間をなす．",
+      "assumptions": [
+        "選択公理"
+      ],
+      "position": [
+        375,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002794",
+        "K-002782",
+        "K-002785",
+        "K-000372"
+      ],
+      "status": "draft",
+      "source": "volumes/N-375/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002796",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "開閉集合のBoolean代数",
+      "statement": "位相空間 $X$ の開閉集合全体 $\\operatorname{Clop}(X)$ は合併，共通部分，補集合，$\\varnothing,X$ に関して Boolean代数をなす．",
+      "assumptions": [],
+      "position": [
+        375,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000148",
+        "K-000089",
+        "K-002780"
+      ],
+      "status": "draft",
+      "source": "volumes/N-375/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002797",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Stoneの表現定理",
+      "statement": "選択公理の下で $a\\mapsto\\widehat a$ は $B$ から $\\operatorname{Clop}(S(B))$ への Boolean同型である．",
+      "assumptions": [
+        "選択公理"
+      ],
+      "position": [
+        375,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002794",
+        "K-002795",
+        "K-002796",
+        "K-002786",
+        "K-000375"
+      ],
+      "status": "draft",
+      "source": "volumes/N-375/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002798",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Stone空間の点の復元",
+      "statement": "Stone空間 $X$ に対し $x\\mapsto F_x=\\{C\\in\\operatorname{Clop}(X):x\\in C\\}$ は $X$ から $S(\\operatorname{Clop}(X))$ への同相写像である．",
+      "assumptions": [],
+      "position": [
+        375,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002793",
+        "K-002794",
+        "K-002796",
+        "K-002784",
+        "K-000373",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-375/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002799",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Stone双対性",
+      "statement": "Boolean代数の圏と Stone空間の圏は選択公理の下で反変同値である．Boolean準同型 $h:B\\to D$ は $S(h):S(D)\\to S(B),\\ F\\mapsto h^{-1}(F)$ を，連続写像 $f:X\\to Y$ は $\\operatorname{Clop}(f):\\operatorname{Clop}(Y)\\to\\operatorname{Clop}(X),\\ C\\mapsto f^{-1}(C)$ を誘導する．",
+      "assumptions": [
+        "選択公理"
+      ],
+      "position": [
+        375,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002797",
+        "K-002798",
+        "K-002780",
+        "K-002784",
+        "K-000245",
+        "K-000246",
+        "K-000401",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-375/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002800",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "有向完備半順序集合",
+      "statement": "任意の非空な上向き有向部分集合 $D$ が上限を持つ半順序集合 $P$ を有向完備半順序集合（dcpo）という．最小元を持つ場合は pointed dcpo といい，最小元を $\\bot$ と書く．",
+      "assumptions": [],
+      "position": [
+        377,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000075",
+        "K-000073",
+        "K-000068"
+      ],
+      "status": "draft",
+      "source": "volumes/N-377/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002801",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "有向完備半順序集合の例",
+      "statement": "完備束は dcpo である．集合 $A,B$ 間の部分写像全体はグラフの包含順序で pointed dcpo をなし，有向族の上限はグラフの和集合である．",
+      "assumptions": [],
+      "position": [
+        377,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002800",
+        "K-000085",
+        "K-000075"
+      ],
+      "status": "draft",
+      "source": "volumes/N-377/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002802",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Scott開集合",
+      "statement": "dcpo $P$ の部分集合 $U$ が上方閉で，任意の非空有向集合 $D\\subseteq P$ に対し $\\sup D\\in U$ なら $D\\cap U\\ne\\varnothing$ となるとき Scott開集合という．",
+      "assumptions": [],
+      "position": [
+        377,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002800",
+        "K-000075",
+        "K-000073"
+      ],
+      "status": "draft",
+      "source": "volumes/N-377/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002803",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Scott位相",
+      "statement": "Scott開集合全体は $P$ 上の位相 $\\mathcal{O}_{\\mathrm{Sc}}$ をなす．特殊化順序 $x\\preceq y$（$x$ を含む全開集合が $y$ を含むこと）は元の順序に一致する．",
+      "assumptions": [],
+      "position": [
+        377,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002802",
+        "K-000146",
+        "K-000075",
+        "K-000073"
+      ],
+      "status": "draft",
+      "source": "volumes/N-377/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002804",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Scott連続性の順序的特徴づけ",
+      "statement": "dcpo $P,Q$ 間の写像 $f$ が Scott位相に関して連続であることと，順序保存であって任意の非空な有向集合 $D\\subseteq P$ に対し $f(\\sup D)=\\sup f(D)$ を満たすこととは同値である．",
+      "assumptions": [],
+      "position": [
+        377,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002800",
+        "K-002802",
+        "K-002803",
+        "K-000217",
+        "K-000076"
+      ],
+      "status": "draft",
+      "source": "volumes/N-377/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002805",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Kleeneの最小不動点定理",
+      "statement": "最小元 $\\bot$ を持つ dcpo 上の Scott連続写像 $f:P\\to P$ について $\\mu f=\\sup_{n\\ge0}f^n(\\bot)$ は最小不動点である．さらに $f(x)\\le x$ なら $\\mu f\\le x$．",
+      "assumptions": [],
+      "position": [
+        377,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002800",
+        "K-002804",
+        "K-000075",
+        "K-000073"
+      ],
+      "status": "draft",
+      "source": "volumes/N-377/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002806",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "単調性のみでは可算反復で不動点に達しない例",
+      "statement": "全順序集合 $P=\\{0,1,2,\\ldots,\\omega,\\omega+1\\}$ を表示順に並べる．有限元 $n$ に $f(n)=n+1$，また $f(\\omega)=f(\\omega+1)=\\omega+1$ と定める．$f$ は順序保存だが Scott連続でなく，最小元からの有限反復の上限は不動点でない．",
+      "assumptions": [],
+      "position": [
+        377,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002804",
+        "K-002805",
+        "K-000085"
+      ],
+      "status": "draft",
+      "source": "volumes/N-377/web.tex",
+      "review": "2026-12-01 未公開初稿．論証と直接依存候補を確認．独立査読未了．"
+    },
+    {
+      "id": "K-002807",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "モナド",
+      "statement": "圏 $\\mathcal C$ 上のモナドとは自己函手 $T$ と自然変換 $\\eta:1_{\\mathcal C}\\to T,\\ \\mu:T^2\\to T$ の組で，各対象 $X$ について $\\mu_XT(\\eta_X)=1_{TX}=\\mu_X\\eta_{TX}$ および $\\mu_XT(\\mu_X)=\\mu_X\\mu_{TX}$ を満たすものをいう．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000245",
+        "K-000246",
+        "K-000277",
+        "K-000278"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002808",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "随伴から誘導されるモナド",
+      "statement": "随伴 $F:\\mathcal C\\to\\mathcal D,\\ G:\\mathcal D\\to\\mathcal C,\\ F\\dashv G$ の単位と余単位を $\\eta,\\epsilon$ とすると，$T=GF,\\ \\mu_X=G(\\epsilon_{FX})$ はモナドを定める．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002807",
+        "K-000520",
+        "K-000521",
+        "K-000522"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002809",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Eilenberg–Moore代数とその圏",
+      "statement": "$T$-代数とは対象 $X$ と射 $a:TX\\to X$ の組で $a\\eta_X=1_X,\\ aT(a)=a\\mu_X$ を満たすものをいう．代数射 $f:(X,a)\\to(Y,b)$ は $fa=bT(f)$ を満たす射 $X\\to Y$ とする．これらの圏を $\\mathcal C^T$ と書く．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002807",
+        "K-000245",
+        "K-000246"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002810",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "自由代数と忘却函手の随伴",
+      "statement": "忘却函手 $U:\\mathcal C^T\\to\\mathcal C$ は左随伴 $L$ を持つ．$LX=(TX,\\mu_X),\\ L(f)=T(f)$ と定める．この随伴が誘導するモナドは元のモナドに一致する．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002809",
+        "K-002807",
+        "K-000520",
+        "K-000521"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002811",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Kleisli圏",
+      "statement": "Kleisli圏 $\\mathcal C_T$ は $\\mathcal C$ と同じ対象を持ち，射 $X\\to Y$ は $\\mathcal C$ の射 $X\\to TY$ とする．恒等射は $\\eta_X$，合成は $g\\star f=\\mu_ZT(g)f$（$f:X\\to TY,\\ g:Y\\to TZ$）とする．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002807",
+        "K-000245",
+        "K-000246"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002812",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Kleisli随伴",
+      "statement": "函手 $J:\\mathcal C\\to\\mathcal C_T$ を対象上恒等，射上 $J(f)=\\eta_Yf$ とし，$V:\\mathcal C_T\\to\\mathcal C$ を $VY=TY,\\ V(g)=\\mu_ZT(g)$（$g:Y\\to TZ$）とすると $J\\dashv V$ であり元のモナドを誘導する．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002811",
+        "K-002808",
+        "K-000520",
+        "K-000522"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002813",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Kleisli圏と自由代数",
+      "statement": "Kleisli圏は Eilenberg–Moore圏の自由代数全体からなる充満部分圏と同値である．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002810",
+        "K-002811",
+        "K-002812"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002814",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "自由群モナド",
+      "statement": "自由群函手 $F$ と忘却函手 $U$ の随伴によるモナド $UF$ で，単位は生成元への挿入，乗法は語の中に現れる語の積への評価である．",
+      "assumptions": [],
+      "position": [
+        489,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002808",
+        "K-000525"
+      ],
+      "status": "draft",
+      "source": "volumes/N-489/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002815",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "フレームとlocale",
+      "statement": "完備束 $L$ が任意の $a\\in L,\\ S\\subseteq L$ に対して $a\\wedge\\bigvee S=\\bigvee_{s\\in S}(a\\wedge s)$ を満たすときフレームという．任意の結びと有限交わり（いずれも空を含む）を保存する写像をフレーム準同型という．フレームの圏の反対圏を locale の圏とする．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000085",
+        "K-000088",
+        "K-000401"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002816",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "開集合フレーム",
+      "statement": "位相空間 $X$ の開集合系 $\\mathcal O(X)$ は包含順序でフレームとなる．連続写像 $f:X\\to Y$ はフレーム準同型 $f^{-1}:\\mathcal O(Y)\\to\\mathcal O(X)$ を誘導する．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002815",
+        "K-000146",
+        "K-000085",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002817",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "フレームの点",
+      "statement": "フレーム $L$ の点とは二元フレーム $\\mathbf 2$ へのフレーム準同型 $p:L\\to\\mathbf 2$ をいう．点全体を $\\operatorname{Pt}(L)$ とし，$U_a=\\{p:p(a)=1\\}$ と書く．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002815",
+        "K-002780"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002818",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "点空間の位相",
+      "statement": "$U_0=\\varnothing,\\ U_1=\\operatorname{Pt}(L),\\ U_{a\\wedge b}=U_a\\cap U_b,\\ U_{\\bigvee S}=\\bigcup_{a\\in S}U_a$ である．$\\{U_a:a\\in L\\}$ は位相をなす．$\\theta_L:a\\mapsto U_a$ は $\\mathcal O(\\operatorname{Pt}(L))$ への全射フレーム準同型である．点空間は $T_0$ である．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002817",
+        "K-002815",
+        "K-000146",
+        "K-000293"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002819",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "空間とlocaleの随伴",
+      "statement": "開集合フレーム函手 $\\mathcal O:\\mathbf{Top}\\to\\mathbf{Loc}$ と点空間函手 $\\operatorname{Pt}:\\mathbf{Loc}\\to\\mathbf{Top}$ について $\\mathcal O\\dashv\\operatorname{Pt}$ である．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002816",
+        "K-002818",
+        "K-000520",
+        "K-000245",
+        "K-000246"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002820",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "空間的フレームとsober空間",
+      "statement": "$\\theta_L:L\\to\\mathcal O(\\operatorname{Pt}(L))$ が単射であるフレームを空間的という．標準写像 $\\eta_X:X\\to\\operatorname{Pt}(\\mathcal O(X))$（$\\eta_X(x)(U)=1$ と $x\\in U$ が同値）が同相である空間を sober 空間という．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002818",
+        "K-002819"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002821",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "空間性とsober空間の双対性",
+      "statement": "フレームが空間的であることと，ある位相空間の開集合フレームに同型であることは同値である．空間的フレームの圏と sober 空間の圏とは反変同値である．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002818",
+        "K-002819",
+        "K-002820",
+        "K-000293",
+        "K-002799"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002822",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "冪集合フレームの点",
+      "statement": "集合 $E$ の冪集合フレームの点は各元 $x\\in E$ への所属判定に限られる．点空間は $E$ の離散位相に同相である．",
+      "assumptions": [],
+      "position": [
+        378,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002817",
+        "K-002818",
+        "K-002784",
+        "K-000087"
+      ],
+      "status": "draft",
+      "source": "volumes/N-378/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読未了．"
     }
   ],
   "notes": [
@@ -90521,6 +92419,198 @@
       "web_preview": true
     },
     {
+      "number": 358,
+      "title": "基礎数学の応用・例題",
+      "area": "基礎",
+      "status": "draft",
+      "depends_on": [
+        7
+      ],
+      "goals": [
+        "有限部分集合の全体",
+        "無限集合上の二色問題"
+      ],
+      "treatise": "T-53",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": true,
+      "note_type": "application"
+    },
+    {
+      "number": 359,
+      "title": "数体系の応用・例題",
+      "area": "数体系",
+      "status": "draft",
+      "depends_on": [
+        76,
+        82
+      ],
+      "goals": [
+        "有理平方根の判定",
+        "有理数による根の近似"
+      ],
+      "treatise": "T-54",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": true,
+      "note_type": "application"
+    },
+    {
+      "number": 360,
+      "title": "代数学の応用・例題",
+      "area": "代数",
+      "status": "draft",
+      "depends_on": [
+        38,
+        101,
+        123
+      ],
+      "goals": [
+        "位数35の群の分類",
+        "行列の冪の厳密計算"
+      ],
+      "treatise": "T-55",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": true,
+      "note_type": "application"
+    },
+    {
+      "number": 361,
+      "title": "位相と一様構造の応用・例題",
+      "area": "位相",
+      "status": "draft",
+      "depends_on": [
+        59,
+        145,
+        200
+      ],
+      "goals": [
+        "閉区間と円周の非同相性",
+        "五進体における三乗根"
+      ],
+      "treatise": "T-56",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": true,
+      "note_type": "application"
+    },
+    {
+      "number": 362,
+      "title": "解析学の応用・例題",
+      "area": "解析",
+      "status": "draft",
+      "depends_on": [
+        189,
+        204
+      ],
+      "goals": [
+        "四次分母の広義積分",
+        "四乗逆数の総和"
+      ],
+      "treatise": "T-57",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": true,
+      "note_type": "application"
+    },
+    {
+      "number": 363,
+      "title": "幾何学と代数的位相の応用・例題",
+      "area": "幾何",
+      "status": "draft",
+      "depends_on": [
+        219,
+        238
+      ],
+      "goals": [
+        "円板から円周へのレトラクションの不存在",
+        "楕円の境界積分"
+      ],
+      "treatise": "T-58",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": true,
+      "note_type": "application"
+    },
+    {
+      "number": 364,
+      "title": "圏・層・ホモロジー代数の応用・例題",
+      "area": "構造",
+      "status": "draft",
+      "depends_on": [
+        213,
+        214
+      ],
+      "goals": [
+        "整数加群の拡大群の計算",
+        "係数変更による情報の消失"
+      ],
+      "treatise": "T-59",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": true,
+      "note_type": "application"
+    },
+    {
+      "number": 365,
+      "title": "離散数学の応用・例題",
+      "area": "離散",
+      "status": "draft",
+      "depends_on": [
+        266,
+        267
+      ],
+      "goals": [
+        "上限制約付き整数解の数",
+        "長さの異なる敷詰め"
+      ],
+      "treatise": "T-60",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": true,
+      "note_type": "application"
+    },
+    {
+      "number": 366,
+      "title": "確率・最適化・応用数学の応用・例題",
+      "area": "応用",
+      "status": "draft",
+      "depends_on": [
+        317
+      ],
+      "goals": [
+        "条件付き比率の逆転",
+        "欧州型オプションの価格関係"
+      ],
+      "treatise": "T-61",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": true,
+      "note_type": "application"
+    },
+    {
+      "number": 367,
+      "title": "数学の形式的研究の応用・例題",
+      "area": "数学の研究",
+      "status": "draft",
+      "depends_on": [
+        77,
+        320,
+        329,
+        331
+      ],
+      "goals": [
+        "二進表記と有限オートマトン",
+        "標準自然数以外の算術モデル"
+      ],
+      "treatise": "T-62",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": true,
+      "note_type": "application"
+    },
+    {
       "number": 368,
       "title": "Hilbert空間の射影定理による最良近似と表現の統一",
       "area": "統合理論",
@@ -90693,7 +92783,7 @@
       "number": 374,
       "title": "Boolean代数とイデアル",
       "area": "基礎",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         4,
         6
@@ -90706,14 +92796,14 @@
       "treatise": "T-64",
       "display_index": 1,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
       "number": 375,
       "title": "Stoneの表現定理と双対性",
       "area": "基礎",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         374,
         90,
@@ -90728,14 +92818,14 @@
       "treatise": "T-64",
       "display_index": 2,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
       "number": 376,
       "title": "Galois接続と閉包作用素",
       "area": "基礎",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         4,
         119
@@ -90748,18 +92838,19 @@
       "treatise": "T-64",
       "display_index": 3,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
       "number": 377,
       "title": "領域理論とScott位相",
       "area": "基礎",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         4,
         14,
-        376
+        376,
+        55
       ],
       "goals": [
         "有向完備半順序",
@@ -90769,14 +92860,14 @@
       "treatise": "T-64",
       "display_index": 4,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
       "number": 378,
       "title": "フレームと点なし位相",
       "area": "基礎",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         4,
         8,
@@ -90792,7 +92883,7 @@
       "treatise": "T-64",
       "display_index": 5,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -91567,7 +93658,8 @@
       "status": "planned",
       "depends_on": [
         58,
-        60
+        60,
+        13
       ],
       "goals": [
         "正規性",
@@ -93065,7 +95157,7 @@
       "number": 489,
       "title": "モナドと随伴",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         119,
         121
@@ -93078,7 +95170,7 @@
       "treatise": "T-87",
       "display_index": 1,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -95429,6 +97521,96 @@
         "Čechコホモロジーと比較（成立条件を明示）・弛緩層と非輪状分解",
         "局所から大域への障害・連結準同型と長完全列"
       ]
+    },
+    {
+      "id": "T-53",
+      "part": "P-01",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-54",
+      "part": "P-02",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-55",
+      "part": "P-03",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-56",
+      "part": "P-04",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-57",
+      "part": "P-05",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-58",
+      "part": "P-06",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-59",
+      "part": "P-07",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-60",
+      "part": "P-08",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-61",
+      "part": "P-09",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
+    },
+    {
+      "id": "T-62",
+      "part": "P-10",
+      "title": "応用・例題",
+      "goals": [
+        "具体的な問題・解答・理論の役割と発展"
+      ],
+      "note_type": "application"
     },
     {
       "id": "T-63",

@@ -1,0 +1,143 @@
+% 未公開初稿．T. Jech, Set Theory, 第3千年紀版（2002，2006訂正刷），第7章 p.81 の表現定理部分を照合．位相と双対性は独自に論証．
+\section{Stoneの表現定理と双対性}
+
+% genron:begin K-002793
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002784
+% genron:use K-000293
+% genron:use K-000372
+% genron:use K-000208
+\begin{definition}[Stone空間と超フィルター空間]
+コンパクトHausdorff空間で開閉集合からなる開基を持つものを Stone 空間という．Boolean代数 $B$ の超フィルター全体を $S(B)$ とし，$\widehat a=\{F\in S(B):a\in F\}$ と書く．
+\end{definition}
+% genron:end K-002793
+
+% genron:begin K-002794
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002793
+% genron:use K-002784
+% genron:use K-000210
+% genron:use K-000293
+\begin{prop}[超フィルター空間の位相]
+$\widehat 0=\varnothing,\ \widehat 1=S(B),\ \widehat{a\wedge b}=\widehat a\cap\widehat b,\ \widehat{a\vee b}=\widehat a\cup\widehat b,\ \widehat{a^c}=S(B)\setminus\widehat a$ が成り立つ．$\{\widehat a:a\in B\}$ は開基をなし，各 $\widehat a$ は開閉集合である．この位相で $S(B)$ は Hausdorff である．
+\end{prop}
+\begin{proof}
+五つの等式は超フィルターに対応する二元準同型の演算保存性から従う．全体集合を含み有限交叉に閉じるので開基となり，補集合も開基に属する．相異なる $F,G$ について，必要なら交換して $a\in F\setminus G$ を取ると $a^c\in G$ であり，$\widehat a$ と $\widehat{a^c}$ は交わらない開近傍である．
+\end{proof}
+% genron:end K-002794
+
+% genron:begin K-002795
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002794
+% genron:use K-002782
+% genron:use K-002785
+% genron:use K-000372
+\begin{prop}[超フィルター空間のコンパクト性]
+選択公理の下で $S(B)$ はコンパクトである．従って Stone 空間をなす．
+\end{prop}
+\begin{proof}
+開基による被覆 $(\widehat{a_j})_{j\in J}$ が有限部分被覆を持たないと仮定する．有限集合 $E\subseteq J$ ごとに $\bigcap_{j\in E}\widehat{a_j^c}\ne\varnothing$ だから $\bigwedge_{j\in E}a_j^c\ne0$ である．よって $\{a_j^c:j\in J\}$ は真のフィルターを生成し，超フィルター $F$ へ延長できる．この $F$ はどの $\widehat{a_j}$ にも属さず矛盾する．任意の開被覆はそれらの元に含まれる基底開集合全体によって細分でき，その有限部分被覆から元の被覆の有限部分被覆が得られる．
+\end{proof}
+% genron:end K-002795
+
+% genron:begin K-002796
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000148
+% genron:use K-000089
+% genron:use K-002780
+\begin{definition}[開閉集合のBoolean代数]
+位相空間 $X$ の開閉集合全体 $\operatorname{Clop}(X)$ は合併，共通部分，補集合，$\varnothing,X$ に関して Boolean代数をなす．
+\end{definition}
+% genron:end K-002796
+
+% genron:begin K-002797
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002794
+% genron:use K-002795
+% genron:use K-002796
+% genron:use K-002786
+% genron:use K-000375
+\begin{prop}[Stoneの表現定理]
+選択公理の下で $a\mapsto\widehat a$ は $B$ から $\operatorname{Clop}(S(B))$ への Boolean同型である．
+\end{prop}
+\begin{proof}
+演算保存性は基底開集合の等式，単射性は二元準同型による分離から従う．開閉集合 $C$ は閉部分空間としてコンパクトであり，$C$ に含まれる基底開集合で覆われる．有限部分被覆により $C=\bigcup_{i=1}^m\widehat{a_i}=\widehat{\bigvee_{i=1}^m a_i}$ と書ける．$C=\varnothing$ のときは空の結びを用いる．
+\end{proof}
+% genron:end K-002797
+
+% genron:begin K-002798
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002793
+% genron:use K-002794
+% genron:use K-002796
+% genron:use K-002784
+% genron:use K-000373
+% genron:use K-000217
+\begin{prop}[Stone空間の点の復元]
+Stone空間 $X$ に対し $x\mapsto F_x=\{C\in\operatorname{Clop}(X):x\in C\}$ は $X$ から $S(\operatorname{Clop}(X))$ への同相写像である．
+\end{prop}
+\begin{proof}
+点における所属判定は二元準同型なので $F_x$ は超フィルターである．Hausdorff性と開閉集合の開基から相異なる点は開閉集合で分離でき，単射性を得る．任意の超フィルター $F$ は有限交叉性を持つ閉集合族であるからコンパクト性により全共通部分に点 $x$ が存在する．$F\subseteq F_x$ と極大性より $F=F_x$．基底開集合 $\widehat C$ の逆像は $C$ であり，全単射の下では $C$ の像も $\widehat C$ となるから同相である．
+\end{proof}
+% genron:end K-002798
+
+% genron:begin K-002799
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002797
+% genron:use K-002798
+% genron:use K-002780
+% genron:use K-002784
+% genron:use K-000245
+% genron:use K-000246
+% genron:use K-000401
+% genron:use K-000217
+\begin{prop}[Stone双対性]
+Boolean代数の圏と Stone空間の圏は選択公理の下で反変同値である．Boolean準同型 $h:B\to D$ は $S(h):S(D)\to S(B),\ F\mapsto h^{-1}(F)$ を，連続写像 $f:X\to Y$ は $\operatorname{Clop}(f):\operatorname{Clop}(Y)\to\operatorname{Clop}(X),\ C\mapsto f^{-1}(C)$ を誘導する．
+\end{prop}
+\begin{proof}
+超フィルターの逆像は二元準同型の合成に対応するので超フィルターである．$S(h)^{-1}(\widehat a)=\widehat{h(a)}$ より連続性が従う．連続写像の逆像は開閉集合を開閉集合へ移し，Boolean演算を保存する．逆像の合成法則より両者は反変函手である．表現同型 $a\mapsto\widehat a$ は先の逆像公式から自然であり，点の復元同相も $S(\operatorname{Clop}(f))(F_x)=F_{f(x)}$ から自然である．従って両合成は各恒等函手と自然同型である．
+\end{proof}
+% genron:end K-002799
+
