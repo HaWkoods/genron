@@ -96470,6 +96470,518 @@
       "status": "draft",
       "source": "volumes/N-584/web.tex",
       "review": "2026-12-02 初稿．公開論文の関連結果を参照し独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003160",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "有界函数の格子代数とDaniell汎函数",
+      "statement": "空でない集合 $X$ 上の有界実函数の線形部分空間 $L$ が定数函数 $1$ を含み，積及び各点での最大・最小について閉じているとする．このような $L$ を単位的函数格子代数と呼ぶ．線形汎函数 $I:L\\to\\mathbb R$ が正（$f\\ge0$ なら $I(f)\\ge0$）で，$f_n\\in L$ が各点で $f_n\\downarrow0$ なら $I(f_n)\\downarrow0$ を満たすとき，$I$ をDaniell汎函数と呼ぶ．",
+      "assumptions": [],
+      "position": [
+        583,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000956",
+        "K-000068"
+      ],
+      "status": "draft",
+      "source": "volumes/N-583/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003161",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Daniell上積分による外測度",
+      "statement": "上の $(L,I)$ に対し，非負の任意の函数 $u:X\\to[0,+\\infty]$ について\n\\[\np(u)=\\inf\\left\\{\\sum_{j=1}^\\infty I(g_j):g_j\\in L,\\ g_j\\ge0,\\ u\\le\\sum_{j=1}^\\infty g_j\\right\\}\n\\]\nと定める．空な候補集合の下限を $+\\infty$ とする．$p$ は単調，非負斉次（正の有限スカラーについて），可算劣加法的であり，$f\\in L$，$f\\ge0$ なら $p(f)=I(f)$ である．従って $\\mu^*(A)=p(1_A)$ は有限外測度で，$\\mu^*(X)=I(1)$ である．",
+      "assumptions": [],
+      "position": [
+        583,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003160",
+        "K-000775",
+        "K-000776",
+        "K-000747",
+        "K-000060"
+      ],
+      "status": "draft",
+      "source": "volumes/N-583/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003162",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "函数値によって分離される集合の外測度",
+      "statement": "$f\\in L$ とし，$A\\subset\\{f\\le a\\}$，$B\\subset\\{f\\ge b\\}$，$a<b$ とする．このとき $\\mu^*(A\\cup B)=\\mu^*(A)+\\mu^*(B)$ である．",
+      "assumptions": [],
+      "position": [
+        583,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003161"
+      ],
+      "status": "draft",
+      "source": "volumes/N-583/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003163",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "函数値の上位集合のCarathéodory可測性",
+      "statement": "任意の $f\\in L$ と $t\\in\\mathbb R$ に対し $\\{f>t\\}$ は $\\mu^*$ に関して可測である．従って $\\sigma(L)$（全ての $f\\in L$ を可測にする最小の $\\sigma$-加法族）は $\\mu^*$ の可測集合族に含まれる．",
+      "assumptions": [],
+      "position": [
+        583,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003162",
+        "K-000777",
+        "K-000779",
+        "K-000757"
+      ],
+      "status": "draft",
+      "source": "volumes/N-583/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003164",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限Daniell–Stone表現定理",
+      "statement": "単位的有界函数格子代数 $L$ 上のDaniell汎函数 $I$ に対し，$\\sigma(L)$ 上に有限測度 $\\mu$ が一意に存在して\n\\[\nI(f)=\\int_X f\\,d\\mu\\quad(f\\in L),\\qquad \\mu(X)=I(1)\n\\]\nを満たす．",
+      "assumptions": [],
+      "position": [
+        583,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003161",
+        "K-003163",
+        "K-000779",
+        "K-000784",
+        "K-000821",
+        "K-000828"
+      ],
+      "status": "draft",
+      "source": "volumes/N-583/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003165",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "連続函数の積分からLebesgue測度の再構築",
+      "statement": "$X=[a,b]$，$L=C([a,b],\\mathbb R)$ とし $I(f)$ をRiemann積分とする．$I$ はDaniell汎函数であり，前命題で得られるBorel測度は区間上のLebesgue測度のBorel部分と一致する．",
+      "assumptions": [],
+      "position": [
+        583,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003164",
+        "K-000968",
+        "K-000969",
+        "K-000888",
+        "K-000892",
+        "K-001019",
+        "K-000781"
+      ],
+      "status": "draft",
+      "source": "volumes/N-583/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003166",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "積のDaniell汎函数と反復積分（有限測度の場合）",
+      "statement": "二つの単位的有界函数格子代数 $(L_X,I_X)$，$(L_Y,I_Y)$ から得た有限測度を $\\mu,\\nu$ とする．$L$ を $X\\times Y$ 上で座標函数 $f(x)$，$g(y)$ ($f\\in L_X,g\\in L_Y$) を含む最小の単位的有界函数格子代数とする．$J(h)=\\int h\\,d(\\mu\\times\\nu)$ はDaniell汎函数であり，$\\sigma(L)=\\sigma(L_X)\\otimes\\sigma(L_Y)$，その表現測度は $\\mu\\times\\nu$ である．$J(f(x)g(y))=I_X(f)I_Y(g)$．$J$ の表現測度による任意の可積分函数について二つの反復積分はほとんど至る所定義され，積分値は一致する．",
+      "assumptions": [],
+      "position": [
+        583,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003164",
+        "K-000758",
+        "K-000862",
+        "K-000865",
+        "K-000858",
+        "K-000901"
+      ],
+      "status": "draft",
+      "source": "volumes/N-583/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003167",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "ゲージとタグ付き分割",
+      "statement": "$a<b$ とする．$\\delta:[a,b]\\to(0,+\\infty)$ をゲージと呼ぶ．閉区間 $I_j=[x_{j-1},x_j]$ ($a=x_0<\\cdots<x_m=b$) とタグ $t_j\\in[a,b]$ の組を自由タグ付き分割と呼ぶ．$t_j\\in I_j$ を全ての $j$ に要求したものを内部タグ付き分割と呼ぶ．\n\\[\nI_j\\subset(t_j-\\delta(t_j),t_j+\\delta(t_j))\n\\]\nを全ての $j$ について満たすとき $\\delta$-細分であるという．$S(f,P)=\\sum_j f(t_j)|I_j|$ を対応する和とする．",
+      "assumptions": [],
+      "position": [
+        579,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000966"
+      ],
+      "status": "draft",
+      "source": "volumes/N-579/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003168",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cousinの補題",
+      "statement": "任意のゲージ $\\delta$ に対し $\\delta$-細分である内部タグ付き分割が存在する．任意の正の長さの閉部分区間についても，$\\delta$ の制限に対して同じことが成り立つ．",
+      "assumptions": [],
+      "position": [
+        579,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003167",
+        "K-000705",
+        "K-000707"
+      ],
+      "status": "draft",
+      "source": "volumes/N-579/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003169",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Henstock–Kurzweil積分とMcShane積分",
+      "statement": "実数値函数 $f:[a,b]\\to\\mathbb R$ について，ある $A\\in\\mathbb R$ が存在し，任意の $\\varepsilon>0$ に対してゲージ $\\delta$ を選べば全ての $\\delta$-細分である内部タグ付き分割 $P$ について $|S(f,P)-A|<\\varepsilon$ となるとき，$f$ はHenstock--Kurzweil（HK）可積分であるという．内部タグ付き分割を自由タグ付き分割に置き換えた条件をMcShane可積分性という．$A$ をそれぞれの積分値とする．",
+      "assumptions": [],
+      "position": [
+        579,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003167",
+        "K-003168"
+      ],
+      "status": "draft",
+      "source": "volumes/N-579/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003170",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "ゲージ積分の一意性・線形性とCauchy判定",
+      "statement": "HK積分及びMcShane積分の値は一意であり，各可積分函数の空間上で線形である．各積分について，任意の $\\varepsilon>0$ に対しゲージ $\\delta$ が存在して同じ型の任意の二つの $\\delta$-細分 $P,Q$ に対し $|S(f,P)-S(f,Q)|<\\varepsilon$ となることは可積分性と同値である．McShane可積分ならHK可積分で積分値は一致する．",
+      "assumptions": [],
+      "position": [
+        579,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003168",
+        "K-003169",
+        "K-000705",
+        "K-000770"
+      ],
+      "status": "draft",
+      "source": "volumes/N-579/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003171",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Riemann積分との一致",
+      "statement": "Riemann可積分な実函数はMcShane可積分であり，従ってHK可積分である．三つの積分値は一致する．",
+      "assumptions": [],
+      "position": [
+        579,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003169",
+        "K-003170",
+        "K-000966",
+        "K-000967"
+      ],
+      "status": "draft",
+      "source": "volumes/N-579/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003172",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "任意の導函数に対するNewton–Leibniz公式",
+      "statement": "$F:[a,b]\\to\\mathbb R$ が内部で微分可能，両端で片側微分可能であるとする．$F'$ はHK可積分であり\n\\[\n\\int_a^b F'(t)\\,dt=F(b)-F(a)\n\\]\nが成り立つ．導函数の連続性及びLebesgue可積分性は仮定しない．",
+      "assumptions": [],
+      "position": [
+        579,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003169",
+        "K-001004"
+      ],
+      "status": "draft",
+      "source": "volumes/N-579/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003173",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "非負Lebesgue可積分函数のゲージ和の上界",
+      "statement": "$h:[a,b]\\to[0,+\\infty)$ がLebesgue可積分であるとする．任意の $\\varepsilon>0$ に対しゲージ $\\delta$ が存在して，全ての自由タグ付き $\\delta$-細分 $P$ について\n\\[\nS(h,P)\\le\\int_a^b h\\,dt+\\varepsilon\n\\]\nが成り立つ．",
+      "assumptions": [],
+      "position": [
+        579,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003167",
+        "K-000776",
+        "K-000781",
+        "K-000784",
+        "K-001020"
+      ],
+      "status": "draft",
+      "source": "volumes/N-579/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003174",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Lebesgue可積分性からMcShane可積分性",
+      "statement": "有限値のLebesgue可積分実函数はMcShane可積分であり，積分値はLebesgue積分に等しい．",
+      "assumptions": [],
+      "position": [
+        579,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003170",
+        "K-003173",
+        "K-000760",
+        "K-000761",
+        "K-000784",
+        "K-000828"
+      ],
+      "status": "draft",
+      "source": "volumes/N-579/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003175",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "McShane可積分函数のLebesgue可積分性",
+      "statement": "有限値実函数 $f:[a,b]\\to\\mathbb R$ がMcShane可積分であるなら，Lebesgue可積分であり，積分値は一致する．",
+      "assumptions": [],
+      "position": [
+        579,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003169",
+        "K-003170",
+        "K-000784",
+        "K-000787",
+        "K-000828",
+        "K-000754",
+        "K-001020",
+        "K-000749"
+      ],
+      "status": "draft",
+      "source": "volumes/N-579/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
+    },
+    {
+      "id": "K-003176",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "HK積分がLebesgue積分より真に広いこと",
+      "statement": "$F(0)=0$，$F(x)=x^2\\sin(1/x^2)$ ($0<x\\le1$) と置く．$F'$ は $[0,1]$ 上でHK可積分であるがLebesgue可積分でない．従ってMcShane可積分でもない．",
+      "assumptions": [],
+      "position": [
+        579,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003172",
+        "K-003175",
+        "K-001007",
+        "K-000784"
+      ],
+      "status": "draft",
+      "source": "volumes/N-579/web.tex",
+      "review": "2026-12-02 初稿．文献の書誌・主要結果を確認し，限定した範囲で独自に論証を構成．独立査読未了．"
     }
   ],
   "notes": [
@@ -107130,7 +107642,7 @@
       "number": 579,
       "title": "ゲージ積分による積分論の再構築",
       "area": "統合理論",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         149,
         150,
@@ -107138,7 +107650,12 @@
         164,
         166,
         167,
-        168
+        168,
+        1,
+        81,
+        85,
+        162,
+        165
       ],
       "goals": [
         "タグ付き分割とゲージ",
@@ -107150,7 +107667,7 @@
       "treatise": "T-63",
       "display_index": 11,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification"
     },
     {
@@ -107237,7 +107754,7 @@
       "number": 583,
       "title": "Daniell積分による積分論の再構築",
       "area": "統合理論",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         29,
         161,
@@ -107245,7 +107762,18 @@
         167,
         168,
         170,
-        177
+        177,
+        1,
+        146,
+        4,
+        162,
+        3,
+        165,
+        163,
+        149,
+        145,
+        164,
+        169
       ],
       "goals": [
         "函数格子と正線形汎函数",
@@ -107256,7 +107784,7 @@
       "treatise": "T-63",
       "display_index": 15,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification"
     },
     {

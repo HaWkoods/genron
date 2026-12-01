@@ -1,0 +1,242 @@
+% 研究論文に基づく統合理論初稿．未公開．独立査読未了．
+\section{ゲージ積分による積分論の再構築}
+Riemann積分では分割の細かさを一つの正数で制御する．ゲージ積分では各点に応じた正数を許し，更にタグを小区間の内点に制限するか否かによって異なる積分論が得られる．本稿では有限閉区間上の実数値函数に限定して両者の違いを明らかにする．
+
+% genron:begin K-003167
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000966
+\begin{defn}[ゲージとタグ付き分割]
+$a<b$ とする．$\delta:[a,b]\to(0,+\infty)$ をゲージと呼ぶ．閉区間 $I_j=[x_{j-1},x_j]$ ($a=x_0<\cdots<x_m=b$) とタグ $t_j\in[a,b]$ の組を自由タグ付き分割と呼ぶ．$t_j\in I_j$ を全ての $j$ に要求したものを内部タグ付き分割と呼ぶ．
+\[
+I_j\subset(t_j-\delta(t_j),t_j+\delta(t_j))
+\]
+を全ての $j$ について満たすとき $\delta$-細分であるという．$S(f,P)=\sum_j f(t_j)|I_j|$ を対応する和とする．
+\end{defn}
+% genron:end K-003167
+
+% genron:begin K-003168
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003167
+% genron:use K-000705
+% genron:use K-000707
+\begin{prop}[Cousinの補題]
+任意のゲージ $\delta$ に対し $\delta$-細分である内部タグ付き分割が存在する．任意の正の長さの閉部分区間についても，$\delta$ の制限に対して同じことが成り立つ．
+\end{prop}
+\begin{proof}
+分割が存在しない閉区間があると仮定する．これを二等分したとき，両側とも細分を持てば連結して元の区間の細分を得るので，少なくとも一方は細分を持たない．これを繰り返して長さが零に収束する入れ子の閉区間を作る．実数の完備性により共通点 $t$ が存在する．十分後の区間は $(t-\delta(t),t+\delta(t))$ に含まれ，タグを $t$ とする一つの区間だけの分割が細分となる．矛盾である．
+\end{proof}
+% genron:end K-003168
+
+% genron:begin K-003169
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003167
+% genron:use K-003168
+\begin{defn}[Henstock–Kurzweil積分とMcShane積分]
+実数値函数 $f:[a,b]\to\mathbb R$ について，ある $A\in\mathbb R$ が存在し，任意の $\varepsilon>0$ に対してゲージ $\delta$ を選べば全ての $\delta$-細分である内部タグ付き分割 $P$ について $|S(f,P)-A|<\varepsilon$ となるとき，$f$ はHenstock--Kurzweil（HK）可積分であるという．内部タグ付き分割を自由タグ付き分割に置き換えた条件をMcShane可積分性という．$A$ をそれぞれの積分値とする．
+\end{defn}
+% genron:end K-003169
+
+% genron:begin K-003170
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003168
+% genron:use K-003169
+% genron:use K-000705
+% genron:use K-000770
+\begin{prop}[ゲージ積分の一意性・線形性とCauchy判定]
+HK積分及びMcShane積分の値は一意であり，各可積分函数の空間上で線形である．各積分について，任意の $\varepsilon>0$ に対しゲージ $\delta$ が存在して同じ型の任意の二つの $\delta$-細分 $P,Q$ に対し $|S(f,P)-S(f,Q)|<\varepsilon$ となることは可積分性と同値である．McShane可積分ならHK可積分で積分値は一致する．
+\end{prop}
+\begin{proof}
+二つのゲージの各点での最小値を取りCousinの補題を適用することで，両方に対する細分を得る．この操作と和の線形性，三角不等式から一意性・線形性・必要性が従う．逆に誤差 $2^{-n}$ に対応するゲージを取り，最初の $n$ 個の最小値を $\delta_n$ とする．各 $\delta_n$-細分 $P_n$ を選べば $m\ge n$ について二つの和の差は $2^{-n}$ 未満である．実数の完備性により和はある $A$ に収束する．任意の $\delta_n$-細分 $P$ と $P_m$ ($m\ge n$) を比較し極限を取ると $|S(f,P)-A|\le2^{-n}$ となる．最後の主張は内部タグ付き分割が自由タグ付き分割の特殊な場合であることによる．
+\end{proof}
+% genron:end K-003170
+
+% genron:begin K-003171
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003169
+% genron:use K-003170
+% genron:use K-000966
+% genron:use K-000967
+\begin{prop}[Riemann積分との一致]
+Riemann可積分な実函数はMcShane可積分であり，従ってHK可積分である．三つの積分値は一致する．
+\end{prop}
+\begin{proof}
+$|f|\le M$ とし，Darboux上下和の差が $\varepsilon$ 未満となる固定分割を取る．定数ゲージ $\delta(t)=\eta$ を考える．自由タグ付き分割の各区間は長さ $2\eta$ 未満であり，タグと区間の点の距離は $\eta$ 未満である．固定分割の内部分点から距離 $\eta$ 以内にタグを持つ区間は全てその分点から距離 $2\eta$ 以内に含まれる．それらの区間の長さの総和は固定分点数の $4\eta$ 倍以下である．他の区間はタグとともに固定分割の同一小区間に属する．従って和とRiemann積分値との差は，上下和の差に $2M$ と例外区間の長さの総和の積を加えたもの以下である．$\eta$ を十分小さく取れば任意の精度が得られる．
+\end{proof}
+% genron:end K-003171
+
+% genron:begin K-003172
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003169
+% genron:use K-001004
+\begin{prop}[任意の導函数に対するNewton–Leibniz公式]
+$F:[a,b]\to\mathbb R$ が内部で微分可能，両端で片側微分可能であるとする．$F'$ はHK可積分であり
+\[
+\int_a^b F'(t)\,dt=F(b)-F(a)
+\]
+が成り立つ．導函数の連続性及びLebesgue可積分性は仮定しない．
+\end{prop}
+\begin{proof}
+$\varepsilon>0$ とする．各 $t$ について微分可能性から，$|x-t|<\delta(t)$ かつ $x\in[a,b]$ なら
+\[
+|F(x)-F(t)-F'(t)(x-t)|\le\frac{\varepsilon}{b-a}|x-t|
+\]
+となるようにゲージを取れる．内部タグ付き細分の各区間 $[u,v]$ について $t\in[u,v]$ なので両端にこの評価を適用し加えると
+\[
+|F(v)-F(u)-F'(t)(v-u)|\le\frac{\varepsilon}{b-a}(v-u).
+\]
+全区間で足し合わせると $F$ の増分は望遠和となり，誤差は $\varepsilon$ 以下である．タグが区間外にある場合には $|v-t|+|u-t|=v-u$ が成立しないので，同じ証明でMcShane可積分性は得られない．
+\end{proof}
+% genron:end K-003172
+
+% genron:begin K-003173
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003167
+% genron:use K-000776
+% genron:use K-000781
+% genron:use K-000784
+% genron:use K-001020
+\begin{prop}[非負Lebesgue可積分函数のゲージ和の上界]
+$h:[a,b]\to[0,+\infty)$ がLebesgue可積分であるとする．任意の $\varepsilon>0$ に対しゲージ $\delta$ が存在して，全ての自由タグ付き $\delta$-細分 $P$ について
+\[
+S(h,P)\le\int_a^b h\,dt+\varepsilon
+\]
+が成り立つ．
+\end{prop}
+\begin{proof}
+$\eta>0$ を取り $A_k=\{k\eta\le h<(k+1)\eta\}$ ($k=0,1,\ldots$) と置く．各 $A_k$ を含む開集合 $O_k$ を区間に相対的に取り，$\sum_k (k+1)\eta(m(O_k)-m(A_k))<\varepsilon/2$ とできる．これはLebesgue外測度の区間被覆の定義から，各集合を開区間の和集合で任意の正の誤差以内で被覆できるためである．$t\in A_k$ なら $\delta(t)$ をその近傍が $O_k$ に含まれるよう取る．タグが $A_k$ にある細分区間の内部は互いに素で，その長さの総和は $m(O_k)$ 以下である．従って
+\[
+S(h,P)\le\sum_k(k+1)\eta m(O_k)
+\le\int h+\eta(b-a)+\varepsilon/2.
+\]
+$\eta(b-a)<\varepsilon/2$ として結論を得る．
+\end{proof}
+% genron:end K-003173
+
+% genron:begin K-003174
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003170
+% genron:use K-003173
+% genron:use K-000760
+% genron:use K-000761
+% genron:use K-000784
+% genron:use K-000828
+\begin{prop}[Lebesgue可積分性からMcShane可積分性]
+有限値のLebesgue可積分実函数はMcShane可積分であり，積分値はLebesgue積分に等しい．
+\end{prop}
+\begin{proof}
+可測集合 $A$ の指示函数について前命題を $1_A$ と $1_{[a,b]\setminus A}$ に適用しゲージの最小値を取れば，二つの和の和が $b-a$ であることから上界と下界の両方を得る．従って指示函数はMcShane可積分で，値は $m(A)$ である．線形性から有限値単函数も同様である．
+
+一般の $f$ に対し有限値単函数 $s$ を $\int|f-s|<\varepsilon$ となるように取る．これは正負部分の単函数近似と積分の単調収束による．$s$ のMcShane和の誤差を $\varepsilon$ 以下にするゲージと，$|f-s|$ の和を $2\varepsilon$ 以下にする前命題のゲージを共通に細分すれば，
+\[
+|S(f,P)-\int f|\le S(|f-s|,P)+|S(s,P)-\int s|+\int|s-f|<4\varepsilon.
+\]
+よって結論を得る．
+\end{proof}
+% genron:end K-003174
+
+% genron:begin K-003175
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003169
+% genron:use K-003170
+% genron:use K-000784
+% genron:use K-000787
+% genron:use K-000828
+% genron:use K-000754
+% genron:use K-001020
+% genron:use K-000749
+\begin{prop}[McShane可積分函数のLebesgue可積分性]
+有限値実函数 $f:[a,b]\to\mathbb R$ がMcShane可積分であるなら，Lebesgue可積分であり，積分値は一致する．
+\end{prop}
+\begin{proof}
+McShane積分値を $A$ とし，誤差 $\varepsilon_n=2^{-2n}$ に対するゲージの有限個の最小値を $\delta_n$ とする．各 $\delta_n$-細分を一つ取り，その区間の内部でタグの函数値に等しい階段函数 $s_n$ を作る（分点上の値は任意とする）．$m\ge n$ とすると二つの分割の共通細分の各区間には $s_n,s_m$ のどちらの値に対応するタグも使用できる．ここでタグが区間の外にあってもよいことが本質である．各区間で大きい値，小さい値をそれぞれ選べば，いずれの和も $A$ から $\varepsilon_n$ 未満の距離にあるので
+\[
+\int|s_m-s_n|\le2\varepsilon_n.
+\]
+特に $\sum_n\int|s_{n+1}-s_n|<+\infty$．単調収束定理から差の絶対値の級数はほとんど至る所有限であり，$s_n$ はほとんど至る所ある可積分函数 $s$ に収束する．また $\int|s-s_n|\le\sum_{k\ge n}2\varepsilon_k$．
+
+$f=s$ がほとんど至る所成立することを示す．$n$ を固定し，分点を除いた集合 $E_n=\{x:|f(x)-s_n(x)|>2^{-n}\}$ を考える．各 $x\in E_n$ を中心とする十分小さい正長の閉区間 $I$ を，$s_n$ が一定である区間の内部かつ $(x-\delta_n(x),x+\delta_n(x))$ に含まれるよう取る．任意の有限個の内部が互いに素なこのような区間を $I_i$ とする．元の細分を更に細分し $I_i$ 上で元のタグ又は中心のタグを選ぶ．大小の値を選んだ二つの自由タグ付き細分は $\delta_n$-細分であり，その和の差は $2\varepsilon_n$ 以下である．従って $2^{-n}\sum_i |I_i|\le2\varepsilon_n$．
+
+これらの区間の内部全体の和集合を $U_n$ とする．有限個の区間から長い順に，既に選んだ区間の内部と交わらないものを選ぶと，選ばれなかった区間はそれと交わる同じ長さ以上の選択区間の三倍拡大に含まれる．従って任意の有限和集合の長さは $3\cdot2^{n+1}\varepsilon_n$ 以下である．開集合 $U_n$ はこの開区間族の可算部分族で覆える（実直線の可算基底による）ので，同じ上界が $m(U_n)$ に成り立つ．$E_n\subset U_n$ であるから $E_n$ の外測度もこの上界以下である．$\sum_n m(U_n)<+\infty$ なので $\limsup_n U_n$ は零集合である．全ての分点の可算和も零集合である．その外では十分大きい $n$ について $|f-s_n|\le2^{-n}$．よって $f=s$ ほとんど至る所となる．Lebesgue測度の完備性により $f$ は可測で可積分である．$\int s_n=S(f,P_n)\to A$ と $L^1$ 収束から $\int f=A$．
+\end{proof}
+% genron:end K-003175
+
+% genron:begin K-003176
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003172
+% genron:use K-003175
+% genron:use K-001007
+% genron:use K-000784
+\begin{prop}[HK積分がLebesgue積分より真に広いこと]
+$F(0)=0$，$F(x)=x^2\sin(1/x^2)$ ($0<x\le1$) と置く．$F'$ は $[0,1]$ 上でHK可積分であるがLebesgue可積分でない．従ってMcShane可積分でもない．
+\end{prop}
+\begin{proof}
+$F'(0)=0$，$x>0$ で $F'(x)=2x\sin(1/x^2)-2x^{-1}\cos(1/x^2)$ である．\GenronRef{K-003172} によりHK積分値は $\sin1$．第一項は絶対可積分であるが，第二項について変数 $u=1/x^2$ を用いると
+\[
+\int_0^1 2x^{-1}|\cos(1/x^2)|\,dx
+=\int_1^\infty\frac{|\cos u|}{u}\,du=+\infty.
+\]
+最後の発散は各十分大きな整数 $k$ に対し $[2\pi k,2\pi k+\pi/3]$ 上で $|\cos u|\ge1/2$ となり，各区間の積分が定数倍の $1/k$ 以上となることから従う．従って $F'$ は絶対可積分でない．\GenronRef{K-003175} によりMcShane可積分でない．
+\end{proof}
+% genron:end K-003176
+
+参考文献．E. J. McShane, A Unified Theory of Integration, American Mathematical Monthly 80 (1973), 349--359, DOI: 10.1080/00029890.1973.11993291．R. A. Gordon, The Integrals of Lebesgue, Denjoy, Perron, and Henstock (1994)．本稿は有限閉区間・有限実数値に限定した独自の証明である．特にMcShane積分の逆方向では自由タグによる比較から可測性を導出した．無限区間，ベクトル値函数，HK積分の一般収束定理は別の課題とする．
