@@ -93709,6 +93709,309 @@
       "status": "draft",
       "source": "volumes/N-379/web.tex",
       "review": "2026-12-01 未公開初稿．所蔵文献§2.1の定義及び順序付け定理を照合し，直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003069",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "超積の台集合",
+      "statement": "空でない集合 $I$ 上の超フィルター $\\mathcal U$ と，同じ一階言語 $\\mathcal L$ の空でない構造 $(M_i)_{i\\in I}$ をとる．直積 $\\prod_{i\\in I}M_i$ 上の関係\n\\[\nx\\sim y\\quad\\Longleftrightarrow\\quad\\{i\\in I\\mid x_i=y_i\\}\\in\\mathcal U\n\\]\nによる商集合を超積の台集合といい，$\\prod_{\\mathcal U}M_i$ と記す．",
+      "assumptions": [],
+      "position": [
+        382,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000269",
+        "K-000053",
+        "K-000060",
+        "K-001256"
+      ],
+      "status": "draft",
+      "source": "volumes/N-382/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.5の超積・超冪の箇所と照合し直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003070",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "超積の構造",
+      "statement": "超積の台集合には次の規則で一階構造が定まる．定数記号 $c$ は $[(c^{M_i})_i]$，函数記号 $f$ は\n$f([x^1],\\ldots,[x^k])=[(f^{M_i}(x_i^1,\\ldots,x_i^k))_i]$\nで解釈し，関係記号 $R$ は\n\\[\nR([x^1],\\ldots,[x^k])\\iff\\{i\\mid M_i\\models R(x_i^1,\\ldots,x_i^k)\\}\\in\\mathcal U\n\\]\nで解釈する．",
+      "assumptions": [],
+      "position": [
+        382,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003069",
+        "K-000269",
+        "K-001256",
+        "K-001258"
+      ],
+      "status": "draft",
+      "source": "volumes/N-382/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.5の超積・超冪の箇所と照合し直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003071",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Łośの定理",
+      "statement": "任意の一階論理式 $\\varphi(v_1,\\ldots,v_k)$ と超積 $M=\\prod_{\\mathcal U}M_i$ の元 $[x^1],\\ldots,[x^k]$ について\n\\[\nM\\models\\varphi([x^1],\\ldots,[x^k])\n\\iff\n\\{i\\mid M_i\\models\\varphi(x_i^1,\\ldots,x_i^k)\\}\\in\\mathcal U .\n\\]",
+      "assumptions": [],
+      "position": [
+        382,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003070",
+        "K-000269",
+        "K-000060",
+        "K-001086",
+        "K-001258"
+      ],
+      "status": "draft",
+      "source": "volumes/N-382/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.5の超積・超冪の箇所と照合し直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003072",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "超冪と対角写像",
+      "statement": "全ての $M_i$ が同一の構造 $M$ であるとき，超積を超冪といい $M^I/\\mathcal U$ と記す．$a\\in M$ を定数族の同値類 $[(a)_{i\\in I}]$ に移す写像を対角写像という．",
+      "assumptions": [],
+      "position": [
+        382,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003069",
+        "K-003070"
+      ],
+      "status": "draft",
+      "source": "volumes/N-382/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.5の超積・超冪の箇所と照合し直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003073",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "移送原理",
+      "statement": "対角写像 $d:M\\to M^I/\\mathcal U$ は初等埋込みである．従って $M$ とその超冪は，パラメータを対角写像で対応させたすべての一階論理式について同じ真理値を持つ．",
+      "assumptions": [],
+      "position": [
+        382,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003071",
+        "K-003072",
+        "K-001528"
+      ],
+      "status": "draft",
+      "source": "volumes/N-382/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.5の超積・超冪の箇所と照合し直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003074",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "自然数上の非主超フィルター",
+      "statement": "$\\mathbb N$ 上には全ての余有限集合を含む超フィルター $\\mathcal U$ が存在し，そのような $\\mathcal U$ は有限集合を一つも含まない．",
+      "assumptions": [],
+      "position": [
+        382,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000233",
+        "K-000269",
+        "K-000270"
+      ],
+      "status": "draft",
+      "source": "volumes/N-382/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.5の超積・超冪の箇所と照合し直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003075",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "超実数体",
+      "statement": "$\\mathcal U$ を自然数上の非主超フィルターとし，$\\mathbb R$ を順序体の言語 $\\{0,1,+,-,\\cdot,<\\}$ の構造とみなす．超冪\n\\[\n{}^*\\mathbb R=\\mathbb R^{\\mathbb N}/\\mathcal U\n\\]\nを超実数体という．実数は対角写像によりその中に同一視する．",
+      "assumptions": [],
+      "position": [
+        382,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003072",
+        "K-003073",
+        "K-003074",
+        "K-000639"
+      ],
+      "status": "draft",
+      "source": "volumes/N-382/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.5の超積・超冪の箇所と照合し直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003076",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "超実数体の無限大元と無限小元",
+      "statement": "超実数体は順序体であり，$H=[(n)_{n\\in\\mathbb N}]$ は任意の実数 $r$ に対し $H>r$ を満たす．従って $\\varepsilon=H^{-1}$ は任意の正実数 $r$ に対し $0<\\varepsilon<r$ を満たす．特に超実数体は Archimedes 的でない．",
+      "assumptions": [],
+      "position": [
+        382,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003070",
+        "K-003073",
+        "K-003074",
+        "K-003075",
+        "K-000641",
+        "K-000706",
+        "K-000645"
+      ],
+      "status": "draft",
+      "source": "volumes/N-382/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.5の超積・超冪の箇所と照合し直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003077",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限超実数の標準部分",
+      "statement": "有限超実数の集合を $B=\\{x\\in{}^*\\mathbb R\\mid \\exists r\\in\\mathbb R_{>0},\\ |x|\\leq r\\}$，無限小の集合を $J=\\{x\\in{}^*\\mathbb R\\mid \\forall r\\in\\mathbb R_{>0},\\ |x|<r\\}$ とする．$B$ は部分環，$J$ はそのイデアルである．各 $x\\in B$ に対し $x-s\\in J$ となる実数 $s$ がただ一つ存在する．この $s=\\operatorname{st}(x)$ により $B/J\\simeq\\mathbb R$ となる．",
+      "assumptions": [],
+      "position": [
+        382,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003075",
+        "K-003076",
+        "K-000643",
+        "K-000644",
+        "K-000705",
+        "K-000330",
+        "K-000331"
+      ],
+      "status": "draft",
+      "source": "volumes/N-382/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.5の超積・超冪の箇所と照合し直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003078",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "収束数列と標準部分",
+      "statement": "実数列 $(a_n)$ が実数 $a$ に収束するならば，任意の自然数上の非主超フィルターに関する超実数 $[(a_n)]$ は有限であり $\\operatorname{st}([(a_n)])=a$ である．",
+      "assumptions": [],
+      "position": [
+        382,
+        1,
+        1,
+        10
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003071",
+        "K-003074",
+        "K-003077",
+        "K-000712"
+      ],
+      "status": "draft",
+      "source": "volumes/N-382/web.tex",
+      "review": "2026-12-01 未公開初稿．所蔵文献§2.5の超積・超冪の箇所と照合し直接依存を点検．独立査読・全原稿CLI検査未了．"
     }
   ],
   "notes": [
@@ -100240,7 +100543,7 @@
       "number": 382,
       "title": "超実数と超積",
       "area": "数体系",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         82,
         90,
