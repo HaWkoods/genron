@@ -514,6 +514,17 @@ try{
   assert.equal(await page.locator(".figure-item:visible").count(),1,"Gallery filter restored on return");
   await page.setViewportSize({width:1440,height:1000});
  }
+ // Theorem-like environments are structural markup, never visible source.
+ const rawTheoremEnvironment=/\\(?:begin|end)\{(?:ruledef|principle|axiom|ax|defn|definition|prop|proposition|thm|theorem|lemma|cor|corollary|construction|example|worked_example)\}/;
+ for(const e of planData.entries)assert.doesNotMatch(e.webProof?.content??"",rawTheoremEnvironment,"Unprocessed statement environment: "+e.id);
+ if(planData.notes.some(n=>n.number===378)){
+  await page.goto(origin+"?note=378&view=web");
+  const frame=page.locator("#K-002815.web-entry");
+  await frame.waitFor();
+  assert.doesNotMatch(await frame.innerText(),rawTheoremEnvironment);
+  assert.ok(await frame.locator(".math .katex").count()>=3,"Frame definition renders inline formulas");
+  assert.equal(await frame.locator('[title="未変換の原稿数式"]').count(),0);
+ }
  // Retired note aliases are distinct routing cases; retain all of them.
  for(const [old,a] of Object.entries(planData.aliases??{})){
   for(const suffix of ["","&page=1","&view=pdf&page=2"]){
