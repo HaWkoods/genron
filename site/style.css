@@ -161,3 +161,7 @@ dialog{border:1px solid #c6cdd0;border-radius:10px;padding:24px;width:min(820px,
 
 /* Exercises: canonical part/treatise hierarchy. */
 .exercise-part{margin:1.2rem 0;border-bottom:1px solid var(--line,#d5d9dd);padding:.4rem 0 .8rem;scroll-margin-top:1rem}.exercise-part>summary,.exercise-treatise>summary{cursor:pointer;list-style-position:inside;font-weight:600;overflow-wrap:anywhere}.exercise-part>summary:focus-visible,.exercise-treatise>summary:focus-visible{outline:2px solid #3076ac;outline-offset:3px}.exercise-treatise{margin:.85rem 0 .85rem 1rem}.exercise-treatise>summary{padding:.3rem 0}.exercise-content{min-width:0;padding:.1rem 0 .5rem}.theory-problem{scroll-margin-top:1rem}
+
+/* Exercise formulas retain their inline position, but their TeX boxes determine line height. */
+.theory-problem .math{vertical-align:baseline;overflow:visible;margin-block:.12em}
+.theory-problem .web-paragraph,.theory-problem .proof-body{line-height:1.85;overflow:visible}
