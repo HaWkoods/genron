@@ -86420,6 +86420,291 @@
       "status": "draft",
       "source": "volumes/N-378/web.tex",
       "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002823",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "コンパクト開位相",
+      "statement": "位相空間 $X,Y$ に対し，連続写像の集合 $C(X,Y)$ 上で，コンパクト部分集合 $K\\subseteq X$ と開集合 $U\\in\\mathcal O(Y)$ に対する $[K,U]=\\{f\\in C(X,Y):f(K)\\subseteq U\\}$ を部分基とする位相をコンパクト開位相という．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000047",
+        "K-000146",
+        "K-000213",
+        "K-000217",
+        "K-000374"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002824",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "点ごとの収束位相との比較",
+      "statement": "コンパクト開位相は各点 $x\\in X$ における評価写像 $e_x:C(X,Y)\\to Y$，$f\\mapsto f(x)$ を連続にする初期位相より細かい．特に $Y$ がHausdorff空間ならば $C(X,Y)$ もHausdorff空間である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-000253",
+        "K-000293",
+        "K-000381"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002825",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "離散空間上の函数空間",
+      "statement": "$X$ が離散空間ならば，コンパクト開位相を入れた $C(X,Y)$ は積空間 $Y^X$ に等しい．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-002824",
+        "K-000257",
+        "K-000374",
+        "K-000381",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002826",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "函数空間の前合成と後合成",
+      "statement": "連続写像 $u:X'\\to X$，$v:Y\\to Y'$ に対し，コンパクト開位相について $C(X,Y)\\to C(X',Y)$，$f\\mapsto f\\circ u$ と $C(X,Y)\\to C(X,Y')$，$f\\mapsto v\\circ f$ は連続である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-000376",
+        "K-000218",
+        "K-000213",
+        "K-000037"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002827",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "評価写像の連続性",
+      "statement": "$X$ が局所コンパクトHausdorff空間ならば，評価写像 $\\operatorname{ev}:C(X,Y)\\times X\\to Y$，$(f,x)\\mapsto f(x)$ は連続である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-000481",
+        "K-000257",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002828",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "連続写像の函数空間への対応",
+      "statement": "任意の位相空間 $Z,X,Y$ と連続写像 $F:Z\\times X\\to Y$ に対し，$\\widehat F:Z\\to C(X,Y)$，$\\widehat F(z)(x)=F(z,x)$ はコンパクト開位相について連続である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-000379",
+        "K-000257",
+        "K-000255",
+        "K-000218",
+        "K-000213"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002829",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト開位相の指数法則",
+      "statement": "$X$ が局所コンパクトHausdorff空間であれば，任意の位相空間 $Z,Y$ に対し $C(Z\\times X,Y)$ と $C(Z,C(X,Y))$ の間に $\\widehat F(z)(x)=F(z,x)$ により定まる自然な全単射が存在する．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002827",
+        "K-002828",
+        "K-000257",
+        "K-000218",
+        "K-000036",
+        "K-000039",
+        "K-000034"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002830",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "函数空間における合成の連続性",
+      "statement": "$Y$ が局所コンパクトHausdorff空間ならば，コンパクト開位相について合成写像 $C(Y,Z)\\times C(X,Y)\\to C(X,Z)$，$(g,f)\\mapsto g\\circ f$ は連続である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-000481",
+        "K-000376",
+        "K-000374",
+        "K-000257",
+        "K-000213"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002831",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "評価の連続性と局所コンパクト性",
+      "statement": "$X$ を $T_1$ 空間とし，$S=\\{0,1\\}$ に開集合系 $\\{\\varnothing,\\{1\\},S\\}$ を入れる．評価写像 $C(X,S)\\times X\\to S$ が連続ならば $X$ は局所コンパクトである．従ってHausdorff空間については，この評価写像の連続性と局所コンパクト性は同値である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-002827",
+        "K-000295",
+        "K-000257",
+        "K-000208",
+        "K-000374",
+        "K-000480",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
     }
   ],
   "notes": [
@@ -93736,7 +94021,7 @@
       "number": 420,
       "title": "函数空間とコンパクト開位相",
       "area": "位相",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         56,
         60,
