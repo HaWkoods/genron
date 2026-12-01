@@ -97932,6 +97932,161 @@
       "status": "draft",
       "source": "volumes/N-601/web.tex",
       "review": "2026-12-02 初稿．Alon (1999) 第8節の本文・頁画像と照合．独立査読未了．"
+    },
+    {
+      "id": "K-003210",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "複素スカラー値Banach極限",
+      "statement": "$m$ を正の実スカラー値Banach極限とする．複素有界列 $a$ に対し $m_{\\mathbb C}(a)=m(\\operatorname{Re}a)+i m(\\operatorname{Im}a)$ と置けば，$m_{\\mathbb C}$ は複素線形，シフト不変，定数保存であり，$\\|m_{\\mathbb C}\\|=1$ である．逆に複素線形なBanach極限 $l$ で $\\|l\\|=l(\\mathbf1)=1$ を満たすものは実数列に対し実数値かつ正であり，閉凸包条件を満たす．",
+      "assumptions": [],
+      "position": [
+        602,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003178",
+        "K-000716",
+        "K-000904"
+      ],
+      "status": "draft",
+      "source": "volumes/N-602/web.tex",
+      "review": "2026-12-02 原著公開HTMLの第1–3節を参照し，複素数体の場合の論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003211",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "複素空間の実化と反射性",
+      "statement": "$X$ を複素Banach空間とし，$X_{\\mathbb R}$ をスカラーを実数に制限したBanach空間とする．対応 $f\\mapsto\\operatorname{Re}f$ は $X^*$ から $(X_{\\mathbb R})^*$ への実線形等長全単射で，逆写像は $g\\mapsto (x\\mapsto g(x)-ig(ix))$ である．$X$ の弱収束と $X_{\\mathbb R}$ の弱収束は一致し，両者の反射性も同値である．",
+      "assumptions": [],
+      "position": [
+        602,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003177",
+        "K-000904",
+        "K-000984",
+        "K-001022"
+      ],
+      "status": "draft",
+      "source": "volumes/N-602/web.tex",
+      "review": "2026-12-02 原著公開HTMLの第1–3節を参照し，複素数体の場合の論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003212",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "複素ベクトル値Banach極限と弱部分列",
+      "statement": "複素Banach空間 $X$ 上で，複素線形かつ有界な写像 $M:\\ell^\\infty(X)\\to X$ が定数保存・シフト不変性を満たし，任意の入力列の閉複素線形包に値を取るとする．このとき任意の有界列は弱収束部分列を持ち，$X$ は反射的である．",
+      "assumptions": [],
+      "position": [
+        602,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003179",
+        "K-003180",
+        "K-003181",
+        "K-003183",
+        "K-003211",
+        "K-000984",
+        "K-000768"
+      ],
+      "status": "draft",
+      "source": "volumes/N-602/web.tex",
+      "review": "2026-12-02 原著公開HTMLの第1–3節を参照し，複素数体の場合の論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003213",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "複素Banach空間の反射性とBanach極限",
+      "statement": "複素Banach空間 $X$ について次は同値である．(i) $X$ は反射的である．(ii) 閉凸包条件を満たす複素線形な $X$ 値Banach極限が存在する．(iii) 閉複素線形包条件を満たす複素線形な $X$ 値Banach極限が存在する．",
+      "assumptions": [],
+      "position": [
+        602,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003210",
+        "K-003211",
+        "K-003212",
+        "K-000986"
+      ],
+      "status": "draft",
+      "source": "volumes/N-602/web.tex",
+      "review": "2026-12-02 原著公開HTMLの第1–3節を参照し，複素数体の場合の論証を再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003214",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Jamesの基底定理（複素Banach空間）",
+      "statement": "複素Banach空間 $X$ にSchauder基底 $(e_k)$ があるとする．座標汎函数を $e_k^*$，部分和射影を $P_n$ とする．$X$ が反射的であるための必要十分条件は，任意の $f\\in X^*$ に対し $\\|f-f\\circ P_n\\|\\to0$ となり，かつ任意の複素数列 $(a_k)$ について $\\sup_n\\|\\sum_{k\\le n}a_ke_k\\|<\\infty$ ならば $\\sum_ka_ke_k$ がノルム収束することである．",
+      "assumptions": [],
+      "position": [
+        602,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003185",
+        "K-003186",
+        "K-003210",
+        "K-003213",
+        "K-000909",
+        "K-000984",
+        "K-000986"
+      ],
+      "status": "draft",
+      "source": "volumes/N-602/web.tex",
+      "review": "2026-12-02 原著公開HTMLの第1–3節を参照し，複素数体の場合の論証を再構成．独立査読未了．"
     }
   ],
   "notes": [
@@ -109220,6 +109375,33 @@
       ],
       "treatise": "T-63",
       "display_index": 33,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 602,
+      "title": "複素Banach空間におけるBanach極限と反射性",
+      "area": "統合理論",
+      "status": "draft",
+      "depends_on": [
+        1,
+        594,
+        83,
+        174,
+        179,
+        180,
+        22,
+        176
+      ],
+      "goals": [
+        "複素スカラー値Banach極限",
+        "実化と反射性",
+        "閉複素線形包条件による反射性判定",
+        "Jamesの基底定理の複素版"
+      ],
+      "treatise": "T-63",
+      "display_index": 34,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
