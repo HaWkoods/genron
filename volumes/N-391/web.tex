@@ -1,0 +1,193 @@
+% 2026-12-01 未公開初稿．M. F. Atiyah–I. G. Macdonald, Introduction to Commutative Algebra (1969), Ch.10, Proposition 10.13（テンソル積との比較），Ch.3 Exercise 16（忠実平坦性）を参照．Artin–Reesによる完備化の完全性を出発点とする．
+\section{Noether環の完備化と平坦性}
+
+% genron:begin K-002975
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002910
+% genron:use K-001225
+% genron:use K-001226
+% genron:use K-001229
+\begin{prop}[完備化上の自然な加群構造]
+可換環 $A$ とイデアル $I$ に対し $\widehat A=\varprojlim A/I^n$ は単位的可換環であり，任意の $A$ 加群 $M$ の完備化 $\widehat M$ は自然に $\widehat A$ 加群となる．自然な $\widehat A$ 線形写像
+\[
+\theta_M:\widehat A\otimes_A M\longrightarrow\widehat M,\qquad
+a\otimes m\longmapsto a\iota_M(m)
+\]
+が存在する．
+\end{prop}
+\begin{proof}
+各 $M/I^nM$ は $A/I^n$ 上の加群で，剰余写像はスカラー作用と可換である．従って整合列同士の積を成分ごとに定めると整合列となり，環・加群公理は各座標で成立する．表示の双線形写像は $A$ 上釣り合っているからテンソル積の普遍性により $\theta_M$ を与える．$M\to N$ に関する自然性も各単純テンソル上で確認できる．
+\end{proof}
+% genron:end K-002975
+
+% genron:begin K-002976
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002975
+% genron:use K-000467
+% genron:use K-000584
+% genron:use K-002916
+% genron:use K-001448
+% genron:use K-001232
+\begin{prop}[有限生成加群の完備化とテンソル積]
+$A$ をNoether可換環，$I$ をそのイデアルとする．任意の有限生成 $A$ 加群 $M$ に対し $\theta_M$ は同型である．
+\end{prop}
+\begin{proof}
+有限直和の完備化は有限直和の完備化の直和に自然に同型である．実際各座標の剰余加群は対応する有限直和で，整合条件も成分ごとである．従って有限自由加群 $F$ について $\theta_F$ は同型である．Noether性により有限生成加群 $M$ は有限表示 $A^p\xrightarrow{u}A^q\to M\to0$ を持つ．これに $\widehat A\otimes_A-$ を適用した列は右完全である．一方 $u$ をその像を介して分解し，有限生成加群の完備化の完全性を二つの短完全列に適用すれば $\widehat{A^p}\to\widehat{A^q}\to\widehat M\to0$ も完全である．自然性により二列の対応する矢印は可換であり，初めの二つの縦写像が同型であるから余核の同型として $\theta_M$ が得られる．
+\end{proof}
+% genron:end K-002976
+
+% genron:begin K-002977
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001227
+% genron:use K-001448
+% genron:use K-001450
+\begin{prop}[有限生成部分加群による平坦性の判定]
+可換環 $A$ 上の加群 $B$ について，任意の有限生成加群間の単射を $-\otimes_A B$ が単射に移すならば $B$ は平坦である．
+\end{prop}
+\begin{proof}
+一般の単射を包含 $U\subseteq V$ とみなす．$z\in U\otimes_A B$ が $V\otimes_A B$ で零となるとする．$z$ は有限個の単純テンソルの和で表されるので，第一成分を全て含む有限生成部分加群 $U_0\subseteq U$ を取れる．テンソル積の生成元と関係による構成において零との等式は有限個の関係の和である．従って $z$ が零となることを示す関係に現れる $V$ の元も全て含む有限生成部分加群 $V_0\subseteq V$ を $U_0\subseteq V_0$ となるように取れば，対応する元は $V_0\otimes_A B$ において零である．仮定により $U_0\otimes_A B$ でも零であり，従って $z=0$ である．テンソル積の右完全性から平坦性を得る．
+\end{proof}
+% genron:end K-002977
+
+% genron:begin K-002978
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002976
+% genron:use K-002977
+% genron:use K-002916
+% genron:use K-001450
+% genron:use K-000467
+\begin{prop}[Noether環の完備化の平坦性]
+Noether可換環 $A$ の任意のイデアル $I$ に関する完備化 $\widehat A$ は $A$ 上平坦である．
+\end{prop}
+\begin{proof}
+有限生成加群の短完全列を完備化すると \GenronRef{K-002916} により完全列となる．\GenronRef{K-002976} の自然同型によりこれは $\widehat A$ とのテンソル積を取った列と同型である．Noether性により有限生成加群の商及び部分加群は有限生成なので，任意の有限生成加群間の単射はテンソル積によって単射に移る．\GenronRef{K-002977} から平坦性を得る．
+\end{proof}
+% genron:end K-002978
+
+% genron:begin K-002979
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002976
+% genron:use K-002978
+% genron:use K-002910
+% genron:use K-002916
+% genron:use K-001241
+\begin{prop}[完備化の有限段階の剰余]
+$n\geq1$ に対し自然な環同型
+\[
+\widehat A/I^n\widehat A\simeq A/I^n
+\]
+が存在する．さらに有限生成加群 $M$ について $\widehat M/I^n\widehat M\simeq M/I^nM$ である．
+\end{prop}
+\begin{proof}
+$Q=M/I^nM$ とおくと $I^rQ=0$ が全ての $r\geq n$ で成立するので逆極限の後半は定数系となり，$\widehat Q=Q$ である．短完全列 $0\to I^nM\to M\to Q\to0$ を完備化し，$\theta$ の自然同型を用いると核は $\widehat A\otimes_A I^nM$ の像である．これは $\widehat M\simeq\widehat A\otimes_A M$ の中の $I^n\widehat M$ に等しい．実際 $I^nM$ の元は有限和 $\sum a_jm_j$ ($a_j\in I^n$) と書け，逆向きも単純テンソルの関係から従う．$M=A$ の場合は環の演算と両立するので環同型である．
+\end{proof}
+% genron:end K-002979
+
+% genron:begin K-002980
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001450
+% genron:use K-001226
+\begin{defn}[忠実平坦代数]
+単位的可換 $A$ 代数 $B$ が $A$ 上平坦であって，任意の $A$ 加群 $M$ に対し $M\otimes_A B=0$ なら $M=0$ となるとき，$B$ は $A$ 上忠実平坦であるという．
+\end{defn}
+% genron:end K-002980
+
+% genron:begin K-002981
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002980
+% genron:use K-000448
+% genron:use K-001448
+% genron:use K-001450
+% genron:use K-001229
+\begin{prop}[忠実平坦性の極大イデアルによる判定]
+平坦 $A$ 代数 $B$ について忠実平坦であることと，全ての極大イデアル $\mathfrak m\subset A$ に対して $B/\mathfrak m B\ne0$ であることは同値である．このとき $-\otimes_A B$ は列の完全性を反映する．
+\end{prop}
+\begin{proof}
+$A/\mathfrak m$ は非零であり，$(A/\mathfrak m)\otimes_A B\simeq B/\mathfrak m B$ なので必要性が従う．逆に $M\ne0$ の非零元 $x$ を取ると $Ax\simeq A/\operatorname{Ann}(x)$ であり，零化イデアルは真なのでこれを含む極大イデアル $\mathfrak m$ が存在する．$B/\operatorname{Ann}(x)B$ は非零加群 $B/\mathfrak m B$ に全射し，従って非零である．平坦性から $Ax\otimes_A B\to M\otimes_A B$ は単射なので後者も非零である．さらに複体に対して平坦なテンソル積は核と像及びその商を保存するため，各箇所のホモロジーのテンソル積がテンソル積複体のホモロジーとなる．これが零なら元のホモロジーも零であり，完全性を反映する．一般の列で合成が零であることも，非零準同型の像が平坦性及び零反映性により非零のまま残ることから反映される．
+\end{proof}
+% genron:end K-002981
+
+% genron:begin K-002982
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002976
+% genron:use K-002981
+% genron:use K-002978
+% genron:use K-002910
+% genron:use K-002917
+% genron:use K-000446
+\begin{prop}[完備化の忠実平坦性の条件]
+Noether可換環 $A$ とイデアル $I$ について $\widehat A$ が $A$ 上忠実平坦であることは $I$ が $A$ のJacobson根基に含まれることと同値である．特にNoether局所環の極大イデアルによる完備化は忠実平坦である．
+\end{prop}
+\begin{proof}
+極大イデアル $\mathfrak m$ に対して \GenronRef{K-002976} により $\widehat A/\mathfrak m\widehat A\simeq\widehat{A/\mathfrak m}$ である．$I\subseteq\mathfrak m$ なら $I$ は $A/\mathfrak m$ を零化するのでこの完備化は $A/\mathfrak m\ne0$ である．$I\not\subseteq\mathfrak m$ なら $I$ の像は体 $A/\mathfrak m$ の単位イデアルであり，全ての剰余加群が零なので完備化も零である．従って \GenronRef{K-002981} と \GenronRef{K-002978} から忠実平坦性は全極大イデアルが $I$ を含むことと同値となる．これはJacobson根基の定義そのものである．
+\end{proof}
+% genron:end K-002982
+
+% genron:begin K-002983
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002978
+% genron:use K-002976
+% genron:use K-002980
+% genron:use K-000551
+% genron:use K-000467
+\begin{example}[忠実でない平坦完備化]
+$A=\mathbb Z$，素数 $p$ に対し $p$ 進完備化 $\widehat A=\varprojlim_n\mathbb Z/p^n\mathbb Z$ は平坦であるが忠実平坦ではない．
+\end{example}
+\begin{proof}
+整数環は単項イデアル整域なのでNoether環である．従って完備化の平坦性の命題を適用できる．$q\ne p$ なる素数について $p$ の像は $\mathbb Z/q\mathbb Z$ の単元であるから，その $p$ 進完備化は零である．有限生成加群の比較同型から $(\mathbb Z/q\mathbb Z)\otimes_{\mathbb Z}\widehat A=0$ であるが $\mathbb Z/q\mathbb Z\ne0$ である．
+\end{proof}
+% genron:end K-002983

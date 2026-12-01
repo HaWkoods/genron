@@ -1,0 +1,130 @@
+% 研究論文に基づく統合理論初稿．未公開．独立査読未了．
+\section{代数学の基本定理の代数的証明}
+代数学の基本定理は通常，複素解析の最大値原理などから導かれる．本稿では順序体の二つの性質から，Sylowの定理とGalois対応を用いてその結論を得る．これはArtin--Schreierの方法の一形態である．代数閉性を仮定する代数閉包の存在定理と，既に構成した複素数体が代数閉体であることとは区別する．
+
+% genron:begin K-003148
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000705
+\begin{defn}[Euclid順序体]
+順序体 $F$ の任意の非負元が $F$ の元の平方であるとき，$F$ をEuclid順序体と呼ぶ．
+\end{defn}
+% genron:end K-003148
+
+% genron:begin K-003149
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003148
+% genron:use K-001238
+% genron:use K-001240
+\begin{prop}[Euclid順序体への虚数単位の添加]
+$F$ をEuclid順序体とする．$C_F=F[T]/(T^2+1)$ と置き，$i$ を $T$ の像とする．$C_F$ は体であり，各元は $C_F$ の元の平方である．従って $C_F$ の正次数2の既約多項式は存在しない．
+\end{prop}
+\begin{proof}
+順序体では $-1$ は平方でないから $T^2+1$ は既約である．$z=a+ib$ と書く．$b=0$ なら $a\ge0$ の場合は $F$ 内の平方根，$a<0$ の場合は $i\sqrt{-a}$ が平方根となる．$b\ne0$ なら $r=\sqrt{a^2+b^2}>|a|$ と置ける．$x=\sqrt{(r+a)/2}>0$，$y=b/(2x)$ と置けば $x^2-y^2=a$，$2xy=b$ である．従って $(x+iy)^2=z$．標数0なので二次多項式を平方完成すれば根を得る．
+\end{proof}
+% genron:end K-003149
+
+% genron:begin K-003150
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001234
+% genron:use K-001238
+% genron:use K-001415
+% genron:use K-001417
+\begin{prop}[奇数次拡大が存在しないための根の条件]
+標数0の体 $F$ について，任意の奇数次多項式が $F$ 内に根を持つことと，$F$ の非自明な有限奇数次拡大が存在しないことは同値である．
+\end{prop}
+\begin{proof}
+前者を仮定し，$E/F$ を有限奇数次拡大とする．標数0なので分離的であり，原始元 $\theta$ が存在する．その最小多項式の次数は $[E:F]$ である．奇数次で既約なので $F$ に根を持てば一次となり $E=F$．逆に奇数次の多項式を既約因子に分解すると少なくとも一つの因子の次数が奇数である．その因子の根を添加した拡大の次数が奇数であるから一次因子でなければならない．
+\end{proof}
+% genron:end K-003150
+
+% genron:begin K-003151
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003149
+% genron:use K-003150
+% genron:use K-001407
+% genron:use K-001411
+% genron:use K-001515
+% genron:use K-001554
+% genron:use K-001294
+% genron:use K-001292
+% genron:use K-001293
+% genron:use K-000315
+\begin{prop}[Sylow部分群による代数閉性の判定]
+$F$ をEuclid順序体とし，$F$ の任意の奇数次多項式は $F$ に根を持つと仮定する．このとき $F(i)$ は代数閉体である．
+\end{prop}
+\begin{proof}
+$F$ の代数閉包 $\Omega$ の中に $C_F=F(i)$ を取る．任意の $\alpha\in\Omega$ に対し $F(i,\alpha)$ を含む有限Galois拡大 $L/F$ を取る．これは $i$ と $\alpha$ の最小多項式の分解体として構成できる．$G=\operatorname{Gal}(L/F)$ とし，$P$ をそのSylow $2$ 部分群とする．Galois対応より $[L^P:F]=[G:P]$ は奇数である．\GenronRef{K-003150} により $L^P=F$，従って $G=P$ は有限 $2$ 群である．
+
+$H=\operatorname{Gal}(L/C_F)$ も有限 $2$ 群である．非自明な有限 $2$ 群は指数 $2$ の部分群を持つ．この事実は中心の非自明性（共役作用における軌道の位数が $2$ の冪であること）から示せる．実際，中心の位数は偶数でありCauchyの定理で中心に位数2の部分群を取る．群の位数が2なら自明部分群を取ればよく，それ以上なら商群に位数についての帰納法を適用して指数2の部分群の逆像を取る．
+
+もし $H\ne1$ なら指数2の部分群 $J$ が存在し，$[L^J:C_F]=2$ となる．しかし \GenronRef{K-003149} により $C_F$ には既約二次多項式がなく，次数2の拡大は存在しない．従って $H=1$ で $L=C_F$．特に $\alpha\in C_F$．$\alpha$ は任意だったから $\Omega=C_F$ となる．
+\end{proof}
+% genron:end K-003151
+
+% genron:begin K-003152
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003151
+% genron:use K-003060
+% genron:use K-001408
+% genron:use K-001191
+\begin{prop}[実閉性と虚数単位の添加]
+上の二条件を満たす順序体 $F$ は真の代数的形式的実拡大を持たない．従って形式的実拡大の極大性で定義した意味で実閉体である．
+\end{prop}
+\begin{proof}
+$F$ は順序体なので $-1$ は平方和でない．$E/F$ を代数的形式的実拡大とすると，任意の $\alpha\in E$ は $F$ の代数閉包に埋め込むことができる．前命題より代数閉包は $F(i)$ で次数2である．もし $\alpha\notin F$ ならその最小多項式の根を $F(i)$ に取ったとき，生成体は $F(i)$ に一致する．従って $F(\alpha)$ は $F(i)$ と同型であり，$-1$ が平方となって形式的実性に反する．ゆえに $E=F$．逆向き（形式的実拡大の極大性から二条件を得る）は本稿で仮定せず，実閉体の一般論に委ねる．
+\end{proof}
+% genron:end K-003152
+
+% genron:begin K-003153
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003151
+% genron:use K-000709
+% genron:use K-000890
+% genron:use K-000716
+\begin{prop}[代数学の基本定理（順序体とGalois理論による証明）]
+$\mathbb C$ は代数閉体である．
+\end{prop}
+\begin{proof}
+完備順序体 $\mathbb R$ では任意の非負元の平方根が存在する（\GenronRef{K-000709}）．また奇数次の実多項式は最高次項の符号に従って正負の十分大きい実数で互いに異なる符号を取る．多項式は連続であるから \GenronRef{K-000890} により実根を持つ．よって \GenronRef{K-003151} を $F=\mathbb R$ に適用する．$\mathbb R(i)$ は既存の複素数体の構成と同型である．
+
+この証明は複素積分，最大値原理，Liouvilleの定理を使用しない．ただし実数の平方根の存在と中間値の定理を使用しており，解析的前提を完全に除去した証明ではない．また既存の代数学の基本定理を前提とする線形代数の定理は本証明に用いていない．
+\end{proof}
+% genron:end K-003153
+
+参考文献．P. Mandal and S. A. Sheikh, An Algebraic Approach to the Fundamental Theorem of Algebra, Rendiconti del Circolo Matematico di Palermo (2) 73 (2024), 3211--3215, DOI: 10.1007/s12215-024-01093-5，第4節．原文の二次閉性の証明における $b=0$ の場合を分離し，奇数次多項式の分解体の次数を多項式の次数と同一視しないよう，原始元と既約因子を用いて論証を組み直した．Springerの定理に依存する実閉体の逆方向の特徴づけは対象外とした．

@@ -1,0 +1,181 @@
+% 統合理論ノート初稿．未公開．独立査読未了．
+\section{共通固有ベクトルによるAbel--Ruffiniの定理の証明}
+
+% genron:begin K-003134
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001611
+% genron:use K-001411
+\begin{defn}[内部冪根添加列と外部冪根添加列]
+標数 $0$ の体 $F$ の代数閉包を $\Omega$ とする．$F=F_0\subseteq F_1\subseteq\cdots\subseteq F_m\subseteq\Omega$ において，各 $i$ について $F_i=F_{i-1}(b_i)$，$b_i^{d_i}\in F_{i-1}$ ($d_i\ge1$) であるとき，これを冪根添加列と呼ぶ．有限拡大 $E/F$ が冪根で可解であるとは，ある冪根添加列の終体が $E$ を含むこととする． 特に終体が $E$ に一致するとき内部冪根添加列と呼び，一般に終体が $E$ を含むことのみを要求するとき外部冪根添加列と呼ぶ．
+\end{defn}
+以下では特に $F$ が全ての一の冪根を含むと仮定する．この仮定は一般方程式を複素数体上の有理函数体で扱う場合には満たされる．終体が $E$ と一致することは定義に要求しない．既存の冪根可解性の定義のうち有限拡大を含むという形式を明記したものである．
+% genron:end K-003134
+
+% genron:begin K-003135
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003134
+% genron:use K-003131
+% genron:use K-000841
+% genron:use K-000315
+\begin{prop}[冪根と自己同型の共通固有ベクトル]
+$E/F$ を有限Galois拡大，$F$ は全ての一の冪根を含む体とする．$a\in E^\times$ について，ある正整数 $d$ に対して $a^d\in F$ であることと，$a$ が $G=\operatorname{Aut}_F(E)$ の各元を $F$ 線形写像とみなしたときの共通固有ベクトルであることは同値である．
+\end{prop}
+\begin{proof}
+$a^d\in F$ なら各 $g\in G$ に対し $(g(a)/a)^d=1$ なので $g(a)/a\in F$．逆に $g(a)=\lambda_g a$，$\lambda_g\in F^\times$ とする．$g$ の位数を $r$ とすれば，$g$ が $F$ を固定するので $a=g^r(a)=\lambda_g^r a$．$r$ は $|G|$ を割るから $g(a^{|G|})=a^{|G|}$．前ノートのGalois対応によって固定体は $F$ であり，$a^{|G|}\in F$ となる．
+
+ここで固有値は $F$ に属するという条件が重要である．前ノートにおける乗法作用素の固有値と，本命題における体自己同型の固有値は異なる対象である．
+\end{proof}
+% genron:end K-003135
+
+% genron:begin K-003136
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003135
+% genron:use K-003131
+% genron:use K-001513
+\begin{prop}[内部冪根添加列と共通固有ベクトルによる判定]
+$E/F$ を有限Galois拡大，$F$ は全ての一の冪根を含む体とする．$F$ から $E$ に至る冪根添加列が存在するための必要十分条件は，恒等写像以外の元を含む任意の部分集合 $S\subseteq G=\operatorname{Aut}_F(E)$ に対し，$E$ のある非零元 $a$ が $S$ の共通固有ベクトルであり，少なくとも一つの元によって固定されないことである．固有値は $F$ に属するものとする．
+\end{prop}
+\begin{proof}
+内部冪根添加列 $F_i$ があれば，$S$ の各元が $F_j$ を固定するが，少なくとも一つの元が $F_{j+1}$ を固定しないような最大の $j$ が存在する．$F_{j+1}=F_j(b)$ とし $b^d\in F_j$ とすれば，$s(b)/b$ は一の $d$ 乗根であり $F$ に属する．しかも全てが1ではない．従って $b$ が所望の共通固有ベクトルである．
+
+逆にこの条件を仮定し，$S=G$ とする．$G$ が自明なら前ノートのGalois対応により $E=F$．そうでなければ共通固有ベクトル $a$ が存在し，前命題から $a^{|G|}\in F$，かつ $a\notin F$ である．$F'=F(a)$ と置くと $[E:F']<[E:F]$．拡大 $E/F'$ は有限Galoisであり，その自己同型群は $G$ の部分群なので仮定の条件を継承する（固有値は $F$ に属するから $F'$ にも属する）．拡大次数についての帰納法で $F'$ から $E$ に至る添加列を得る．
+\end{proof}
+% genron:end K-003136
+
+% genron:begin K-003137
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003136
+\begin{prop}[三つの互いに素な位数による固有値の障害]
+$F$ は全ての一の冪根を含む標数 $0$ の体，$E/F$ は有限Galois拡大とする．$G=\operatorname{Aut}_F(E)$ の元 $r,s,t$ が $rs=t$ を満たし，それぞれの位数 $u,v,w>1$ が対ごとに互いに素であるとする．このとき $r,s,t$ の任意の共通固有ベクトルは三つの元全てに固定される．従って $F$ から $E$ に至る内部冪根添加列は存在しない．
+\end{prop}
+\begin{proof}
+共通固有ベクトル $a\ne0$ に対する固有値を $x,y,z\in F^\times$ とすると，$xy=z$，$x^u=y^v=z^w=1$ である．$z^{uv}=1$ と $\gcd(uv,w)=1$ から $z=1$．従って $x=y^{-1}$，$x^u=x^v=1$ であり，$\gcd(u,v)=1$ から $x=y=1$．前命題を $S=\{r,s,t\}$ に適用すれば結論が従う．
+
+一般の可解群の判定や交代群の単純性を用いず，三つの固有値についての方程式だけから障害を導く．
+\end{proof}
+% genron:end K-003137
+
+% genron:begin K-003138
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003134
+% genron:use K-001512
+% genron:use K-001515
+% genron:use K-001415
+\begin{prop}[外部冪根添加列から有限Galois塔への拡張]
+$F$ は全ての一の冪根を含む標数 $0$ の体とする．任意の冪根添加列 $F_i$ に対し，$F_i\subseteq M_i$ となる有限Galois拡大の塔 $F=M_0\subseteq M_1\subseteq\cdots\subseteq M_m$ が存在し，各 $M_i/M_{i-1}$ の自己同型群は可換である．
+\end{prop}
+\begin{proof}
+帰納的に $M_{i-1}/F$ が有限Galoisで $F_{i-1}\subseteq M_{i-1}$ とする．$c=b_i^{d_i}$ は $M_{i-1}$ の元である．$c=0$ の場合は添加不要であるから $c\ne0$ とする．$M_i$ を $M_{i-1}$ に全ての $g\in\operatorname{Aut}_F(M_{i-1})$ に対する $X^{d_i}-g(c)$ の全根を添加した体とする．$M_i/F$ は有限で，任意の $F$ 埋込みは $M_{i-1}$ を保ち，添加した根を同じ根の集合へ移す．従って正規であり標数0なので分離的である．$b_i$ はその中にある．
+
+$h\in\operatorname{Aut}_{M_{i-1}}(M_i)$ は各 $g(c)$ の一つの根 $\beta_g$ を $\xi_g\beta_g$ に移す．$\xi_g$ は $F$ の一の冪根なので全ての $h$ が固定する．従って $h\mapsto(\xi_g)_g$ は一の $d_i$ 乗根の有限直積への群準同型であり，選んだ根が $M_i$ を生成するので単射である．この群は可換である．
+\end{proof}
+% genron:end K-003138
+
+% genron:begin K-003139
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003138
+% genron:use K-003137
+% genron:use K-003131
+% genron:use K-003127
+% genron:use K-001408
+% genron:use K-001512
+\begin{prop}[外部での冪根添加にも成り立つ障害]
+$E/F$，$r,s,t$ が上記の互いに素な位数による障害の仮定を満たすとする．$E$ はいかなる外部冪根添加列の終体にも含まれない．
+\end{prop}
+\begin{proof}
+含まれると仮定し，前命題で構成した有限Galois拡大 $M=M_m$ に $E$ を含ませる．$\Gamma_i=\operatorname{Aut}_{M_i}(M)$，$G_i$ を $\Gamma_i$ の $E$ への制限の像とする．正規性によりこの制限は $G=\operatorname{Aut}_F(E)$ に値を持ち，埋込みの延長によって $G_0=G$，また $G_m=\{1\}$ である．各 $\Gamma_i$ は $\Gamma_{i-1}$ の正規部分群であり，その商群は $M_i/M_{i-1}$ の自己同型群へ単射となるので可換である．従って $G_i$ は $G_{i-1}$ の正規部分群であり，$G_{i-1}/G_i$ も可換である．ここでは商群の可換性の推移を用いるだけで，可解群の一般判定は必要としない．
+
+$S=\{r,s,t\}$ が $G_j$ に含まれる最大の $j<m$ を取る．$B=E^{G_{j+1}}$ と置けばGalois対応により $G_{j+1}$ は $B$ を固定する元全体であり，$G_j$ の作用は $B$ を保つ．実際 $g\in G_j$ と $h\in G_{j+1}$ に対し $h(g(b))=g((g^{-1}hg)(b))=g(b)$ となる．$B$ 上の制限の像は可換である．従って $r,s,t$ の $B$ 上の作用は互いに可換で，いずれも有限位数の $F$ 線形作用素である．最小多項式はそれぞれ $X^u-1,X^v-1,X^w-1$ を割り，標数0と一の冪根の仮定により全て相異なる一次因子に分解する．同時対角化定理により $B$ の共通固有基底が存在する．少なくとも一つの元が $B$ 上非自明に作用するので，この基底には全ての元で固定されない共通固有ベクトルが存在する．しかし三つの固有値は上記の方程式を満たすので全て1となり矛盾する．
+\end{proof}
+% genron:end K-003139
+
+% genron:begin K-003140
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003129
+% genron:use K-003128
+% genron:use K-001513
+% genron:use K-001309
+% genron:use K-001421
+% genron:use K-001422
+% genron:use K-001424
+% genron:use K-001425
+\begin{prop}[一般多項式の分解体と対称群]
+$k$ を標数 $0$ の体，$x_1,\ldots,x_n$ を代数的に独立な変数，$s_i$ をそれらの基本対称式とする．$E=k(x_1,\ldots,x_n)$，$F=k(s_1,\ldots,s_n)$ と置けば $E/F$ は次数 $n!$ の有限Galois拡大で，自己同型群は変数の置換によって $S_n$ と同型である．さらに $s_1,\ldots,s_n$ は $k$ 上代数的に独立である．
+\end{prop}
+\begin{proof}
+$P(T)=\prod_i(T-x_i)=T^n-s_1T^{n-1}+\cdots+(-1)^ns_n$ と置く．$E$ はこの分離多項式の分解体なので有限Galois拡大である．各変数の置換は $F$ を固定し，逆に任意の $F$ 自己同型は根の置換で一意に定まる．従って群は $S_n$ であり，前ノートで得た同時対角化と埋込み数から次数は $n!$ である．独立変数からなる有理函数体 $E$ の超越次数は $n$ であり，有限代数拡大では超越次数は保存される．従って $F$ の超越次数も $n$ で，$n$ 個の生成元 $s_i$ は代数的に独立である．これにより係数 $(-1)^is_i$ を独立な一般係数とみなせる．
+\end{proof}
+% genron:end K-003140
+
+% genron:begin K-003141
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003140
+% genron:use K-003139
+% genron:use K-003138
+% genron:use K-001512
+\begin{prop}[Abel–Ruffiniの定理（共通固有値による証明）]
+$n\ge5$ とし，$c_1,\ldots,c_n$ を $\mathbb C$ 上代数的に独立な変数とする．一般多項式 $T^n+c_1T^{n-1}+\cdots+c_n$ のいずれの根も，$\mathbb C(c_1,\ldots,c_n)$ から有限回の四則演算と冪根添加によって表すことはできない．
+\end{prop}
+\begin{proof}
+前命題により $F=\mathbb C(s_1,\ldots,s_n)$，$E=\mathbb C(x_1,\ldots,x_n)$ を考えればよく，$G\simeq S_n$ である．右から左へ置換を合成する規約で
+\[
+r=(1\ 2)(3\ 4),\qquad s=(1\ 3\ 5),\qquad
+t=rs=(1\ 4\ 3\ 5\ 2)
+\]
+と置く．残りの添字は固定する．これらの位数はそれぞれ $2,3,5$ である．外部冪根添加に対する障害の命題から，$E$ を含む冪根添加列は存在しない．
+
+さらに一つの根がある冪根添加列に含まれたと仮定すると，外部添加列の有限Galois塔への拡張により，その根を含む有限Galois拡大 $M/F$ が得られる．$G$ の根への作用が推移的なので $P$ は $F$ 上既約であり，$M/F$ の正規性により $M$ は全ての根を含む．したがって $E\subseteq M$ である．外部での障害の証明はこのような可換な相対自己同型群を持つ塔にも適用できるから矛盾する．従って一根すら冪根で表せない．
+
+本定理は一般係数についての主張であり，全ての個別の五次以上の方程式が冪根非可解であるという主張ではない．例えば $T^5-2=0$ は冪根で解ける．
+
+参考文献．Shuyang Cheng, Second Linearization of Galois Theory, American Mathematical Monthly 132 (2025), 676--691. DOI: 10.1080/00029890.2025.2495531. 共通固有値の着想は同論文の第7--8節に基づく．外部冪根添加列の障害は本ノートで補足した論証である．従来の可解群による証明とは別経路であり，群論を全く用いないという主張ではない．
+\end{proof}
+% genron:end K-003141

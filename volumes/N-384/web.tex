@@ -1,0 +1,218 @@
+% 2026-12-01 未公開初稿．V. Bagayoko, J. van der Hoeven, Surreal substructures, §§2.1–2.2, §3 の符号列・切断の記述を参照．加法の存在と群法則は本文で論証．乗法・逆元の構成は未完であり，本稿の結果として順序体性を使用しない．
+\section{超現実数の構成}
+% genron:begin K-003079
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001538
+% genron:use K-001539
+% genron:use K-001569
+\begin{defn}[超現実数の符号列表示]
+順序数 $\alpha$ を定義域とする函数 $x:\alpha\to\{-1,+1\}$ を超現実数という．$\ell(x)=\alpha$ を長さとし，すべての超現実数からなる類を $\mathbf{No}$ と記す．$\beta<\ell(x)$ に対する制限 $x|_\beta$ を真の始切片という．
+\end{defn}
+% genron:end K-003079
+
+% genron:begin K-003080
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003079
+% genron:use K-001540
+\begin{prop}[符号列の辞書式順序]
+超現実数 $x$ の定義域外の符号を $0$ とみなし，異なる $x,y$ について最初に異なる符号の位置で $-1<0<+1$ に従って $x<y$ を定める．これは全順序である．
+\end{prop}
+\begin{proof}
+異なる二列には一方の定義域内で相異なる符号を持つ最小の位置が存在する（長さが異なる場合は短い方の末尾でも比較する）．反対称性と比較可能性は明らかである．$x<y<z$ とし，それぞれの最初の相違位置を $\beta,\gamma$ とする．$\beta<\gamma$ ならば $\beta$ で $x<z$ が決まり，$\gamma<\beta$ ならば $\gamma$ で決まる．等しければその位置での符号の不等式を推移させればよい．
+\end{proof}
+% genron:end K-003080
+
+% genron:begin K-003081
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003079
+% genron:use K-003080
+% genron:use K-001543
+\begin{prop}[超現実数の真の類性]
+$\mathbf{No}$ は集合でない．各順序数 $\alpha$ に対する定数列 $+\!^\alpha$（全ての符号が $+1$）により順序数の類が $\mathbf{No}$ に順序を保って埋め込まれる．
+\end{prop}
+\begin{proof}
+$\alpha<\beta$ ならば $\alpha$ 番目の符号は $+\!^\alpha$ では $0$，$+\!^\beta$ では $+1$ である．従ってこの対応は単射であり順序を保つ．もし $\mathbf{No}$ が集合ならばその長さ全体は集合であり，すべての順序数を含む．\GenronRef{K-001543} に反する．従って以後の演算は集合上の函数ではなく，集合を引数とする類演算である．
+\end{proof}
+% genron:end K-003081
+
+% genron:begin K-003082
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003080
+% genron:use K-001541
+% genron:use K-001569
+% genron:use K-000123
+\begin{prop}[Conwayの最簡単元定理]
+超現実数の集合 $L,R$ が $l<r$（$l\in L,\ r\in R$）を満たすとする．$L<x<R$ を満たす超現実数で，ほかのすべてのそのような超現実数の始切片（自身を含む）であるものがただ一つ存在する．これを $\{L\mid R\}$ と記す．$L,R$ の一方又は両方が空でもよい．
+\end{prop}
+\begin{proof}
+空列から始める．現在の列 $s$ が $L<s<R$ を満たせば停止する．そうでなければ $l\geq s$ となる $l\in L$ がある場合は $+$ を，$r\leq s$ となる $r\in R$ がある場合は $-$ を付け加える．両方が同時に起こることは $L<R$ に反する．極限段階ではそれまでの列の合併を取る．この手続を $\theta=\sup\{\ell(t)+1\mid t\in L\cup R\}$ まで行う．途中で停止しないと仮定し，長さ $\theta$ の列を $s$ とする．もし $l\in L$ が $s\leq l$ を満たすならば，$\ell(l)<\theta$ より最初の相違位置 $\beta$ があり，その位置で $s$ の符号は $-$ でなければならない（$s$ はまだ終了しない）．その符号を選んだ段階ではある $r\in R$ が $r\leq s|_\beta$ を満たした．しかし $s|_\beta\leq l$ であるから $r\leq l$ となり矛盾する．$r\leq s$ も対称的に排除できる．従って遅くとも $\theta$ で停止する．
+最簡単性を示す．任意の分離元 $y$ は空列を始切片とする．ある段階で $s$ が $y$ の始切片なら，$s\leq l<y$ の場合，$y$ の次の符号は $+$ でなければならない．同様に $y<r\leq s$ の場合は $-$ でなければならない．極限段階でも始切片性は保たれる．超限帰納法により停止時の列は任意の分離元の始切片である．この性質から一意性も従う．
+\end{proof}
+% genron:end K-003082
+
+% genron:begin K-003083
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003079
+% genron:use K-003080
+\begin{defn}[超現実数の標準切断]
+$x$ の真の始切片で $x$ より小さいものの集合を $L_x$，大きいものの集合を $R_x$ とする．これらの元をそれぞれ $x^L,x^R$ と表す．
+\end{defn}
+% genron:end K-003083
+
+% genron:begin K-003084
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003082
+% genron:use K-003083
+\begin{prop}[標準切断による再現と順序の判定]
+任意の $x$ に対し $x=\{L_x\mid R_x\}$ である．また $x<y$ ならば，ある $y^L\in L_y$ について $x\leq y^L$，又はある $x^R\in R_x$ について $x^R\leq y$ である．
+\end{prop}
+\begin{proof}
+$x$ は標準切断の分離元である．その最簡単元は $x$ の始切片であるが，真の始切片ならば $L_x\cup R_x$ に属し分離元たり得ない．後半について，最初の相違位置までの共通始切片を $p$ とする．その位置で $x$ の符号が $-$，$y$ の符号が $+$ ならば $x<p<y$ であり $p$ は両者の真の始切片である．一方の符号が $0$ ならば $p=x$ 又は $p=y$ であり，それぞれ $p\in L_y$ 又は $p\in R_x$ である．
+\end{proof}
+% genron:end K-003084
+
+% genron:begin K-003085
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003082
+% genron:use K-003083
+\begin{prop}[切断表示の比較]
+$x=\{A\mid B\}$ とする．任意の $x^L\in L_x$ に対し $x^L\leq a$ なる $a\in A$ が存在し，任意の $x^R\in R_x$ に対し $b\leq x^R$ なる $b\in B$ が存在する．
+\end{prop}
+\begin{proof}
+もしすべての $a\in A$ について $a<x^L$ ならば，$x^L<x<B$ ゆえ $x^L$ も分離元となる．これは $x^L$ が $x$ の真の始切片であることと \GenronRef{K-003082} の最簡単性に反する．右側も同様である．
+\end{proof}
+% genron:end K-003085
+
+% genron:begin K-003086
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003082
+% genron:use K-003083
+% genron:use K-003084
+% genron:use K-001569
+\begin{prop}[超現実数の加法の再帰的定義]
+次の再帰式により超現実数の加法がただ一つ定まり，それは各変数について狭義単調である．
+\[
+x+y=\{\,x^L+y,\ x+y^L\mid x^R+y,\ x+y^R\,\}.
+\]
+ここで各記号は対応する標準切断の元をすべて動かして得る集合を表す．
+\end{prop}
+\begin{proof}
+組 $(x,y)$ の段階を $(\max(\ell(x),\ell(y)),\min(\ell(x),\ell(y)))$ とし，辞書式順序で再帰を行う．この順序の各始切片は集合で整列され，片方を真の始切片に置き換えると段階は下がる．従って右辺の候補はすべて既定義である．加法が定義されている段階の下閉集合において，両方の和 $a+z,b+z$ が定義済みなら $a<b$ から $a+z<b+z$ が従うことを示す．$a,b$ の長さを大きい方から並べた組に関する帰納法を用いる．\GenronRef{K-003084} により $a\leq b^L$ か $a^R\leq b$ である．前者なら $a+z\leq b^L+z<b+z$，後者なら $a+z<a^R+z\leq b+z$ となる．中間の和は下閉性により定義済みであり，弱不等号は帰納法（等号の場合は自明）による．第二変数も同様である．
+今 $(x,y)$ の段階で左候補と右候補を比較する．$x^L+y<x^R+y$ 及び $x+y^L<x+y^R$ は既定義部分の単調性による．交差する組は $x^L+y<x^L+y^R<x+y^R$ 又は $x+y^L<x^R+y^L<x^R+y$ による．すべて既定義の和のみを用いた．従って \GenronRef{K-003082} により右辺が存在し一意である．同一段階の各組の値を定めれば上記の単調性の論証が新しい下閉集合にも適用できる．超限再帰により全段階に延長される．
+\end{proof}
+% genron:end K-003086
+
+% genron:begin K-003087
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003082
+% genron:use K-003085
+% genron:use K-003086
+\begin{prop}[任意の切断表示による加法]
+$x=\{A\mid B\}$，$y=\{C\mid D\}$ ならば
+\[
+x+y=\{A+y,\ x+C\mid B+y,\ x+D\}
+\]
+である．例えば $A+y=\{a+y\mid a\in A\}$ とする．
+\end{prop}
+\begin{proof}
+単調性により $x+y$ は右辺の切断の分離元である．逆にその任意の分離元 $z$ について，\GenronRef{K-003085} から各 $x^L$ に対し $x^L\leq a$ なる $a\in A$ が存在するので $x^L+y\leq a+y<z$ である．残り三種の標準候補も同様に比較する．従って $z$ は標準の加法切断の分離元であり，$x+y$ を始切片に持つ．よって $x+y$ は右辺の最簡単元である．
+\end{proof}
+% genron:end K-003087
+
+% genron:begin K-003088
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003082
+% genron:use K-003084
+% genron:use K-003086
+% genron:use K-003087
+\begin{prop}[超現実数の順序加法群]
+超現実数の加法は結合的かつ可換である．空列を $0$ とし，符号を全て反転した列を $-x$ とすれば $x+0=x$，$x+(-x)=0$ である．従って $\mathbf{No}$ は真の類上の順序可換群の演算法則を満たす．
+\end{prop}
+\begin{proof}
+可換性は加法の再帰式から組の段階に関する帰納法で従う．$0$ の標準切断は両側とも空であるから，長さに関する帰納法により $x+0=\{x^L\mid x^R\}=x$ である．符号反転は順序を逆転させ，$-x$ の左選択肢は $-x^R$，右選択肢は $-x^L$ である．長さに関する帰納法により $x^L+(-x^L)=x^R+(-x^R)=0$（各選択肢が存在するとき）である．単調性から $x^L+(-x)<0$，$x+(-x^R)<0$，右側の二種は $0$ より大きい．空列 $0$ が分離元であり最簡単なので $x+(-x)=0$ となる．
+結合性は三列の長さを降順に並べた組に関する帰納法で示す．\GenronRef{K-003087} を二度用い，$(x+y)+z$ の左選択肢を $(x^L+y)+z,(x+y^L)+z,(x+y)+z^L$，右選択肢を対応する $R$ の式とすることができる．$x+(y+z)$ の選択肢も同様に展開する．いずれも一つの変数が真の始切片に置き換わっているから，帰納法の仮定により両切断の左候補及び右候補はそれぞれ一致する．最簡単元の一意性から結合性が従う．順序との両立性は \GenronRef{K-003086} による．
+\end{proof}
+% genron:end K-003088
+
+% genron:begin K-003089
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003080
+% genron:use K-003081
+% genron:use K-003084
+% genron:use K-003086
+% genron:use K-003088
+\begin{example}[無限大と正の無限小の符号列]
+$1=(+)$，$0$ を空列とする．$n$ 個の $+$ からなる列は $1$ の $n$ 倍であり，$\omega=+\!^\omega$ はこれらすべてより大きい．列 $\eta$ を最初の符号が $+$，残りがすべて $-$ である長さ $\omega$ の列とすれば $0<\eta$ であり，同じ形の任意の有限長の列より小さい．
+\end{example}
+\begin{proof}
+$n$ 個の $+$ の標準左選択肢は $0$ 個から $n-1$ 個までの $+$ の列であり，右選択肢はない．加法の再帰式により $n$ 個の列と $1$ の和は $(n+1)$ 個の列となる（帰納法）．$\omega$ については \GenronRef{K-003081} による．$\eta$ の最初の符号が $+$ であるので $0<\eta$ であり，有限長の同形の列との比較では次の位置で $\eta$ の $-$ と有限列の $0$ を比較すればよい．ここでは乗法的逆元との同一視は行わない．
+\end{proof}
+% genron:end K-003089
+
+ここまでで順序と加法の法則を得た．Conway の乗法の再帰式の適切性，分配律，逆元の存在及び実閉性は本稿ではまだ論証していない．これらを後続の論証なしに前提として用いてはならない．

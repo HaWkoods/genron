@@ -1,0 +1,204 @@
+% 統合理論ノート初稿．未公開．独立査読未了．
+\section{線形代数によるGalois理論の再構成}
+
+% genron:begin K-003126
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000840
+% genron:use K-001307
+% genron:use K-001311
+% genron:use K-000660
+\begin{prop}[乗法作用素と最小多項式]
+有限次拡大 $L/K$ に対し $m_a:L\to L,\ x\mapsto ax$ と置く．写像 $a\mapsto m_a$ は単射な $K$ 代数準同型であり，$m_a$ の最小多項式は $a$ の $K$ 上の最小多項式に一致する．
+\end{prop}
+\begin{proof}
+和，積及び単位元の保存は $m_{a+b}=m_a+m_b$，$m_{ab}=m_a m_b$，$m_1=I$ から従う．$m_a(1)=a$ なので単射である．任意の $P\in K[X]$ について $P(m_a)=m_{P(a)}$ であるから，$P(m_a)=0$ と $P(a)=0$ は同値である．従って両者の消去多項式のイデアルは一致し，そのモニック生成元も一致する．
+
+\end{proof}
+% genron:end K-003126
+
+% genron:begin K-003127
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000667
+% genron:use K-000840
+% genron:use K-000841
+% genron:use K-000660
+\begin{prop}[係数拡大と同時対角化]
+有限次元 $K$ 線形空間 $V$ の自己準同型 $A$ の最小多項式は係数体 $E/K$ を拡大しても変わらない．また互いに可換な有限個の $E$ 線形自己準同型は，各々の最小多項式が相異なる一次因子の積ならば同時対角化可能である．
+\end{prop}
+\begin{proof}
+基底を固定し，最小多項式の次数を $d$ とする．行列 $I,A,\ldots,A^{d-1}$ の $K$ 上の一次独立性は，その成分を列として並べた行列の階数が係数拡大で不変であることから $E$ 上も保たれる．従ってより低次数の消去多項式は生じない．
+
+最小多項式が $\prod_{i=1}^r(X-\lambda_i)$ であるとき，Lagrange補間多項式 $e_i(X)=\prod_{j\ne i}(X-\lambda_j)/(\lambda_i-\lambda_j)$ を用いると $\sum_i e_i(A)=I$，$(A-\lambda_i I)e_i(A)=0$ となる．従って固有空間の直和に分解する．逆に対角行列は相異なる対角成分を根とする多項式で消去できる．可換な作用素は互いの固有空間を保ち，制限の最小多項式は元の最小多項式を割る．順次固有空間を分解することによって共通固有基底を得る．
+
+\end{proof}
+% genron:end K-003127
+
+% genron:begin K-003128
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003126
+% genron:use K-003127
+% genron:use K-001415
+% genron:use K-001511
+% genron:use K-001515
+\begin{prop}[同時対角化によるGalois拡大の特徴づけ]
+$L/K$ を有限次拡大とし，$M_a$ を乗法作用素 $m_a$ の固定された $K$ 基底に関する行列とする．任意の拡大体 $E/K$ に対し，全ての $M_a$ が $E$ 上同時対角化可能であることと，全ての $a\in L$ の $K$ 上の最小多項式が $E$ 上相異なる一次因子に分解することは同値である．特に $E=L$ のとき，これらの条件は $L/K$ がGalois拡大であることと同値である．
+\end{prop}
+\begin{proof}
+前二命題により，各 $M_a$ の対角化可能性はその最小多項式の分離的な分解と同値である．$K$ 基底 $a_1,\ldots,a_n$ の乗法行列は互いに可換であるから，同時対角化できる．任意の $a$ の乗法行列はこれらの $K$ 線形結合であり，同じ基底で対角になる．逆は直ちに従う．$E=L$ のとき最小多項式の分離的な分解は分離性と正規性を合わせた条件である．
+
+ここで対角化している対象は乗法作用素であって，Galois群の各自己同型を作用素とみなしたものではない．
+
+\end{proof}
+% genron:end K-003128
+
+% genron:begin K-003129
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003126
+% genron:use K-003127
+% genron:use K-001308
+% genron:use K-001408
+% genron:use K-001226
+% genron:use K-001232
+\begin{prop}[共通固有値函数と体の埋込み]
+$L/K$ を次数 $n$ の有限次拡大，$E/K$ を拡大体とする．$V_E=E\otimes_K L$ 上の乗法作用素族が同時対角化可能ならば，その共通固有値函数はちょうど $n$ 個の相異なる $K$ 埋込み $\sigma:L\to E$ であり，各共通固有空間は一次元である．
+\end{prop}
+\begin{proof}
+共通固有ベクトル $v\ne0$ の固有値函数を $\sigma(a)$ とする．乗法作用素の和，積，単位元の保存から $\sigma$ は単位元を保つ $K$ 代数準同型であり，体からの準同型なので単射である．共通固有基底に双対な基底を取ると，双対作用も同じ固有値函数を持つ．双対空間を $\operatorname{Hom}_K(L,E)$ と同一視すれば，双対作用は $u\mapsto (x\mapsto u(ax))$ である．$\sigma$ を固有値函数とする双対共通固有元は $u(a)=\sigma(a)u(1)$ を満たすから，その空間は $E\sigma$ に等しく一次元である．従って各固有値函数は共通固有基底に一度ずつ現れ，個数は $n$ となる．逆に任意の埋込み $\tau:L\to E$ 自身が双対共通固有元であるから，このリストに現れる．
+
+\end{proof}
+% genron:end K-003129
+
+% genron:begin K-003130
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003128
+% genron:use K-003129
+% genron:use K-001552
+% genron:use K-001416
+% genron:use K-001618
+% genron:use K-001232
+\begin{prop}[分離拡大の係数拡大による直積分解]
+$L/K$ を次数 $n$ の有限分離拡大とし，$E/K$ を全ての $K$ 埋込み $L\to\overline K$ の像を含む拡大体とする（共通の代数閉包内で考える）．$\Sigma=\operatorname{Hom}_K(L,E)$ とすれば $E$ 代数同型
+\[
+E\otimes_K L\longrightarrow\prod_{\sigma\in\Sigma}E,\qquad
+c\otimes a\longmapsto(c\sigma(a))_{\sigma\in\Sigma}
+\]
+が存在する．特に有限Galois拡大では $E=L$ とできる．
+\end{prop}
+\begin{proof}
+前命題の特徴づけにより乗法作用素族は $E$ 上同時対角化可能である．共通固有値函数は相異なる埋込みであり，その個数は $n$ である．より直接には，$K$ 基底 $a_1,\ldots,a_n$ に関する上記写像の行列は $(\sigma(a_j))_{\sigma,j}$ である．相異なる体準同型の一次独立性によりその行は $E$ 上一次独立であり，正方行列なので可逆である．積と単位元を保つことは純テンソルについて直接確かめられる．
+
+この同型のもとで $1\otimes m_a$ は各座標を $\sigma(a)$ 倍する対角作用素となる．従って固有値の重複は一つの作用素に対してはあり得るが，共通固有値函数は互いに異なる．
+
+\end{proof}
+% genron:end K-003130
+
+% genron:begin K-003131
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003130
+% genron:use K-001551
+% genron:use K-001416
+% genron:use K-001513
+% genron:use K-000667
+% genron:use K-000637
+\begin{prop}[Galois対応の線形代数的証明]
+$L/K$ を有限Galois拡大，$G=\operatorname{Aut}_K(L)$ とする．任意の部分群 $H\le G$ に対して $[L^H:K]=[G:H]$ であり，写像 $H\mapsto L^H$ と $F\mapsto\operatorname{Aut}_F(L)$ は部分群と中間体の間の互いに逆な包含反転対応である．
+\end{prop}
+\begin{proof}
+前命題の同型 $L\otimes_K L\simeq L^G$（右辺はここでは $G$ を添字集合とする直積と読む）を考える．$H$ が第二因子に作用すると座標函数 $(x_g)_{g\in G}$ は $h\in H$ によって $(x_{gh})_{g\in G}$ に移る．従って不変部分空間は右乗法による軌道 $gH$ 上で一定な函数の空間であり，その $L$ 次元は $[G:H]$ である．
+
+一方，$L^H$ は $K$ 線形写像 $D:L\to\prod_{h\in H}L,\ x\mapsto(h(x)-x)_h$ の核である．係数拡大は行列の階数を変えないから核の次元を保ち，$L\otimes_K L^H$ は係数拡大した写像の核に一致する．従って $[L^H:K]=[G:H]$．
+
+$H'=\operatorname{Aut}_{L^H}(L)$ とすると $H\subset H'$，また自己同型数は拡大次数以下であるから $|H'|\le[L:L^H]=|H|$．よって $H'=H$．任意の中間体 $F$ について $L/F$ は分離的かつ正規である（$K$ 上の分離多項式の分解体として $L$ を表せば，同じ多項式の $F$ 上の分解体でもある）．従って前命題までの埋込み数の結果を $L/F$ に適用して $|\operatorname{Aut}_F(L)|=[L:F]$ を得る．$F\subset L^{\operatorname{Aut}_F(L)}$ と次数の一致から両者は等しい．包含反転は定義から従う．この証明は既存のGalois対応の証明を引用せず，線形独立性及び係数拡大を用いる別証明である．
+
+\end{proof}
+% genron:end K-003131
+
+% genron:begin K-003132
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003130
+% genron:use K-000687
+% genron:use K-000689
+% genron:use K-000839
+\begin{prop}[固有値によるトレースとノルムの表示]
+有限Galois拡大 $L/K$ と $a\in L$ に対し，乗法作用素のトレース及び行列式は
+\[
+\operatorname{Tr}_{L/K}(a)=\sum_{\sigma\in G}\sigma(a),\qquad
+N_{L/K}(a)=\prod_{\sigma\in G}\sigma(a)
+\]
+で与えられる．また特性多項式は $\prod_{\sigma\in G}(X-\sigma(a))$ に等しい．
+\end{prop}
+\begin{proof}
+乗法作用素の係数拡大は直積分解のもとで対角行列 $\operatorname{diag}(\sigma(a))$ に移る．特性多項式は相似変換で不変であるから表示を得る．その係数からトレース及びノルムの表示が従う．各埋込みの値が同じになることもあるので，積では重複を除かない．
+
+\end{proof}
+% genron:end K-003132
+
+% genron:begin K-003133
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003128
+% genron:use K-003132
+% genron:use K-001418
+% genron:use K-001307
+\begin{example}[二次拡大の対角化と非分離性の障害]
+$d\in\mathbb Q$ を非平方元とすれば $L=\mathbb Q(\sqrt d)$ の乗法作用素は $L$ 上同時対角化可能である．一方，$K=\mathbb F_p(t)$，$L=K(u)$，$u^p=t$ とする拡大では $m_u$ は任意の係数拡大において対角化できない．
+\end{example}
+\begin{proof}
+二次拡大の基底 $1,\sqrt d$ に関し
+\[
+M_{a+b\sqrt d}=\begin{pmatrix}a&bd\\b&a\end{pmatrix}.
+\]
+列ベクトル $(\sqrt d,1)^{\mathsf T}$ と $(-\sqrt d,1)^{\mathsf T}$ は共通固有ベクトルで，固有値は $a+b\sqrt d$，$a-b\sqrt d$ である．二つの列は一次独立である．トレースは $2a$，ノルムは $a^2-db^2$ となる．
+
+後者の $X^p-t$ は $\mathbb F_p[t]$ において素元 $t$ に関するEisensteinの判定法から既約であり，最小多項式は $L$ 上 $(X-u)^p$ に等しい．係数拡大で最小多項式は変化しないため対角化できない．また分離的であっても正規でなければ $E=L$ 上の同時対角化は失敗する．例えば $\mathbb Q(\sqrt[3]{2})$ は実体で，$m_{\sqrt[3]{2}}$ の最小多項式 $X^3-2$ の非実根を含まない．
+
+参考文献．Shuyang Cheng, Second Linearization of Galois Theory, American Mathematical Monthly 132 (2025), 676--691. DOI: 10.1080/00029890.2025.2495531. 本ノートは論文の着想を基に独自に構成したものであり，論文全体の再現ではない．Galois自己同型そのものの同時対角化及びAbel--Ruffiniの別証明はここでは扱わない．
+\end{proof}
+% genron:end K-003133

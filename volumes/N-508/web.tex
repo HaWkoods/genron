@@ -1,0 +1,150 @@
+% 2026-12-01 未公開初稿．Aigner, Combinatorial Theory, Ch.VI §1 の独立性公理及びMIT 18.433 Lecture notes on matroid intersectionの定理記述を参照．最短増加道の証明を基本閉路から展開．
+\section{貪欲法と有限マトロイド交叉}
+
+% genron:begin K-002992
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002936
+% genron:use K-002939
+% genron:use K-002940
+% genron:use K-000110
+\begin{prop}[基本閉路と交換可能性]
+独立集合 $I$ と $e\notin I$ に対し $I+e$ が従属なら，その中に包含極小の従属集合（閉路）$C$ がただ一つ存在し $e\in C$ である．$x\in I$ について $I-x+e$ が独立であることは $x\in C$ と同値である．ここで $I+e=I\cup\{e\}$，$I-x=I\setminus\{x\}$ と書く．
+\end{prop}
+\begin{proof}
+存在は有限性による．$I$ は独立だから閉路は $e$ を含む．二つの閉路 $C,D$ を仮定し $P=C-e$，$Q=D-e$ とする．$P,Q$ は独立で $r(P+e)=|P|$，$r(Q+e)=|Q|$ である．劣モジュラ性より
+\[
+r((P\cap Q)+e)\leq |P|+|Q|-r((P\cup Q)+e)\leq |P\cap Q|
+\]
+となる（$P\cup Q\subset I$ は独立）．従って $(P\cap Q)+e$ は従属であり極小性から $C=D$ である．$x\notin C$ なら閉路が残り，$x\in C$ なら除去後に閉路が存在することは一意性に反する．
+\end{proof}
+% genron:end K-002992
+
+% genron:begin K-002993
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002936
+% genron:use K-002937
+% genron:use K-002938
+% genron:use K-000591
+% genron:use K-000593
+\begin{prop}[重み付き貪欲法]
+有限マトロイドの各元に順序環の重み $w(e)$ を与える．重みの非増加順に調べ独立性を保つ元を添加する算法は重みの和が最大の基底を与える．独立集合全体について最大化する場合には負の重みの元を除いて同じ算法を適用すればよい．
+\end{prop}
+\begin{proof}
+順序を $e_1,\ldots,e_n$，接頭集合を $E_j=\{e_1,\ldots,e_j\}$ とする．貪欲基底 $B$ の $B\cap E_j$ は $E_j$ 内で極大独立である．棄却時に従属なら後から添加しても従属だからである．従って $|B\cap E_j|=r(E_j)$ である．任意の基底 $C$ に対し $|C\cap E_j|\leq r(E_j)$，$|C|=|B|$ であるから
+\[
+w(B)-w(C)=\sum_{j=1}^{n-1}(w(e_j)-w(e_{j+1}))(|B\cap E_j|-|C\cap E_j|)\geq0 .
+\]
+空の台集合では自明である．独立集合の最大化では負の重みを除けば重みは減らない．残った台集合への制限もマトロイドであり，独立集合を基底まで拡張しても重みは減らない．
+\end{proof}
+% genron:end K-002993
+
+% genron:begin K-002994
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002936
+% genron:use K-002992
+% genron:use K-001338
+\begin{defn}[二マトロイドの交換グラフ]
+同一有限台集合 $E$ 上の二マトロイド $M_1,M_2$ と共通独立集合 $I$ を取る．頂点集合 $E$ の有向グラフで $x\in I,\ y\notin I$ に対して $I-x+y$ が $M_1$ で独立なら $x\to y$，$M_2$ で独立なら $y\to x$ を置く．$S=\{y\notin I\mid I+y\in\mathcal I_1\}$，$T=\{y\notin I\mid I+y\in\mathcal I_2\}$ とする．
+\end{defn}
+% genron:end K-002994
+
+% genron:begin K-002995
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002994
+% genron:use K-002992
+% genron:use K-002936
+\begin{prop}[最短増加道による共通独立集合の拡大]
+交換グラフで $S$ から $T$ への最短有向道を $y_0,x_1,y_1,\ldots,x_k,y_k$ とすると
+\[
+J=(I\setminus\{x_1,\ldots,x_k\})\cup\{y_0,\ldots,y_k\}
+\]
+は共通独立集合であり $|J|=|I|+1$ である．
+\end{prop}
+\begin{proof}
+$M_1$ について $I+y_0$ は独立である．$i\geq1$ のとき $y_i\notin S$（さもなければ道を短縮できる）なので $I+y_i$ の基本閉路 $C_i$ が存在する．辺 $x_i\to y_i$ から $x_i\in C_i$ であり，$j<i$ について $x_j\in C_i$ なら辺 $x_j\to y_i$ が道を短縮するので $x_j\notin C_i$ である．従って $I+y_0$ から順に $x_i$ を $y_i$ に交換する際，交換直前の独立集合に $y_i$ を加えると $C_i$ が残っている．基本閉路の一意性から $x_i$ を除けば独立性が回復する．これを繰り返すと $J$ は $M_1$ で独立である．$M_2$ では $I+y_k$ から逆順に始める．$I+y_{i-1}$ の基本閉路は $x_i$ を含み，$j>i$ の $x_j$ を含まない（辺 $y_{i-1}\to x_j$ による短縮を排除する）．従って逆順の交換も独立性を保つ．$k=0$ は直接添加できる場合である．
+\end{proof}
+% genron:end K-002995
+
+% genron:begin K-002996
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002995
+% genron:use K-002992
+% genron:use K-002941
+% genron:use K-002938
+\begin{prop}[Edmondsのマトロイド交叉定理]
+有限マトロイド $M_1,M_2$ の階数函数を $r_1,r_2$ とすると
+\[
+\max_{I\in\mathcal I_1\cap\mathcal I_2}|I|=\min_{A\subseteq E}(r_1(A)+r_2(E\setminus A)).
+\]
+\end{prop}
+\begin{proof}
+任意の共通独立集合は $|I\cap A|\leq r_1(A)$，$|I\setminus A|\leq r_2(E\setminus A)$ を満たすので左辺は右辺以下である．最大共通独立集合 $I$ を取る．交換グラフに増加道は存在しない．$S$ から到達できる頂点の集合を $Z$ とする．$y\in E\setminus(I\cup Z)$ は $S$ に属さず，$M_1$ の基本閉路の中の $I$ の元は全て $I\setminus Z$ に属する（到達できる元があれば $y$ に達する）．従って $y$ は $I\setminus Z$ の閉包に属する．閉包の階数不変性より $r_1(E\setminus Z)=|I\setminus Z|$ である．$y\in Z\setminus I$ は $T$ に属さず，$M_2$ の基本閉路の中の $I$ の元は全て $I\cap Z$ に属する（$y$ から各元へ到達する）．従って $r_2(Z)=|I\cap Z|$ である．$A=E\setminus Z$ とすれば階数の和が $|I|$ となる．
+\end{proof}
+% genron:end K-002996
+
+% genron:begin K-002997
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002994
+% genron:use K-002995
+% genron:use K-002996
+\begin{prop}[独立性判定による交叉算法]
+二つの独立性判定を利用できるとき，空集合から交換グラフの最短増加道による拡大を反復すれば最大共通独立集合が得られる．台集合の濃度を $n$ とすると独立性判定の回数は $O(n^3)$ 以下である．
+\end{prop}
+\begin{proof}
+各段階で $S,T$ の判定に高々 $2n$ 回，交換辺の判定に高々 $2n^2$ 回を要する．増加道が存在すれば濃度は一増加するから高々 $n$ 回で更新が終わる．増加道が存在しないときは交叉定理の証明と同じ階数の証明書が得られるため最適である．この評価は独立性判定の回数であり，その判定自体の実行時間を含まない．
+\end{proof}
+% genron:end K-002997
+
+% genron:begin K-002998
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002936
+% genron:use K-002996
+\begin{example}[分割マトロイドと二部マッチング]
+有限二部グラフの辺を台集合とし，各左頂点に接続する辺を高々一本ずつ選ぶ独立性と，各右頂点についての同様の独立性を与えれば二つのマトロイドとなる．共通独立集合はマッチングに一致する．
+\end{example}
+\begin{proof}
+空集合と遺伝性は明らかである．濃度の大きい独立集合が選んでいる頂点のブロックで小さい方が選んでいないものがあるので増大公理が成り立つ．共通独立性は両端で辺が重ならない条件である．一般には共通独立集合の族自体はマトロイドでない．長さ三の道の中央辺のみの集合と両端の辺の集合では増大公理が破れる．従って共通独立性にそのまま貪欲法を用いることはできない．
+\end{proof}
+% genron:end K-002998

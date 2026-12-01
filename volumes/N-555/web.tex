@@ -1,0 +1,161 @@
+% 2026-12-01 未公開初稿．Stanford Encyclopedia of Philosophy, Computational Complexity Theory, §3（特に §3.3）及び University of Illinois CS/ECE 374 A, NP-hardness lecture を参照．所蔵Driveでは専用計算量理論書を特定できず．
+\section{決定問題の時間計算量と多項式還元}
+
+% genron:begin K-002960
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001112
+% genron:use K-001115
+% genron:use K-000542
+% genron:use K-000110
+\begin{defn}[時間計算量と多項式時間]
+入力語 $x\in\{0,1\}^*$ に対し必ず停止する決定性Turing機械 $M$ の遷移回数を $t_M(x)$ とし，
+\[
+T_M(n)=\max_{|x|=n}t_M(x)
+\]
+を最悪時間計算量という．ある自然数 $c,d$ に対して全ての $n$ で $T_M(n)\leq c(n+1)^d$ ならば多項式時間機械という．函数を計算する機械についても停止時の出力を指定して同様に定める．
+\end{defn}
+% genron:end K-002960
+
+% genron:begin K-002961
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002960
+% genron:use K-001115
+% genron:use K-000541
+\begin{defn}[計算量クラスP]
+言語 $L\subseteq\{0,1\}^*$ が多項式時間決定性Turing機械によって決定されるとき $L\in\mathrm P$ と書く．言語の所属判定と，最適解や証人を出力する函数計算とは区別する．
+\end{defn}
+% genron:end K-002961
+
+% genron:begin K-002962
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002960
+% genron:use K-001112
+% genron:use K-001161
+\begin{defn}[計算量クラスNP]
+言語 $L$ が $\mathrm{NP}$ に属するとは，多項式 $p(n)=c(n+1)^d$ と決定性多項式時間検証機械 $V$ が存在して
+\[
+x\in L\Longleftrightarrow
+\exists y\in\{0,1\}^*,\ |y|\leq p(|x|),\ V(x,y)=1
+\]
+が成立することをいう．二入力は例えば $x$ の各ビットを $00,01$ に置換し区切り $11$ の後に $y$ を置く符号で表す．検証時間は符号全体の長さに関して多項式である．
+\end{defn}
+% genron:end K-002962
+
+% genron:begin K-002963
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002961
+% genron:use K-002962
+% genron:use K-001115
+% genron:use K-000110
+\begin{prop}[PとNPの基本的包含]
+$\mathrm P\subseteq\mathrm{NP}$ であり，$\mathrm{NP}$ の全ての言語は決定可能である．
+\end{prop}
+\begin{proof}
+$\mathrm P$ の判定機械を証人を無視する検証機械とし，空語を証人とすれば第一の包含を得る．$\mathrm{NP}$ の言語については長さが $p(|x|)$ 以下の全語を列挙し検証機械を適用する．有限個であり各計算が停止するので決定可能である．ただし候補数は $2^{p(|x|)+1}-1$ であるからこの証明は多項式時間を保証しない．
+\end{proof}
+% genron:end K-002963
+
+% genron:begin K-002964
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002960
+% genron:use K-001165
+\begin{defn}[多項式時間多対一還元]
+言語 $A,B\subseteq\{0,1\}^*$ について $A\leq_{\mathrm p}B$ とは，多項式時間計算可能な全函数 $f:\{0,1\}^*\to\{0,1\}^*$ が存在し，
+\[
+x\in A\Longleftrightarrow f(x)\in B
+\]
+が全ての $x$ について成立することをいう．函数 $f$ は入力の所属判定結果ではなく変換された語を出力する．
+\end{defn}
+% genron:end K-002964
+
+% genron:begin K-002965
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002964
+% genron:use K-002961
+% genron:use K-002962
+% genron:use K-001113
+% genron:use K-001163
+\begin{prop}[多項式還元の推移性とクラスの保存]
+$\leq_{\mathrm p}$ は反射的かつ推移的である．$A\leq_{\mathrm p}B$ のとき $B\in\mathrm P$ なら $A\in\mathrm P$ であり，$B\in\mathrm{NP}$ なら $A\in\mathrm{NP}$ である．
+\end{prop}
+\begin{proof}
+恒等函数は線形時間で計算できる．多項式時間で計算される出力の長さは入力長と遷移回数の和により多項式で抑えられる（各遷移が変更できるテープの範囲は有界である）．二つの固定機械を順次実行する際には出力を次の機械の入力形式に整えればよい．一テープの場合にも有限個のトラックの符号化と掃引による各遷移の模擬は，使用済みテープ長に比例する時間で実現でき，使用済みテープ長は入力長と経過時間の和以下である．従って合成時間は多項式である．これにより推移性と $\mathrm P$ の保存が従う．$B\in\mathrm{NP}$ の場合は $x$ から $f(x)$ を計算し，$B$ の検証機械を $(f(x),y)$ に適用する．証人長の上界 $p(|f(x)|)$ は $x$ の長さの多項式で抑えられる．必要なら検証機械で元の上界を超える証人を拒否すれば同値を保てる．
+\end{proof}
+% genron:end K-002965
+
+% genron:begin K-002966
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002965
+% genron:use K-002963
+\begin{prop}[NP完全性の意味]
+全ての $A\in\mathrm{NP}$ について $A\leq_{\mathrm p}B$ が成立するとき $B$ をNP困難といい，さらに $B\in\mathrm{NP}$ ならNP完全という．NP完全言語 $B$ に対し
+\[
+B\in\mathrm P\Longleftrightarrow\mathrm P=\mathrm{NP}
+\]
+である．
+\end{prop}
+\begin{proof}
+$B\in\mathrm P$ なら任意の $A\in\mathrm{NP}$ は多項式還元による保存から $\mathrm P$ に属する．逆向きは $B\in\mathrm{NP}$ の仮定から直ちに従う．なおNP完全言語の具体的存在（Cook–Levinの定理）はここでは証明せず，後続ノートの主題とする．
+\end{proof}
+% genron:end K-002966
+
+% genron:begin K-002967
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002961
+% genron:use K-001472
+% genron:use K-001473
+\begin{example}[有限オートマトンと多項式時間]
+固定された決定性有限オートマトンが受理する二元アルファベット上の任意の言語は $\mathrm P$ に属する．
+\end{example}
+\begin{proof}
+Turing機械の制御状態をオートマトンの状態と対応させ，入力語を左から右に一文字ずつ読み，各文字について所定の遷移を一度実行する．終端で受理状態かどうかを判定する．必要な時間は $n+O(1)$ であり多項式である．空語についても初期状態が受理状態か否かで判定される．
+\end{proof}
+% genron:end K-002967

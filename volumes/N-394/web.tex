@@ -1,0 +1,292 @@
+% 2026-12-01 未公開初稿．Atiyah–Macdonald, Introduction to Commutative Algebra, Ch.11, Thm.11.22, Lem.11.23 を所蔵文献で確認．随伴次数環の次元評価は斉次素回避による独自の論証．独立査読・全原稿CLI検査未了．
+\section{正則局所環}
+
+局所環の次元は素イデアル鎖によって測られる一方，極大イデアルの一次の剰余は生成元の数を測る．本節では両者が一致する場合を調べ，随伴次数環を介して整域性及び正則列を導く．
+
+% genron:begin K-003102
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001137
+% genron:use K-001246
+% genron:use K-001556
+% genron:use K-000466
+\begin{defn}[埋込み次元と正則局所環]
+非零Noether局所環 $(A,\mathfrak m)$ の剰余体を $k=A/\mathfrak m$ とする．$\operatorname{edim}A=\dim_k(\mathfrak m/\mathfrak m^2)$ を埋込み次元といい，$\operatorname{edim}A=\dim A$ であるとき $A$ を正則局所環という．
+\end{defn}
+% genron:end K-003102
+
+% genron:begin K-003103
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003102
+% genron:use K-001246
+% genron:use K-003035
+% genron:use K-003037
+\begin{prop}[埋込み次元とKrull次元]
+非零Noether局所環 $A$ に対して $\dim A\leq\operatorname{edim}A$ である．正則性は極大イデアルが $\dim A$ 個の元で生成されることと同値である．
+\end{prop}
+\begin{proof}
+$e=\operatorname{edim}A$ とおく．\GenronRef{K-001246} により $e$ は $\mathfrak m$ の最小生成元数である．$\mathfrak m$ は自分自身の上にある極小素イデアルであるから，\GenronRef{K-003035} により $\dim A=\operatorname{ht}\mathfrak m\leq e$ となる．従って $e=\dim A$ と $\mathfrak m$ が $\dim A$ 個の元で生成されることは同値である．
+\end{proof}
+% genron:end K-003103
+
+% genron:begin K-003104
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001137
+% genron:use K-001241
+% genron:use K-000351
+\begin{defn}[極大イデアルに関する随伴次数環]
+非零Noether局所環 $(A,\mathfrak m)$ に対し
+\[
+G=\operatorname{gr}_{\mathfrak m} A=\bigoplus_{n\geq0}\mathfrak m^n/\mathfrak m^{n+1},\qquad\mathfrak m^0=A
+\]
+とおく．次数 $r,s$ の元の積を $[a]_r[b]_s=[ab]_{r+s}$ と定める．これを随伴次数環という．
+\end{defn}
+% genron:end K-003104
+
+% genron:begin K-003105
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003104
+% genron:use K-000353
+% genron:use K-001246
+% genron:use K-000589
+\begin{prop}[随伴次数環の多項式表示]
+$\mathfrak m=(x_1,\ldots,x_e)$ ならば，$X_i\mapsto[x_i]_1$ により次数を保つ全射
+\[
+k[X_1,\ldots,X_e]\longrightarrow\operatorname{gr}_{\mathfrak m} A
+\]
+が存在する．特に随伴次数環は有限生成可換 $k$ 代数である．
+\end{prop}
+\begin{proof}
+積の定義は代表元の変更によらない．例えば $a'-a\in\mathfrak m^{r+1}$ ならば $(a'-a)b\in\mathfrak m^{r+s+1}$ である．次数零部分は $k$ であり，その作用もこの積で定まる．多項式環の普遍性によって表示された写像を得る．$\mathfrak m^n$ は $x_1,\ldots,x_e$ の次数 $n$ の単項式で生成されるから，$\mathfrak m^n/\mathfrak m^{n+1}$ はこれらの像の $k$ 線形結合で尽くされる．従って全射である．
+\end{proof}
+% genron:end K-003105
+
+% genron:begin K-003106
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000590
+% genron:use K-001556
+% genron:use K-001558
+% genron:use K-003031
+% genron:use K-001141
+% genron:use K-003039
+\begin{prop}[斉次パラメータの存在]
+$B=\bigoplus_{n\geq0}B_n$ を $B_0=k$ である非零有限生成次数付き可換 $k$ 代数（正次数の有限個の斉次元で生成）とする．$s=\dim B$ とおくと，正次数の斉次元 $f_1,\ldots,f_t$ ($t\leq s$) が存在し，$B/(f_1,\ldots,f_t)$ の十分大きい次数の成分は零となる．
+\end{prop}
+\begin{proof}
+まず斉次イデアル上の極小素イデアルは斉次である．実際，素イデアル $\mathfrak p$ の斉次元が生成するイデアル $\mathfrak p^{\mathrm h}$ を考えると，斉次元の積が $\mathfrak p^{\mathrm h}$ に属するならば少なくとも一方が属する．従って $B/\mathfrak p^{\mathrm h}$ の非零斉次元の積は非零である．任意の二つの非零元について最高次非零成分の積を取れば，その積も非零となる．ゆえに $\mathfrak p^{\mathrm h}$ は素イデアルである．斉次イデアル上の極小性から $\mathfrak p=\mathfrak p^{\mathrm h}$ である．
+
+$s>0$ の場合，$\dim B/\mathfrak p=s$ となる極小素イデアルを $\mathfrak p_1,\ldots,\mathfrak p_l$ とする．これらは有限個で相異なるものは互いに包含しない．いずれも $B_+=\bigoplus_{n>0}B_n$ を含まない．$l>1$ ならば各 $i\ne j$ について正次数の斉次元 $u_{ij}\in\mathfrak p_j\setminus\mathfrak p_i$ を選び，$v_i=\prod_{j\ne i}u_{ij}$ とおく．$l=1$ なら $v_1$ を $B_+\setminus\mathfrak p_1$ の斉次元とする．次数の公倍数 $D$ を取り，$f=\sum_i v_i^{D/\deg v_i}$ とおく．$\mathfrak p_i$ を法とすると第 $i$ 項のみが非零なので，$f$ はいずれの $\mathfrak p_i$ にも属さない．
+
+もし $B/(f)$ に長さ $s$ の素イデアル鎖があれば，対応する $B$ の鎖の最小項は極小素イデアルでなければならず，その商の次元は $s$ となる．これは $f$ の選択に反する．従って $\dim B/(f)\leq s-1$ である．この操作を繰り返して，高々 $s$ 個の斉次元で割った次元零の次数環 $C$ を得る．$C_0=k$ なので零環にはならない．
+
+$C$ の各極小素イデアル $\mathfrak q$ は斉次かつ極大である．次数環 $C/\mathfrak q$ は体であるため，正次数の非零斉次元は存在しない（その元と非負次数の任意の元との積は定数項を持たない）．従って $C_+\subseteq\mathfrak q$ である．根基の素イデアル表示より $C_+$ の各元は冪零である．有限個の正次数の代数生成元が全て冪零なので，十分大きな次数の単項式は全て零となる．これが結論である．
+\end{proof}
+% genron:end K-003106
+
+% genron:begin K-003107
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003105
+% genron:use K-003106
+% genron:use K-001244
+% genron:use K-000467
+% genron:use K-003035
+% genron:use K-001140
+\begin{prop}[随伴次数環による次元の下界]
+非零Noether局所環 $(A,\mathfrak m)$ に対し
+\[
+\dim A\leq\dim\operatorname{gr}_{\mathfrak m}A
+\]
+が成り立つ．
+\end{prop}
+\begin{proof}
+$G=\operatorname{gr}_{\mathfrak m}A$ に \GenronRef{K-003106} を適用し，斉次元 $f_1,\ldots,f_t$ を取る．$r_i=\deg f_i$ として $f_i$ を $a_i\in\mathfrak m^{r_i}$ に持ち上げ，$I=(a_1,\ldots,a_t)$ とおく．十分大きな $N$ について $G_N=\sum_i f_i G_{N-r_i}$ である．従って代表元を持ち上げることにより $\mathfrak m^N\subseteq I+\mathfrak m^{N+1}$ となる．有限生成加群 $M=(\mathfrak m^N+I)/I$ に対して $M=\mathfrak m M$ となるから，\GenronRef{K-001244} によって $M=0$ である．よって $\mathfrak m^N\subseteq I\subseteq\mathfrak m$ であり，$\sqrt I=\mathfrak m$ となる．\GenronRef{K-003035} から $\dim A\leq t\leq\dim G$ が従う．
+\end{proof}
+% genron:end K-003107
+
+% genron:begin K-003108
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003102
+% genron:use K-003103
+% genron:use K-003105
+% genron:use K-003107
+% genron:use K-003039
+% genron:use K-001246
+% genron:use K-001556
+% genron:use K-001558
+\begin{prop}[正則性の随伴次数環による特徴づけ]
+$d=\dim A$ とする．$A$ が正則局所環であることと，次数付き $k$ 代数として
+\[
+\operatorname{gr}_{\mathfrak m}A\simeq k[X_1,\ldots,X_d],\qquad\deg X_i=1
+\]
+となることは同値である．正則の場合，$\mathfrak m/\mathfrak m^2$ の任意の基底の持上げがこの同型を与える．
+\end{prop}
+\begin{proof}
+正則とし，$\mathfrak m/\mathfrak m^2$ の基底の持上げによって \GenronRef{K-003105} の全射 $\phi:k[X_1,\ldots,X_d]\to G$ を取る．もし核が非零なら，核を含む任意の素イデアル鎖の最小項の下に零イデアルを付加できる．多項式環は整域で次元 $d$ であるから $\dim G\leq d-1$ となる．これは \GenronRef{K-003107} に反する．従って核は零である．逆に次数付き同型が存在すれば次数1部分の次元は $d$ であり，定義により正則である．
+\end{proof}
+% genron:end K-003108
+
+% genron:begin K-003109
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003108
+% genron:use K-002917
+% genron:use K-001137
+% genron:use K-000351
+\begin{prop}[正則局所環の整域性]
+任意の正則局所環は整域である．
+\end{prop}
+\begin{proof}
+\GenronRef{K-002917} により $\bigcap_{n\geq0}\mathfrak m^n=0$ である．非零元 $a,b\in A$ について $a\in\mathfrak m^r\setminus\mathfrak m^{r+1}$，$b\in\mathfrak m^s\setminus\mathfrak m^{s+1}$ となる $r,s$ が存在する．\GenronRef{K-003108} により随伴次数環は整域なので $[a]_r[b]_s\ne0$ である．従って $ab\notin\mathfrak m^{r+s+1}$，特に $ab\ne0$ である．
+\end{proof}
+% genron:end K-003109
+
+% genron:begin K-003110
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003109
+% genron:use K-003103
+% genron:use K-003037
+% genron:use K-001246
+% genron:use K-001558
+% genron:use K-000600
+% genron:use K-000602
+\begin{prop}[正則パラメータによる次元の低下]
+$A$ を次元 $d>0$ の正則局所環とし，$x\in\mathfrak m\setminus\mathfrak m^2$ とする．このとき $x$ は非零因子であり，$A/(x)$ は次元 $d-1$ の正則局所環である．
+\end{prop}
+\begin{proof}
+整域性から $x$ は非零因子である．$B=A/(x)$ の極大イデアルを $\mathfrak n$ とすると
+\[
+\mathfrak n/\mathfrak n^2\simeq\mathfrak m/(\mathfrak m^2+(x))
+\]
+なので埋込み次元は $d-1$ である．\GenronRef{K-003103} により $\dim B\leq d-1$ である．一方 $r=\dim B$ とおいて $B$ のパラメータ系 $y_1,\ldots,y_r$ を取り，これらを $A$ に持ち上げると $(x,\widetilde y_1,\ldots,\widetilde y_r)$ の根基は $\mathfrak m$ となる．\GenronRef{K-003037} の最小性から $d\leq r+1$ となる．従って $r=d-1$ であり $B$ は正則である．
+\end{proof}
+% genron:end K-003110
+
+% genron:begin K-003111
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001241
+\begin{defn}[正則列]
+可換環 $A$ 上の加群 $M$ と元 $x_1,\ldots,x_r\in A$ を取る．各 $i$ について $x_i$ の乗法が $M/(x_1,\ldots,x_{i-1})M$ 上単射であり，かつ $M/(x_1,\ldots,x_r)M\ne0$ であるとき，この列を $M$ 正則列という．$M=A$ の場合は $A$ 正則列という．空列については $M\ne0$ のみを要求する．
+\end{defn}
+% genron:end K-003111
+
+% genron:begin K-003112
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003110
+% genron:use K-003111
+% genron:use K-001246
+% genron:use K-000600
+\begin{prop}[正則局所環の極小生成系の正則性]
+正則局所環 $(A,\mathfrak m)$ の極大イデアルの極小生成系 $x_1,\ldots,x_d$ は任意の順序で $A$ 正則列となる．各 $0\leq i\leq d$ に対し $A/(x_1,\ldots,x_i)$ は次元 $d-i$ の正則局所環であり，最後の商は $k$ である．
+\end{prop}
+\begin{proof}
+極小生成系の像は $\mathfrak m/\mathfrak m^2$ の基底である．実際，依存関係があれば基底をなす部分集合を選んで \GenronRef{K-001246} によって生成系を真に縮小できる．$x_1$ は $\mathfrak m\setminus\mathfrak m^2$ に属し，\GenronRef{K-003110} を適用できる．商の極大イデアルの剰余線形空間は元の空間を $x_1$ の像で割ったものであり，残りの元の像はその基底である．これを帰納的に繰り返せば，各段の正則性・次元及び非零因子性を得る．最後の商は $A/\mathfrak m=k\ne0$ である．順序の変更も基底を並べ替えるだけである．
+\end{proof}
+% genron:end K-003112
+
+% genron:begin K-003113
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003103
+% genron:use K-003112
+% genron:use K-000589
+% genron:use K-001557
+% genron:use K-001139
+% genron:use K-003039
+\begin{example}[多項式環の原点における局所環]
+体 $k$ と $d\geq0$ に対し $A=k[T_1,\ldots,T_d]_{(T_1,\ldots,T_d)}$ は次元 $d$ の正則局所環であり，$T_1,\ldots,T_d$ は $A$ 正則列である．
+\end{example}
+\begin{proof}
+多項式環の素イデアル鎖 $(0)\subsetneq(T_1)\subsetneq\cdots\subsetneq(T_1,\ldots,T_d)$ は極大イデアルで終わる．多項式環の次元が $d$ であることと局所化の高さの公式により $\dim A=d$ である．局所化の極大イデアルは $d$ 元で生成されるから \GenronRef{K-003103} により正則である．\GenronRef{K-003112} から正則列の主張が従う．
+\end{proof}
+% genron:end K-003113
+
+% genron:begin K-003114
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003102
+% genron:use K-000589
+% genron:use K-001558
+% genron:use K-001137
+% genron:use K-001560
+\begin{example}[双対数環の非正則性]
+体 $k$ に対し $A=k[T]/(T^2)$ は次元零，埋込み次元1のNoether局所環であり，正則ではない．
+\end{example}
+\begin{proof}
+$t=T+(T^2)$ とおく．任意の素イデアルは $t^2=0$ により $t$ を含む．$A/(t)\simeq k$ なので唯一の素イデアルは極大イデアル $(t)$ であり，次元は零である．$\mathfrak m^2=0$ かつ $\mathfrak m=kt$ なので埋込み次元は1となる．
+\end{proof}
+% genron:end K-003114
+

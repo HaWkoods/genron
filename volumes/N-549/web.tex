@@ -1,0 +1,137 @@
+% 2026-12-01 未公開初稿．K. Schütte, Proof Theory, Springer, 1977, Ch. III §6 (pp.36–40) の単一結論型の直観主義述語論理を参照．命題論理の体系・Kripkeモデルを主に扱い，構成的解析の例を自然数の計算に還元する．
+\section{直観主義論理と構成的な存在}
+
+% genron:begin K-002953
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001086
+% genron:use K-001167
+% genron:use K-002893
+% genron:use K-002894
+% genron:use K-001175
+\begin{defn}[直観主義自然演繹]
+論理式は原子式，$\bot$，$\land,\lor,\to$ によって構成し，$\neg A$ は $A\to\bot$ の略記とする．直観主義命題論理の導出 $\Gamma\vdash_i A$ は有限の仮定集合 $\Gamma$ からの次の自然演繹規則による有限導出をいう．仮定規則，弱化，$\bot$ から任意の式を得る規則を許す．$\land$ は二式からの導入と各成分への除去，$\lor$ は各成分からの導入と二場合の除去，$\to$ は仮定 $A$ の解除による $A\to B$ の導入と modus ponens による除去を持つ．排中律及び二重否定除去は規則として採用しない．一階への拡張では通常の全称除去・存在導入と，固有変数条件を伴う全称導入・存在除去を加える．
+\end{defn}
+% genron:end K-002953
+
+% genron:begin K-002954
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002953
+\begin{defn}[Brouwer–Heyting–Kolmogorov解釈]
+構成的証拠の読み方として，$A\land B$ の証拠は両成分の証拠の対，$A\lor B$ の証拠は選んだ成分とその証拠，$A\to B$ の証拠は $A$ の証拠を $B$ の証拠へ変換する方法と解する．$\bot$ には証拠を与えない．$\forall x\,A(x)$ の証拠は任意の入力 $x$ から証拠を得る方法，$\exists x\,A(x)$ の証拠は具体的な証人 $a$ と $A(a)$ の証拠の対と解する．これは証明の意味についての指針であり，それ自体を形式的な完全性定理とはしない．
+\end{defn}
+% genron:end K-002954
+
+% genron:begin K-002955
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002953
+% genron:use K-000068
+% genron:use K-001086
+\begin{defn}[直観主義Kripkeモデル]
+半順序集合 $(W,\leq)$ と各原子式 $p$ に対する上方閉集合 $V(p)\subseteq W$ からなる組を命題論理のKripkeモデルという．$w\Vdash p$ を $w\in V(p)$ と定め，$\bot$ はどの点でも強制されないとする．連言・選言は点ごとにそれぞれ両方・少なくとも一方の強制で定める．含意は
+\[
+w\Vdash A\to B\quad\Longleftrightarrow\quad
+\forall u\geq w,\ (u\Vdash A\Rightarrow u\Vdash B)
+\]
+によって定める．
+\end{defn}
+% genron:end K-002955
+
+% genron:begin K-002956
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002955
+% genron:use K-001086
+\begin{prop}[強制関係の単調性]
+$w\leq u$ かつ $w\Vdash A$ ならば $u\Vdash A$ である．特に $w\Vdash\neg A$ であることは $w$ 以上のどの点も $A$ を強制しないことと同値である．
+\end{prop}
+\begin{proof}
+原子式では上方閉性が保証し，$\bot$ の場合は空虚に成り立つ．連言と選言については構造帰納法の仮定から従う．含意の場合 $v\geq u$ なら $v\geq w$ なので $v\Vdash A$ から $v\Vdash B$ を得る．最後の同値は含意の定義と $\bot$ の条件から従う．
+\end{proof}
+% genron:end K-002956
+
+% genron:begin K-002957
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002953
+% genron:use K-002955
+% genron:use K-002956
+% genron:use K-000100
+\begin{prop}[直観主義命題論理の健全性]
+$\Gamma\vdash_i A$ ならば任意のKripkeモデルの任意の点 $w$ で $\Gamma$ の各式が強制されるとき $A$ も強制される．
+\end{prop}
+\begin{proof}
+導出の高さに関する帰納法を用いる．仮定と弱化は明らかであり，$\bot$ の除去では前提を強制する点が存在しない．連言導入・除去及び選言導入は点ごとの定義から従う．選言除去ではその点で少なくとも一方の選言肢が強制されるので該当する部分導出に帰納法を適用する．含意除去では含意の定義を $u=w$ に適用する．含意導入では任意の $u\geq w$ が解除される仮定を強制するとし，\GenronRef{K-002956} により残る仮定も $u$ で強制されるから部分導出の結論が $u$ で強制される．これで含意の定義が満たされる．
+\end{proof}
+% genron:end K-002957
+
+% genron:begin K-002958
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002957
+% genron:use K-002956
+% genron:use K-002953
+\begin{prop}[排中律と二重否定除去の非導出性]
+原子式 $p$ について $\vdash_i p\lor\neg p$ も $\vdash_i\neg\neg p\to p$ も成立しない．一方，任意の式 $A$ に対し $\vdash_i A\to\neg\neg A$ 及び $\vdash_i\neg\neg(A\lor\neg A)$ が成立する．
+\end{prop}
+\begin{proof}
+二点 $w<u$ からなるモデルで $V(p)=\{u\}$ とする．$w$ は $p$ を強制せず，$u$ は $p$ を強制するので $w$ は $\neg p$ も強制しない．またどの点も $\neg p$ を強制しないため $w\Vdash\neg\neg p$ である．健全性から最初の二つを得る．$A$ と $\neg A$ を仮定すれば $\bot$ を得るので $A\to\neg\neg A$ は導出できる．次に $h:\neg(A\lor\neg A)$ を仮定する．$A$ を仮定すると選言導入と $h$ により $\bot$ となるから $\neg A$ が導かれる．これを選言へ導入して再び $h$ を適用すれば $\bot$ となり，$h$ を解除して所望の式を得る．
+\end{proof}
+% genron:end K-002958
+
+% genron:begin K-002959
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002954
+% genron:use K-000103
+% genron:use K-000104
+% genron:use K-000107
+% genron:use K-000109
+\begin{example}[平方根の構成的近似]
+各 $n\in\mathbb N$ に対し自然数 $k_n$ で
+\[
+k_n^2\leq 2\cdot 4^n<(k_n+1)^2
+\]
+を満たすものが一意に存在し，有限計算で得られる．従って$2$ の平方根 の二進有理近似は実数全体についての排中律や上限原理を仮定せずに指定できる．
+\end{example}
+\begin{proof}
+$0\leq k\leq 2^{n+1}$ の有限範囲で $k^2\leq 2\cdot4^n$ を判定し，成立する最大の $k$ を取る．自然数の順序は比較可能であり，この手続は停止する．上端自身は不成立であるから次の整数の平方は目標を超える．平方の狭義単調性により一意である．$k_n/2^n$ と $(k_n+1)/2^n$ を有理端点として読むと，区間幅は $2^{-n}$ である．次の段階では $k_{n+1}$ は $2k_n$ 又は $2k_n+1$ となる（平方不等式を四倍して比較する）ので区間は入れ子である．ここでは有理端点による近似データを与えたのであって，古典的実数の完備性又は構成的実数の全理論を先取りしない．
+\end{proof}
+% genron:end K-002959

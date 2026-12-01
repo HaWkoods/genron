@@ -1,0 +1,142 @@
+% 研究論文の網羅性監査による増補初稿．未公開．
+\section{一般函数格子上のDaniell積分と積積分}
+前篇の単位的有界函数格子代数から離れ，積や定数函数を必要としない理論を考える．本稿はKersting--Rompfの積積分の存在証明の中核を独立に論証する．
+
+% genron:begin K-003215
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003160
+% genron:use K-000073
+\begin{defn}[Dedekind可算完備な函数格子と初等Daniell積分]
+集合 $Z$ 上の有限実数値函数からなる実線形空間 $E$ が絶対値を取る操作で閉じているとき函数格子と呼ぶ．$f_n\in E$，$f_n\uparrow f$ が各点で成立し，ある $u\in E$ が全ての $f_n$ を上から抑えるとき，その各点極限 $f$ も $E$ に属するならば $E$ をDedekind可算完備（各点順序に関して）という．正線形汎函数 $J:E\to\mathbb R$ が $f_n\downarrow0$ に対して $J(f_n)\downarrow0$ を満たすとき初等Daniell積分と呼ぶ．定数函数の所属，函数の積についての閉性，有界性は要求しない．
+\end{defn}
+% genron:end K-003215
+
+% genron:begin K-003216
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003215
+% genron:use K-000073
+\begin{prop}[函数格子における順序による切断と優収束]
+$E$ が前命題の意味でDedekind可算完備であるとする．$a,b,f\in E$ ならば $f1_{\{a<b\}}\in E$ である．また $f_n\in E$，$|f_n|\le u\in E$，$f_n\to f$ が各点で成立するとき $f\in E$ であり，任意の初等Daniell積分 $J$ に対して $J(|f_n-f|)\to0$ である．
+\end{prop}
+\begin{proof}
+$f\ge0$ のとき $\min(f,n(b-a)^+)$ は $f1_{\{a<b\}}$ に単調増加し，$f$ によって抑えられる．従って所要の函数は $E$ に属する．一般の $f$ について正部分と負部分の差を取る．補集合による切断も差を取れば得られ，有限個の条件を順次課すこともできる．
+
+固定した $n$ について $\inf_{k\ge n}f_k$ と $\sup_{k\ge n}f_k$ は有限個の最大・最小の単調極限として $E$ に属する．それらは $-u$ と $u$ の間にあり，それぞれ $f$ に増加及び減少するから $f\in E$．更に $v_n=\sup_{k\ge n}|f_k-f|\in E$ は $2u$ 以下で $v_n\downarrow0$ である．正性及び単調連続性から $0\le J(|f_n-f|)\le J(v_n)\to0$ となる．
+\end{proof}
+% genron:end K-003216
+
+% genron:begin K-003217
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003215
+\begin{defn}[函数格子の積と格子生成]
+$G,H$ をそれぞれ $X,Y$ 上の函数格子とする．$g\otimes h$ を $(x,y)\mapsto g(x)h(y)$ で定め，これらの有限線形結合全体を $G\otimes H$ と記す．これを含む $X\times Y$ 上の最小の函数格子を $L(G\otimes H)$ と記す．すなわち有限個の純テンソルから加法・実スカラー倍・絶対値を有限回施して得る函数全体である．ここでのテンソル積は函数として実現された空間であり，抽象テンソル積の普遍性を前提としない．
+\end{defn}
+% genron:end K-003217
+
+% genron:begin K-003218
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003215
+% genron:use K-003216
+% genron:use K-003217
+% genron:use K-000073
+\begin{prop}[函数格子の積における重み付き近似]
+$G,H$ をDedekind可算完備な函数格子とする．任意の $f\in L(G\otimes H)$ に対し非負の $g\in G,h\in H$ が存在して $|f|\le g\otimes h$ であり，任意の $\varepsilon>0$ に対して $u\in G\otimes H$ を $|f-u|\le\varepsilon g\otimes h$ となるように選べる．
+\end{prop}
+\begin{proof}
+$f$ は有限個の $g_i\otimes h_i$ から線形演算と絶対値によって作られる．同じ演算を $\mathbb R^r$ 上の座標函数に行って得た函数を $\Phi$ とすれば，$f(x,y)=\Phi((g_i(x)h_i(y))_i)$ である．帰納法により $\Phi$ は非負スカラーに関して斉次であり，最大値ノルムに関してある有限なLipschitz定数 $C$ を持つ．$C$ を $1$ 以上に取り直してよい．$g_0=\sum_i |g_i|$，$h_0=\sum_i |h_i|$ と置くと，$g_0h_0=0$ の点では全入力が零であるから $f=0$ となる．その他の点で $a_i=g_i/g_0$，$b_i=h_i/h_0$ と書けば $|a_i|,|b_i|\le1$ かつ
+\[
+f=g_0h_0\Phi((a_i b_i)_i),\qquad |f|\le Cg_0h_0 .
+\]
+
+$[-1,1]$ を長さが $\delta$ 以下の有限個の互いに交わらない区間に分割する（最後の右端を含める）．$g_0>0$ の部分で，全ての $a_i$ が属する区間を指定して有限個の集合 $A_s$ に分ける．各条件は例えば $\alpha g_0\le g_i<\beta g_0$ と書け，\GenronRef{K-003216} の切断を有限回用いれば $g_0 1_{A_s}\in G$ である．同様に $b_i$ による分割 $B_t$ に対して $h_0 1_{B_t}\in H$ を得る．各区間から代表値 $a_i^s,b_i^t$ を取り，
+\[
+u=\sum_{s,t}\Phi((a_i^s b_i^t)_i)(g_0 1_{A_s})\otimes(h_0 1_{B_t})
+\]
+と定める．$g_0h_0>0$ ならば $|a_i b_i-a_i^s b_i^t|\le2\delta$ なので $|f-u|\le2C\delta g_0h_0$．$g_0h_0=0$ の点では $u=f=0$ である．従って $g=Cg_0,h=h_0$ として $\delta\le\varepsilon/2$ に選べばよい．零函数の場合も同じ評価が成立する．
+\end{proof}
+% genron:end K-003218
+
+% genron:begin K-003219
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003216
+% genron:use K-003217
+% genron:use K-003218
+\begin{prop}[一般函数格子上の積Daniell積分]
+$G,H$ をDedekind可算完備な函数格子とし，$J:G\to\mathbb R,K:H\to\mathbb R$ を初等Daniell積分とする．$L=L(G\otimes H)$ と置く．任意の $f\in L$ の切片 $f^x:y\mapsto f(x,y)$，$f^y:x\mapsto f(x,y)$ はそれぞれ $H,G$ に属し，$K(f):x\mapsto K(f^x)$ と $J(f):y\mapsto J(f^y)$ はそれぞれ $G,H$ に属する．更に $I(g\otimes h)=J(g)K(h)$ を満たす初等Daniell積分 $I$ が $L$ 上に一意に存在し，
+\[
+I(f)=J(K(f))=K(J(f))
+\]
+が成り立つ．
+\end{prop}
+\begin{proof}
+\GenronRef{K-003218} により $|f-u_n|\le n^{-1}g\otimes h$，$u_n=\sum_i g_{ni}\otimes h_{ni}$ とできる．固定した $x$ において $u_n^x\in H$ であり，$|u_n^x|\le(1+n^{-1})g(x)h$，$u_n^x\to f^x$．\GenronRef{K-003216} により $f^x\in H$ であり，
+\[
+|K(f^x)-\sum_i g_{ni}(x)K(h_{ni})|\le n^{-1}g(x)K(h)
+\]
+を得る．再度同じ命題を適用すれば $K(f)\in G$ となる．$x,y$ を交換して残る二つの所属も証明できる．
+
+$I_1(f)=J(K(f))$ は正線形である．$f_n\downarrow0$ が $L$ 上各点で成立するなら各 $x$ において $K(f_n^x)\downarrow0$ であり，これに $J$ の単調連続性を適用すれば $I_1(f_n)\downarrow0$．従って $I_1$ は初等Daniell積分であり，純テンソル上の積公式は線形性より成立する．$I_2(f)=K(J(f))$ も同様である．一般に積公式を満たす二つの正線形汎函数 $I_1,I_2$ は $G\otimes H$ 上一致するから，
+\[
+|I_1(f)-I_2(f)|\le n^{-1}(I_1(g\otimes h)+I_2(g\otimes h))
+=2n^{-1}J(g)K(h)
+\]
+となる．$n\to\infty$ として一致を得る．特に二つの反復積分は等しく，積積分は一意である．
+\end{proof}
+% genron:end K-003219
+
+% genron:begin K-003220
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003215
+% genron:use K-003217
+% genron:use K-003219
+% genron:use K-003165
+% genron:use K-000858
+\begin{example}[初等函数格子を拡張する必要性]
+$G=H$ を $[0,1]$ 上の連続な区分的線形函数全体とし，$J=K$ を通常の積分とする．$f(x,y)=(y-x)^+$ は $L(G\otimes H)$ に属するが $J(f):y\mapsto J(f^y)$ は $H$ に属さない．
+\end{example}
+\begin{proof}
+区分的線形函数の絶対値は有限個の分点を追加すれば区分的線形である．積分の単調連続性は連続函数の積分に対する優収束から従う．定数函数 $1$ と恒等函数が $G,H$ に属するため $y-x$ は二つの純テンソルの差であり，その正部分は格子生成空間に属する．ところが $0\le y\le1$ について
+\[
+J(f)(y)=\int_0^y(y-x)\,dx=y^2/2 .
+\]
+これはどの正の長さを持つ部分区間上でも線形でない．従って $J(f)\notin H$ であり，一般の初等函数格子そのものに反復積分が閉じるとは限らない．
+\end{proof}
+% genron:end K-003220
+
+参考文献．G. Kersting and G. Rompf, Fubini's theorem for Daniell integrals, Archiv der Mathematik 123 (2024), 57--64, DOI: 10.1007/s00013-024-01988-w．公開HTML第1--2節，Proposition 1, Theorem 1, 最後のRemarkを参照し，有限個の純テンソルに対する格子式のLipschitz評価によって近似命題の論証を再構成した．原著のTheorem 1 は一般の初等函数格子の可積分拡張に適用されるが，本稿では拡張後に成立するDedekind可算完備性を明示仮定としている．Daniellの一般拡張定理と零集合を介したFubini--Stone定理（Proposition 2, Theorem 2）の独立証明は後続の増補対象である．

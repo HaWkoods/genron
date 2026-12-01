@@ -1,0 +1,168 @@
+% 2026-12-01 未公開初稿．Ribes–Zalesskii, Profinite Groups, 2nd ed., §1.1, Lemma 1.1.11（pp.9–10，コンパクトHausdorff空間の連結成分と開閉集合）を参照．van Dantzigの定理はN-422の議論を局所コンパクトの場合に拡張して論証する．
+\section{局所コンパクト群の連結成分とコンパクト開部分群}
+
+% genron:begin K-002928
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000369
+% genron:use K-000370
+% genron:use K-000366
+% genron:use K-000383
+% genron:use K-000382
+\begin{prop}[単位元の連結成分]
+位相群 $G$ の単位元の連結成分を $G^\circ$ と書く．これは閉正規部分群であり任意の $g\in G$ の連結成分は $gG^\circ$ である．
+\end{prop}
+\begin{proof}
+連結成分は閉である．$G^\circ\times G^\circ$ は連結であり差写像 $(x,y)\mapsto xy^{-1}$ の像は単位元を含む連結集合なので $G^\circ$ に含まれる．従って部分群である．共役写像は単位元を固定する同相写像であるから $G^\circ$ を自身に移す．従って正規である．左平行移動も同相写像であるため連結成分を連結成分に移し，最後の主張を得る．
+\end{proof}
+% genron:end K-002928
+
+% genron:begin K-002929
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002928
+% genron:use K-000390
+% genron:use K-000501
+% genron:use K-000618
+% genron:use K-002858
+\begin{prop}[連結成分による商の完全不連結性]
+Hausdorff位相群 $G$ の商群 $G/G^\circ$ はHausdorffかつ完全不連結である．$G$ が局所コンパクトならこの商も局所コンパクトである．
+\end{prop}
+\begin{proof}
+商写像 $\pi$ は開写像である．実際開集合 $U$ に対し $\pi^{-1}\pi(U)=UG^\circ$ は開集合の合併である．各ファイバーは連結である．連結部分集合 $C\subseteq G/G^\circ$ に対し $\pi^{-1}(C)$ が非空な二つの相対開集合 $U,V$ に分離されたとする．各ファイバーは連結であるためその全体はいずれか一方に含まれる．従って $\pi(U)$ と $\pi(V)$ は互いに素である．制限写像 $\pi^{-1}(C)\to C$ も開写像なのでこれらは $C$ において相対開であり $C$ の分離を与える．矛盾する．従って $\pi^{-1}(C)$ は連結であり一つの連結成分に含まれるから $C$ は高々一点からなる．Hausdorff性と局所コンパクト性は閉正規部分群による商についての既出命題から従う．
+\end{proof}
+% genron:end K-002929
+
+% genron:begin K-002930
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000369
+% genron:use K-000365
+% genron:use K-000372
+% genron:use K-000373
+% genron:use K-000375
+% genron:use K-000377
+% genron:use K-002861
+\begin{prop}[コンパクトHausdorff空間の開閉近傍]
+コンパクトHausdorff空間 $X$ の点 $x$ の連結成分は $x$ を含む全開閉集合の共通部分に等しい．特に $X$ が完全不連結なら各点の任意の開近傍は開閉近傍を含む．
+\end{prop}
+\begin{proof}
+$Q$ を共通部分とする．連結成分は全ての開閉近傍に含まれるので $Q$ に含まれる．$Q$ は閉集合でありコンパクトである．$Q=A\cup B$ が非空な互いに素な相対閉集合への分離で $x\in A$ と仮定する．$A,B$ はコンパクトである．各点対のHausdorff分離と二度の有限部分被覆により $A,B$ を互いに素な開近傍 $U,V$ で分離できる．$Q\subseteq U\cup V$ であるから有限交叉性によって有限個の開閉近傍の共通部分 $C$ を $U\cup V$ 内に取れる．$C\cap U$ は $C$ 内で開閉，従って $X$ 内で開閉であり $x$ を含むが $B$ を含まない．これは $Q$ の定義に反する．従って $Q$ は連結であり連結成分に等しい．完全不連結なら $Q=\{x\}$ であり任意の開近傍に対して同じ有限交叉性の議論を適用すればよい．この論法は \GenronRef{K-002861} の証明の前半で用いたものを一般の空間について取り出したものである．
+\end{proof}
+% genron:end K-002930
+
+% genron:begin K-002931
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002930
+% genron:use K-000481
+% genron:use K-000375
+% genron:use K-000302
+\begin{prop}[局所コンパクト完全不連結空間のコンパクト開基]
+局所コンパクトHausdorff完全不連結空間の各点の近傍にはその点を含むコンパクト開集合が存在する．
+\end{prop}
+\begin{proof}
+点 $x$ の開近傍 $U$ に対しコンパクト近傍 $K$ を $U$ 内に取る．$K$ はコンパクトHausdorff完全不連結空間なので前命題より $x$ を含む $K$ 内の開閉集合 $C$ で $C\subseteq\operatorname{int}_X K$ となるものが存在する．$C$ は $K$ 内で閉なのでコンパクトであり，$K$ 内で相対開かつ $K$ の内部に含まれるので $X$ においても開である．
+\end{proof}
+% genron:end K-002931
+
+% genron:begin K-002932
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000382
+% genron:use K-000383
+% genron:use K-000499
+% genron:use K-000375
+% genron:use K-000372
+\begin{prop}[コンパクト開集合の安定化部分群]
+位相群 $G$ の単位元を含むコンパクト開集合 $C$ に対し $H_C=\{g\in G\mid gC=C\}$ はコンパクト開部分群であり $H_C\subseteq C$ である．
+\end{prop}
+\begin{proof}
+安定化集合が部分群であることは積と逆元によって条件が保存されることによる．各 $c\in C$ に対し単位元の開近傍 $W_c$ と $c$ の開近傍 $V_c$ を $W_cV_c\subseteq C$ となるように選ぶ．有限個の $V_c$ で $C$ を覆い対応する $W_c$ の共通部分を $W$ とすれば $WC\subseteq C$ である．$W$ を $W\cap W^{-1}$ で置き換えれば各 $w\in W$ について $wC=C$ である．従って $H_C$ は単位元の開近傍を含む部分群であり開である．$1\in C$ から $gC=C$ なら $g\in C$ である．開部分群は閉でもあるので $H_C$ は $C$ の閉部分集合としてコンパクトである．
+\end{proof}
+% genron:end K-002932
+
+% genron:begin K-002933
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002928
+% genron:use K-002931
+% genron:use K-002932
+% genron:use K-000499
+% genron:use K-000614
+\begin{prop}[van Dantzigの定理]
+Hausdorff局所コンパクト完全不連結群においてコンパクト開部分群は単位元の近傍基をなす．逆にHausdorff位相群がコンパクト開部分群からなる単位元近傍基を持つなら局所コンパクト完全不連結である．
+\end{prop}
+\begin{proof}
+単位元の任意の近傍 $U$ に対しコンパクト開基の命題から $1\in C\subseteq U$ なるコンパクト開集合を取る．安定化部分群 $H_C$ はコンパクト開かつ $H_C\subseteq U$ である．逆に近傍基の仮定から局所コンパクト性は明らかである．各開部分群は閉でもあるため単位元の連結成分を含む．Hausdorff性によりこれらの共通部分は単位元のみである．従って単位元の連結成分は自明であり平行移動によって全ての連結成分は一元集合となる．
+\end{proof}
+% genron:end K-002933
+
+% genron:begin K-002934
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002929
+% genron:use K-002933
+% genron:use K-002861
+% genron:use K-000390
+\begin{prop}[局所Profinite構造]
+Hausdorff局所コンパクト完全不連結群の任意のコンパクト開部分群はProfinite群である．任意のHausdorff局所コンパクト群 $G$ に対し $G^\circ$ を含む開部分群 $H$ で $H/G^\circ$ がProfinite群となるものが存在する．
+\end{prop}
+\begin{proof}
+コンパクト開部分群は部分空間として完全不連結なのでProfinite群の特徴づけを適用できる．第二の主張については $G/G^\circ$ が局所コンパクト完全不連結であるからvan Dantzigの定理によりコンパクト開部分群 $U$ を取る．逆像 $H=\pi^{-1}(U)$ は開部分群であり $G^\circ$ を含む．制限された商写像は連続開全射であるので $H/G^\circ\simeq U$ は位相群同型である．
+\end{proof}
+% genron:end K-002934
+
+% genron:begin K-002935
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002933
+% genron:use K-000365
+% genron:use K-000499
+\begin{example}[離散群と連結群]
+任意の離散群は局所コンパクト完全不連結であり単位元のみの部分群がコンパクト開近傍である．連結なHausdorff局所コンパクト群の開部分群は群全体に限られる．
+\end{example}
+\begin{proof}
+離散群では一元集合は開かつコンパクトである．連結群で真の非空開部分群があればその部分群は閉でもあるため連結性に反する．従って非コンパクト連結局所コンパクト群にはコンパクト開部分群が存在しない．これはvan Dantzigの定理の完全不連結性を取り除けないことを示す．
+\end{proof}
+% genron:end K-002935
