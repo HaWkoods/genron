@@ -102,6 +102,7 @@ n_i=\dim_{D_i}\operatorname{Hom}_A(S_i,A)
 % genron:use K-002969
 % genron:use K-002971
 % genron:use K-000110
+% genron:use K-001410
 \begin{prop}[代数閉体上の半単純代数]
 代数閉体 $k$ 上の有限次元半単純代数は $\prod_i M_{n_i}(k)$ と同型である．その単純左加群 $S_i$ は $\dim_k S_i=n_i$ を満たし，
 \[
@@ -127,11 +128,12 @@ n_i=\dim_{D_i}\operatorname{Hom}_A(S_i,A)
 % genron:use K-002971
 % genron:use K-000602
 % genron:use K-000457
+% genron:use K-000131
 \begin{prop}[任意の加群への半単純性の延長]
 有限次元半単純代数 $A$ の任意の単位的左加群は単純加群の直和である．
 \end{prop}
 \begin{proof}
-構造定理の中心冪等元によって行列環一成分の場合に帰着する．$B=M_n(D)$，$M$ を左 $B$ 加群とし $U=E_{11}M$ とおく．$U$ は角環 $E_{11}BE_{11}\simeq D$ 上の左線形空間である．選択公理を用いる基底存在定理により基底 $(u_\lambda)$ を取る．各 $\lambda$ に対し $D^n\to M$ を $(d_i)\mapsto\sum_i(d_iE_{i1})u_\lambda$ と定めると $B$ 線形であり，$E_{1i}$ を作用させればその単射性及び異なる $\lambda$ にわたる独立性が従う．任意の $m\in M$ は $\sum_i E_{i1}(E_{1i}m)$ と書け，$E_{1i}m\in U$ は基底の有限線形結合であるからこれらの像の和に入る．従って $M$ は列加群の直和である．
+構造定理の中心冪等元によって行列環一成分の場合に帰着する．$B=M_n(D)$，$M$ を左 $B$ 加群とし $U=E_{11}M$ とおく．$U$ は角環 $E_{11}BE_{11}\simeq D$ 上の左線形空間である．斜体上でも線形独立集合の包含順序に Zorn の補題を適用できる．鎖の合併は任意の有限部分集合が鎖の一元に含まれるため独立であり，極大独立集合は全空間を張る（張らない元を一つ加えれば独立性が保たれる）．従って左基底 $(u_\lambda)$ を取れる．各 $\lambda$ に対し $D^n\to M$ を $(d_i)\mapsto\sum_i(d_iE_{i1})u_\lambda$ と定めると $B$ 線形であり，$E_{1i}$ を作用させればその単射性及び異なる $\lambda$ にわたる独立性が従う．任意の $m\in M$ は $\sum_i E_{i1}(E_{1i}m)$ と書け，$E_{1i}m\in U$ は基底の有限線形結合であるからこれらの像の和に入る．従って $M$ は列加群の直和である．
 \end{proof}
 % genron:end K-002973
 
@@ -147,6 +149,7 @@ n_i=\dim_{D_i}\operatorname{Hom}_A(S_i,A)
 % genron:use K-002898
 % genron:use K-002971
 % genron:use K-002972
+% genron:use K-001410
 \begin{example}[群代数の構造と次元]
 有限群 $G$ と代数閉体 $k$ について標数が $|G|$ を割らなければ，単純 $k[G]$ 加群の同型類の代表 $S_1,\ldots,S_r$ に対して $|G|=\sum_i(\dim_kS_i)^2$ が成り立つ．
 \end{example}
