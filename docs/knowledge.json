@@ -86420,6 +86420,1447 @@
       "status": "draft",
       "source": "volumes/N-378/web.tex",
       "review": "2026-12-01 未公開初稿．独立査読未了．"
+    },
+    {
+      "id": "K-002823",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "コンパクト開位相",
+      "statement": "位相空間 $X,Y$ に対し，連続写像の集合 $C(X,Y)$ 上で，コンパクト部分集合 $K\\subseteq X$ と開集合 $U\\in\\mathcal O(Y)$ に対する $[K,U]=\\{f\\in C(X,Y):f(K)\\subseteq U\\}$ を部分基とする位相をコンパクト開位相という．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000047",
+        "K-000146",
+        "K-000213",
+        "K-000217",
+        "K-000374"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002824",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "点ごとの収束位相との比較",
+      "statement": "コンパクト開位相は各点 $x\\in X$ における評価写像 $e_x:C(X,Y)\\to Y$，$f\\mapsto f(x)$ を連続にする初期位相より細かい．特に $Y$ がHausdorff空間ならば $C(X,Y)$ もHausdorff空間である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-000253",
+        "K-000293",
+        "K-000381"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002825",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "離散空間上の函数空間",
+      "statement": "$X$ が離散空間ならば，コンパクト開位相を入れた $C(X,Y)$ は積空間 $Y^X$ に等しい．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-002824",
+        "K-000257",
+        "K-000374",
+        "K-000381",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002826",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "函数空間の前合成と後合成",
+      "statement": "連続写像 $u:X'\\to X$，$v:Y\\to Y'$ に対し，コンパクト開位相について $C(X,Y)\\to C(X',Y)$，$f\\mapsto f\\circ u$ と $C(X,Y)\\to C(X,Y')$，$f\\mapsto v\\circ f$ は連続である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-000376",
+        "K-000218",
+        "K-000213",
+        "K-000037"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002827",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "評価写像の連続性",
+      "statement": "$X$ が局所コンパクトHausdorff空間ならば，評価写像 $\\operatorname{ev}:C(X,Y)\\times X\\to Y$，$(f,x)\\mapsto f(x)$ は連続である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-000481",
+        "K-000257",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002828",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "連続写像の函数空間への対応",
+      "statement": "任意の位相空間 $Z,X,Y$ と連続写像 $F:Z\\times X\\to Y$ に対し，$\\widehat F:Z\\to C(X,Y)$，$\\widehat F(z)(x)=F(z,x)$ はコンパクト開位相について連続である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-000379",
+        "K-000257",
+        "K-000255",
+        "K-000218",
+        "K-000213"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002829",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト開位相の指数法則",
+      "statement": "$X$ が局所コンパクトHausdorff空間であれば，任意の位相空間 $Z,Y$ に対し $C(Z\\times X,Y)$ と $C(Z,C(X,Y))$ の間に $\\widehat F(z)(x)=F(z,x)$ により定まる自然な全単射が存在する．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002827",
+        "K-002828",
+        "K-000257",
+        "K-000218",
+        "K-000036",
+        "K-000039",
+        "K-000034"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002830",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "函数空間における合成の連続性",
+      "statement": "$Y$ が局所コンパクトHausdorff空間ならば，コンパクト開位相について合成写像 $C(Y,Z)\\times C(X,Y)\\to C(X,Z)$，$(g,f)\\mapsto g\\circ f$ は連続である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-000481",
+        "K-000376",
+        "K-000374",
+        "K-000257",
+        "K-000213"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002831",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "評価の連続性と局所コンパクト性",
+      "statement": "$X$ を $T_1$ 空間とし，$S=\\{0,1\\}$ に開集合系 $\\{\\varnothing,\\{1\\},S\\}$ を入れる．評価写像 $C(X,S)\\times X\\to S$ が連続ならば $X$ は局所コンパクトである．従ってHausdorff空間については，この評価写像の連続性と局所コンパクト性は同値である．",
+      "assumptions": [],
+      "position": [
+        420,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002823",
+        "K-002827",
+        "K-000295",
+        "K-000257",
+        "K-000208",
+        "K-000374",
+        "K-000480",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-420/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を点検．独立査読未了．"
+    },
+    {
+      "id": "K-002832",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "三角圏と完全三角",
+      "statement": "加法圏 $\\mathcal D$ と加法的自己同値 $[1]$ を取る．その逆同値を $[-1]$ と記す．三角とは射列 $X\\xrightarrow{f}Y\\xrightarrow{g}Z\\xrightarrow{h}X[1]$ をいう．三角の射 $(a,b,c)$ は三つの四角形（最後の縦射は $a[1]$）を可換にする射の組である．完全三角（distinguished triangle）と呼ぶ三角の族が次を満たすとき三角圏という．\n\n(1) 完全三角は三角の同型で閉じ，$X\\xrightarrow{1}X\\to0\\to X[1]$ は完全三角であり，任意の射 $f$ は完全三角の第一射にできる．\n\n(2) $X\\xrightarrow fY\\xrightarrow gZ\\xrightarrow hX[1]$ が完全三角であることと，$Y\\xrightarrow gZ\\xrightarrow hX[1]\\xrightarrow{-f[1]}Y[1]$ が完全三角であることは同値である．\n\n(3) 二つの完全三角の第一射の間の可換四角形は三角の射に延長できる．\n\n(4) 射 $X\\xrightarrow fY\\xrightarrow gZ$ に対して $f,gf,g$ を第一射とする完全三角をそれぞれ $(X,Y,C_f,f,p_f,d_f)$，$(X,Z,C_{gf},gf,p_{gf},d_{gf})$，$(Y,Z,C_g,g,p_g,d_g)$ とする．このとき射 $a:C_f\\to C_{gf}$，$b:C_{gf}\\to C_g$ が存在して $(1_X,g,a)$ と $(f,1_Z,b)$ が三角の射となり，さらに $C_f\\xrightarrow a C_{gf}\\xrightarrow b C_g\\xrightarrow{p_f[1]d_g}C_f[1]$ が完全三角となる．最後の条件を八面体公理という．",
+      "assumptions": [],
+      "position": [
+        498,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001247",
+        "K-000245",
+        "K-000279",
+        "K-000243"
+      ],
+      "status": "draft",
+      "source": "volumes/N-498/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002833",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "完全三角の連続する射の合成",
+      "statement": "完全三角 $X\\xrightarrow fY\\xrightarrow gZ\\xrightarrow hX[1]$ において $gf=0$，$hg=0$，$f[1]h=0$ である．",
+      "assumptions": [],
+      "position": [
+        498,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002832",
+        "K-001247"
+      ],
+      "status": "draft",
+      "source": "volumes/N-498/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002834",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "完全三角のHom完全性",
+      "statement": "完全三角 $X\\xrightarrow fY\\xrightarrow gZ\\xrightarrow hX[1]$ と対象 $W$ に対し，$\\operatorname{Hom}(W,X)\\to\\operatorname{Hom}(W,Y)\\to\\operatorname{Hom}(W,Z)$ は完全である．回転により両方向に延長した射列も完全となる．",
+      "assumptions": [],
+      "position": [
+        498,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002832",
+        "K-002833",
+        "K-001247",
+        "K-000535"
+      ],
+      "status": "draft",
+      "source": "volumes/N-498/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002835",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "完全三角における同型射の判定",
+      "statement": "完全三角 $X\\xrightarrow fY\\to Z\\to X[1]$ において $f$ が同型射であることと $Z$ が零対象であることは同値である．",
+      "assumptions": [],
+      "position": [
+        498,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002834",
+        "K-000243",
+        "K-001247"
+      ],
+      "status": "draft",
+      "source": "volumes/N-498/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002836",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "圏の局所化",
+      "statement": "小圏 $\\mathcal C$ の射の集合 $S$ に対し，函手 $Q:\\mathcal C\\to\\mathcal L$ が $S$ の各射を同型射に移し，任意の圏 $\\mathcal E$ と $S$ を同型射に移す函手 $F:\\mathcal C\\to\\mathcal E$ が一意の函手 $\\overline F:\\mathcal L\\to\\mathcal E$ によって $F=\\overline FQ$ と表されるとき，このような同じ対象集合を持つ標準的な圏 $\\mathcal L$ を $S^{-1}\\mathcal C$ と記す．",
+      "assumptions": [],
+      "position": [
+        498,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000241",
+        "K-000245",
+        "K-000243"
+      ],
+      "status": "draft",
+      "source": "volumes/N-498/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002837",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "小圏の局所化の存在",
+      "statement": "小圏 $\\mathcal C$ と射の集合 $S$ に対し，圏の局所化が存在する．",
+      "assumptions": [],
+      "position": [
+        498,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002836",
+        "K-000241",
+        "K-000244",
+        "K-000246"
+      ],
+      "status": "draft",
+      "source": "volumes/N-498/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002838",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "三角部分圏とVerdier局所化",
+      "statement": "三角圏 $\\mathcal D$ の充満加法部分圏 $\\mathcal B$ が同型，シフトと逆シフト，及び $\\mathcal B$ の二対象間の射の完全三角の第三対象を取る操作で閉じているとき，三角部分圏という．さらに直和因子で閉じるものを厚い三角部分圏という．$\\mathcal D$ が小圏であるとき，第三対象が $\\mathcal B$ に属する完全三角の第一射全体を $S_{\\mathcal B}$ とし，$S_{\\mathcal B}^{-1}\\mathcal D$ をVerdier商の基礎となる局所化とする．",
+      "assumptions": [],
+      "position": [
+        498,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002832",
+        "K-002836",
+        "K-002837",
+        "K-001247"
+      ],
+      "status": "draft",
+      "source": "volumes/N-498/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002839",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Verdier局所化の消滅性",
+      "statement": "小さい三角圏 $\\mathcal D$ と三角部分圏 $\\mathcal B$ の局所化函手 $Q:\\mathcal D\\to S_{\\mathcal B}^{-1}\\mathcal D$ は，$\\mathcal B$ の各対象を $Q(0)$ と同型な対象に移す．加法的でシフトと完全三角を保つ函手 $F:\\mathcal D\\to\\mathcal E$ が $\\mathcal B$ を零対象に移すなら，通常の圏の函手として $Q$ を一意に経由する．",
+      "assumptions": [],
+      "position": [
+        498,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002838",
+        "K-002835",
+        "K-002837"
+      ],
+      "status": "draft",
+      "source": "volumes/N-498/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002840",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "モノイド圏",
+      "statement": "局所小圏 $\\mathcal C$，二変数函手 $\\otimes:\\mathcal C\\times\\mathcal C\\to\\mathcal C$，対象 $I$，自然同型\n\\[\na_{X,Y,Z}:(X\\otimes Y)\\otimes Z\\to X\\otimes(Y\\otimes Z),\\quad\nl_X:I\\otimes X\\to X,\\quad r_X:X\\otimes I\\to X\n\\]\nが次の二式を満たすときモノイド圏という．\n\\[\na_{W,X,Y\\otimes Z}a_{W\\otimes X,Y,Z}\n=(1_W\\otimes a_{X,Y,Z})a_{W,X\\otimes Y,Z}(a_{W,X,Y}\\otimes1_Z),\n\\]\n\\[\n(1_X\\otimes l_Y)a_{X,I,Y}=r_X\\otimes1_Y.\n\\]\n前者を五角形条件，後者を三角形条件という．",
+      "assumptions": [],
+      "position": [
+        490,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000241",
+        "K-000245",
+        "K-000279"
+      ],
+      "status": "draft",
+      "source": "volumes/N-490/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002841",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "対称モノイド圏",
+      "statement": "モノイド圏に自然同型 $c_{X,Y}:X\\otimes Y\\to Y\\otimes X$ が与えられ，\n\\[\nc_{Y,X}c_{X,Y}=1,\\qquad\na_{Y,Z,X}c_{X,Y\\otimes Z}a_{X,Y,Z}\n=(1_Y\\otimes c_{X,Z})a_{Y,X,Z}(c_{X,Y}\\otimes1_Z)\n\\]\n及びその逆向きの六角形条件を満たすとき対称モノイド圏という．逆向きの条件は前の六角形条件を逆射にして対象の順序を置換することで得られる．単位との整合条件 $l_Xc_{X,I}=r_X$ も要求する．",
+      "assumptions": [],
+      "position": [
+        490,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002840"
+      ],
+      "status": "draft",
+      "source": "volumes/N-490/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002842",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "閉モノイド圏と内部Hom",
+      "statement": "対称モノイド圏 $\\mathcal C$ において各 $X$ に対し函手 $-\\otimes X$ が右随伴 $[X,-]$ を持つとき対称閉モノイド圏という．対象 $[X,Y]$ を内部Homと呼ぶ．すなわち自然な全単射\n\\[\n\\operatorname{Hom}(Z\\otimes X,Y)\\simeq\\operatorname{Hom}(Z,[X,Y])\n\\]\nがある．",
+      "assumptions": [],
+      "position": [
+        490,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002841",
+        "K-000520"
+      ],
+      "status": "draft",
+      "source": "volumes/N-490/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002843",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "加群の対称モノイド圏",
+      "statement": "単位元を持つ可換環 $R$ 上の加群の圏は $\\otimes_R$，単位対象 $R$ によって対称モノイド圏となる．",
+      "assumptions": [],
+      "position": [
+        490,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002841",
+        "K-001226",
+        "K-001227",
+        "K-001229",
+        "K-001230",
+        "K-001231",
+        "K-000338"
+      ],
+      "status": "draft",
+      "source": "volumes/N-490/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002844",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "テンソル積と内部Homの随伴",
+      "statement": "可換環 $R$ 上の加群の圏は対称閉モノイド圏であり，内部Homは点ごとの加法とスカラー倍を入れた $\\operatorname{Hom}_R(M,N)$ である．",
+      "assumptions": [],
+      "position": [
+        490,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002842",
+        "K-002843",
+        "K-001225",
+        "K-001226",
+        "K-000338"
+      ],
+      "status": "draft",
+      "source": "volumes/N-490/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002845",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "内部Homの評価と転置",
+      "statement": "対称閉モノイド圏において $\\operatorname{ev}_{X,Y}:[X,Y]\\otimes X\\to Y$ が存在して，任意の $f:Z\\otimes X\\to Y$ は一意の $\\widehat f:Z\\to[X,Y]$ により $f=\\operatorname{ev}_{X,Y}(\\widehat f\\otimes1_X)$ と表される．また $\\operatorname{Hom}(I,[X,Y])\\simeq\\operatorname{Hom}(X,Y)$ である．",
+      "assumptions": [],
+      "position": [
+        490,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002842",
+        "K-000520",
+        "K-000521"
+      ],
+      "status": "draft",
+      "source": "volumes/N-490/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002846",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "二重複体",
+      "statement": "環 $R$ 上の加群族 $(C_{p,q})_{p,q\\in\\mathbb Z}$ と準同型 $d_h:C_{p,q}\\to C_{p-1,q}$，$d_v:C_{p,q}\\to C_{p,q-1}$ が\n\\[\nd_h^2=d_v^2=0,\\qquad d_hd_v=d_vd_h\n\\]\nを満たすとき，可換微分の規約による二重鎖複体という．$p,q\\geq0$ 以外の成分が零のものを第一象限二重複体という．",
+      "assumptions": [],
+      "position": [
+        494,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000533",
+        "K-000338"
+      ],
+      "status": "draft",
+      "source": "volumes/N-494/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002847",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "二重複体の全複体",
+      "statement": "可換微分の二重複体に対し\n\\[\n\\operatorname{Tot}_n C=\\bigoplus_{p+q=n}C_{p,q},\\qquad\nd|_{C_{p,q}}=d_h+(-1)^p d_v\n\\]\nと定めると鎖複体を得る．二つの微分を保存する成分ごとの準同型は全複体の鎖写像を誘導する．",
+      "assumptions": [],
+      "position": [
+        494,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002846",
+        "K-000533",
+        "K-000534",
+        "K-001247"
+      ],
+      "status": "draft",
+      "source": "volumes/N-494/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002848",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "フィルター付き鎖複体と随伴次数複体",
+      "statement": "鎖複体 $K$ の増大フィルトレーションとは部分複体の族 $(F_pK)_{p\\in\\mathbb Z}$ で $F_pK\\subseteq F_{p+1}K$ を満たすものをいう．$F_pK/F_{p-1}K$ を $\\operatorname{gr}_p^F K$ と記す．微分は商に誘導される．各次数 $n$ で十分小さい $p$ に対し $F_pK_n=0$，十分大きい $p$ に対し $F_pK_n=K_n$ となるとき次数ごとに有限であるという．",
+      "assumptions": [],
+      "position": [
+        494,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000533",
+        "K-000337",
+        "K-000340"
+      ],
+      "status": "draft",
+      "source": "volumes/N-494/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002849",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "全複体の列フィルトレーション",
+      "statement": "二重複体の全複体に $F_p\\operatorname{Tot}_n C=\\bigoplus_{i\\leq p}C_{i,n-i}$ と置けば増大フィルトレーションを得る．$\\operatorname{gr}_p^F\\operatorname{Tot}_n C\\simeq C_{p,n-p}$ の微分は $(-1)^p d_v$ である．第一象限二重複体ならば次数ごとに有限である．",
+      "assumptions": [],
+      "position": [
+        494,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002847",
+        "K-002848"
+      ],
+      "status": "draft",
+      "source": "volumes/N-494/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002850",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "フィルトレーションの短完全列",
+      "statement": "フィルター付き鎖複体に対し各 $p$ について\n\\[\n0\\to F_{p-1}K\\to F_pK\\to\\operatorname{gr}_p^F K\\to0\n\\]\nは鎖複体の短完全列であり，ホモロジーの長完全列を誘導する．",
+      "assumptions": [],
+      "position": [
+        494,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002848",
+        "K-001142",
+        "K-001143",
+        "K-001144"
+      ],
+      "status": "draft",
+      "source": "volumes/N-494/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002851",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "フィルター付き鎖ホモトピー",
+      "statement": "フィルター付き鎖複体の射とは $f(F_pK_n)\\subseteq F_pL_n$ を満たす鎖写像をいう．二つの射 $f,g:K\\to L$ に対して，準同型 $s_n:K_n\\to L_{n+1}$ が $s_n(F_pK_n)\\subseteq F_pL_{n+1}$ と $f-g=d_Ls+sd_K$ を満たすときフィルター付き鎖ホモトピーという．",
+      "assumptions": [],
+      "position": [
+        494,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002848",
+        "K-000534"
+      ],
+      "status": "draft",
+      "source": "volumes/N-494/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002852",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "フィルター付き鎖ホモトピーの不変性",
+      "statement": "フィルター付き鎖ホモトピックな射は各 $F_p$ 及び $\\operatorname{gr}_p^F$ のホモロジー上で同じ準同型を誘導する．",
+      "assumptions": [],
+      "position": [
+        494,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002851",
+        "K-000538",
+        "K-000539"
+      ],
+      "status": "draft",
+      "source": "volumes/N-494/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002853",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "列フィルトレーションの二段の例",
+      "statement": "二重複体で非零成分が $C_{1,0}=R$，$C_{0,0}=R$ のみ，$d_h=1_R$ とする．各列の垂直ホモロジーは非零であるが，全複体のホモロジーは零である（$R\\ne0$ とする）．",
+      "assumptions": [],
+      "position": [
+        494,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002849",
+        "K-000538",
+        "K-000535"
+      ],
+      "status": "draft",
+      "source": "volumes/N-494/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002854",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "有限群の逆系",
+      "statement": "空でない有向半順序集合 $I$ に対し，有限群 $G_i$ と準同型 $u_{ij}:G_j\\to G_i$ ($i\\leq j$) が $u_{ii}=1_{G_i}$，$u_{ij}u_{jk}=u_{ik}$ を満たすとき，有限群の逆系という．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000075",
+        "K-000282",
+        "K-000110"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002855",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "有限群の逆極限",
+      "statement": "各 $G_i$ に離散位相を与え，\n\\[\nG=\\varprojlim_{i\\in I}G_i=\\{(x_i)\\in\\prod_{i\\in I}G_i\\mid u_{ij}(x_j)=x_i\\ (i\\leq j)\\}\n\\]\nに成分ごとの群演算及び積空間の部分位相を与える．これを逆極限という．射影を $\\pi_i:G\\to G_i$ と記す．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002854",
+        "K-000256",
+        "K-000254",
+        "K-000391",
+        "K-000511"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002856",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "逆極限の位相群構造と普遍性",
+      "statement": "有限群の逆極限はコンパクトHausdorff位相群である．位相群 $H$ からの連続準同型 $f_i:H\\to G_i$ が $u_{ij}f_j=f_i$ を満たせば，$\\pi_i f=f_i$ を満たす連続準同型 $f:H\\to G$ がただ一つ存在する．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002855",
+        "K-000488",
+        "K-000375",
+        "K-000257",
+        "K-000302",
+        "K-000382",
+        "K-000387",
+        "K-000297"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002857",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "全射逆系の射影",
+      "statement": "逆系のすべての $u_{ij}$ が全射ならば，各 $\\pi_i$ は全射である．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002856",
+        "K-000373"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002858",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Profinite群",
+      "statement": "有限離散群の逆極限と位相群として同型な位相群をProfinite群という．連結部分空間が一元集合又は空集合に限られる空間を完全不連結という．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002855",
+        "K-000364",
+        "K-000382"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002859",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Profinite群の開正規部分群",
+      "statement": "Profinite群はコンパクトHausdorffかつ完全不連結であり，単位元の近傍基をなす開正規部分群を持つ．コンパクト位相群の開部分群は有限指数である．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002856",
+        "K-002858",
+        "K-000257",
+        "K-000499",
+        "K-000287",
+        "K-000366",
+        "K-000371",
+        "K-000372",
+        "K-000263"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002860",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限商からのProfinite群の復元",
+      "statement": "コンパクトHausdorff位相群 $G$ の単位元が開正規部分群からなる近傍基を持つとする．このとき自然な連続準同型\n\\[\nG\\longrightarrow\\varprojlim_{N}G/N,\\qquad g\\longmapsto(gN)_N\n\\]\nは位相群同型である．ここで $N$ はすべての開正規部分群を逆包含で順序づけたものを走る．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002859",
+        "K-002856",
+        "K-000267",
+        "K-000373",
+        "K-000378",
+        "K-000499",
+        "K-000293",
+        "K-000390"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002861",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト完全不連結群の特徴づけ",
+      "statement": "Hausdorff位相群がProfinite群であるための必要十分条件はコンパクトかつ完全不連結であることである．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002860",
+        "K-002859",
+        "K-000365",
+        "K-000369",
+        "K-000377",
+        "K-000375",
+        "K-000373",
+        "K-000383",
+        "K-000382"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002862",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "有限巡回群の逆極限",
+      "statement": "素数 $p$ に対し $G_n=\\mathbb Z/p^n\\mathbb Z$ ($n\\geq1$) を自然な剰余写像で結ぶ．逆極限は無限のコンパクト完全不連結可換群である．整数からの自然準同型の像は稠密であり，その準同型は単射である．",
+      "assumptions": [],
+      "position": [
+        422,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002857",
+        "K-002859",
+        "K-000201",
+        "K-001217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-422/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002863",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "豊穣圏",
+      "statement": "対称モノイド圏 $\\mathcal V$ の単位対象を $I$ とする．$\\mathcal V$-豊穣圏 $\\mathcal A$ は対象の集まり，各対象対に対する $\\mathcal V$ の対象 $\\mathcal A(X,Y)$，射\n\\[\nm_{XYZ}:\\mathcal A(Y,Z)\\otimes\\mathcal A(X,Y)\\to\\mathcal A(X,Z),\\qquad\nj_X:I\\to\\mathcal A(X,X)\n\\]\nからなり，結合律及び単位律を満たすものとする．結合律は三つのHom対象のテンソル積からの二通りの合成が結合同型を介して一致することであり，単位律は $m(j_Y\\otimes1)=l$，$m(1\\otimes j_X)=r$ である．以下，結合同型と単位同型による括弧の移動を明示的な型が一意に定まる場合に限り省略する．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002840",
+        "K-002841"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002864",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "豊穣圏の台圏",
+      "statement": "豊穣圏 $\\mathcal A$ に対し $\\operatorname{Hom}_{\\mathcal A_0}(X,Y)=\\operatorname{Hom}_{\\mathcal V}(I,\\mathcal A(X,Y))$ と定めると通常の局所小圏 $\\mathcal A_0$ を得る．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002863",
+        "K-000401"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002865",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "豊穣函手",
+      "statement": "$\\mathcal V$-函手 $F:\\mathcal A\\to\\mathcal B$ は対象の対応 $X\\mapsto FX$ と射 $F_{XY}:\\mathcal A(X,Y)\\to\\mathcal B(FX,FY)$ であって\n\\[\nF_{XZ}m^{\\mathcal A}=m^{\\mathcal B}(F_{YZ}\\otimes F_{XY}),\\qquad F_{XX}j_X=j_{FX}\n\\]\nを満たすものをいう．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002863"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002866",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "豊穣自然変換",
+      "statement": "二つの $\\mathcal V$-函手 $F,G:\\mathcal A\\to\\mathcal B$ に対する豊穣自然変換 $\\alpha:F\\to G$ は射 $\\alpha_X:I\\to\\mathcal B(FX,GX)$ の族であって，各 $X,Y$ に対し\n\\[\nm^{\\mathcal B}(\\alpha_Y\\otimes F_{XY})l^{-1}\n=m^{\\mathcal B}(G_{XY}\\otimes\\alpha_X)r^{-1}\n\\]\nを満たすものをいう．両辺は $\\mathcal A(X,Y)$ から $\\mathcal B(FX,GY)$ への射である．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002865"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002867",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉モノイド圏の自己豊穣化",
+      "statement": "対称閉モノイド圏 $\\mathcal V$ はHom対象を $[X,Y]$ として自己の上の豊穣圏となる．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002863",
+        "K-002842",
+        "K-002845"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002868",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "豊穣表現函手",
+      "statement": "$\\mathcal V$ を対称閉モノイド圏とし，$\\mathcal A$ をその上の豊穣圏とする．各 $K$ に対して $\\mathcal A(K,-):\\mathcal A\\to\\mathcal V$ は豊穣函手となる．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002865",
+        "K-002867",
+        "K-002845"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002869",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "豊穣Yonedaの補題（集合値形）",
+      "statement": "$\\mathcal A$ を小 $\\mathcal V$-豊穣圏，$\\mathcal V$ を局所小な対称閉モノイド圏とする．豊穣函手 $F:\\mathcal A\\to\\mathcal V$ と対象 $K$ に対し自然な全単射\n\\[\n\\operatorname{Nat}_{\\mathcal V}(\\mathcal A(K,-),F)\n\\simeq\\operatorname{Hom}_{\\mathcal V}(I,FK)\n\\]\nが存在する．対応は $\\alpha\\mapsto\\alpha_Kj_K$ である．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002866",
+        "K-002868",
+        "K-002845",
+        "K-000409"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
+    },
+    {
+      "id": "K-002870",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "集合と加群による豊穣化",
+      "statement": "集合の圏を直積でモノイド圏とすれば豊穣圏は通常の局所小圏に一致する．可換環 $R$ 上の加群の圏をテンソル積でモノイド圏とすれば，豊穣圏は各Hom集合が $R$-加群で合成が両変数について $R$-線形である圏に対応する．",
+      "assumptions": [],
+      "position": [
+        491,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002863",
+        "K-002864",
+        "K-002843",
+        "K-002844"
+      ],
+      "status": "draft",
+      "source": "volumes/N-491/web.tex",
+      "review": "2026-12-01 未公開初稿．独立査読・正式CLI検査未了．"
     }
   ],
   "notes": [
@@ -93736,7 +95177,7 @@
       "number": 420,
       "title": "函数空間とコンパクト開位相",
       "area": "位相",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         56,
         60,
@@ -93750,7 +95191,7 @@
       "treatise": "T-73",
       "display_index": 5,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -93778,12 +95219,13 @@
       "number": 422,
       "title": "Profinite群と逆極限",
       "area": "位相",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         191,
         91,
         118,
-        123
+        123,
+        59
       ],
       "goals": [
         "有限群の逆極限",
@@ -93793,7 +95235,7 @@
       "treatise": "T-74",
       "display_index": 1,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -95177,7 +96619,7 @@
       "number": 490,
       "title": "モノイド圏と閉構造",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         111,
         119
@@ -95190,14 +96632,14 @@
       "treatise": "T-87",
       "display_index": 2,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
       "number": 491,
       "title": "豊穣圏と豊穣函手",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         490,
         120
@@ -95210,7 +96652,7 @@
       "treatise": "T-87",
       "display_index": 3,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -95260,7 +96702,7 @@
       "number": 494,
       "title": "二重複体とフィルター付き複体",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         208,
         211
@@ -95273,7 +96715,7 @@
       "treatise": "T-88",
       "display_index": 1,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {
@@ -95341,10 +96783,11 @@
       "number": 498,
       "title": "三角圏と局所化",
       "area": "構造",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         208,
-        118
+        118,
+        211
       ],
       "goals": [
         "三角圏",
@@ -95354,7 +96797,7 @@
       "treatise": "T-88",
       "display_index": 5,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "development"
     },
     {

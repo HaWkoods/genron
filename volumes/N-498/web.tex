@@ -1,0 +1,158 @@
+% 2026-12-01 未公開初稿．Stacks Project, Sections 13.3, 13.6 の定義と局所化の射の指定を照合．Verdier商の三角圏構造の存在定理は未証明であり，後続で無断使用しない．
+\section{三角圏と局所化}
+
+% genron:begin K-002832
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001247
+% genron:use K-000245
+% genron:use K-000279
+% genron:use K-000243
+\begin{defn}[三角圏と完全三角]
+加法圏 $\mathcal D$ と加法的自己同値 $[1]$ を取る．その逆同値を $[-1]$ と記す．三角とは射列 $X\xrightarrow{f}Y\xrightarrow{g}Z\xrightarrow{h}X[1]$ をいう．三角の射 $(a,b,c)$ は三つの四角形（最後の縦射は $a[1]$）を可換にする射の組である．完全三角（distinguished triangle）と呼ぶ三角の族が次を満たすとき三角圏という．
+
+(1) 完全三角は三角の同型で閉じ，$X\xrightarrow{1}X\to0\to X[1]$ は完全三角であり，任意の射 $f$ は完全三角の第一射にできる．
+
+(2) $X\xrightarrow fY\xrightarrow gZ\xrightarrow hX[1]$ が完全三角であることと，$Y\xrightarrow gZ\xrightarrow hX[1]\xrightarrow{-f[1]}Y[1]$ が完全三角であることは同値である．
+
+(3) 二つの完全三角の第一射の間の可換四角形は三角の射に延長できる．
+
+(4) 射 $X\xrightarrow fY\xrightarrow gZ$ に対して $f,gf,g$ を第一射とする完全三角をそれぞれ $(X,Y,C_f,f,p_f,d_f)$，$(X,Z,C_{gf},gf,p_{gf},d_{gf})$，$(Y,Z,C_g,g,p_g,d_g)$ とする．このとき射 $a:C_f\to C_{gf}$，$b:C_{gf}\to C_g$ が存在して $(1_X,g,a)$ と $(f,1_Z,b)$ が三角の射となり，さらに $C_f\xrightarrow a C_{gf}\xrightarrow b C_g\xrightarrow{p_f[1]d_g}C_f[1]$ が完全三角となる．最後の条件を八面体公理という．
+\end{defn}
+% genron:end K-002832
+
+% genron:begin K-002833
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002832
+% genron:use K-001247
+\begin{prop}[完全三角の連続する射の合成]
+完全三角 $X\xrightarrow fY\xrightarrow gZ\xrightarrow hX[1]$ において $gf=0$，$hg=0$，$f[1]h=0$ である．
+\end{prop}
+\begin{proof}
+三角 $X\xrightarrow{1}X\to0\to X[1]$ から与えられた三角への第一及び第二成分を $1_X,f$ とする．三角の射への延長の第三成分は $0\to Z$ であるから $gf=0$ となる．回転を二度適用すると残りの等式を得る．
+\end{proof}
+% genron:end K-002833
+
+% genron:begin K-002834
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002832
+% genron:use K-002833
+% genron:use K-001247
+% genron:use K-000535
+\begin{prop}[完全三角のHom完全性]
+完全三角 $X\xrightarrow fY\xrightarrow gZ\xrightarrow hX[1]$ と対象 $W$ に対し，$\operatorname{Hom}(W,X)\to\operatorname{Hom}(W,Y)\to\operatorname{Hom}(W,Z)$ は完全である．回転により両方向に延長した射列も完全となる．
+\end{prop}
+\begin{proof}
+合成が零となることは既に示した．$u:W\to Y$ が $gu=0$ を満たすとする．回転した完全三角 $Y\to Z\to X[1]\xrightarrow{-f[1]}Y[1]$ に対して，完全三角 $W\to0\to W[1]\xrightarrow{-1}W[1]$ から第一成分 $u$，第二成分 $0$ の三角の射を作る．第三成分 $v:W[1]\to X[1]$ は $f[1]v=u[1]$ を満たす．$[1]$ は充満忠実であるから $v=w[1]$ と書け，$fw=u$ を得る．回転すれば他の位置での完全性も従う．
+\end{proof}
+% genron:end K-002834
+
+% genron:begin K-002835
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002834
+% genron:use K-000243
+% genron:use K-001247
+\begin{prop}[完全三角における同型射の判定]
+完全三角 $X\xrightarrow fY\to Z\to X[1]$ において $f$ が同型射であることと $Z$ が零対象であることは同値である．
+\end{prop}
+\begin{proof}
+任意の $W$ に対する長完全列において，$f$ が同型射ならば $\operatorname{Hom}(W,Z)=0$ となる．$W=Z$ と取れば $1_Z=0$ であるから $Z$ は零対象である．逆に $Z$ が零対象ならば $\operatorname{Hom}(W,f)$ はすべての $W$ について全単射である．$W=Y$ として右逆射 $r$ を取り，$W=X$ の単射性から $rf=1_X$ を得る．
+\end{proof}
+% genron:end K-002835
+
+% genron:begin K-002836
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000241
+% genron:use K-000245
+% genron:use K-000243
+\begin{defn}[圏の局所化]
+小圏 $\mathcal C$ の射の集合 $S$ に対し，函手 $Q:\mathcal C\to\mathcal L$ が $S$ の各射を同型射に移し，任意の圏 $\mathcal E$ と $S$ を同型射に移す函手 $F:\mathcal C\to\mathcal E$ が一意の函手 $\overline F:\mathcal L\to\mathcal E$ によって $F=\overline FQ$ と表されるとき，このような同じ対象集合を持つ標準的な圏 $\mathcal L$ を $S^{-1}\mathcal C$ と記す．
+\end{defn}
+% genron:end K-002836
+
+% genron:begin K-002837
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002836
+% genron:use K-000241
+% genron:use K-000244
+% genron:use K-000246
+\begin{prop}[小圏の局所化の存在]
+小圏 $\mathcal C$ と射の集合 $S$ に対し，圏の局所化が存在する．
+\end{prop}
+\begin{proof}
+対象集合は変えず，元の射と各 $s:A\to B$ に対する新しい形式的射 $s^{-1}:B\to A$ を辺とする有向グラフを取る．射を合成可能な有限列とし，空列を恒等射，列の連結を合成とする．同じ始域と終域を持つ列の間で，元の圏での合成及び恒等射の関係並びに $s^{-1}s=1_A$，$ss^{-1}=1_B$ を含み，連結と両立する最小の同値関係を取る．これは条件を満たす全同値関係の共通部分で与えられる．商を取れば合成は矛盾なく定まる．函手 $F$ が $S$ を反転するなら各形式的逆射を $F(s)^{-1}$ に送り，列を合成することで商上の函手を得る．定義関係は保たれ，生成射の像が強制されるから一意である．小圏という仮定により有限列も商も集合として存在する．
+\end{proof}
+% genron:end K-002837
+
+% genron:begin K-002838
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002832
+% genron:use K-002836
+% genron:use K-002837
+% genron:use K-001247
+\begin{defn}[三角部分圏とVerdier局所化]
+三角圏 $\mathcal D$ の充満加法部分圏 $\mathcal B$ が同型，シフトと逆シフト，及び $\mathcal B$ の二対象間の射の完全三角の第三対象を取る操作で閉じているとき，三角部分圏という．さらに直和因子で閉じるものを厚い三角部分圏という．$\mathcal D$ が小圏であるとき，第三対象が $\mathcal B$ に属する完全三角の第一射全体を $S_{\mathcal B}$ とし，$S_{\mathcal B}^{-1}\mathcal D$ をVerdier商の基礎となる局所化とする．
+\end{defn}
+% genron:end K-002838
+
+% genron:begin K-002839
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002838
+% genron:use K-002835
+% genron:use K-002837
+\begin{prop}[Verdier局所化の消滅性]
+小さい三角圏 $\mathcal D$ と三角部分圏 $\mathcal B$ の局所化函手 $Q:\mathcal D\to S_{\mathcal B}^{-1}\mathcal D$ は，$\mathcal B$ の各対象を $Q(0)$ と同型な対象に移す．加法的でシフトと完全三角を保つ函手 $F:\mathcal D\to\mathcal E$ が $\mathcal B$ を零対象に移すなら，通常の圏の函手として $Q$ を一意に経由する．
+\end{prop}
+\begin{proof}
+恒等射の完全三角を逆回転すると $0\to B\xrightarrow{1_B}B\to0$ を得る．従って $0\to B$ は $S_{\mathcal B}$ に属する．また $s\in S_{\mathcal B}$ を第一射とする完全三角を $F$ で移せば第三対象は零である．同型射の判定から $F(s)$ は同型射であり，圏の局所化の普遍性を適用できる．
+\end{proof}
+% genron:end K-002839
+
+ここまででは通常の圏としての局所化の存在と函手の経由を証明した．Verdier商に完全三角の構造が入ること，分数表示及び厚い閉包による核の記述は別途証明を要する．これらを本稿の確立済み結果として使用してはならない．
