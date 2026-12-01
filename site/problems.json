@@ -2949,5 +2949,134 @@
       "K-001515"
     ],
     "status": "draft"
+  },
+  {
+    "id": "root-clusters-normalizer",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "一つの根が生成する体に含まれる共役根の個数",
+    "background": "研究論文に着想を得た演習．参考文献：M. Krithika, P. Vanchinathan, An Elementary Problem in Galois Theory about the Roots of Irreducible Polynomials, https://arxiv.org/abs/2310.13880．",
+    "question": "$f\\in K[X]$ を次数 $n$ の分離的既約多項式，$\\alpha$ をその一根とし，$K(\\alpha)$ に含まれる $f$ の根の個数を $r$ とする．(1) $r\\mid n$ を示せ．(2) $n$ が素数なら $K(\\alpha)$ が含む根は一つ又は全てであることを示せ．",
+    "solution": "$L$ を分解体，$G=\\operatorname{Gal}(L/K)$，$H=\\operatorname{Gal}(L/K(\\alpha))$ とする．$K(\\alpha)$ 内の根 $\\beta$ ごとに $\\alpha\\mapsto\\beta$ を満たす $K$ 準同型 $K(\\alpha)\\to K(\\alpha)$ が一意に存在し，有限次元ゆえ全射である．逆も成立するので $r=|\\operatorname{Aut}_K(K(\\alpha))|$．Galois対応と埋込みの延長からこの群は $N_G(H)/H$ と同型：$L$ の自己同型が $K(\\alpha)$ を保つことは $H$ を正規化することと同値であり，制限写像の核は $H$．従って $n=[G:H]=[G:N_G(H)]r$．(2) 素数の正の約数は1と自身のみ．後者の場合は $K(\\alpha)$ が分解体に一致する．",
+    "purpose": "共役根の個数を正規化群の指数として記述する．研究では可能な根の個数を持つ既約多項式の構成を扱う．",
+    "refs": [
+      "K-001415",
+      "K-001515",
+      "K-001554"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "irreducible-polynomial-root-approximation",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "既約多項式の係数近似と根の配置",
+    "background": "研究論文に着想を得た演習．参考文献：D. W. Hoffmann, Approximating Complex Numbers by Roots of Integral Irreducible Polynomials, https://doi.org/10.1080/00029890.2025.2583719．",
+    "question": "(1) 次数 $n\\ge1$ の実係数多項式の係数を任意の精度で近似する次数 $n$ の有理数係数既約多項式が存在することを示せ．(2) 任意の奇素数 $p$ に対し実根をちょうど $p-2$ 個持ち，Galois群が $S_p$ となる有理数係数既約多項式が存在することを示せ．",
+    "solution": "(1) $f(X)=\\sum_{j=0}^n a_jX^j$ とし，正整数 $M\\to\\infty$ に対し整数 $b_j$ を $b_j/M\\to a_j$ となるよう選ぶ．$b_n$ を奇数，$b_0\\equiv2\\pmod4$，残りの $b_j$ ($0<j<n$) を偶数とすることは，各剰余類の格子間隔が高々4なので可能．十分大きな $M$ では $b_n\\ne0$ で，Eisensteinの判定法により $\\sum b_jX^j$ は $\\mathbb Q$ 上既約．これを $M$ で割る．(2) 実根 $1,\\ldots,p-2$ と非実根 $\\pm i$ を持つ実多項式 $f=(X^2+1)\\prod_{j=1}^{p-2}(X-j)$ を取る．各根の周りに互いに素な小円板を選び，実根の円板は共役不変，非実根の円板は実軸と交わらないようにする．境界での $|f|$ の最小値は正であるから (1) で十分精密に近似した $g$ にRouchéの定理を適用でき，各円板に根は一つずつ．実根の円板の根は共役不変ゆえ実数．従って非実根はちょうど二つ．既存演習「非実根の個数と五次方程式の冪根非可解性」の素数次数の判定より群は $S_p$．",
+    "purpose": "係数の算術的制約と複素解析の根の安定性を組み合わせる．",
+    "refs": [
+      "K-002432",
+      "K-001293",
+      "K-001515"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "symmetric-galois-linear-relations",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "共役根の有理一次関係と対称群",
+    "background": "研究論文に着想を得た演習．参考文献：P. Virbalas, Linear Relations Between Three Algebraic Conjugates of Degree Twice a Prime, https://doi.org/10.3336/gm.60.2.04．",
+    "question": "$f\\in\\mathbb Q[X]$ を次数 $n\\ge2$ の既約多項式，$\\alpha_1,\\ldots,\\alpha_n$ をその根とし，Galois群が $S_n$ であるとする．(1) $\\sum_i c_i\\alpha_i=0$ ($c_i\\in\\mathbb Q$) なら $c_1=\\cdots=c_n$ を示せ．また非自明な一次関係が存在する条件を求めよ．(2) $n\\ge4$ のとき相異なる三つの根の和が零になることはないことを示せ．",
+    "solution": "(1) 任意の互換 $(i,j)$ を関係式に作用させ元の式を引くと $(c_i-c_j)(\\alpha_i-\\alpha_j)=0$ となる．根は相異なるので係数は全て等しい．従って非自明な関係の存在は $\\sum_i\\alpha_i=0$ と同値であり，Vietaの公式により最高次の一つ下の係数が零であることと同値．(2) 三つの添字には係数1，それ以外には0を与えると (1) に反する．",
+    "purpose": "対称群の作用が根の間の線形関係を制約する．原論の演習は対称群の場合に限定しており，論文の次数2pの一般結果を主張するものではない．",
+    "refs": [
+      "K-001515",
+      "K-001554"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "iterated-chebyshev-galois",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "二次多項式の反復合成と円分体",
+    "background": "研究論文に着想を得た演習．参考文献：N. Looper, Dynamical Galois Groups of Trinomials and Odoni's Conjecture, https://doi.org/10.1112/blms.12227．",
+    "question": "$f(X)=X^2-2$，$f^{\\circ n}$ を $n\\ge1$ 回の反復合成とする．(1) $f^{\\circ n}(X)$ の根を全て求めよ．(2) その $\\mathbb Q$ 上のGalois群を求めよ．",
+    "solution": "$f(2\\cos\\theta)=2\\cos(2\\theta)$ なので帰納的に $f^{\\circ n}(2\\cos\\theta)=2\\cos(2^n\\theta)$．根は $2\\cos((2j+1)\\pi/2^{n+1})$ ($0\\le j<2^n$) であり，角が $(0,\\pi)$ に属して相異なるから全根である．$\\zeta=e^{2\\pi i/2^{n+2}}$ とすれば全根は $\\zeta^{2j+1}+\\zeta^{-(2j+1)}$．これらは全て $\\mathbb Q(\\zeta+\\zeta^{-1})$ に属する（$u_k=\\zeta^k+\\zeta^{-k}$ は $u_{k+1}=u_1u_k-u_{k-1}$ を満たす）．$j=0$ の根を含むので分解体は実円分体そのもの．従って群は $(\\mathbb Z/2^{n+2}\\mathbb Z)^\\times/\\{\\pm1\\}\\simeq C_{2^n}$．最後の同型は $5$ が法 $2^{n+2}$ で位数 $2^n$ を持つことから従う：$v_2(5^{2^k}-1)=k+2$ を $5^{2^k}+1\\equiv2\\pmod4$ と平方差で帰納的に示せる．$5$ の冪は法4で1なので $-1$ を含まない．",
+    "purpose": "多項式の反復から円分体の塔へ接続する．この例は特別に小さいGalois群を持つ．一般の反復では根の木の自己同型群が自然に現れる．円分体のGalois群の古典結果を用いる．",
+    "refs": [
+      "K-001515",
+      "K-001554",
+      "K-001555"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "additive-polynomial-linear-galois",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "加法的多項式と一般線形群",
+    "background": "研究論文に着想を得た演習．参考文献：L. Bary-Soroker, A. Entin, E. McKemmie, Galois Groups of Random Additive Polynomials, https://doi.org/10.1090/tran/9098．",
+    "question": "$K\\supset\\mathbb F_q$ を体，$q$ を素数冪とし，$f(X)=X^{q^n}+\\sum_{i=0}^{n-1}a_iX^{q^i}$ ($n\\ge1$，$a_i\\in K$，$a_0\\ne0$) の分解体を $L$ とする．(1) 根全体が $\\mathbb F_q$ 上の $n$ 次元線形空間となることを示せ．(2) $[L:K]$ は $\\prod_{k=0}^{n-1}(q^n-q^k)$ の約数であることを示せ．",
+    "solution": "(1) Frobeniusの加法性と $c^{q^i}=c$ ($c\\in\\mathbb F_q$) により $f$ は $\\mathbb F_q$ 線形写像であり，根全体は部分空間．$f'=a_0\\ne0$ なので重根はなく $L$ にちょうど $q^n$ 個の根を持つ．従って次元は $n$．(2) $L/K$ は有限Galois拡大．自己同型は $\\mathbb F_q$ を固定し根を保存するので根空間上の線形自己同型を定める．根が $L$ を生成するので作用は忠実．従って群は $\\mathrm{GL}_n(\\mathbb F_q)$ の部分群．基底の順次選択で一般線形群の位数は $\\prod_{k=0}^{n-1}(q^n-q^k)$ となりLagrangeの定理から結論．",
+    "purpose": "特殊な多項式では根の集合に線形構造があるため，対称群より強い制約を得る．論文のランダムな加法的多項式の研究への導入．",
+    "refs": [
+      "K-001515",
+      "K-001516",
+      "K-000315",
+      "K-001308"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "random-quadratic-irreducibility-rate",
+    "area": "確率・最適化・応用数学",
+    "treatise": "T-41",
+    "title": "ランダムな二次多項式の既約性の確率",
+    "background": "研究論文に着想を得た演習．参考文献：Probabilistic Galois Theory: The Square Discriminant Case, https://doi.org/10.1112/blms.13049．",
+    "question": "$N$ を正整数とし，整数 $a,b$ を $\\{-N,\\ldots,N\\}$ から独立に一様に選ぶ．$X^2+aX+b$ が $\\mathbb Q$ 上既約である確率を $P_N$ とする．(1) $\\lim_{N\\to\\infty}P_N=1$ を示せ．(2) $1-P_N$ の収束の速さを上下から評価せよ．",
+    "solution": "可約なモニック整数係数二次多項式は整数根 $r,s$ を持ち，$|r+s|\\le N$，$|rs|\\le N$ と同値．零根を含むものは $2N+1$ 個．非零根を持つものは順序付きの根の組で上から数えれば高々 $4\\sum_{k=1}^N\\lfloor N/k\\rfloor=O(N\\log N)$ 個．従って $1-P_N=O(\\log N/N)$，特に (1)．逆に $M=\\lfloor N/2\\rfloor$ とし，正整数 $r,s$ で $rs\\le M$ とすれば $r+s\\le M+1\\le N$ ($N\\ge2$)．この組は $\\sum_{k=1}^M\\lfloor M/k\\rfloor\\ge M\\sum_{k=1}^M1/k-M$ 個であり，一多項式は高々二組に対応する．従って可約多項式は $\\Omega(N\\log N)$ 個．全体 $(2N+1)^2$ で割ると $1-P_N=\\Theta(\\log N/N)$ である．",
+    "purpose": "個々の方程式からランダムな方程式の統計的性質へ進む．論文の高次の交代群問題とは区別して，二次の場合の初等的な評価を扱う．",
+    "refs": [
+      "K-001307",
+      "K-001764"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "padic-square-haar-probability",
+    "area": "位相と一様構造",
+    "treatise": "T-28",
+    "title": "p進数体上の平方根の存在確率",
+    "background": "研究論文に着想を得た演習．参考文献：M. Bhargava, J. Cremona, T. Fisher, S. Gajović, The Density of Polynomials of Degree n over Z_p Having Exactly r Roots in Q_p, https://doi.org/10.1112/plms.12438．",
+    "question": "$p$ を奇素数とし，$\\mu$ を加法群 $\\mathbb Z_p$ の正規化Haar測度とする．(1) $\\mathbb Z_p^\\times$ に属する平方元全体の $\\mu$ 測度を求めよ．(2) $a\\in\\mathbb Z_p$ を $\\mu$ に従い選ぶとき $x^2=a$ が $\\mathbb Q_p$ 上で解を持つ確率を求めよ．",
+    "solution": "(1) 単元が平方であることは剰余類が $\\mathbb F_p^\\times$ の平方であることと同値である．必要性は還元，十分性は根の導函数 $2x$ が単元であることとHenselの補題から従う．非零平方剰余は $(p-1)/2$ 個で，各剰余類の測度は平行移動不変性から $1/p$．従って測度は $(p-1)/(2p)$．(2) $a\\ne0$ が平方である条件は $v_p(a)=2k$ ($k\\ge0$) かつ単元部分が平方であること．各 $k$ に対して対応する集合は法 $p^{2k+1}$ の $(p-1)/2$ 個の剰余類であり測度は $(p-1)/(2p^{2k+1})$．$\\mu(\\{0\\})=0$ は $\\mu(p^m\\mathbb Z_p)=p^{-m}$ から従う．互いに素な集合の測度を足すと $\\frac{p-1}{2p}\\sum_{k\\ge0}p^{-2k}=\\frac p{2(p+1)}$．",
+    "purpose": "付値による分解とHaar測度により代数方程式の可解確率を求める．一般のp進多項式の根数分布への導入．",
+    "refs": [
+      "K-001760",
+      "K-001034",
+      "K-001042"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "galois-multiplication-simultaneous-diagonalization",
+    "area": "代数学",
+    "treatise": "T-20",
+    "title": "乗法作用素の同時対角化によるGalois拡大の特徴づけ",
+    "background": "研究論文に着想を得た演習．参考文献：S. Cheng, Second Linearization of Galois Theory, https://doi.org/10.1080/00029890.2025.2495531．",
+    "question": "$L/K$ を有限次拡大，$m_a:L\\to L$ を $x\\mapsto ax$ で定める $K$ 線形作用素とする．$K$ 基底を固定し，その行列を $M_a$ とする．(1) $m_a$ の最小多項式が $a$ の $K$ 上の最小多項式と一致することを示せ．(2) 行列族 $\\{M_a:a\\in L\\}$ が $L$ 上同時対角化可能であることと $L/K$ がGalois拡大であることが同値であることを示せ．",
+    "solution": "(1) $P(m_a)=m_{P(a)}$ であり，乗法作用素が零であることは1に作用させれば $P(a)=0$ と同値．(2) 同時対角化できるなら各 $M_a$ の最小多項式が $L$ 上相異なる一次因子に分解する．スカラー拡大で最小多項式は変わらない：$I,M_a,\\ldots,M_a^{d-1}$ の $K$ 線形独立性は行列の成分を並べた列ベクトルの階数がスカラー拡大で保存されることから $L$ 上も成立．従って全ての $a$ の最小多項式は分離的かつ $L$ 上分解し，$L/K$ は分離的かつ正規．逆にGalois拡大なら各行列は $L$ 上対角化可能で，$M_aM_b=M_bM_a$．$K$ 基底の元に対応する有限個の行列を考え，一つの行列の固有空間は他の行列で不変．制限の最小多項式は元の最小多項式を割るから制限も対角化可能である．固有空間を順に分解して共通固有基底を得る．全ての $M_a$ は基底の乗法行列の $K$ 線形結合なので同時対角化できる．",
+    "purpose": "分離性と正規性を線形作用素の対角化という一つの条件で捉える．論文の線形代数的再構成に着想を得た独自の演習．",
+    "refs": [
+      "K-000840",
+      "K-001307",
+      "K-001415",
+      "K-001511",
+      "K-001515"
+    ],
+    "status": "draft"
   }
 ]
