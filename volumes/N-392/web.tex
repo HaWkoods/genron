@@ -47,6 +47,7 @@ $n-i\geq1$ であるから各係数は $A$ に属する．従って $sz\in C$ �
 % genron:end K-003091
 
 % genron:begin K-003092
+% genron:use K-000448
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -70,7 +71,7 @@ A=\bigcap_{\mathfrak m\in\operatorname{Max}(A)}A_{\mathfrak m}
 が成り立つ．従って $A$ が整閉であること，$A$ が正規であること，全ての極大イデアルにおける局所化が整閉であることは同値である．
 \end{prop}
 \begin{proof}
-$x\in K$ に対し $I_x=\{a\in A\mid ax\in A\}$ とおくと $I_x$ はイデアルであり，$x\in A_{\mathfrak m}$ であることは $I_x\not\subseteq\mathfrak m$ と同値である．$x\notin A$ なら $I_x$ は真イデアルであるから，極大イデアルの存在によりある $\mathfrak m$ に含まれる．従って共通部分の等式が従う．整閉性から正規性は \GenronRef{K-003091} によって従う．正規性から極大イデアルでの条件は定義による．最後に $x\in K$ が $A$ 上整ならば各 $A_{\mathfrak m}$ 上整である．仮定によりその全てに属し，先の等式から $x\in A$ となる．
+$x\in K$ に対し $I_x=\{a\in A\mid ax\in A\}$ とおくと $I_x$ はイデアルであり，$x\in A_{\mathfrak m}$ であることは $I_x\not\subseteq\mathfrak m$ と同値である．$x\notin A$ なら $I_x$ は真イデアルであるから，\GenronRef{K-000448} によりある $\mathfrak m$ に含まれる．従って共通部分の等式が従う．整閉性から正規性は \GenronRef{K-003091} によって従う．正規性から極大イデアルでの条件は定義による．最後に $x\in K$ が $A$ 上整ならば各 $A_{\mathfrak m}$ 上整である．仮定によりその全てに属し，先の等式から $x\in A$ となる．
 \end{proof}
 % genron:end K-003092
 
@@ -234,6 +235,7 @@ Noether整閉整域について高さ1の局所環は \GenronRef{K-003094} に�
 % genron:end K-003099
 
 % genron:begin K-003100
+% genron:use K-001234
 % genron:use K-000001
 % genron:use K-000002
 % genron:use K-000003
@@ -255,7 +257,7 @@ Noether整閉整域について高さ1の局所環は \GenronRef{K-003094} に�
 \begin{proof}
 $t=t^3/t^2$ により分数体は $k(t)$ である．$t$ は $X^2-t^2\in A[X]$ の根なので $A$ 上整であり，$k[t]=A[t]=A+At$ となる．従って \GenronRef{K-001429} により $k[t]$ は $A$ 上整である．
 
-$k[t]$ は多項式の除法によって単項イデアル整域である．実際，非零イデアル中の最小次数の非零多項式で任意の元を割れば，剰余もイデアルに属し，最小性から零となる．また $k[t]$ は体でないので \GenronRef{K-001635} によって整閉である．\GenronRef{K-003093} と整性から $\overline A=k[t]$ が従う．$A$ の元は定数項と次数2以上の項のみを含む多項式であり，$t$ は属さない．従って $A$ は整閉でなく，正規でない．有限性は上の二生成元表示から分かる．一般のNoether整域の正規化が有限であるとはここでは主張しない．
+$k[t]$ は\GenronRef{K-001234} によって単項イデアル整域である．実際，非零イデアル中の最小次数の非零多項式で任意の元を割れば，剰余もイデアルに属し，最小性から零となる．また $k[t]$ は体でないので \GenronRef{K-001635} によって整閉である．\GenronRef{K-003093} と整性から $\overline A=k[t]$ が従う．$A$ の元は定数項と次数2以上の項のみを含む多項式であり，$t$ は属さない．従って $A$ は整閉でなく，正規でない．有限性は上の二生成元表示から分かる．一般のNoether整域の正規化が有限であるとはここでは主張しない．
 \end{proof}
 % genron:end K-003100
 
