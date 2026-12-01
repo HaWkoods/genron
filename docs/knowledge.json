@@ -89758,6 +89758,938 @@
       "status": "draft",
       "source": "volumes/N-423/web.tex",
       "review": "2026-12-01 未公開初稿．所蔵文献の指定箇所と照合．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002936",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "有限マトロイド",
+      "statement": "有限集合 $E$ とその部分集合族 $\\mathcal I\\subseteq\\mathcal P(E)$ の組 $M=(E,\\mathcal I)$ であって次を満たすものを有限マトロイドという．\n\\[\n\\begin{gathered}\n\\varnothing\\in\\mathcal I,\\\\\nI\\in\\mathcal I,\\ J\\subseteq I\\Longrightarrow J\\in\\mathcal I,\\\\\nI,J\\in\\mathcal I,\\ |I|<|J|\\Longrightarrow\n\\exists e\\in J\\setminus I,\\ I\\cup\\{e\\}\\in\\mathcal I .\n\\end{gathered}\n\\]\n$\\mathcal I$ の元を独立集合という．最後の条件を増大公理という．",
+      "assumptions": [],
+      "position": [
+        507,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000110",
+        "K-000113",
+        "K-000117"
+      ],
+      "status": "draft",
+      "source": "volumes/N-507/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002937",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "基底の拡張と等濃度性",
+      "statement": "$A\\subseteq E$ とする．$A$ に含まれる任意の独立集合は $A$ 内の極大独立集合に拡張できる．このような極大独立集合を $A$ の基底といい，いずれも同じ濃度を持つ．特に $E$ の二つの基底 $B,C$ と $e\\in B\\setminus C$ に対し $f\\in C\\setminus B$ で $(B\\setminus\\{e\\})\\cup\\{f\\}$ が基底となるものが存在する．",
+      "assumptions": [],
+      "position": [
+        507,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002936",
+        "K-000112",
+        "K-000104"
+      ],
+      "status": "draft",
+      "source": "volumes/N-507/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002938",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "マトロイドの階数函数",
+      "statement": "$A\\subseteq E$ に対して\n\\[\nr(A)=\\max\\{|I|\\mid I\\subseteq A,\\ I\\in\\mathcal I\\}\n\\]\nと定める．$r(E)$ を $M$ の階数という．",
+      "assumptions": [],
+      "position": [
+        507,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002936",
+        "K-002937"
+      ],
+      "status": "draft",
+      "source": "volumes/N-507/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002939",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "階数の劣モジュラ性",
+      "statement": "任意の $A,B\\subseteq E$ について\n\\[\n0\\leq r(A)\\leq |A|,\\qquad A\\subseteq B\\Longrightarrow r(A)\\leq r(B),\n\\qquad r(A\\cup B)+r(A\\cap B)\\leq r(A)+r(B)\n\\]\nが成り立つ．また $r(A)=|A|$ と $A\\in\\mathcal I$ は同値である．",
+      "assumptions": [],
+      "position": [
+        507,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002938",
+        "K-002937",
+        "K-000115"
+      ],
+      "status": "draft",
+      "source": "volumes/N-507/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002940",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "マトロイドの閉包",
+      "statement": "$A\\subseteq E$ の閉包を\n\\[\n\\operatorname{cl}(A)=\\{e\\in E\\mid r(A\\cup\\{e\\})=r(A)\\}\n\\]\nと定める．$\\operatorname{cl}(A)=A$ となる集合を閉集合（flat）という．",
+      "assumptions": [],
+      "position": [
+        507,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002938"
+      ],
+      "status": "draft",
+      "source": "volumes/N-507/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002941",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "閉包の公理と交換律",
+      "statement": "閉包は拡大性，単調性，冪等性を満たす．さらに\n\\[\nf\\in\\operatorname{cl}(A\\cup\\{e\\})\\setminus\\operatorname{cl}(A)\n\\Longrightarrow e\\in\\operatorname{cl}(A\\cup\\{f\\})\n\\]\nが成り立つ．",
+      "assumptions": [],
+      "position": [
+        507,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002940",
+        "K-002939",
+        "K-000100"
+      ],
+      "status": "draft",
+      "source": "volumes/N-507/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002942",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "線形マトロイドと表現",
+      "statement": "体 $F$ 上の線形空間 $V$ の元の有限族 $(v_e)_{e\\in E}$ に対し，添字付き部分族 $(v_e)_{e\\in I}$ が線形独立となる集合 $I$ はマトロイドを定める．その階数は $r(A)=\\dim\\operatorname{span}\\{v_e\\mid e\\in A\\}$ である．この形で与えられるマトロイドを $F$ 上表現可能という．",
+      "assumptions": [],
+      "position": [
+        507,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002936",
+        "K-002938",
+        "K-000565",
+        "K-000566",
+        "K-000601",
+        "K-000606"
+      ],
+      "status": "draft",
+      "source": "volumes/N-507/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002943",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "グラフのマトロイド",
+      "statement": "有限無向単純グラフ $G=(V,E)$ の辺集合のうち閉路を含まないものを独立とすればマトロイドとなる．$A\\subseteq E$ に対し $c(A)$ を $(V,A)$ の連結成分数（孤立点も数える）とすると\n\\[\nr(A)=|V|-c(A).\n\\]",
+      "assumptions": [],
+      "position": [
+        507,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002936",
+        "K-002938",
+        "K-001461",
+        "K-001463",
+        "K-001340"
+      ],
+      "status": "draft",
+      "source": "volumes/N-507/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002944",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "一様マトロイドと表現体への依存",
+      "statement": "$0\\leq k\\leq n$ のとき $n$ 元集合の濃度が $k$ 以下の部分集合全体は一様マトロイド $U_{k,n}$ を定め，$r(A)=\\min(k,|A|)$ である．$U_{2,4}$ は $\\mathbb F_2$ 上表現できない．",
+      "assumptions": [],
+      "position": [
+        507,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002936",
+        "K-002938",
+        "K-002942",
+        "K-000110",
+        "K-000116"
+      ],
+      "status": "draft",
+      "source": "volumes/N-507/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002945",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "二部グラフとマッチング",
+      "statement": "有限無向グラフ $G=(X\\sqcup Y,E)$ が二部グラフであるとは全ての辺が $X$ の元と $Y$ の元を結ぶことをいう．共通の端点を持たない辺からなる集合 $M\\subseteq E$ をマッチングという．$M$ の辺の端点を被覆された頂点といい，$X$ の全頂点を被覆するマッチングを $X$ の飽和マッチングという．",
+      "assumptions": [],
+      "position": [
+        510,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000110",
+        "K-000115",
+        "K-001338"
+      ],
+      "status": "draft",
+      "source": "volumes/N-510/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002946",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "交互道と増加道",
+      "statement": "マッチング $M$ に対し，辺が $M$ の外と内とに交互に属する道を交互道という．両端点が $M$ で被覆されず，最初と最後の辺が $M$ に属さない交互道を増加道という．",
+      "assumptions": [],
+      "position": [
+        510,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002945",
+        "K-001338"
+      ],
+      "status": "draft",
+      "source": "volumes/N-510/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002947",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "増加道による最大マッチングの特徴付け",
+      "statement": "有限グラフのマッチング $M$ が最大濃度を持つための必要十分条件は $M$ に関する増加道が存在しないことである．",
+      "assumptions": [],
+      "position": [
+        510,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002945",
+        "K-002946",
+        "K-001338",
+        "K-001340"
+      ],
+      "status": "draft",
+      "source": "volumes/N-510/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002948",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "頂点被覆と近傍集合",
+      "statement": "全ての辺と少なくとも一端点を共有する頂点集合を頂点被覆という．$S\\subseteq X$ に対し $N(S)=\\{y\\in Y\\mid \\exists x\\in S,\\ \\{x,y\\}\\in E\\}$ と書く．",
+      "assumptions": [],
+      "position": [
+        510,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002945"
+      ],
+      "status": "draft",
+      "source": "volumes/N-510/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002949",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Königの定理",
+      "statement": "有限二部グラフにおいてマッチングの最大濃度は頂点被覆の最小濃度に等しい．",
+      "assumptions": [],
+      "position": [
+        510,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002947",
+        "K-002948"
+      ],
+      "status": "draft",
+      "source": "volumes/N-510/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002950",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Hallの定理と欠損公式",
+      "statement": "有限二部グラフについて最大マッチングの辺数 $\\nu(G)$ は\n\\[\n\\nu(G)=|X|-\\max_{S\\subseteq X}(|S|-|N(S)|)\n\\]\nを満たす．特に $X$ の飽和マッチングが存在するための必要十分条件は全ての $S\\subseteq X$ について $|N(S)|\\geq |S|$ となることである．",
+      "assumptions": [],
+      "position": [
+        510,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002949",
+        "K-002948"
+      ],
+      "status": "draft",
+      "source": "volumes/N-510/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002951",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "最大流によるマッチングの計算",
+      "statement": "新たな始点 $s$ と終点 $t$ を取り，$s\\to X$，各辺に対応する $X\\to Y$，$Y\\to t$ の有向辺の容量を全て $1$ とする．このネットワークの整数最大流の値は $\\nu(G)$ である．",
+      "assumptions": [],
+      "position": [
+        510,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002945",
+        "K-001466",
+        "K-001471"
+      ],
+      "status": "draft",
+      "source": "volumes/N-510/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002952",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "正則二部グラフの完全マッチング分解",
+      "statement": "有限二部グラフの全頂点の次数が同じ正整数 $k$ であるなら，辺集合は $k$ 個の完全マッチングの非交和に分解される．",
+      "assumptions": [],
+      "position": [
+        510,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002950",
+        "K-000100",
+        "K-000115"
+      ],
+      "status": "draft",
+      "source": "volumes/N-510/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002953",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "直観主義自然演繹",
+      "statement": "論理式は原子式，$\\bot$，$\\land,\\lor,\\to$ によって構成し，$\\neg A$ は $A\\to\\bot$ の略記とする．直観主義命題論理の導出 $\\Gamma\\vdash_i A$ は有限の仮定集合 $\\Gamma$ からの次の自然演繹規則による有限導出をいう．仮定規則，弱化，$\\bot$ から任意の式を得る規則を許す．$\\land$ は二式からの導入と各成分への除去，$\\lor$ は各成分からの導入と二場合の除去，$\\to$ は仮定 $A$ の解除による $A\\to B$ の導入と modus ponens による除去を持つ．排中律及び二重否定除去は規則として採用しない．一階への拡張では通常の全称除去・存在導入と，固有変数条件を伴う全称導入・存在除去を加える．",
+      "assumptions": [],
+      "position": [
+        549,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001086",
+        "K-001167",
+        "K-002893",
+        "K-002894",
+        "K-001175"
+      ],
+      "status": "draft",
+      "source": "volumes/N-549/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002954",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Brouwer–Heyting–Kolmogorov解釈",
+      "statement": "構成的証拠の読み方として，$A\\land B$ の証拠は両成分の証拠の対，$A\\lor B$ の証拠は選んだ成分とその証拠，$A\\to B$ の証拠は $A$ の証拠を $B$ の証拠へ変換する方法と解する．$\\bot$ には証拠を与えない．$\\forall x\\,A(x)$ の証拠は任意の入力 $x$ から証拠を得る方法，$\\exists x\\,A(x)$ の証拠は具体的な証人 $a$ と $A(a)$ の証拠の対と解する．これは証明の意味についての指針であり，それ自体を形式的な完全性定理とはしない．",
+      "assumptions": [],
+      "position": [
+        549,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002953"
+      ],
+      "status": "draft",
+      "source": "volumes/N-549/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002955",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "直観主義Kripkeモデル",
+      "statement": "半順序集合 $(W,\\leq)$ と各原子式 $p$ に対する上方閉集合 $V(p)\\subseteq W$ からなる組を命題論理のKripkeモデルという．$w\\Vdash p$ を $w\\in V(p)$ と定め，$\\bot$ はどの点でも強制されないとする．連言・選言は点ごとにそれぞれ両方・少なくとも一方の強制で定める．含意は\n\\[\nw\\Vdash A\\to B\\quad\\Longleftrightarrow\\quad\n\\forall u\\geq w,\\ (u\\Vdash A\\Rightarrow u\\Vdash B)\n\\]\nによって定める．",
+      "assumptions": [],
+      "position": [
+        549,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002953",
+        "K-000068",
+        "K-001086"
+      ],
+      "status": "draft",
+      "source": "volumes/N-549/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002956",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "強制関係の単調性",
+      "statement": "$w\\leq u$ かつ $w\\Vdash A$ ならば $u\\Vdash A$ である．特に $w\\Vdash\\neg A$ であることは $w$ 以上のどの点も $A$ を強制しないことと同値である．",
+      "assumptions": [],
+      "position": [
+        549,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002955",
+        "K-001086"
+      ],
+      "status": "draft",
+      "source": "volumes/N-549/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002957",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "直観主義命題論理の健全性",
+      "statement": "$\\Gamma\\vdash_i A$ ならば任意のKripkeモデルの任意の点 $w$ で $\\Gamma$ の各式が強制されるとき $A$ も強制される．",
+      "assumptions": [],
+      "position": [
+        549,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002953",
+        "K-002955",
+        "K-002956",
+        "K-000100"
+      ],
+      "status": "draft",
+      "source": "volumes/N-549/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002958",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "排中律と二重否定除去の非導出性",
+      "statement": "原子式 $p$ について $\\vdash_i p\\lor\\neg p$ も $\\vdash_i\\neg\\neg p\\to p$ も成立しない．一方，任意の式 $A$ に対し $\\vdash_i A\\to\\neg\\neg A$ 及び $\\vdash_i\\neg\\neg(A\\lor\\neg A)$ が成立する．",
+      "assumptions": [],
+      "position": [
+        549,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002957",
+        "K-002956",
+        "K-002953"
+      ],
+      "status": "draft",
+      "source": "volumes/N-549/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002959",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "平方根の構成的近似",
+      "statement": "各 $n\\in\\mathbb N$ に対し自然数 $k_n$ で\n\\[\nk_n^2\\leq 2\\cdot 4^n<(k_n+1)^2\n\\]\nを満たすものが一意に存在し，有限計算で得られる．従って平方根 $2$ の二進有理近似は実数全体についての排中律や上限原理を仮定せずに指定できる．",
+      "assumptions": [],
+      "position": [
+        549,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002954",
+        "K-000103",
+        "K-000104",
+        "K-000107",
+        "K-000109"
+      ],
+      "status": "draft",
+      "source": "volumes/N-549/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002960",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "時間計算量と多項式時間",
+      "statement": "入力語 $x\\in\\{0,1\\}^*$ に対し必ず停止する決定性Turing機械 $M$ の遷移回数を $t_M(x)$ とし，\n\\[\nT_M(n)=\\max_{|x|=n}t_M(x)\n\\]\nを最悪時間計算量という．ある自然数 $c,d$ に対して全ての $n$ で $T_M(n)\\leq c(n+1)^d$ ならば多項式時間機械という．函数を計算する機械についても停止時の出力を指定して同様に定める．",
+      "assumptions": [],
+      "position": [
+        555,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001112",
+        "K-001115",
+        "K-000542",
+        "K-000110"
+      ],
+      "status": "draft",
+      "source": "volumes/N-555/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002961",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "計算量クラスP",
+      "statement": "言語 $L\\subseteq\\{0,1\\}^*$ が多項式時間決定性Turing機械によって決定されるとき $L\\in\\mathrm P$ と書く．言語の所属判定と，最適解や証人を出力する函数計算とは区別する．",
+      "assumptions": [],
+      "position": [
+        555,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002960",
+        "K-001115",
+        "K-000541"
+      ],
+      "status": "draft",
+      "source": "volumes/N-555/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002962",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "計算量クラスNP",
+      "statement": "言語 $L$ が $\\mathrm{NP}$ に属するとは，多項式 $p(n)=c(n+1)^d$ と決定性多項式時間検証機械 $V$ が存在して\n\\[\nx\\in L\\Longleftrightarrow\n\\exists y\\in\\{0,1\\}^*,\\ |y|\\leq p(|x|),\\ V(x,y)=1\n\\]\nが成立することをいう．二入力は例えば $x$ の各ビットを $00,01$ に置換し区切り $11$ の後に $y$ を置く符号で表す．検証時間は符号全体の長さに関して多項式である．",
+      "assumptions": [],
+      "position": [
+        555,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002960",
+        "K-001112",
+        "K-001161"
+      ],
+      "status": "draft",
+      "source": "volumes/N-555/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002963",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "PとNPの基本的包含",
+      "statement": "$\\mathrm P\\subseteq\\mathrm{NP}$ であり，$\\mathrm{NP}$ の全ての言語は決定可能である．",
+      "assumptions": [],
+      "position": [
+        555,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002961",
+        "K-002962",
+        "K-001115",
+        "K-000110"
+      ],
+      "status": "draft",
+      "source": "volumes/N-555/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002964",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "多項式時間多対一還元",
+      "statement": "言語 $A,B\\subseteq\\{0,1\\}^*$ について $A\\leq_{\\mathrm p}B$ とは，多項式時間計算可能な全函数 $f:\\{0,1\\}^*\\to\\{0,1\\}^*$ が存在し，\n\\[\nx\\in A\\Longleftrightarrow f(x)\\in B\n\\]\nが全ての $x$ について成立することをいう．函数 $f$ は入力の所属判定結果ではなく変換された語を出力する．",
+      "assumptions": [],
+      "position": [
+        555,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002960",
+        "K-001165"
+      ],
+      "status": "draft",
+      "source": "volumes/N-555/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002965",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "多項式還元の推移性とクラスの保存",
+      "statement": "$\\leq_{\\mathrm p}$ は反射的かつ推移的である．$A\\leq_{\\mathrm p}B$ のとき $B\\in\\mathrm P$ なら $A\\in\\mathrm P$ であり，$B\\in\\mathrm{NP}$ なら $A\\in\\mathrm{NP}$ である．",
+      "assumptions": [],
+      "position": [
+        555,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002964",
+        "K-002961",
+        "K-002962",
+        "K-001113",
+        "K-001163"
+      ],
+      "status": "draft",
+      "source": "volumes/N-555/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002966",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "NP完全性の意味",
+      "statement": "全ての $A\\in\\mathrm{NP}$ について $A\\leq_{\\mathrm p}B$ が成立するとき $B$ をNP困難といい，さらに $B\\in\\mathrm{NP}$ ならNP完全という．NP完全言語 $B$ に対し\n\\[\nB\\in\\mathrm P\\Longleftrightarrow\\mathrm P=\\mathrm{NP}\n\\]\nである．",
+      "assumptions": [],
+      "position": [
+        555,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002965",
+        "K-002963"
+      ],
+      "status": "draft",
+      "source": "volumes/N-555/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-002967",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "有限オートマトンと多項式時間",
+      "statement": "固定された決定性有限オートマトンが受理する二元アルファベット上の任意の言語は $\\mathrm P$ に属する．",
+      "assumptions": [],
+      "position": [
+        555,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002961",
+        "K-001472",
+        "K-001473"
+      ],
+      "status": "draft",
+      "source": "volumes/N-555/web.tex",
+      "review": "2026-12-01 未公開初稿．論証・直接依存を執筆時に点検．独立査読・全原稿CLI検査未了．"
     }
   ],
   "notes": [
@@ -98872,7 +99804,7 @@
       "number": 507,
       "title": "マトロイド理論",
       "area": "離散",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         97,
         269
@@ -98934,7 +99866,7 @@
       "number": 510,
       "title": "マッチングと二部グラフ",
       "area": "離散",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         271,
         269
@@ -99740,7 +100672,7 @@
       "number": 549,
       "title": "直観主義論理と構成的数学",
       "area": "数学の研究",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         548,
         5
@@ -99866,7 +100798,7 @@
       "number": 555,
       "title": "計算量とP・NP",
       "area": "数学の研究",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         322,
         324,
