@@ -106547,6 +106547,164 @@
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
+    },
+    {
+      "number": 577,
+      "title": "行列式に依存しない線形代数の再構築",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        15,
+        97,
+        100,
+        128,
+        187
+      ],
+      "goals": [
+        "消去多項式からの固有値存在",
+        "不変部分空間と三角化",
+        "スペクトル定理への経路",
+        "行列式の後置と依存関係の比較"
+      ],
+      "treatise": "T-63",
+      "display_index": 9,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 578,
+      "title": "写像と普遍性に基づく集合論の再構築",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        2,
+        3,
+        5,
+        18,
+        117,
+        118,
+        337
+      ],
+      "goals": [
+        "ETCSの基本公理",
+        "元と部分対象",
+        "直積・商・函数集合",
+        "自然数対象と選択",
+        "所属関係による集合論との比較"
+      ],
+      "treatise": "T-63",
+      "display_index": 10,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 579,
+      "title": "ゲージ積分による積分論の再構築",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        149,
+        150,
+        161,
+        164,
+        166,
+        167,
+        168
+      ],
+      "goals": [
+        "タグ付き分割とゲージ",
+        "Cousinの補題",
+        "Henstock–Kurzweil積分",
+        "McShane積分とLebesgue積分の比較",
+        "微積分の基本定理と各積分の適用限界"
+      ],
+      "treatise": "T-63",
+      "display_index": 11,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 580,
+      "title": "コンパクト性に関する主要定理の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        58,
+        60,
+        91,
+        146,
+        416,
+        417,
+        419,
+        420
+      ],
+      "goals": [
+        "函数族を用いた共通原理",
+        "Tychonoffの定理",
+        "Stone–Weierstrassの定理",
+        "Stone–Čechコンパクト化",
+        "Tietze–Urysohnの拡張定理と選択原理"
+      ],
+      "treatise": "T-63",
+      "display_index": 12,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 581,
+      "title": "Markov圏による確率論と統計学の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        41,
+        169,
+        284,
+        287,
+        490,
+        514
+      ],
+      "goals": [
+        "Markov圏の公理",
+        "確率核と合成",
+        "複製・廃棄と条件付き独立性",
+        "条件付き分布と十分統計量",
+        "有限確率空間と標準Borel空間の比較"
+      ],
+      "treatise": "T-63",
+      "display_index": 13,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 582,
+      "title": "線形関係と図式的計算による線形代数・制御理論の統一",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        15,
+        97,
+        104,
+        118,
+        490,
+        525
+      ],
+      "goals": [
+        "線形関係の合成と直和",
+        "対称モノイド圏と信号流線図",
+        "線形方程式の図式的表現",
+        "制御系の相互接続",
+        "線形関係の表現と図式の健全性"
+      ],
+      "treatise": "T-63",
+      "display_index": 14,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
     }
   ],
   "parts": [
