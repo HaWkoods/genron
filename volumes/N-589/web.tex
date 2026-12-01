@@ -278,3 +278,135 @@ $a=|A|,b=|B|$ とする．$a+b\le3$ なら自明である．一方が一元集�
 % genron:end K-003226
 
 原著第4節の定理4.1，命題4.2，定理4.3，補題4.4，定理4.5の下界，定理4.6，命題4.7の下界に対応する．定理4.5及び命題4.7の一般の鋭さは別途扱う．
+
+\section{部分環への拡張及び素体上の和集合}
+
+% genron:begin K-003227
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003142
+\begin{prop}[部分環上の有限格子消滅イデアル]
+体 $F$ の単位元を共有する部分環 $R$ を取り，\GenronRef{K-003142} の $P,g_1,\ldots,g_n$ が $R[X_1,\ldots,X_n]$ に属するとする．このとき同命題の商 $Q_i$ と剰余はすべて $R[X_1,\ldots,X_n]$ に属するように取れる．
+\end{prop}
+\begin{proof}
+消去に使用する各 $g_i$ はモニックであるため，消去する単項式の係数をそのまま商項の係数にできる．加法と乗法のみを用いるので途中の係数は $R$ から出ない．次数制約及び剰余の一意性は体 $F$ 上の結果を適用すればよい．
+\end{proof}
+% genron:end K-003227
+
+% genron:begin K-003228
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-001210
+\begin{defn}[Hopf–Stiefel条件]
+素数 $p$ と正整数 $r,s$ に対し，すべての整数 $k$ で $0\le k\le n$ かつ $n-r<k<s$ を満たすものについて $p\mid\binom nk$ が成立するとき，$(r,s,n)$ は $p$ に関するHopf–Stiefel条件を満たすという．そのような最小の正整数 $n$ を $\beta_p(r,s)$ と記す．$n=r+s-1$ では条件を課す添字がないので最小値は存在する．
+\end{defn}
+% genron:end K-003228
+
+% genron:begin K-003229
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003228
+% genron:use K-003144
+% genron:use K-000604
+% genron:use K-001407
+% genron:use K-000315
+\begin{prop}[素体上の線形空間における和集合の下界]
+$\mathbb F_p$ 上の線形空間 $V$ の空でない有限部分集合 $A,B$ に対し
+\[
+|A+B|\ge\beta_p(|A|,|B|).
+\]
+\end{prop}
+\begin{proof}
+$A\cup B$ の線形包の次元を $d$ とする．$d=0$ なら両集合は $\{0\}$ である．$d>0$ なら $X^{p^d}-X$ の分解体内の根全体は $p^d$ 個の相異なる元からなる体である．実際，導函数が $-1$ であり，$p^d$ 乗写像の加法性・乗法性から根全体は四則演算で閉じる．この体は $\mathbb F_p$ 上の次元が $d$ であるので線形包と線形同型である．従って和集合の濃度を変えずに $A,B$ をこの体に移せる．$n=|A+B|$，$r=|A|$，$s=|B|$ とし，$n<\beta_p(r,s)$ と仮定する．ある $k$ に対し $n-k<r$，$k<s$ かつ $\binom nk\ne0$ が体内で成立する．多項式 $\prod_{c\in A+B}(X+Y-c)$ の $X^{n-k}Y^k$ の係数はこの二項係数であるが，$A\times B$ 上で消滅することは \GenronRef{K-003144} に矛盾する．
+\end{proof}
+% genron:end K-003229
+
+\section{二値格子とグラフ及び幾何への応用}
+
+% genron:begin K-003230
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003143
+% genron:use K-000315
+\begin{prop}[二値格子上の非自明な共通零点]
+$P_1,\ldots,P_l\in\mathbb F_p[X_1,\ldots,X_n]$ が原点で零であり，$(p-1)\sum_j\deg P_j<n$ とする（零多項式は除く）．このとき $\{0,1\}^n$ に原点以外の共通零点がある．
+\end{prop}
+\begin{proof}
+$D=\prod_j(1-P_j^{p-1})$ は格子上で共通零点の指示函数となる．もし共通零点が原点のみなら $D$ と $\prod_i(1-X_i)$ は格子上で一致する．後者の全変数の積の係数は $(-1)^n$ であるが，前者の次数は $n$ 未満なので \GenronRef{K-003143} に反する．
+\end{proof}
+% genron:end K-003230
+
+% genron:begin K-003231
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003230
+% genron:use K-001337
+\begin{prop}[素数次数の正則部分グラフ]
+素数 $p$ に対し，有限のループを持たない多重グラフ $G=(V,E)$ が平均次数 $2p-2$ より大きく最大次数 $2p-1$ 以下なら，空でない $p$ 正則部分グラフを持つ．
+\end{prop}
+\begin{proof}
+各辺に変数 $X_e$ を対応させ，頂点 $v$ に対し $P_v=\sum_{e\ni v}X_e$ と置く．次数の総和は $2|E|$ だから $(p-1)|V|<|E|$ である．\GenronRef{K-003230} により原点でない二値ベクトルが得られ，選ばれた辺による各頂点の次数は $p$ の倍数となる．最大次数の制約から正の次数は $p$ に限られる．孤立頂点を除けば結論を得る．例えば $p=3$ で平均次数が $4$ を超え最大次数が $5$ 以下なら三正則部分グラフが存在する．
+\end{proof}
+% genron:end K-003231
+
+% genron:begin K-003232
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003230
+% genron:use K-001337
+\begin{prop}[超辺との交差数の合同条件]
+$V$ を有限集合，$\mathcal H$ を $V$ の部分集合からなる有限族とし，各 $H\in\mathcal H$ の濃度が $d$ 以下とする．$|V|>d(p-1)$ なら，ある空でない $U\subset V$ に対して $U$ と交わる族の元の個数が $p$ の倍数となる．
+\end{prop}
+\begin{proof}
+$P(X)=\sum_{H\in\mathcal H}(1-\prod_{v\in H}(1-X_v))$ と置く．二値格子では各加数が $H$ と選択集合の交差の指示函数に等しい．$P(0)=0$，$\deg P\le d$ であるから \GenronRef{K-003230} を適用する．特に $\mathcal H$ をグラフの $d$ 頂点完全部分グラフの頂点集合の族とすれば原著の命題6.2が従う．
+\end{proof}
+% genron:end K-003232
+
+% genron:begin K-003233
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003143
+\begin{prop}[立方体の一頂点を除く超平面被覆]
+$\mathbb R^n$ のアフィン超平面 $H_1,\ldots,H_m$ の合併が $\{0,1\}^n$ のちょうど一頂点を除く全頂点を含むなら $m\ge n$ である．この下界は達成される．
+\end{prop}
+\begin{proof}
+座標反転 $X_i\mapsto1-X_i$ により未被覆頂点を原点とできる．$H_j$ の定義一次多項式を $L_j$ とし，$P=\prod_j L_j$ と置く．格子上で $P$ は $P(0)\prod_i(1-X_i)$ と一致し $P(0)\ne0$ である．もし $m<n$ なら左辺の次数は $n$ 未満であり，\GenronRef{K-003143} によって両辺の全変数積の係数が一致することに反する．$X_i=1$ で定義される $n$ 個の超平面が下界を達成する．
+\end{proof}
+% genron:end K-003233
+
+参考文献．Alon (1999), Theorems 1.1, 5.1, 6.1, 6.3 and Proposition 6.2．第5節の下界の一般の達成可能性と $p$ 進表示による計算法，第6節で引用される素数冪への拡張及び極値グラフ理論の結果は未収録である．
