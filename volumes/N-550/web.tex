@@ -1,0 +1,174 @@
+% 2026-12-01 未公開初稿．Schütte, Proof Theory, Ch.IV §10 の型付き形式言語及び Kohlenbach, Applied Proof Theory, §3.3 の有限型の考え方を参照．単純型λ計算について Waterloo CS442/CS642 Module 4（https://student.cs.uwaterloo.ca/~cs442/W25/notes/webnotes/Module-4/）を補足．正規化は含意断片についてTait型の論証を与える．
+\section{型付きλ計算と命題の構成的証拠}
+
+% genron:begin K-003014
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-002953
+% genron:use K-000118
+% genron:use K-001086
+\begin{defn}[単純型と型付け規則]
+原子型 $o$（複数の原子型を許す）と型形成子 $\to$ から有限的に単純型を作る．項は変数，適用 $tu$，型注釈付き抽象 $\lambda x:A.t$ から構成する．束縛変数の名前の変更は同一視する．文脈 $\Gamma$ は相異なる変数への型の有限の割当てであり，型付け $\Gamma\vdash t:A$ は次の規則で生成する．
+\[
+\frac{x:A\in\Gamma}{\Gamma\vdash x:A},\quad
+\frac{\Gamma,x:A\vdash t:B}{\Gamma\vdash\lambda x:A.t:A\to B},\quad
+\frac{\Gamma\vdash t:A\to B\quad\Gamma\vdash u:A}{\Gamma\vdash tu:B}.
+\]
+第二規則では $x$ は $\Gamma$ に現れない．
+\end{defn}
+% genron:end K-003014
+
+% genron:begin K-003015
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003014
+% genron:use K-001178
+\begin{defn}[β簡約と強正規化]
+捕獲を避ける代入を $t[x:=u]$ と書く．一段のβ簡約 $\to_\beta$ は $(\lambda x:A.t)u\to_\beta t[x:=u]$ 及びこの置換を項の任意の部分（抽象の内部も含む）で行う関係である．無限のβ簡約列を持たない項を強正規化可能といい，その集合を $\mathrm{SN}$ と書く．β簡約可能な部分を持たない項を正規形という．
+\end{defn}
+% genron:end K-003015
+
+% genron:begin K-003016
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003014
+% genron:use K-003015
+% genron:use K-001178
+\begin{prop}[代入補題と型の保存]
+$\Gamma,x:A\vdash t:B$ かつ $\Gamma\vdash u:A$ なら $\Gamma\vdash t[x:=u]:B$ である．また $\Gamma\vdash t:B$ と $t\to_\beta t'$ なら $\Gamma\vdash t':B$ である．
+\end{prop}
+\begin{proof}
+文脈を拡大しても既存の型付けが保存されることは規則に関する帰納法で従う．代入補題は $t$ の型付け導出に関する帰納法による．変数が $x$ のとき仮定を用い，他の変数は不変である．適用では両成分に帰納法を適用する．抽象では束縛変数を $u$ に自由に現れない新しい変数に改名し，文脈を拡大して本体に帰納法を適用した後，再び抽象規則を用いる．型の保存はβ簡約が最外部で起きる場合に代入補題を適用し，部分項内の場合は対応する型付け規則による帰納法を用いる．
+\end{proof}
+% genron:end K-003016
+
+% genron:begin K-003017
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003014
+% genron:use K-003015
+% genron:use K-001086
+\begin{defn}[型ごとの可約項の集合]
+項を型付けの有無にかかわらず構文的に考え，型の構造に沿って集合 $R_A$ を
+\[
+R_o=\mathrm{SN},\qquad
+R_{A\to B}=\{t\mid\forall u\in R_A,\ tu\in R_B\}
+\]
+と定める．ここで中立項とは抽象の形でない項（変数又は適用）をいう．
+\end{defn}
+% genron:end K-003017
+
+% genron:begin K-003018
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003017
+% genron:use K-003015
+% genron:use K-000100
+% genron:use K-000060
+\begin{prop}[可約項の三性質]
+全ての単純型 $A$ に対し次が成り立つ．(i) $R_A\subseteq\mathrm{SN}$．(ii) $t\in R_A$ かつ $t\to_\beta t'$ なら $t'\in R_A$．(iii) 中立項 $t$ の全ての一段簡約先が $R_A$ に属するなら $t\in R_A$．特に変数は全ての $R_A$ に属する．
+\end{prop}
+\begin{proof}
+原子型では定義と無限簡約列の最初の一段を考えれば三性質は明らかである．型 $A\to B$ に対して $A,B$ について三性質を仮定する．変数 $z$ は (iii) により $R_A$ に入るので $t\in R_{A\to B}$ なら $tz\in R_B\subseteq\mathrm{SN}$ である．$t$ の無限簡約列は $tz$ の無限簡約列を与えるから (i) が従う．(ii) は各 $u\in R_A$ について $tu\to_\beta t'u$ と $B$ の (ii) を用いればよい．(iii) について $u\in R_A$ を取る．有限項の一段簡約先は有限個なので，強正規化可能な項には最長簡約長が存在する．もし長さが非有界なら有限分岐の各段階で長さが非有界な子を選び続けて無限列を得るためである．$u$ の最長簡約長に関する帰納法により $tu\in R_B$ を示す．$tu$ は中立であり $t$ は抽象でないから一段簡約先は $t'u$ 又は $tu'$ に限られる．前者は仮定，後者は $A$ の (ii) と帰納法から $R_B$ に入る．従って $B$ の (iii) を適用できる．これで全ての性質が得られる．
+\end{proof}
+% genron:end K-003018
+
+% genron:begin K-003019
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003018
+% genron:use K-003015
+\begin{prop}[可約性のβ展開]
+$v,u\in\mathrm{SN}$ であり $v[x:=u]\in R_B$ なら $(\lambda x:A.v)u\in R_B$ である．
+\end{prop}
+\begin{proof}
+$v,u$ の最長簡約長の和について帰納する．適用項は中立であり，その一段簡約先は最外部の縮約 $v[x:=u]$，$v\to v'$ による $(\lambda x:A.v')u$，$u\to u'$ による $(\lambda x:A.v)u'$ のいずれかである．前者は仮定による．本体の一段簡約は代入後にも同じ簡約を行えるので $v'[x:=u]$ は可約である．引数を簡約した場合も $v[x:=u]$ に現れる各代入箇所でその簡約を有限回行えば $v[x:=u']$ になる（出現しなければ同じ項）．可約項の簡約閉性により可約である．従って後二者は帰納法により可約となる．三性質の (iii) から結論を得る．
+\end{proof}
+% genron:end K-003019
+
+% genron:begin K-003020
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003014
+% genron:use K-003017
+% genron:use K-003018
+% genron:use K-003019
+% genron:use K-003016
+\begin{prop}[単純型λ計算の強正規化定理]
+型付け可能な全ての項は強正規化可能である．より強く，$\Gamma\vdash t:A$ の各自由変数 $x_i:A_i$ に任意の $u_i\in R_{A_i}$ を捕獲を避けて同時代入した項は $R_A$ に属する．
+\end{prop}
+\begin{proof}
+型付け導出に関する帰納法を用いる．変数は代入の仮定による．適用の場合は $R_{B\to A}$ の定義と帰納法から従う．抽象 $\lambda x:B.v$ では束縛変数を代入項に自由に現れないよう改名し，他の変数への代入後の本体を $w$ とする．任意の $u\in R_B$ について帰納法から $w[x:=u]\in R_A$ となる．また $x\in R_B$ を代入して得られる $w\in R_A$ は強正規化可能であり，$u$ も強正規化可能である．β展開の命題によって $(\lambda x:B.w)u\in R_A$ となるので抽象項は $R_{B\to A}$ に入る．最後に全自由変数にその変数自身を代入すれば元の項が可約であり，三性質 (i) から強正規化可能となる．
+\end{proof}
+% genron:end K-003020
+
+% genron:begin K-003021
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003014
+% genron:use K-003016
+% genron:use K-003020
+% genron:use K-002953
+\begin{prop}[含意断片のCurry–Howard対応]
+直観主義命題論理の含意のみの自然演繹（原子命題と含意を用い，仮定，弱化，含意導入，含意除去からなる断片）において $\Gamma\vdash A$ が導出可能であることと，同じ命題を型として読み，各仮定に変数を割り当てた文脈で型 $A$ の項が存在することは同値である．
+\end{prop}
+\begin{proof}
+仮定を変数，含意導入を抽象，含意除去を適用に対応させると，導出の各節点は型付けの規則に一致する．同じ仮定の反復使用は同じ変数の反復出現に対応し，弱化は自由変数を必ずしも全て用いないことに対応する．従って導出から項を帰納的に構成できる．逆に型付け導出を同じ対応で読めば自然演繹を得る．β簡約は導入直後の除去における証明代入に対応し，型の保存によって証明対象を変えない．ここでの同値はこの断片のものであり，全論理や依存型の正規化を主張しない．
+\end{proof}
+% genron:end K-003021
+
+% genron:begin K-003022
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003014
+% genron:use K-002954
+% genron:use K-001175
+\begin{defn}[依存積型と依存和型の形成]
+依存型の体系では型が変数の値に依存する判断 $\Gamma,x:A\vdash B(x)\ \mathrm{type}$ を許す．このとき依存積型 $\prod_{x:A}B(x)$ と依存和型 $\sum_{x:A}B(x)$ を形成する．前者の項 $f$ の適用 $f(a)$ は型 $B(a)$ を持ち，後者の項は $a:A$ と $b:B(a)$ から組 $(a,b)$ として導入される．射影は $\pi_1(a,b)=a$，$\pi_2(a,b)=b$ であり第二射影の型は $B(\pi_1(a,b))$ である．これらは全称量化の証拠と存在量化の証拠に対応する形成・導入・除去の基本形である．依存型理論の完全な構文，宇宙，等式型及び正規化の定理はここでは採用しない．
+\end{defn}
+% genron:end K-003022

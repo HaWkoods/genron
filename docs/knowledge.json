@@ -91838,6 +91838,748 @@
       "status": "draft",
       "source": "volumes/N-509/web.tex",
       "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003006",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "初等埋込みと初等同値",
+      "statement": "同じ一階言語 $\\mathcal L$ の構造 $\\mathcal M,\\mathcal N$ に対し写像 $f:M\\to N$ が初等埋込みであるとは，任意の式 $\\varphi(\\boldsymbol x)$ と有限組 $\\boldsymbol a$ について\n\\[\n\\mathcal M\\models\\varphi(\\boldsymbol a)\\ \\Longleftrightarrow\\\n\\mathcal N\\models\\varphi(f(\\boldsymbol a))\n\\]\nが成立することをいう．全ての文の真偽が一致するとき初等同値といい $\\mathcal M\\equiv\\mathcal N$ と書く．$\\operatorname{Th}(\\mathcal M)$ は $\\mathcal M$ で真となる全ての文の集合とする．",
+      "assumptions": [],
+      "position": [
+        544,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001256",
+        "K-001258",
+        "K-001528",
+        "K-001532"
+      ],
+      "status": "draft",
+      "source": "volumes/N-544/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003007",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "初等埋込みの像",
+      "statement": "初等埋込みは単射であり，その像は初等部分構造である．同型は初等埋込みであり，初等埋込みの合成は初等埋込みである．初等同値は同値関係であり，初等埋込みが存在する二構造は初等同値である．",
+      "assumptions": [],
+      "position": [
+        544,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003006",
+        "K-001258",
+        "K-001528",
+        "K-001086"
+      ],
+      "status": "draft",
+      "source": "volumes/N-544/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003008",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "初等図式と原子図式",
+      "statement": "各 $a\\in M$ に新たな定数記号 $c_a$ を加えた言語を $\\mathcal L(M)$ とし，$c_a$ を $a$ と解釈した拡大を $\\mathcal M_M$ と書く．初等図式 $\\operatorname{Diag}_{\\mathrm{el}}(\\mathcal M)$ は $\\operatorname{Th}(\\mathcal M_M)$ である．原子図式 $\\operatorname{Diag}_{\\mathrm{at}}(\\mathcal M)$ は $\\mathcal M_M$ で真な原子文と原子文の否定の全体である．",
+      "assumptions": [],
+      "position": [
+        544,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003006",
+        "K-001256",
+        "K-001173"
+      ],
+      "status": "draft",
+      "source": "volumes/N-544/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003009",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "図式による埋込みの判定",
+      "statement": "$\\mathcal L$ 構造 $\\mathcal N$ が $\\mathcal M$ の初等図式のモデルへ拡大できることは，$\\mathcal M$ から $\\mathcal N$ への初等埋込みが存在することと同値である．初等図式を原子図式に置換すれば通常の構造埋込みについて同じことが成り立つ．",
+      "assumptions": [],
+      "position": [
+        544,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003008",
+        "K-003006",
+        "K-003007",
+        "K-001258"
+      ],
+      "status": "draft",
+      "source": "volumes/N-544/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003010",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一般の下方Löwenheim–Skolemの定理",
+      "statement": "$\\mathcal N$ を $\\mathcal L$ 構造，$A\\subseteq N$ とする．$\\kappa=\\max(\\aleph_0,|\\mathcal L|,|A|)$ と置けば，$A\\subseteq M$，$\\mathcal M\\preccurlyeq\\mathcal N$，$|M|\\leq\\kappa$ を満たす部分構造が存在する．ここで $|\\mathcal L|$ は非論理記号の濃度であり，変数は可算個とする．",
+      "assumptions": [],
+      "position": [
+        544,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001528",
+        "K-001529",
+        "K-001581",
+        "K-001582",
+        "K-000060",
+        "K-000118"
+      ],
+      "status": "draft",
+      "source": "volumes/N-544/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003011",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一般の上方Löwenheim–Skolemの定理",
+      "statement": "$\\mathcal M$ が無限構造であり，無限基数 $\\kappa\\geq\\max(|M|,|\\mathcal L|)$ が与えられたなら，濃度がちょうど $\\kappa$ の初等拡大 $\\mathcal N$ が存在する．",
+      "assumptions": [],
+      "position": [
+        544,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003009",
+        "K-003010",
+        "K-001485",
+        "K-001582"
+      ],
+      "status": "draft",
+      "source": "volumes/N-544/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003012",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "初等鎖の合併",
+      "statement": "全順序で添字付けられた空でない小さい初等部分構造の鎖 $(\\mathcal M_i)$ に対し，台集合の合併 $M$ に各記号の解釈を整合的に定めた構造 $\\mathcal M$ が存在し，全ての $\\mathcal M_i$ は $\\mathcal M$ の初等部分構造である．",
+      "assumptions": [],
+      "position": [
+        544,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003006",
+        "K-001528",
+        "K-001086"
+      ],
+      "status": "draft",
+      "source": "volumes/N-544/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003013",
+      "kind": "example",
+      "heading_kind": "example",
+      "title": "無限構造の初等同値と非同型性",
+      "statement": "無限の可算構造 $\\mathcal M$ が可算言語で与えられれば，これと初等同値であるが同型でない構造が存在する．",
+      "assumptions": [],
+      "position": [
+        544,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003011",
+        "K-003007",
+        "K-001583"
+      ],
+      "status": "draft",
+      "source": "volumes/N-544/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003014",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "単純型と型付け規則",
+      "statement": "原子型 $o$（複数の原子型を許す）と型形成子 $\\to$ から有限的に単純型を作る．項は変数，適用 $tu$，型注釈付き抽象 $\\lambda x:A.t$ から構成する．束縛変数の名前の変更は同一視する．文脈 $\\Gamma$ は相異なる変数への型の有限の割当てであり，型付け $\\Gamma\\vdash t:A$ は次の規則で生成する．\n\\[\n\\frac{x:A\\in\\Gamma}{\\Gamma\\vdash x:A},\\quad\n\\frac{\\Gamma,x:A\\vdash t:B}{\\Gamma\\vdash\\lambda x:A.t:A\\to B},\\quad\n\\frac{\\Gamma\\vdash t:A\\to B\\quad\\Gamma\\vdash u:A}{\\Gamma\\vdash tu:B}.\n\\]\n第二規則では $x$ は $\\Gamma$ に現れない．",
+      "assumptions": [],
+      "position": [
+        550,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-002953",
+        "K-000118",
+        "K-001086"
+      ],
+      "status": "draft",
+      "source": "volumes/N-550/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003015",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "β簡約と強正規化",
+      "statement": "捕獲を避ける代入を $t[x:=u]$ と書く．一段のβ簡約 $\\to_\\beta$ は $(\\lambda x:A.t)u\\to_\\beta t[x:=u]$ 及びこの置換を項の任意の部分（抽象の内部も含む）で行う関係である．無限のβ簡約列を持たない項を強正規化可能といい，その集合を $\\mathrm{SN}$ と書く．β簡約可能な部分を持たない項を正規形という．",
+      "assumptions": [],
+      "position": [
+        550,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003014",
+        "K-001178"
+      ],
+      "status": "draft",
+      "source": "volumes/N-550/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003016",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "代入補題と型の保存",
+      "statement": "$\\Gamma,x:A\\vdash t:B$ かつ $\\Gamma\\vdash u:A$ なら $\\Gamma\\vdash t[x:=u]:B$ である．また $\\Gamma\\vdash t:B$ と $t\\to_\\beta t'$ なら $\\Gamma\\vdash t':B$ である．",
+      "assumptions": [],
+      "position": [
+        550,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003014",
+        "K-003015",
+        "K-001178"
+      ],
+      "status": "draft",
+      "source": "volumes/N-550/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003017",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "型ごとの可約項の集合",
+      "statement": "項を型付けの有無にかかわらず構文的に考え，型の構造に沿って集合 $R_A$ を\n\\[\nR_o=\\mathrm{SN},\\qquad\nR_{A\\to B}=\\{t\\mid\\forall u\\in R_A,\\ tu\\in R_B\\}\n\\]\nと定める．ここで中立項とは抽象の形でない項（変数又は適用）をいう．",
+      "assumptions": [],
+      "position": [
+        550,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003014",
+        "K-003015",
+        "K-001086"
+      ],
+      "status": "draft",
+      "source": "volumes/N-550/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003018",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "可約項の三性質",
+      "statement": "全ての単純型 $A$ に対し次が成り立つ．(i) $R_A\\subseteq\\mathrm{SN}$．(ii) $t\\in R_A$ かつ $t\\to_\\beta t'$ なら $t'\\in R_A$．(iii) 中立項 $t$ の全ての一段簡約先が $R_A$ に属するなら $t\\in R_A$．特に変数は全ての $R_A$ に属する．",
+      "assumptions": [],
+      "position": [
+        550,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003017",
+        "K-003015",
+        "K-000100",
+        "K-000060"
+      ],
+      "status": "draft",
+      "source": "volumes/N-550/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003019",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "可約性のβ展開",
+      "statement": "$v,u\\in\\mathrm{SN}$ であり $v[x:=u]\\in R_B$ なら $(\\lambda x:A.v)u\\in R_B$ である．",
+      "assumptions": [],
+      "position": [
+        550,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003018",
+        "K-003015"
+      ],
+      "status": "draft",
+      "source": "volumes/N-550/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003020",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "単純型λ計算の強正規化定理",
+      "statement": "型付け可能な全ての項は強正規化可能である．より強く，$\\Gamma\\vdash t:A$ の各自由変数 $x_i:A_i$ に任意の $u_i\\in R_{A_i}$ を捕獲を避けて同時代入した項は $R_A$ に属する．",
+      "assumptions": [],
+      "position": [
+        550,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003014",
+        "K-003017",
+        "K-003018",
+        "K-003019",
+        "K-003016"
+      ],
+      "status": "draft",
+      "source": "volumes/N-550/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003021",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "含意断片のCurry–Howard対応",
+      "statement": "直観主義命題論理の含意のみの自然演繹（原子命題と含意を用い，仮定，弱化，含意導入，含意除去からなる断片）において $\\Gamma\\vdash A$ が導出可能であることと，同じ命題を型として読み，各仮定に変数を割り当てた文脈で型 $A$ の項が存在することは同値である．",
+      "assumptions": [],
+      "position": [
+        550,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003014",
+        "K-003016",
+        "K-003020",
+        "K-002953"
+      ],
+      "status": "draft",
+      "source": "volumes/N-550/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003022",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "依存積型と依存和型の形成",
+      "statement": "依存型の体系では型が変数の値に依存する判断 $\\Gamma,x:A\\vdash B(x)\\ \\mathrm{type}$ を許す．このとき依存積型 $\\prod_{x:A}B(x)$ と依存和型 $\\sum_{x:A}B(x)$ を形成する．前者の項 $f$ の適用 $f(a)$ は型 $B(a)$ を持ち，後者の項は $a:A$ と $b:B(a)$ から組 $(a,b)$ として導入される．射影は $\\pi_1(a,b)=a$，$\\pi_2(a,b)=b$ であり第二射影の型は $B(\\pi_1(a,b))$ である．これらは全称量化の証拠と存在量化の証拠に対応する形成・導入・除去の基本形である．依存型理論の完全な構文，宇宙，等式型及び正規化の定理はここでは採用しない．",
+      "assumptions": [],
+      "position": [
+        550,
+        1,
+        1,
+        9
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003014",
+        "K-002954",
+        "K-001175"
+      ],
+      "status": "draft",
+      "source": "volumes/N-550/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003023",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "SAT・3SATと回路充足可能性",
+      "statement": "有限の命題論理式を符号化した言語で，真理値割当てにより真となる式の符号全体を $\\mathrm{SAT}$ とする．各節が高々三個のリテラル（変数又はその否定）の選言である連言標準形に制限したものを $\\mathrm{3SAT}$ とする．Boolean回路とは入力節点と定数節点及び $\\land,\\lor,\\neg$ の有限有向非巡回回路であり，出力節点を一つ指定する．出力が $1$ となる入力が存在する回路の符号全体を $\\mathrm{CircuitSAT}$ とする．変数番号及び回路の各辺を明示的に符号化し，不正な符号は不所属とする．",
+      "assumptions": [],
+      "position": [
+        556,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-001086",
+        "K-001167",
+        "K-002962",
+        "K-001338"
+      ],
+      "status": "draft",
+      "source": "volumes/N-556/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003024",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "充足可能性問題のNP所属",
+      "statement": "$\\mathrm{SAT}$，$\\mathrm{3SAT}$，$\\mathrm{CircuitSAT}$ は $\\mathrm{NP}$ に属する．",
+      "assumptions": [],
+      "position": [
+        556,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003023",
+        "K-002962",
+        "K-002960"
+      ],
+      "status": "draft",
+      "source": "volumes/N-556/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003025",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "多項式時間計算の回路化",
+      "statement": "固定した決定性Turing機械 $V$ の入力のうち一部を定数として固定し，残りを $m$ ビットの変数とする．入力長が $N$ で計算が全入力について $T$ 遷移以内に停止するなら，受理を出力するBoolean回路を $N+T$ の多項式時間で構成できる．回路の節点数は $O(T(N+T)+N+1)$ で抑えられる．",
+      "assumptions": [],
+      "position": [
+        556,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003023",
+        "K-001112",
+        "K-001113",
+        "K-002960"
+      ],
+      "status": "draft",
+      "source": "volumes/N-556/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003026",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "CircuitSATのNP完全性",
+      "statement": "任意の言語 $L\\in\\mathrm{NP}$ について $L\\leq_{\\mathrm p}\\mathrm{CircuitSAT}$ である．従って $\\mathrm{CircuitSAT}$ はNP完全である．",
+      "assumptions": [],
+      "position": [
+        556,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003025",
+        "K-003024",
+        "K-002962",
+        "K-002964",
+        "K-002966"
+      ],
+      "status": "draft",
+      "source": "volumes/N-556/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003027",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "回路の3CNFへの変換",
+      "statement": "任意のBoolean回路 $C$ から，$C$ が充足可能であることと同値な充足可能性を持つ3CNF式 $\\Phi_C$ を符号長の多項式時間で構成できる．",
+      "assumptions": [],
+      "position": [
+        556,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003023",
+        "K-003024",
+        "K-002964"
+      ],
+      "status": "draft",
+      "source": "volumes/N-556/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003028",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Cook–Levinの定理",
+      "statement": "$\\mathrm{SAT}$ と $\\mathrm{3SAT}$ はともにNP完全である．",
+      "assumptions": [],
+      "position": [
+        556,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003026",
+        "K-003027",
+        "K-003024",
+        "K-002965",
+        "K-002966"
+      ],
+      "status": "draft",
+      "source": "volumes/N-556/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003029",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "3SATからCLIQUEへの還元",
+      "statement": "有限無向単純グラフ $G$ と非負整数 $k$ の対について，互いに隣接する $k$ 頂点が存在するものの言語 $\\mathrm{CLIQUE}$ はNP完全である．",
+      "assumptions": [],
+      "position": [
+        556,
+        1,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003028",
+        "K-002964",
+        "K-002966",
+        "K-001338"
+      ],
+      "status": "draft",
+      "source": "volumes/N-556/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
+    },
+    {
+      "id": "K-003030",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "頂点被覆問題のNP完全性",
+      "statement": "有限無向単純グラフ $G$ に対し高々 $k$ 頂点からなる頂点被覆が存在するかを問う決定問題はNP完全である．",
+      "assumptions": [],
+      "position": [
+        556,
+        1,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003029",
+        "K-002966",
+        "K-002965",
+        "K-001338"
+      ],
+      "status": "draft",
+      "source": "volumes/N-556/web.tex",
+      "review": "2026-12-01 未公開初稿．論証及び直接依存を点検．独立査読・全原稿CLI検査未了．"
     }
   ],
   "notes": [
@@ -101723,10 +102465,11 @@
       "number": 544,
       "title": "モデル理論と初等埋込み",
       "area": "数学の研究",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         330,
-        329
+        329,
+        335
       ],
       "goals": [
         "初等同値",
@@ -101843,7 +102586,7 @@
       "number": 550,
       "title": "型理論とCurry–Howard対応",
       "area": "数学の研究",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         549,
         324
@@ -101970,7 +102713,7 @@
       "number": 556,
       "title": "NP完全性とCook–Levinの定理",
       "area": "数学の研究",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
         555,
         325
