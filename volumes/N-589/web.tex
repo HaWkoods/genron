@@ -149,3 +149,132 @@ P_G(X)=\prod_{u\to v}(X_u-X_v)
 % genron:end K-003147
 
 参考文献．N. Alon, Combinatorial Nullstellensatz, Combinatorics, Probability and Computing 8 (1999), 7--29, DOI: 10.1017/S0963548398003411（第1--3節と彩色への応用）．U. Schauz, Algebraically Solvable Problems: Describing Polynomials as Equivalent to Explicit Solutions, Electronic Journal of Combinatorics 15 (2008), R10（係数公式）．本稿は有限格子上の補間に基づいて再構成したものであり，原論の既存の多項式環・有限群・グラフの理論の変更を要求しない．
+
+\section{制限付き和集合}
+
+% genron:begin K-003221
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003144
+\begin{prop}[制限付き和集合の係数評価]
+$F$ を体，$A_i\subset F$ を空でない有限集合，$c_i=|A_i|-1$ とする．非零多項式 $h$ に対し $m=\sum_i c_i-\deg h\ge0$ と置く．
+\[
+C=\{\textstyle\sum_i a_i:a_i\in A_i,\ h(a)\ne0\}
+\]
+とする．$[\prod_i X_i^{c_i}]h(X)(\sum_i X_i)^m\ne0$ なら $|C|\ge m+1$ である．
+\end{prop}
+\begin{proof}
+$|C|\le m$ と仮定する．$C$ の元をすべて含む長さ $m$ の列 $(e_1,\ldots,e_m)$ を取る（不足分には $0$ を補う）．$P=h\prod_{j=1}^m(\sum_i X_i-e_j)$ は格子上で零である．その最高次係数は仮定の係数と一致するので \GenronRef{K-003144} に反する．
+\end{proof}
+% genron:end K-003221
+
+% genron:begin K-003222
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003144
+% genron:use K-001237
+\begin{prop}[Vandermonde積の係数公式]
+$c_0,\ldots,c_k$ を非負整数，$m=\sum_i c_i-k(k+1)/2\ge0$ とすると，整数係数多項式について
+\[
+[\prod_i X_i^{c_i}](\sum_i X_i)^m\prod_{i>j}(X_i-X_j)
+=\frac{m!}{\prod_i c_i!}\prod_{i>j}(c_i-c_j).
+\]
+\end{prop}
+\begin{proof}
+Vandermonde積は行列 $(X_i^j)_{0\le i,j\le k}$ の行列式である．行列式の展開と多項係数の公式から左辺は $m!\det(1/(c_i-j)!)$ に等しい．負の階乗の逆数は $0$ と約束する．各行に $c_i!$ を掛けると第 $j$ 列は $c_i(c_i-1)\cdots(c_i-j+1)$ となる．これは次数 $j$ のモニック多項式であるから，低次列の線形結合を引く列操作で $c_i^j$ に帰着する．再びVandermonde行列式を用いれば結論を得る．
+\end{proof}
+% genron:end K-003222
+
+% genron:begin K-003223
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003221
+% genron:use K-003222
+\begin{prop}[相異なる元の制限付き和集合]
+$p$ を素数，$A_0,\ldots,A_k\subset\mathbb F_p$ を空でない集合とする．$b_i=|A_i|$ が相異なり，$m=\sum_i b_i-(k+1)(k+2)/2<p$ なら
+\[
+|\{\textstyle\sum_i a_i:a_i\in A_i,\ a_i\ne a_j\ (i\ne j)\}|\ge m+1.
+\]
+\end{prop}
+\begin{proof}
+相異なる正整数 $b_i$ の和は $(k+1)(k+2)/2$ 以上である．$h=\prod_{i>j}(X_i-X_j)$ と置けば制限は $h(a)\ne0$ に等しい．$c_i=b_i-1$ とすると $0\le c_i<p$ であり，相異なる $c_i$ の差も体内で非零である．前命題の係数公式を標数 $p$ に移すと，$m<p$ により階乗もすべて非零である．従って \GenronRef{K-003221} が適用できる．
+\end{proof}
+% genron:end K-003223
+
+% genron:begin K-003224
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003223
+\begin{prop}[一般の制限付き和集合の下界]
+$p$ を素数，$A_i\subset\mathbb F_p$ の大きさを $b_0\ge\cdots\ge b_k>0$ とする．$d_0=b_0$，$d_i=\min(b_i,d_{i-1}-1)$ と置き $d_k>0$ と仮定する．相異なる元のみを選ぶ和集合 $C$ について
+\[
+|C|\ge\min\{p,\sum_i d_i-(k+1)(k+2)/2+1\}.
+\]
+\end{prop}
+\begin{proof}
+各 $A_i$ を大きさ $d_i$ の部分集合に縮小する．降順の相異なる正整数列の和は，最小列 $(k+1,k,\ldots,1)$ に至るまで，一回に一つの成分を $1$ 減らして相異なる正整数という性質を保てる．実際，最小列と異なる最も右の成分を減らせばよい．従って $\sum d_i-(k+1)(k+2)/2$ が $p-1$ 以上ならこの値がちょうど $p-1$ になるまで縮小できる．それ未満ならそのまま \GenronRef{K-003223} を適用する．縮小後の和集合は元の和集合に含まれる．
+\end{proof}
+% genron:end K-003224
+
+% genron:begin K-003225
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003224
+\begin{prop}[Dias da Silva–Hamidouneの定理]
+$A\subset\mathbb F_p$，$1\le s\le |A|$ とする．$s$ 個の相異なる元の和全体を $s^{\wedge}A$ とすれば
+\[
+|s^{\wedge}A|\ge\min\{p,s(|A|-s)+1\}.
+\]
+特に $s=2$ はErdős–Heilbronnの定理である．
+\end{prop}
+\begin{proof}
+前命題で $k=s-1$，すべての $A_i=A$ と置く．$d_i=|A|-i$ であるから $\sum_i d_i-s(s+1)/2=s(|A|-s)$ となる．なお $s>|A|$ なら和集合は空であり右辺は非正である．下界は連続整数の剰余類 $A=\{0,\ldots,b-1\}$ で達成される．整数としての相異なる $s$ 個の和は最小値 $s(s-1)/2$ と最大値 $s(2b-s-1)/2$ の間の全整数を取る．実際，最大の組に至るまで，増加順の組のうち増加可能な成分を一つずつ増やせば各段階で和は $1$ 増す．これを法 $p$ で還元すればよい．
+\end{proof}
+% genron:end K-003225
+
+% genron:begin K-003226
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003221
+\begin{prop}[積を制限した和集合]
+空でない $A,B\subset\mathbb F_p$ に対し
+\[
+|\{a+b:a\in A,\ b\in B,\ ab\ne1\}|\ge\min(p,|A|+|B|-3).
+\]
+\end{prop}
+\begin{proof}
+$a=|A|,b=|B|$ とする．$a+b\le3$ なら自明である．一方が一元集合なら他方から高々一元を除けばよい．従って $a,b\ge2$ としてよい．$m=a+b-4<p$ の場合，$h=XY-1$ とした \GenronRef{K-003221} の係数は $\binom m{a-2}$ で非零となる．$m\ge p$ なら両集合を大きさ $a',b'\ge2$，$a'+b'=p+3$ となるよう縮小し，同じ論法で $p$ 個の和を得る．
+\end{proof}
+% genron:end K-003226
+
+原著第4節の定理4.1，命題4.2，定理4.3，補題4.4，定理4.5の下界，定理4.6，命題4.7の下界に対応する．定理4.5及び命題4.7の一般の鋭さは別途扱う．

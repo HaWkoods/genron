@@ -98264,6 +98264,170 @@
       "status": "draft",
       "source": "volumes/N-603/web.tex",
       "review": "2026-12-02 Kersting–Rompf (2024) の公開HTML第1–2節を照合し，格子式の有限分割による近似を用いて再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003221",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "制限付き和集合の係数評価",
+      "statement": "$F$ を体，$A_i\\subset F$ を空でない有限集合，$c_i=|A_i|-1$ とする．非零多項式 $h$ に対し $m=\\sum_i c_i-\\deg h\\ge0$ と置く．\n\\[\nC=\\{\\textstyle\\sum_i a_i:a_i\\in A_i,\\ h(a)\\ne0\\}\n\\]\nとする．$[\\prod_i X_i^{c_i}]h(X)(\\sum_i X_i)^m\\ne0$ なら $|C|\\ge m+1$ である．",
+      "assumptions": [],
+      "position": [
+        589,
+        2,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003144"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §4 に対応．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003222",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Vandermonde積の係数公式",
+      "statement": "$c_0,\\ldots,c_k$ を非負整数，$m=\\sum_i c_i-k(k+1)/2\\ge0$ とすると，整数係数多項式について\n\\[\n[\\prod_i X_i^{c_i}](\\sum_i X_i)^m\\prod_{i>j}(X_i-X_j)\n=\\frac{m!}{\\prod_i c_i!}\\prod_{i>j}(c_i-c_j).\n\\]",
+      "assumptions": [],
+      "position": [
+        589,
+        2,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003144",
+        "K-001237"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §4 に対応．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003223",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "相異なる元の制限付き和集合",
+      "statement": "$p$ を素数，$A_0,\\ldots,A_k\\subset\\mathbb F_p$ を空でない集合とする．$b_i=|A_i|$ が相異なり，$m=\\sum_i b_i-(k+1)(k+2)/2<p$ なら\n\\[\n|\\{\\textstyle\\sum_i a_i:a_i\\in A_i,\\ a_i\\ne a_j\\ (i\\ne j)\\}|\\ge m+1.\n\\]",
+      "assumptions": [],
+      "position": [
+        589,
+        2,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003221",
+        "K-003222"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §4 に対応．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003224",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一般の制限付き和集合の下界",
+      "statement": "$p$ を素数，$A_i\\subset\\mathbb F_p$ の大きさを $b_0\\ge\\cdots\\ge b_k>0$ とする．$d_0=b_0$，$d_i=\\min(b_i,d_{i-1}-1)$ と置き $d_k>0$ と仮定する．相異なる元のみを選ぶ和集合 $C$ について\n\\[\n|C|\\ge\\min\\{p,\\sum_i d_i-(k+1)(k+2)/2+1\\}.\n\\]",
+      "assumptions": [],
+      "position": [
+        589,
+        2,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003223"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §4 に対応．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003225",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Dias da Silva–Hamidouneの定理",
+      "statement": "$A\\subset\\mathbb F_p$，$1\\le s\\le |A|$ とする．$s$ 個の相異なる元の和全体を $s^{\\wedge}A$ とすれば\n\\[\n|s^{\\wedge}A|\\ge\\min\\{p,s(|A|-s)+1\\}.\n\\]\n特に $s=2$ はErdős–Heilbronnの定理である．",
+      "assumptions": [],
+      "position": [
+        589,
+        2,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003224"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §4 に対応．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003226",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "積を制限した和集合",
+      "statement": "空でない $A,B\\subset\\mathbb F_p$ に対し\n\\[\n|\\{a+b:a\\in A,\\ b\\in B,\\ ab\\ne1\\}|\\ge\\min(p,|A|+|B|-3).\n\\]",
+      "assumptions": [],
+      "position": [
+        589,
+        2,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003221"
+      ],
+      "status": "draft",
+      "source": "volumes/N-589/web.tex",
+      "review": "Alon (1999) §4 に対応．独自論証．独立査読未了．"
     }
   ],
   "notes": [
