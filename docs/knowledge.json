@@ -97431,10 +97431,10 @@
       "statement": "$x\\in[0,1]$ ならば，無限個の正整数 $q$ に対し整数 $0\\le p\\le q$ が存在して $|x-p/q|<q^{-2}$ となる．",
       "assumptions": [],
       "position": [
-        595,
+        614,
         1,
         1,
-        6
+        1
       ],
       "depends_on": [
         "K-000001",
@@ -97448,7 +97448,7 @@
         "K-000110"
       ],
       "status": "draft",
-      "source": "volumes/N-595/web.tex",
+      "source": "volumes/N-614/web.tex",
       "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
     },
     {
@@ -97459,10 +97459,10 @@
       "statement": "$v>2$ とし，\n\\[\nW_v=\\{x\\in[0,1]: |x-p/q|<q^{-v}\\text{ が無限個の正整数 }q\\text{ についてある }p\\in\\mathbb Z\\text{ で成立する}\\}\n\\]\nと置く．このとき $W_v$ は $G_\\delta$ 集合であり，$\\dim_H W_v\\le 2/v$．特にLebesgue測度は零である．",
       "assumptions": [],
       "position": [
-        595,
+        614,
         1,
         1,
-        7
+        2
       ],
       "depends_on": [
         "K-000001",
@@ -97477,7 +97477,7 @@
         "K-000809"
       ],
       "status": "draft",
-      "source": "volumes/N-595/web.tex",
+      "source": "volumes/N-614/web.tex",
       "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
     },
     {
@@ -97491,7 +97491,7 @@
         595,
         1,
         1,
-        8
+        6
       ],
       "depends_on": [
         "K-000001",
@@ -97519,7 +97519,7 @@
         595,
         1,
         1,
-        9
+        7
       ],
       "depends_on": [
         "K-000001",
@@ -97542,15 +97542,15 @@
       "kind": "proposition",
       "heading_kind": "proposition",
       "title": "質量転移原理を仮定した有理数近似集合の次元の決定",
-      "statement": "次の二つの命題を追加仮定とする．（A）$0<s\\le1$，相対開球列 $(B_n)$ の半径が零に収束し，$\\mathcal H^1(\\limsup B_n)=\\mathcal H^1(X)$，開集合 $E_n\\subset B_n$ について $\\mathcal H_\\infty^s(E_n)\\ge c\\mathcal H^1(B_n)$ が共通の $c>0$ で成立すれば $\\limsup E_n\\in\\mathcal G^s(X)$．（B）$\\mathcal G^s(X)$ は可算交叉で閉じ，各 $A\\in\\mathcal G^s(X)$ は $\\mathcal H^s(A)=\\mathcal H^s(X)$ を満たす．ここで $X=[0,1]$ である．この二仮定の下で，$v>2$ なら $W_v\\in\\mathcal G^{2/v}(X)$，$\\dim_H W_v=2/v$，$\\mathcal H^{2/v}(W_v)=+\\infty$ となる．",
+      "statement": "$X=[0,1]$ とする．$0<s\\le1$ に対し，半径が零に収束する相対開球列 $(B_n)$ と開集合 $E_n\\subset B_n$ が $\\mathcal H^1(\\limsup B_n)=\\mathcal H^1(X)$ 及び $\\mathcal H_\\infty^s(E_n)\\ge c\\mathcal H^1(B_n)$ （全ての $n$ に共通の $c>0$）を満たすとき $\\limsup E_n\\in\\mathcal G^s(X)$ となることを追加仮定とする．この仮定の下で $v>2$ なら $W_v\\in\\mathcal G^{2/v}(X)$，$\\dim_H W_v=2/v$，$\\mathcal H^{2/v}(W_v)=+\\infty$ である．",
       "assumptions": [
-        "He (2025), Theorems 2.4 and 2.5 の一次元・冪函数の場合を外部仮定（A），（B）として採用．未収録・未証明．"
+        "He (2025), Theorem 2.5 の一次元・冪函数の場合（本論の無限比の場合は未証明）を追加仮定とする．"
       ],
       "position": [
-        595,
+        614,
         1,
         1,
-        10
+        3
       ],
       "depends_on": [
         "K-000001",
@@ -97564,11 +97564,13 @@
         "K-003192",
         "K-003193",
         "K-003194",
-        "K-003195"
+        "K-003195",
+        "K-003256",
+        "K-003259"
       ],
       "status": "draft",
-      "source": "volumes/N-595/web.tex",
-      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+      "source": "volumes/N-614/web.tex",
+      "review": "2026-12-02 分冊改稿．全Hausdorff測度性はK-003259から導出し，外部仮定を一つ除去．独立査読未了．"
     },
     {
       "id": "K-003197",
@@ -110545,29 +110547,26 @@
     },
     {
       "number": 595,
-      "title": "質量転移原理によるDiophantus近似と測度論の統一",
+      "title": "質量転移原理と大交差性",
       "area": "統合理論",
       "status": "draft",
       "depends_on": [
-        81,
         162,
         164,
-        165,
-        168,
         29,
         1,
         13,
         161,
         163,
         144,
-        5
+        60,
+        86
       ],
       "goals": [
-        "Hausdorff測度・次元・content",
-        "Diophantus近似とlimsup集合",
-        "質量転移原理",
-        "大交差性との統一的理解",
-        "近似集合の次元評価と仮定の比較"
+        "Hausdorff容度と次元函数",
+        "Ahlfors正則空間と大交差類",
+        "全Hausdorff測度性と有限比の質量転移",
+        "無限比の質量転移・可算交叉保存（証明未了）"
       ],
       "treatise": "T-130",
       "display_index": 1,
@@ -110950,6 +110949,29 @@
       ],
       "treatise": "T-145",
       "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 614,
+      "title": "質量転移原理の帰結：有理数近似集合",
+      "area": "統合理論",
+      "status": "draft",
+      "depends_on": [
+        1,
+        81,
+        5,
+        595,
+        144
+      ],
+      "goals": [
+        "全測度を持つ近似球列の構成",
+        "Hausdorff次元の上界",
+        "質量転移による次元・全Hausdorff測度の条件付き決定"
+      ],
+      "treatise": "T-130",
+      "display_index": 2,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
