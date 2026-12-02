@@ -1,5 +1,8 @@
-% 統合理論ノート初稿．未公開．独立査読未了．
-\section{線形代数によるGalois理論の再構成}
+% 研究論文に基づく統合理論．分冊改稿．独立査読未了．
+\section{乗法作用素による体拡大の線形化}
+体拡大を乗法作用素の可換族として捉え，分離性・正規性を同時対角化の条件に翻訳する．本論の中核は係数拡大による直積分解である．固定体・トレース・ノルムへの適用は同篇の帰結に譲る．
+
+原著．Shuyang Cheng, Second Linearization of Galois Theory, The American Mathematical Monthly 132 (2025), 676--691．https://doi.org/10.1080/00029890.2025.2495531．
 
 % genron:begin K-003126
 % genron:use K-000001
@@ -122,83 +125,4 @@ c\otimes a\longmapsto(c\sigma(a))_{\sigma\in\Sigma}
 \end{proof}
 % genron:end K-003130
 
-% genron:begin K-003131
-% genron:use K-000001
-% genron:use K-000002
-% genron:use K-000003
-% genron:use K-000004
-% genron:use K-000005
-% genron:use K-000007
-% genron:use K-000017
-% genron:use K-003130
-% genron:use K-001551
-% genron:use K-001416
-% genron:use K-001513
-% genron:use K-000667
-% genron:use K-000637
-\begin{prop}[Galois対応の線形代数的証明]
-$L/K$ を有限Galois拡大，$G=\operatorname{Aut}_K(L)$ とする．任意の部分群 $H\le G$ に対して $[L^H:K]=[G:H]$ であり，写像 $H\mapsto L^H$ と $F\mapsto\operatorname{Aut}_F(L)$ は部分群と中間体の間の互いに逆な包含反転対応である．
-\end{prop}
-\begin{proof}
-前命題の同型 $L\otimes_K L\simeq L^G$（右辺はここでは $G$ を添字集合とする直積と読む）を考える．$H$ が第二因子に作用すると座標函数 $(x_g)_{g\in G}$ は $h\in H$ によって $(x_{gh})_{g\in G}$ に移る．従って不変部分空間は右乗法による軌道 $gH$ 上で一定な函数の空間であり，その $L$ 次元は $[G:H]$ である．
-
-一方，$L^H$ は $K$ 線形写像 $D:L\to\prod_{h\in H}L,\ x\mapsto(h(x)-x)_h$ の核である．係数拡大は行列の階数を変えないから核の次元を保ち，$L\otimes_K L^H$ は係数拡大した写像の核に一致する．従って $[L^H:K]=[G:H]$．
-
-$H'=\operatorname{Aut}_{L^H}(L)$ とすると $H\subset H'$，また自己同型数は拡大次数以下であるから $|H'|\le[L:L^H]=|H|$．よって $H'=H$．任意の中間体 $F$ について $L/F$ は分離的かつ正規である（$K$ 上の分離多項式の分解体として $L$ を表せば，同じ多項式の $F$ 上の分解体でもある）．従って前命題までの埋込み数の結果を $L/F$ に適用して $|\operatorname{Aut}_F(L)|=[L:F]$ を得る．$F\subset L^{\operatorname{Aut}_F(L)}$ と次数の一致から両者は等しい．包含反転は定義から従う．この証明は既存のGalois対応の証明を引用せず，線形独立性及び係数拡大を用いる別証明である．
-
-\end{proof}
-% genron:end K-003131
-
-% genron:begin K-003132
-% genron:use K-000001
-% genron:use K-000002
-% genron:use K-000003
-% genron:use K-000004
-% genron:use K-000005
-% genron:use K-000007
-% genron:use K-000017
-% genron:use K-003130
-% genron:use K-000687
-% genron:use K-000689
-% genron:use K-000839
-\begin{prop}[固有値によるトレースとノルムの表示]
-有限Galois拡大 $L/K$ と $a\in L$ に対し，乗法作用素のトレース及び行列式は
-\[
-\operatorname{Tr}_{L/K}(a)=\sum_{\sigma\in G}\sigma(a),\qquad
-N_{L/K}(a)=\prod_{\sigma\in G}\sigma(a)
-\]
-で与えられる．また特性多項式は $\prod_{\sigma\in G}(X-\sigma(a))$ に等しい．
-\end{prop}
-\begin{proof}
-乗法作用素の係数拡大は直積分解のもとで対角行列 $\operatorname{diag}(\sigma(a))$ に移る．特性多項式は相似変換で不変であるから表示を得る．その係数からトレース及びノルムの表示が従う．各埋込みの値が同じになることもあるので，積では重複を除かない．
-
-\end{proof}
-% genron:end K-003132
-
-% genron:begin K-003133
-% genron:use K-000001
-% genron:use K-000002
-% genron:use K-000003
-% genron:use K-000004
-% genron:use K-000005
-% genron:use K-000007
-% genron:use K-000017
-% genron:use K-003128
-% genron:use K-003132
-% genron:use K-001418
-% genron:use K-001307
-\begin{example}[二次拡大の対角化と非分離性の障害]
-$d\in\mathbb Q$ を非平方元とすれば $L=\mathbb Q(\sqrt d)$ の乗法作用素は $L$ 上同時対角化可能である．一方，$K=\mathbb F_p(t)$，$L=K(u)$，$u^p=t$ とする拡大では $m_u$ は任意の係数拡大において対角化できない．
-\end{example}
-\begin{proof}
-二次拡大の基底 $1,\sqrt d$ に関し
-\[
-M_{a+b\sqrt d}=\begin{pmatrix}a&bd\\b&a\end{pmatrix}.
-\]
-列ベクトル $(\sqrt d,1)^{\mathsf T}$ と $(-\sqrt d,1)^{\mathsf T}$ は共通固有ベクトルで，固有値は $a+b\sqrt d$，$a-b\sqrt d$ である．二つの列は一次独立である．トレースは $2a$，ノルムは $a^2-db^2$ となる．
-
-後者の $X^p-t$ は $\mathbb F_p[t]$ において素元 $t$ に関するEisensteinの判定法から既約であり，最小多項式は $L$ 上 $(X-u)^p$ に等しい．係数拡大で最小多項式は変化しないため対角化できない．また分離的であっても正規でなければ $E=L$ 上の同時対角化は失敗する．例えば $\mathbb Q(\sqrt[3]{2})$ は実体で，$m_{\sqrt[3]{2}}$ の最小多項式 $X^3-2$ の非実根を含まない．
-
-参考文献．Shuyang Cheng, Second Linearization of Galois Theory, American Mathematical Monthly 132 (2025), 676--691. DOI: 10.1080/00029890.2025.2495531. 本ノートは論文の着想を基に独自に構成したものであり，論文全体の再現ではない．Galois自己同型そのものの同時対角化及びAbel--Ruffiniの別証明はここでは扱わない．
-\end{proof}
-% genron:end K-003133
+原著との対応は継続確認中である．本稿は既存原稿の再編であり，原著全節の照合完了を意味しない．

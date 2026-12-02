@@ -311,6 +311,7 @@ function showHome(){
   d.append(meta);
   if(notes.has(n.number)){d.append(anchor(n.title,webUrl("note",n.number)))}else d.append(node("strong","planned-title",n.title));
   d.append(node("span","summary",n.goals.join("；")));
+  appendResearchSource(d,t);
   const pre=node("div","preconditions");if(Number.isInteger(n.depth))pre.append("依存層 "+n.depth+"　");
   pre.append("直接前提：");if(!n.depends_on.length)pre.append("なし");else n.depends_on.forEach((id,i)=>{if(i)pre.append("・");const target=byNumber.get(id);pre.append(anchor(noteNumber(target),notes.has(id)?url("note",id):qurl("N-"+id),"dep-link"));if(target)pre.lastChild.title=target.title});
   d.append(pre);return d
@@ -537,6 +538,14 @@ function compareEntryPosition(a,b){
  for(let i=0;i<Math.max(a.position.length,b.position.length);i++){const d=(a.position[i]??0)-(b.position[i]??0);if(d)return d}return 0;
 }
 
+function appendResearchSource(target,t){
+ const source=t?.research_source;if(!source?.title)return;
+ const line=node("p","meta research-source");line.append("原著：");
+ let href;try{const u=new URL(source.url);if(u.protocol==="https:")href=u.href}catch{}
+ if(href){const a=anchor(source.title,href);a.target="_blank";a.rel="noopener noreferrer";line.append(a)}else line.append(source.title);
+ target.append(line);
+}
+
 function showWeb(info,restore){
  const selected=notes.get(info.n);
  const treatise=data.treatises.find(t=>t.id===selected.treatise);
@@ -562,6 +571,7 @@ function showWeb(info,restore){
   const chapter=node("section","web-chapter");chapter.id="N-"+n.number;
 
   chapter.append(node("h3","web-note-title",noteNumber(n)+"　"+n.title));
+  appendResearchSource(chapter,t);
   if(notes.get(n.number)?.review_status==="draft")chapter.append(node("p","web-draft-status","草稿公開・査読未了"));
   if(!notes.has(n.number)){chapter.append(node("p","muted","制作予定 — "+(n.goals??[]).join("；")));article.append(chapter);continue}
 

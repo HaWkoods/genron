@@ -1,0 +1,61 @@
+% 研究論文に基づく統合理論．分冊改稿．独立査読未了．
+\section{線形化の帰結：Abel–Ruffiniの定理}
+前二種の線形化を一般多項式の分解体に適用する．数論・群論の準備は適用の仮定を確認する範囲に限り，共通固有値の障害から冪根非可解性を導く．
+
+原著．Shuyang Cheng, Second Linearization of Galois Theory, The American Mathematical Monthly 132 (2025), 676--691．https://doi.org/10.1080/00029890.2025.2495531．
+
+% genron:begin K-003140
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003129
+% genron:use K-003128
+% genron:use K-001513
+% genron:use K-001309
+% genron:use K-001421
+% genron:use K-001422
+% genron:use K-001424
+% genron:use K-001425
+\begin{prop}[一般多項式の分解体と対称群]
+$k$ を標数 $0$ の体，$x_1,\ldots,x_n$ を代数的に独立な変数，$s_i$ をそれらの基本対称式とする．$E=k(x_1,\ldots,x_n)$，$F=k(s_1,\ldots,s_n)$ と置けば $E/F$ は次数 $n!$ の有限Galois拡大で，自己同型群は変数の置換によって $S_n$ と同型である．さらに $s_1,\ldots,s_n$ は $k$ 上代数的に独立である．
+\end{prop}
+\begin{proof}
+$P(T)=\prod_i(T-x_i)=T^n-s_1T^{n-1}+\cdots+(-1)^ns_n$ と置く．$E$ はこの分離多項式の分解体なので有限Galois拡大である．各変数の置換は $F$ を固定し，逆に任意の $F$ 自己同型は根の置換で一意に定まる．従って群は $S_n$ であり，\GenronRef{K-003128} と \GenronRef{K-003129}から次数は $n!$ である．独立変数からなる有理函数体 $E$ の超越次数は $n$ であり，有限代数拡大では超越次数は保存される．従って $F$ の超越次数も $n$ で，$n$ 個の生成元 $s_i$ は代数的に独立である．これにより係数 $(-1)^is_i$ を独立な一般係数とみなせる．
+\end{proof}
+% genron:end K-003140
+
+% genron:begin K-003141
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003140
+% genron:use K-003139
+% genron:use K-003138
+% genron:use K-001512
+\begin{prop}[Abel–Ruffiniの定理（共通固有値による証明）]
+$n\ge5$ とし，$c_1,\ldots,c_n$ を $\mathbb C$ 上代数的に独立な変数とする．一般多項式 $T^n+c_1T^{n-1}+\cdots+c_n$ のいずれの根も，$\mathbb C(c_1,\ldots,c_n)$ から有限回の四則演算と冪根添加によって表すことはできない．
+\end{prop}
+\begin{proof}
+\GenronRef{K-003140} により $F=\mathbb C(s_1,\ldots,s_n)$，$E=\mathbb C(x_1,\ldots,x_n)$ を考えればよく，$G\simeq S_n$ である．右から左へ置換を合成する規約で
+\[
+r=(1\ 2)(3\ 4),\qquad s=(1\ 3\ 5),\qquad
+t=rs=(1\ 4\ 3\ 5\ 2)
+\]
+と置く．残りの添字は固定する．これらの位数はそれぞれ $2,3,5$ である．\GenronRef{K-003139} から，$E$ を含む冪根添加列は存在しない．
+
+さらに一つの根がある冪根添加列に含まれたと仮定すると，\GenronRef{K-003138} により，その根を含む有限Galois拡大 $M/F$ が得られる．$G$ の根への作用が推移的なので $P$ は $F$ 上既約であり，$M/F$ の正規性により $M$ は全ての根を含む．したがって $E\subseteq M$ である．外部での障害の証明はこのような可換な相対自己同型群を持つ塔にも適用できるから矛盾する．従って一根すら冪根で表せない．
+
+本定理は一般係数についての主張であり，全ての個別の五次以上の方程式が冪根非可解であるという主張ではない．例えば $T^5-2=0$ は冪根で解ける．
+
+\end{proof}
+% genron:end K-003141
+
+原著との対応は継続確認中である．本稿は既存原稿の再編であり，原著全節の照合完了を意味しない．

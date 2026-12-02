@@ -1,0 +1,71 @@
+% 研究論文起点の統合理論．未公開草稿．
+\section{コンパクト性の統一原理の帰結：近似・コンパクト化・積}
+本論の表示原理と自然性の具体化だけによって三つの定理を導く．Urysohnの補題を要する点分離性は通常理論が未執筆であるため明示的に仮定する．
+
+原著．Jerzy Dydak and Nathan Feldman, Major Theorems on Compactness: a Unified Exposition, The American Mathematical Monthly 99 (1992), 220--227．https://doi.org/10.1080/00029890.1992.11995838．
+
+% genron:begin K-003268
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003265
+% genron:use K-003266
+% genron:use K-000377
+% genron:use K-000378
+\begin{prop}[Stone–Weierstrassの定理の導出]
+空でないコンパクトHausdorff空間 $X$ と点を分離する単位的実部分代数 $A\subset C(X)$ に対し，一様閉包は $C(X)$ に一致する．
+\end{prop}
+\begin{proof}
+$P=\overline A$ と置く．\GenronRef{K-003265} によれば $i_P$ は連続単射で稠密像を持つ．コンパクト空間からHausdorff空間への連続単射の像は閉であるから全射となり，同相写像である．\GenronRef{K-003266} の $i_P^*$ の像は $P$ であるが，同相写像による引戻しは $C(X)$ への全射でもある．よって $P=C(X)$．
+\end{proof}
+% genron:end K-003268
+
+% genron:begin K-003269
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003265
+% genron:use K-003266
+% genron:use K-003267
+% genron:use K-000377
+% genron:use K-000378
+\begin{prop}[Stone–Čechコンパクト化とコンパクト化の対応]
+完全正則Hausdorff空間 $X$（点とそれを含まない閉集合を $[0,1]$ 値の連続函数で分離できるもの）に対し $\beta X=M(C_b(X))$ は $X$ のコンパクト化である．任意の連続写像 $v:X\to Y$ が，$C(Y)$ によって点を分離できるコンパクトHausdorff空間 $Y$ に値をとるなら，$v$ は $\beta X$ 上の連続写像に一意に延長される．さらに $X$ のコンパクト化のうち連続実函数が点を分離するものは，$X$ の点を分離し，余零集合が開基となる閉単位的実函数代数 $P\subset C_b(X)$ と対応する．
+\end{prop}
+\begin{proof}
+完全正則性により $C_b(X)$ の余零集合は開基となり点も分離するので，\GenronRef{K-003265} によって $i_{C_b(X)}$ は稠密埋込みである．任意の $v$ に対し $Q=C(Y)$ とすれば自然性 \GenronRef{K-003267} により $M(v)$ が得られ，$i_Q$ は同相写像なので $i_Q^{-1}M(v)$ が所望の延長である．
+
+一般の $P$ も同じく稠密埋込みを与える．逆にコンパクト化 $v:X\to Y$ から $P=v^*C(Y)$ を得る．稠密性により引戻しは等長で像は閉じている．$Y$ の連続実函数が点を分離すれば，コンパクト性からそれらの余零集合は開基となる（評価写像による同相性を用いればよい）．従って $P$ は所定の条件を満たす．\GenronRef{K-003267} がこの二構成が互いに逆であることを保証する．
+\end{proof}
+% genron:end K-003269
+
+% genron:begin K-003270
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003265
+% genron:use K-003267
+% genron:use K-000257
+% genron:use K-000293
+% genron:use K-000131
+\begin{prop}[Tychonoffの定理の函数代数からの導出]
+$(X_\lambda)_{\lambda\in\Lambda}$ を空でないコンパクトHausdorff空間の族とし，各 $C(X_\lambda)$ が点を分離すると仮定する．このとき積空間 $X=\prod_\lambda X_\lambda$ はコンパクトHausdorff空間である．
+\end{prop}
+\begin{proof}
+$P=C_b(X)$ と置く．各射影 $\pi_\lambda:X\to X_\lambda$ に対し \GenronRef{K-003267} の自然性から $v_\lambda:M(P)\to X_\lambda$ で $v_\lambda i_P=\pi_\lambda$ を満たす連続写像が得られる．積位相の普遍性によって $v=(v_\lambda):M(P)\to X$ は連続であり，$vi_P=\mathrm{id}_X$．従って $i_Pv$ は稠密集合 $i_P(X)$ 上で恒等写像と一致するからHausdorff性により全体で一致する．よって $X$ は $M(P)$ と同相でありコンパクトである．空因子がある場合は積が空なので自明である．この導出では積のコンパクト性を前提にしていない．
+\end{proof}
+% genron:end K-003270
+
+原著の主要定理と四つの帰結を分冊して再構成した．原著の各命題との逐項対応，通常理論のUrysohnの補題との正式接続，独立査読は未了である．

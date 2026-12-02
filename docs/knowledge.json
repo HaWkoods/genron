@@ -95485,7 +95485,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003127",
@@ -95515,7 +95515,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003128",
@@ -95546,7 +95546,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003129",
@@ -95578,7 +95578,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003130",
@@ -95610,7 +95610,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003131",
@@ -95620,10 +95620,10 @@
       "statement": "$L/K$ を有限Galois拡大，$G=\\operatorname{Aut}_K(L)$ とする．任意の部分群 $H\\le G$ に対して $[L^H:K]=[G:H]$ であり，写像 $H\\mapsto L^H$ と $F\\mapsto\\operatorname{Aut}_F(L)$ は部分群と中間体の間の互いに逆な包含反転対応である．",
       "assumptions": [],
       "position": [
-        575,
+        615,
         1,
         1,
-        6
+        1
       ],
       "depends_on": [
         "K-000001",
@@ -95638,11 +95638,13 @@
         "K-001416",
         "K-001513",
         "K-000667",
-        "K-000637"
+        "K-000637",
+        "K-003129",
+        "K-003128"
       ],
       "status": "draft",
-      "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "source": "volumes/N-615/web.tex",
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003132",
@@ -95652,10 +95654,10 @@
       "statement": "有限Galois拡大 $L/K$ と $a\\in L$ に対し，乗法作用素のトレース及び行列式は\n\\[\n\\operatorname{Tr}_{L/K}(a)=\\sum_{\\sigma\\in G}\\sigma(a),\\qquad\nN_{L/K}(a)=\\prod_{\\sigma\\in G}\\sigma(a)\n\\]\nで与えられる．また特性多項式は $\\prod_{\\sigma\\in G}(X-\\sigma(a))$ に等しい．",
       "assumptions": [],
       "position": [
-        575,
+        615,
         1,
         1,
-        7
+        2
       ],
       "depends_on": [
         "K-000001",
@@ -95671,8 +95673,8 @@
         "K-000839"
       ],
       "status": "draft",
-      "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "source": "volumes/N-615/web.tex",
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003133",
@@ -95682,10 +95684,10 @@
       "statement": "$d\\in\\mathbb Q$ を非平方元とすれば $L=\\mathbb Q(\\sqrt d)$ の乗法作用素は $L$ 上同時対角化可能である．一方，$K=\\mathbb F_p(t)$，$L=K(u)$，$u^p=t$ とする拡大では $m_u$ は任意の係数拡大において対角化できない．",
       "assumptions": [],
       "position": [
-        575,
+        615,
         1,
         1,
-        8
+        3
       ],
       "depends_on": [
         "K-000001",
@@ -95701,8 +95703,8 @@
         "K-001307"
       ],
       "status": "draft",
-      "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "source": "volumes/N-615/web.tex",
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003134",
@@ -95730,7 +95732,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003135",
@@ -95760,7 +95762,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003136",
@@ -95789,7 +95791,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003137",
@@ -95816,7 +95818,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003138",
@@ -95846,7 +95848,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003139",
@@ -95878,7 +95880,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003140",
@@ -95888,10 +95890,10 @@
       "statement": "$k$ を標数 $0$ の体，$x_1,\\ldots,x_n$ を代数的に独立な変数，$s_i$ をそれらの基本対称式とする．$E=k(x_1,\\ldots,x_n)$，$F=k(s_1,\\ldots,s_n)$ と置けば $E/F$ は次数 $n!$ の有限Galois拡大で，自己同型群は変数の置換によって $S_n$ と同型である．さらに $s_1,\\ldots,s_n$ は $k$ 上代数的に独立である．",
       "assumptions": [],
       "position": [
-        576,
+        616,
         1,
         1,
-        7
+        1
       ],
       "depends_on": [
         "K-000001",
@@ -95911,8 +95913,8 @@
         "K-001425"
       ],
       "status": "draft",
-      "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "source": "volumes/N-616/web.tex",
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003141",
@@ -95922,10 +95924,10 @@
       "statement": "$n\\ge5$ とし，$c_1,\\ldots,c_n$ を $\\mathbb C$ 上代数的に独立な変数とする．一般多項式 $T^n+c_1T^{n-1}+\\cdots+c_n$ のいずれの根も，$\\mathbb C(c_1,\\ldots,c_n)$ から有限回の四則演算と冪根添加によって表すことはできない．",
       "assumptions": [],
       "position": [
-        576,
+        616,
         1,
         1,
-        8
+        2
       ],
       "depends_on": [
         "K-000001",
@@ -95941,8 +95943,8 @@
         "K-001512"
       ],
       "status": "draft",
-      "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "source": "volumes/N-616/web.tex",
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003142",
@@ -97431,10 +97433,10 @@
       "statement": "$x\\in[0,1]$ ならば，無限個の正整数 $q$ に対し整数 $0\\le p\\le q$ が存在して $|x-p/q|<q^{-2}$ となる．",
       "assumptions": [],
       "position": [
-        595,
+        614,
         1,
         1,
-        6
+        1
       ],
       "depends_on": [
         "K-000001",
@@ -97448,7 +97450,7 @@
         "K-000110"
       ],
       "status": "draft",
-      "source": "volumes/N-595/web.tex",
+      "source": "volumes/N-614/web.tex",
       "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
     },
     {
@@ -97459,10 +97461,10 @@
       "statement": "$v>2$ とし，\n\\[\nW_v=\\{x\\in[0,1]: |x-p/q|<q^{-v}\\text{ が無限個の正整数 }q\\text{ についてある }p\\in\\mathbb Z\\text{ で成立する}\\}\n\\]\nと置く．このとき $W_v$ は $G_\\delta$ 集合であり，$\\dim_H W_v\\le 2/v$．特にLebesgue測度は零である．",
       "assumptions": [],
       "position": [
-        595,
+        614,
         1,
         1,
-        7
+        2
       ],
       "depends_on": [
         "K-000001",
@@ -97477,7 +97479,7 @@
         "K-000809"
       ],
       "status": "draft",
-      "source": "volumes/N-595/web.tex",
+      "source": "volumes/N-614/web.tex",
       "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
     },
     {
@@ -97491,7 +97493,7 @@
         595,
         1,
         1,
-        8
+        6
       ],
       "depends_on": [
         "K-000001",
@@ -97519,7 +97521,7 @@
         595,
         1,
         1,
-        9
+        7
       ],
       "depends_on": [
         "K-000001",
@@ -97542,15 +97544,15 @@
       "kind": "proposition",
       "heading_kind": "proposition",
       "title": "質量転移原理を仮定した有理数近似集合の次元の決定",
-      "statement": "次の二つの命題を追加仮定とする．（A）$0<s\\le1$，相対開球列 $(B_n)$ の半径が零に収束し，$\\mathcal H^1(\\limsup B_n)=\\mathcal H^1(X)$，開集合 $E_n\\subset B_n$ について $\\mathcal H_\\infty^s(E_n)\\ge c\\mathcal H^1(B_n)$ が共通の $c>0$ で成立すれば $\\limsup E_n\\in\\mathcal G^s(X)$．（B）$\\mathcal G^s(X)$ は可算交叉で閉じ，各 $A\\in\\mathcal G^s(X)$ は $\\mathcal H^s(A)=\\mathcal H^s(X)$ を満たす．ここで $X=[0,1]$ である．この二仮定の下で，$v>2$ なら $W_v\\in\\mathcal G^{2/v}(X)$，$\\dim_H W_v=2/v$，$\\mathcal H^{2/v}(W_v)=+\\infty$ となる．",
+      "statement": "$X=[0,1]$ とする．$0<s\\le1$ に対し，半径が零に収束する相対開球列 $(B_n)$ と開集合 $E_n\\subset B_n$ が $\\mathcal H^1(\\limsup B_n)=\\mathcal H^1(X)$ 及び $\\mathcal H_\\infty^s(E_n)\\ge c\\mathcal H^1(B_n)$ （全ての $n$ に共通の $c>0$）を満たすとき $\\limsup E_n\\in\\mathcal G^s(X)$ となることを追加仮定とする．この仮定の下で $v>2$ なら $W_v\\in\\mathcal G^{2/v}(X)$，$\\dim_H W_v=2/v$，$\\mathcal H^{2/v}(W_v)=+\\infty$ である．",
       "assumptions": [
-        "He (2025), Theorems 2.4 and 2.5 の一次元・冪函数の場合を外部仮定（A），（B）として採用．未収録・未証明．"
+        "He (2025), Theorem 2.5 の一次元・冪函数の場合（本論の無限比の場合は未証明）を追加仮定とする．"
       ],
       "position": [
-        595,
+        614,
         1,
         1,
-        10
+        3
       ],
       "depends_on": [
         "K-000001",
@@ -97564,11 +97566,13 @@
         "K-003192",
         "K-003193",
         "K-003194",
-        "K-003195"
+        "K-003195",
+        "K-003256",
+        "K-003259"
       ],
       "status": "draft",
-      "source": "volumes/N-595/web.tex",
-      "review": "2026-12-02 初稿．原著の関連結果と照合し，限定した範囲で論証を再構成．独立査読未了．"
+      "source": "volumes/N-614/web.tex",
+      "review": "2026-12-02 分冊改稿．全Hausdorff測度性はK-003259から導出し，外部仮定を一つ除去．独立査読未了．"
     },
     {
       "id": "K-003197",
@@ -99193,6 +99197,601 @@
       "status": "draft",
       "source": "volumes/N-584/web.tex",
       "review": "Brézis–Browder (1976), Corollary 3, pp. 360–361 の抽出本文を照合し独自証明を記述．頁画像取得不可，独立査読・CLI検査未了．"
+    },
+    {
+      "id": "K-003254",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "一般の次元函数とHausdorff測度",
+      "statement": "連続な非減少函数 $f:[0,+\\infty)\\to[0,+\\infty)$ で $f(0)=0$，$f(r)>0$ ($r>0$) を満たすものを次元函数という．$f(2r)\\le Df(r)$ を満たす定数 $D$ が存在するとき倍加的という．$\\mathcal H_\\eta^f(A)$ を直径 $\\eta$ 以下の可算開球被覆の費用 $\\sum_j f(\\operatorname{diam}B_j)$ の下限とし，$\\mathcal H^f=\\lim_{\\eta\\downarrow0}\\mathcal H_\\eta^f$，$\\mathcal H_\\infty^f$ をそれぞれHausdorff測度及び容度とする．$f\\preceq g$ は $f/g$ が単調で $\\lim_{r\\downarrow0}f(r)/g(r)\\in(0,+\\infty]$ となることを表す．極限が無限大の場合 $f\\prec g$ と記す．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003187",
+        "K-000725"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003255",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一般Hausdorff測度のBorel可測性",
+      "statement": "任意の次元函数 $f$ に対して $\\mathcal H_\\eta^f$ 及び $\\mathcal H^f$ は外測度である．$\\mathcal H^f$ はBorel集合上の測度である．また $\\mathcal H_\\infty^f(A)=0$ と $\\mathcal H^f(A)=0$ は同値である．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003254",
+        "K-003188",
+        "K-003189",
+        "K-000776",
+        "K-000779"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003256",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Ahlfors正則性と大交差類",
+      "statement": "直径 $R>0$ のコンパクト距離空間 $X$ と倍加的な次元函数 $g$ を考える．$\\mu=\\mathcal H^g|_{\\mathcal B(X)}$ が $0<\\mu(X)<+\\infty$ を満たし，ある $C\\ge1$ に対して $C^{-1}g(r)\\le\\mu(B(x,r))\\le Cg(r)$ ($x\\in X,\\ 0<r\\le R$) となるとき，$X$ を $g$-Ahlfors正則と呼ぶ．次元函数 $f$ に対し $\\mathcal G^f(X)$ を，ある $c>0$ に対して全ての開球 $B$ で $\\mathcal H_\\infty^f(A\\cap B)\\ge c\\mathcal H_\\infty^f(B)$ となる $G_\\delta$ 集合 $A$ 全体とする．さらに $\\mathcal G_1^s(X)$ は同じ条件を全ての $0<t<s$ に対する $r^t$ について，$\\mathcal G_2^f(X)$ は全ての $h\\prec f$ について要求する類とする．後二者の定数は原著の定義に従い比較する次元函数にも共通とする．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003254",
+        "K-003255",
+        "K-003194",
+        "K-000372",
+        "K-000993"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003257",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "測度分布原理とHausdorff容度の比較",
+      "statement": "$X$ を $g$-Ahlfors正則とし，$f\\preceq g$ とする．有限Borel測度 $\\nu$ がBorel集合 $A$ に集中し，全ての開球で $\\nu(B)\\le M f(\\operatorname{diam}B)$ なら $\\mathcal H_\\infty^f(A)\\ge\\nu(A)/M$．また $0<d=\\operatorname{diam}A\\le R$ なら $\\mathcal H_\\infty^f(A)\\ge c_0[f(d)/g(d)]\\mu(A)$ となる定数 $c_0>0$ が存在する．定数は $A$ に依存しない．特に $0<r\\le R$ に対して $\\mathcal H_\\infty^f(B(x,r))\\asymp f(r)$ が一様に成り立つ．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003256",
+        "K-000749",
+        "K-000725"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003258",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限Borel測度の正則性と局所測度下界",
+      "statement": "コンパクト距離空間上の有限Borel測度は内外正則である．さらに $g$-Ahlfors正則空間上でBorel集合 $A$ がある $c>0$ について全ての開球で $\\mu(A\\cap B)\\ge c\\mu(B)$ を満たせば $\\mu(X\\setminus A)=0$ である．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003256",
+        "K-000752",
+        "K-000751",
+        "K-000749",
+        "K-000372",
+        "K-000744",
+        "K-000993"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003259",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "大交差類に属する集合の全Hausdorff測度",
+      "statement": "$X$ を $g$-Ahlfors正則とし $f\\preceq g$ とする．$A\\in\\mathcal G^f(X)$ なら $\\mathcal H^f(A)=\\mathcal H^f(X)$ である．さらに $0<\\lim_{r\\downarrow0}f(r)/g(r)<\\infty$ の場合，$\\mathcal G^f(X)$ は全 $\\mu$ 測度を持つ $G_\\delta$ 集合全体と一致し，可算交叉で閉じる．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003255",
+        "K-003256",
+        "K-003257",
+        "K-003258",
+        "K-000749",
+        "K-000744"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003260",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "全測度を持つ球列からの有限分離選択",
+      "statement": "$X$ を $g$-Ahlfors正則とし，開球列 $B_n=B(x_n,r_n)$ が $r_n\\to0$ と $\\mu(\\limsup_n B_n)=\\mu(X)$ を満たすとする．任意の開球 $B=B(x,R_0)$，$0<R_0\\le\\operatorname{diam}X$，任意の $N$ と $\\eta>0$ に対し，$n\\ge N$，$r_n<\\eta$，$B_n\\subset B$ となる有限個の互いに交わらない球を選んで，それらの測度の総和を $c_5\\mu(B)$ 以上にできる．$c_5>0$ は $B,N,\\eta$ に依存しない．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003256",
+        "K-000751",
+        "K-000749"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003261",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限比の場合の球から開集合への質量転移",
+      "statement": "$X$ を $g$-Ahlfors正則とし $f\\preceq g$，$0<\\lim_{r\\downarrow0}f(r)/g(r)<\\infty$ とする．半径が零に収束する球列 $B_n$ が $\\mu(\\limsup B_n)=\\mu(X)$ を満たし，開集合 $E_n\\subset B_n$ についてある $c>0$ に対し $\\mathcal H_\\infty^f(E_n)\\ge c\\mu(B_n)$ が全ての $n$ で成り立つなら $\\limsup E_n\\in\\mathcal G^f(X)$ である．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003259",
+        "K-003260",
+        "K-000752",
+        "K-000749",
+        "K-003258",
+        "K-003191"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003262",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "閉単位的実函数代数と指標",
+      "statement": "空でない位相空間 $X$ に対し，有界実連続函数全体を $C_b(X)$ とし，一様ノルムを $\\|f\\|_\\infty=\\sup_{x\\in X}|f(x)|$ とする．その実部分代数 $P$ が定数函数 $1$ を含み，一様ノルムに関して閉じているとき，閉単位的実函数代数と呼ぶ．単位元を保つ実代数準同型 $\\chi:P\\to\\mathbb R$ を指標と呼び，指標全体を $M(P)$ とする．$M(P)$ には各函数 $\\widehat f(\\chi)=\\chi(f)$ を連続にする最弱の位相を入れる．評価写像を $i_P:X\\to M(P)$，$i_P(x)(f)=f(x)$ とする．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000249",
+        "K-000251",
+        "K-000217",
+        "K-000146",
+        "K-000956",
+        "K-000256"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003263",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "函数代数の逆元と束演算",
+      "statement": "$P\\subset C_b(X)$ を閉単位的実函数代数とする．$f\\in P$ が $\\inf_X|f|>0$ を満たせば $1/f\\in P$ である．また $f,g\\in P$ に対して $|f|,\\max(f,g),\\min(f,g)\\in P$ である．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003262",
+        "K-000953",
+        "K-000956"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003264",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "極大イデアルと指標の対応",
+      "statement": "$P$ の任意の真イデアル $I$ と有限族 $f_1,\\ldots,f_m\\in I$ に対し $\\inf_X\\sum_j f_j^2=0$ である．任意の極大イデアル $\\mathfrak m$ はただ一つの指標の核であり，各指標 $\\chi$ は $|\\chi(f)|\\le\\|f\\|_\\infty$ を満たす．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003263",
+        "K-000327",
+        "K-000334",
+        "K-000446",
+        "K-000373",
+        "K-000888"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003265",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "指標空間のコンパクト性と評価写像の稠密性",
+      "statement": "$M(P)$ はコンパクトHausdorff空間であり，$i_P$ は連続で像は稠密である．さらに $P$ が $X$ の点を分離すれば $i_P$ は単射である．$\\{x:f(x)\\ne0\\}$ ($f\\in P$) が $X$ の開基をなす場合，$i_P$ はその像への同相写像である．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003264",
+        "K-003263",
+        "K-000448",
+        "K-000328",
+        "K-000208",
+        "K-000293",
+        "K-000372",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003266",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Dydak–Feldmanの函数代数表示原理",
+      "statement": "写像 $i_P^*:C(M(P))\\to C_b(X)$，$u\\mapsto u\\circ i_P$ は等長単射な実代数準同型であり，その像はちょうど $P$ である．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003263",
+        "K-003265",
+        "K-000954",
+        "K-000955",
+        "K-000956"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003267",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "函数代数表示の自然性と一意性",
+      "statement": "連続写像 $v:X\\to Y$ と閉単位的実函数代数 $P\\subset C_b(X)$，$Q\\subset C_b(Y)$ が $g\\circ v\\in P$ ($g\\in Q$) を満たすとする．このとき $M(v):M(P)\\to M(Q)$，$\\chi\\mapsto[g\\mapsto\\chi(g\\circ v)]$ は $M(v)i_P=i_Qv$ を満たす唯一の連続写像である．また $Y$ がコンパクトHausdorff空間で $C(Y)$ が点を分離し，$v(X)$ が稠密で $P=v^*C(Y)$ なら，$Y$ と $M(P)$ は評価写像と可換な同相写像により一意に同一視される．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003265",
+        "K-003266",
+        "K-000376",
+        "K-000377",
+        "K-000378",
+        "K-000293"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003268",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Stone–Weierstrassの定理の導出",
+      "statement": "空でないコンパクトHausdorff空間 $X$ と点を分離する単位的実部分代数 $A\\subset C(X)$ に対し，一様閉包は $C(X)$ に一致する．",
+      "assumptions": [],
+      "position": [
+        617,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003265",
+        "K-003266",
+        "K-000377",
+        "K-000378"
+      ],
+      "status": "draft",
+      "source": "volumes/N-617/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003269",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Stone–Čechコンパクト化とコンパクト化の対応",
+      "statement": "完全正則Hausdorff空間 $X$（点とそれを含まない閉集合を $[0,1]$ 値の連続函数で分離できるもの）に対し $\\beta X=M(C_b(X))$ は $X$ のコンパクト化である．任意の連続写像 $v:X\\to Y$ が，$C(Y)$ によって点を分離できるコンパクトHausdorff空間 $Y$ に値をとるなら，$v$ は $\\beta X$ 上の連続写像に一意に延長される．さらに $X$ のコンパクト化のうち連続実函数が点を分離するものは，$X$ の点を分離し，余零集合が開基となる閉単位的実函数代数 $P\\subset C_b(X)$ と対応する．",
+      "assumptions": [
+        "コンパクトHausdorff空間の実連続函数による点分離性は一般にはUrysohnの補題から従う．その補題は通常理論N-416の予定項目であり，ここでは点分離性を明示した．"
+      ],
+      "position": [
+        617,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003265",
+        "K-003266",
+        "K-003267",
+        "K-000377",
+        "K-000378"
+      ],
+      "status": "draft",
+      "source": "volumes/N-617/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003270",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Tychonoffの定理の函数代数からの導出",
+      "statement": "$(X_\\lambda)_{\\lambda\\in\\Lambda}$ を空でないコンパクトHausdorff空間の族とし，各 $C(X_\\lambda)$ が点を分離すると仮定する．このとき積空間 $X=\\prod_\\lambda X_\\lambda$ はコンパクトHausdorff空間である．",
+      "assumptions": [
+        "各因子の点分離性はUrysohnの補題を用いれば一般のコンパクトHausdorff空間について成立する．"
+      ],
+      "position": [
+        617,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003265",
+        "K-003267",
+        "K-000257",
+        "K-000293",
+        "K-000131"
+      ],
+      "status": "draft",
+      "source": "volumes/N-617/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003271",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト空間上の函数延長の導出",
+      "statement": "$Y$ をコンパクトHausdorff空間，$A\\subset Y$ を閉集合とし，$C(Y)$ が点を分離すると仮定する．任意の $f\\in C(A)$ は $Y$ 上の連続実函数へ延長できる．",
+      "assumptions": [],
+      "position": [
+        618,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003268",
+        "K-000955",
+        "K-000954",
+        "K-000375"
+      ],
+      "status": "draft",
+      "source": "volumes/N-618/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003272",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Tietze–Urysohnの拡張定理の導出",
+      "statement": "$X$ を正規Hausdorff空間，$A\\subset X$ を閉集合とする．Urysohnの補題（正規Hausdorff空間の互いに素な閉集合は $[0,1]$ 値連続函数によって分離できる）を仮定すれば，任意の連続函数 $f:A\\to\\mathbb R$ は $X$ に連続に延長される．",
+      "assumptions": [
+        "Urysohnの補題を外部仮定として用いる．通常理論N-416は未執筆である．コンパクトHausdorff空間の正規性も同通常理論で整備する．"
+      ],
+      "position": [
+        618,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003269",
+        "K-003271",
+        "K-000298",
+        "K-000375",
+        "K-000377",
+        "K-000378"
+      ],
+      "status": "draft",
+      "source": "volumes/N-618/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
     }
   ],
   "notes": [
@@ -109738,62 +110337,55 @@
     },
     {
       "number": 575,
-      "title": "線形代数によるGalois理論の再構成",
+      "title": "乗法作用素による体拡大の線形化",
       "area": "統合理論",
       "status": "draft",
       "depends_on": [
         1,
-        97,
-        98,
-        99,
         101,
-        111,
         129,
-        130,
+        98,
         131,
         132,
+        130,
+        111,
         133,
         255
       ],
       "goals": [
         "乗法作用素と最小多項式",
-        "同時対角化によるGalois拡大の特徴づけ",
-        "埋込みと係数拡大による直積分解",
-        "Galois対応の別証明",
-        "トレース・ノルムと非分離性"
+        "同時対角化とGalois性",
+        "共通固有値函数と係数拡大による直積分解"
       ],
-      "treatise": "T-63",
-      "display_index": 7,
+      "treatise": "T-111",
+      "display_index": 1,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
     },
     {
       "number": 576,
-      "title": "共通固有ベクトルによるAbel–Ruffiniの定理の証明",
+      "title": "自己同型の共通固有ベクトルと冪根可解性",
       "area": "統合理論",
       "status": "draft",
       "depends_on": [
         1,
-        19,
-        101,
-        129,
-        130,
-        131,
-        132,
         134,
-        135,
+        130,
+        615,
+        101,
+        19,
+        132,
+        131,
         575
       ],
       "goals": [
-        "冪根と共通固有ベクトル",
-        "内部冪根添加の特徴づけ",
-        "互いに素な位数の障害",
-        "外部冪根添加の障害",
-        "一般多項式とAbel–Ruffiniの定理"
+        "内部・外部冪根添加",
+        "共通固有ベクトルによる判定",
+        "互いに素な位数による障害"
       ],
-      "treatise": "T-63",
-      "display_index": 8,
+      "treatise": "T-111",
+      "display_index": 3,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
@@ -109816,8 +110408,8 @@
         "スペクトル定理への経路",
         "行列式の後置と依存関係の比較"
       ],
-      "treatise": "T-63",
-      "display_index": 9,
+      "treatise": "T-112",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -109843,8 +110435,8 @@
         "自然数対象と選択",
         "所属関係による集合論との比較"
       ],
-      "treatise": "T-63",
-      "display_index": 10,
+      "treatise": "T-113",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -109875,36 +110467,38 @@
         "McShane積分とLebesgue積分の比較",
         "微積分の基本定理と各積分の適用限界"
       ],
-      "treatise": "T-63",
-      "display_index": 11,
+      "treatise": "T-114",
+      "display_index": 1,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
     },
     {
       "number": 580,
-      "title": "コンパクト性に関する主要定理の統一",
+      "title": "閉函数代数によるコンパクト性の統一原理",
       "area": "統合理論",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
-        58,
-        60,
-        91,
+        1,
+        10,
+        55,
+        8,
         146,
-        416,
-        417,
-        419,
-        420
+        56,
+        69,
+        70,
+        60,
+        145,
+        54,
+        58
       ],
       "goals": [
-        "函数族を用いた共通原理",
-        "Tychonoffの定理",
-        "Stone–Weierstrassの定理",
-        "Stone–Čechコンパクト化",
-        "Tietze–Urysohnの拡張定理と選択原理"
+        "指標空間と評価写像",
+        "コンパクト性・函数代数表示",
+        "自然性とコンパクト化の一意性"
       ],
-      "treatise": "T-63",
-      "display_index": 12,
+      "treatise": "T-115",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -109929,8 +110523,8 @@
         "条件付き分布と十分統計量",
         "有限確率空間と標準Borel空間の比較"
       ],
-      "treatise": "T-63",
-      "display_index": 13,
+      "treatise": "T-116",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -109955,8 +110549,8 @@
         "制御系の相互接続",
         "線形関係の表現と図式の健全性"
       ],
-      "treatise": "T-63",
-      "display_index": 14,
+      "treatise": "T-117",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -109992,8 +110586,8 @@
         "Daniell–Stone型表現",
         "Lebesgue積分との比較とFubini型定理"
       ],
-      "treatise": "T-63",
-      "display_index": 15,
+      "treatise": "T-118",
+      "display_index": 1,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
@@ -110021,8 +110615,8 @@
         "Caristiの不動点定理",
         "Takahashiの最小化定理と仮定の比較"
       ],
-      "treatise": "T-63",
-      "display_index": 16,
+      "treatise": "T-119",
+      "display_index": 1,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
@@ -110050,8 +110644,8 @@
         "特異値分解・Takagi分解・CS分解の導出",
         "各分解の実・複素条件と適用範囲"
       ],
-      "treatise": "T-63",
-      "display_index": 17,
+      "treatise": "T-120",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -110073,8 +110667,8 @@
         "Wilf–Zeilberger証明証明書",
         "和・積分の恒等式と境界条件"
       ],
-      "treatise": "T-63",
-      "display_index": 18,
+      "treatise": "T-121",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -110101,8 +110695,8 @@
         "安定性と誤差評価",
         "Hodge LaplacianとMaxwell方程式への応用"
       ],
-      "treatise": "T-63",
-      "display_index": 19,
+      "treatise": "T-122",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -110125,8 +110719,8 @@
         "minimax問題・変分不等式との対応",
         "凸最適化と非線形方程式の比較"
       ],
-      "treatise": "T-63",
-      "display_index": 20,
+      "treatise": "T-123",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -110154,8 +110748,8 @@
         "有限体上の加法的組合せ論",
         "グラフ彩色等への応用と仮定の限界"
       ],
-      "treatise": "T-63",
-      "display_index": 21,
+      "treatise": "T-124",
+      "display_index": 1,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
@@ -110186,8 +110780,8 @@
         "体拡大と有限群を用いる証明",
         "複素解析的証明との前提の比較"
       ],
-      "treatise": "T-63",
-      "display_index": 22,
+      "treatise": "T-125",
+      "display_index": 1,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
@@ -110211,8 +110805,8 @@
         "摂動を伴う主双対到達性",
         "最適輸送への適用と追加仮定"
       ],
-      "treatise": "T-63",
-      "display_index": 23,
+      "treatise": "T-126",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -110238,8 +110832,8 @@
         "凸錐上のLorentzian多項式",
         "混合体積とAlexandrov–Fenchel不等式"
       ],
-      "treatise": "T-63",
-      "display_index": 24,
+      "treatise": "T-127",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -110264,8 +110858,8 @@
         "重み・剰余項を伴う不等式",
         "Heisenberg群・Carnot群での拡張条件"
       ],
-      "treatise": "T-63",
-      "display_index": 25,
+      "treatise": "T-128",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -110292,40 +110886,37 @@
         "Banach空間の回帰性との関係",
         "Schauder基底を持つ空間におけるJamesの定理の別証明"
       ],
-      "treatise": "T-63",
-      "display_index": 26,
+      "treatise": "T-129",
+      "display_index": 1,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
     },
     {
       "number": 595,
-      "title": "質量転移原理によるDiophantus近似と測度論の統一",
+      "title": "質量転移原理と大交差性",
       "area": "統合理論",
       "status": "draft",
       "depends_on": [
-        81,
         162,
         164,
-        165,
-        168,
         29,
         1,
         13,
         161,
         163,
         144,
-        5
+        60,
+        86
       ],
       "goals": [
-        "Hausdorff測度・次元・content",
-        "Diophantus近似とlimsup集合",
-        "質量転移原理",
-        "大交差性との統一的理解",
-        "近似集合の次元評価と仮定の比較"
+        "Hausdorff容度と次元函数",
+        "Ahlfors正則空間と大交差類",
+        "全Hausdorff測度性と有限比の質量転移",
+        "無限比の質量転移・可算交叉保存（証明未了）"
       ],
-      "treatise": "T-63",
-      "display_index": 27,
+      "treatise": "T-130",
+      "display_index": 1,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
@@ -110351,8 +110942,8 @@
         "異なるManin三つ組の対応関係",
         "Poisson幾何・量子群との接続の範囲"
       ],
-      "treatise": "T-63",
-      "display_index": 28,
+      "treatise": "T-131",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -110377,8 +110968,8 @@
         "微分方程式と差分方程式の統一",
         "周期性・遅延方程式と確率論への発展"
       ],
-      "treatise": "T-63",
-      "display_index": 29,
+      "treatise": "T-132",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -110402,8 +110993,8 @@
         "マトロイドと整数格子上の最適化",
         "古典型ルート系への拡張"
       ],
-      "treatise": "T-63",
-      "display_index": 30,
+      "treatise": "T-133",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -110430,8 +111021,8 @@
         "Brascamp–Lieb不等式との対応",
         "アルゴリズムの収束と高速化"
       ],
-      "treatise": "T-63",
-      "display_index": 31,
+      "treatise": "T-134",
+      "display_index": 1,
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
@@ -110456,8 +111047,8 @@
         "一様超グラフと二彩色",
         "三一様超グラフの非二彩色性"
       ],
-      "treatise": "T-63",
-      "display_index": 32,
+      "treatise": "T-124",
+      "display_index": 2,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
@@ -110482,8 +111073,8 @@
         "加法的基底",
         "有向閉路被覆"
       ],
-      "treatise": "T-63",
-      "display_index": 33,
+      "treatise": "T-124",
+      "display_index": 3,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
@@ -110509,8 +111100,8 @@
         "閉複素線形包条件による反射性判定",
         "Jamesの基底定理の複素版"
       ],
-      "treatise": "T-63",
-      "display_index": 34,
+      "treatise": "T-129",
+      "display_index": 2,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
@@ -110532,11 +111123,302 @@
         "積積分の存在一意性と反復積分の交換",
         "初等函数格子の反例"
       ],
-      "treatise": "T-63",
-      "display_index": 35,
+      "treatise": "T-135",
+      "display_index": 1,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
+    },
+    {
+      "number": 604,
+      "title": "Daniell積分の測度を用いない構成",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        583
+      ],
+      "goals": [
+        "原著の一般的な函数格子・積分拡張・表現を全節照合して構成する"
+      ],
+      "treatise": "T-136",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 605,
+      "title": "多項式による明示的解の記述",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        589
+      ],
+      "goals": [
+        "係数公式と明示的解の記述を原著の全節に従って再構成する"
+      ],
+      "treatise": "T-137",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 606,
+      "title": "Wilf–Zeilbergerの恒等式証明証明書",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        586
+      ],
+      "goals": [
+        "多重和・積分・q恒等式の有理函数証明書と境界条件を扱う"
+      ],
+      "treatise": "T-138",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 607,
+      "title": "凸錐上のLorentzian多項式",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        592
+      ],
+      "goals": [
+        "凸錐上の一般化とその仮定・応用を原著に従って収録する"
+      ],
+      "treatise": "T-139",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 608,
+      "title": "Bimatroidの対数凹性",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        592
+      ],
+      "goals": [
+        "Bimatroidの定義・対数凹性・原著の帰結を収録する"
+      ],
+      "treatise": "T-140",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 609,
+      "title": "重み付きHardy・Rellich不等式の鋭い剰余公式",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        593
+      ],
+      "goals": [
+        "重み付き不等式の最良性・剰余項・原著の適用条件を収録する"
+      ],
+      "treatise": "T-141",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 610,
+      "title": "時間尺度上の周期性",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        597
+      ],
+      "goals": [
+        "一般時間尺度上の周期性と応用を原著に従って収録する"
+      ],
+      "treatise": "T-142",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 611,
+      "title": "時間尺度上の非線形遅延動的方程式",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        597
+      ],
+      "goals": [
+        "振動・非振動条件及び原著の証明・応用を収録する"
+      ],
+      "treatise": "T-143",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 612,
+      "title": "古典型ルート系上の離散凸解析",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        598,
+        477
+      ],
+      "goals": [
+        "古典型ルート系への一般化と交換性・凸性の条件を収録する"
+      ],
+      "treatise": "T-144",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 613,
+      "title": "作用素Sinkhorn反復の加速",
+      "area": "統合理論",
+      "status": "planned",
+      "depends_on": [
+        599
+      ],
+      "goals": [
+        "過緩和による高速化・収束条件・原著の評価を収録する"
+      ],
+      "treatise": "T-145",
+      "display_index": 1,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 614,
+      "title": "質量転移原理の帰結：有理数近似集合",
+      "area": "統合理論",
+      "status": "draft",
+      "depends_on": [
+        1,
+        81,
+        5,
+        595,
+        144
+      ],
+      "goals": [
+        "全測度を持つ近似球列の構成",
+        "Hausdorff次元の上界",
+        "質量転移による次元・全Hausdorff測度の条件付き決定"
+      ],
+      "treatise": "T-130",
+      "display_index": 2,
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification"
+    },
+    {
+      "number": 615,
+      "area": "統合理論",
+      "status": "draft",
+      "treatise": "T-111",
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification",
+      "title": "線形化の帰結：Galois対応とトレース・ノルム",
+      "display_index": 2,
+      "goals": [
+        "直積分解からのGalois対応",
+        "固有値によるトレース・ノルム",
+        "対角化の適用限界"
+      ],
+      "depends_on": [
+        1,
+        575,
+        133,
+        131,
+        132,
+        98,
+        97,
+        99,
+        101,
+        129
+      ]
+    },
+    {
+      "number": 616,
+      "area": "統合理論",
+      "status": "draft",
+      "treatise": "T-111",
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification",
+      "title": "線形化の帰結：Abel–Ruffiniの定理",
+      "display_index": 4,
+      "goals": [
+        "一般多項式の分解体と対称群",
+        "共通固有値の障害からAbel–Ruffiniの定理を導出"
+      ],
+      "depends_on": [
+        1,
+        575,
+        132,
+        129,
+        135,
+        576
+      ]
+    },
+    {
+      "number": 617,
+      "area": "統合理論",
+      "treatise": "T-115",
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification",
+      "title": "コンパクト性の統一原理の帰結：近似・コンパクト化・積",
+      "display_index": 2,
+      "goals": [
+        "Stone–Weierstrassの定理",
+        "Stone–Čechコンパクト化と分類",
+        "Tychonoffの定理"
+      ],
+      "status": "draft",
+      "depends_on": [
+        1,
+        580,
+        60,
+        56,
+        58,
+        6
+      ]
+    },
+    {
+      "number": 618,
+      "area": "統合理論",
+      "treatise": "T-115",
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification",
+      "title": "コンパクト性の統一原理の帰結：函数の延長",
+      "display_index": 3,
+      "goals": [
+        "コンパクト空間の閉集合からの延長",
+        "Tietze–Urysohnの拡張定理"
+      ],
+      "status": "draft",
+      "depends_on": [
+        1,
+        617,
+        146,
+        60,
+        58
+      ]
     }
   ],
   "parts": [
@@ -111783,6 +112665,566 @@
         "非可換幾何と指数"
       ],
       "note_type": "unification"
+    },
+    {
+      "id": "T-111",
+      "part": "P-11",
+      "title": "線形代数によるGalois理論の再構成",
+      "goals": [
+        "対象論文：Shuyang Cheng, Second Linearization of Galois Theory (2025)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Shuyang Cheng, Second Linearization of Galois Theory (2025)",
+        "identifier": "10.1080/00029890.2025.2495531",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1080/00029890.2025.2495531"
+      }
+    },
+    {
+      "id": "T-112",
+      "part": "P-11",
+      "title": "行列式に依存しない線形代数",
+      "goals": [
+        "対象論文：Sheldon Axler, Down with Determinants! (1995)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Sheldon Axler, Down with Determinants! (1995)",
+        "identifier": "https://www.axler.net/DwD.html",
+        "verification": "registered_bibliography",
+        "url": "https://www.axler.net/DwD.html"
+      }
+    },
+    {
+      "id": "T-113",
+      "part": "P-11",
+      "title": "構造的集合論の再構築",
+      "goals": [
+        "対象論文：Tom Leinster, Rethinking Set Theory (2014)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Tom Leinster, Rethinking Set Theory (2014)",
+        "identifier": "arXiv:1212.6543",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/1212.6543"
+      }
+    },
+    {
+      "id": "T-114",
+      "part": "P-11",
+      "title": "ゲージ積分による積分論の統一",
+      "goals": [
+        "対象論文：E. J. McShane, A Unified Theory of Integration (1973)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "E. J. McShane, A Unified Theory of Integration (1973)",
+        "identifier": "10.1080/00029890.1973.11993291",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1080/00029890.1973.11993291"
+      }
+    },
+    {
+      "id": "T-115",
+      "part": "P-11",
+      "title": "コンパクト性の主要定理の統一",
+      "goals": [
+        "対象論文：Dydak–Feldman, Major Theorems on Compactness: a Unified Exposition (1992)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Jerzy Dydak and Nathan Feldman, Major Theorems on Compactness: a Unified Exposition (1992)",
+        "identifier": "10.1080/00029890.1992.11995838",
+        "verification": "public_full_text_read_main_theorem_and_four_corollaries",
+        "url": "https://doi.org/10.1080/00029890.1992.11995838"
+      }
+    },
+    {
+      "id": "T-116",
+      "part": "P-11",
+      "title": "Markov圏による確率論の統一",
+      "goals": [
+        "対象論文：Tobias Fritz, A Synthetic Approach to Markov Kernels, Conditional Independence and Theorems on Sufficient Statistics (2020)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Tobias Fritz, A Synthetic Approach to Markov Kernels, Conditional Independence and Theorems on Sufficient Statistics (2020)",
+        "identifier": "arXiv:1908.07021",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/1908.07021"
+      }
+    },
+    {
+      "id": "T-117",
+      "part": "P-11",
+      "title": "線形関係と制御理論の図式化",
+      "goals": [
+        "対象論文：Baez–Erbele, Categories in Control (2015)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Baez–Erbele, Categories in Control (2015)",
+        "identifier": "arXiv:1405.6881",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/1405.6881"
+      }
+    },
+    {
+      "id": "T-118",
+      "part": "P-11",
+      "title": "Daniellの積分論",
+      "goals": [
+        "対象論文：P. J. Daniell, A General Form of Integral (1918)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "P. J. Daniell, A General Form of Integral (1918)",
+        "identifier": "https://www.jstor.org/stable/1967495",
+        "verification": "registered_bibliography",
+        "url": "https://www.jstor.org/stable/1967495"
+      }
+    },
+    {
+      "id": "T-119",
+      "part": "P-11",
+      "title": "順序原理による非線形解析学の統一",
+      "goals": [
+        "対象論文：Brézis–Browder, A General Principle on Ordered Sets in Nonlinear Functional Analysis (1976)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Brézis–Browder, A General Principle on Ordered Sets in Nonlinear Functional Analysis (1976)",
+        "identifier": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/A-general-principle-on-ordered-sets/991031665999204646",
+        "verification": "registered_bibliography",
+        "url": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/A-general-principle-on-ordered-sets/991031665999204646"
+      }
+    },
+    {
+      "id": "T-120",
+      "part": "P-11",
+      "title": "行列分解のLie理論的統一",
+      "goals": [
+        "対象論文：Edelman–Jeong, Fifty Three Matrix Factorizations: A Systematic Approach (2023)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Edelman–Jeong, Fifty Three Matrix Factorizations: A Systematic Approach (2023)",
+        "identifier": "10.1137/21M1416035",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1137/21M1416035"
+      }
+    },
+    {
+      "id": "T-121",
+      "part": "P-11",
+      "title": "ホロノミック系による恒等式の証明",
+      "goals": [
+        "対象論文：D. Zeilberger, A Holonomic Systems Approach to Special Functions Identities (1990)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "D. Zeilberger, A Holonomic Systems Approach to Special Functions Identities (1990)",
+        "identifier": "10.1016/0377-0427(90)90042-X",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1016/0377-0427(90)90042-X"
+      }
+    },
+    {
+      "id": "T-122",
+      "part": "P-11",
+      "title": "有限要素外微分法",
+      "goals": [
+        "対象論文：Arnold–Falk–Winther, Finite Element Exterior Calculus, Homological Techniques, and Applications (2006)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Arnold–Falk–Winther, Finite Element Exterior Calculus, Homological Techniques, and Applications (2006)",
+        "identifier": "10.1017/S0962492906210018",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1017/S0962492906210018"
+      }
+    },
+    {
+      "id": "T-123",
+      "part": "P-11",
+      "title": "鞍点函数と単調作用素",
+      "goals": [
+        "対象論文：R. T. Rockafellar, Monotone Operators Associated with Saddle-Functions and Minimax Problems (1970)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "R. T. Rockafellar, Monotone Operators Associated with Saddle-Functions and Minimax Problems (1970)",
+        "identifier": "https://ndlsearch.ndl.go.jp/books/R100000136-I1363670320467859968",
+        "verification": "registered_bibliography",
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1363670320467859968"
+      }
+    },
+    {
+      "id": "T-124",
+      "part": "P-11",
+      "title": "組合せ論的零点定理",
+      "goals": [
+        "対象論文：N. Alon, Combinatorial Nullstellensatz (1999)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "N. Alon, Combinatorial Nullstellensatz (1999)",
+        "identifier": "10.1017/S0963548398003411",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1017/S0963548398003411"
+      }
+    },
+    {
+      "id": "T-125",
+      "part": "P-11",
+      "title": "代数学の基本定理の代数的証明",
+      "goals": [
+        "対象論文：Mandal–Sheikh, An Algebraic Approach to the Fundamental Theorem of Algebra (2024)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Mandal–Sheikh, An Algebraic Approach to the Fundamental Theorem of Algebra (2024)",
+        "identifier": "10.1007/s12215-024-01093-5",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s12215-024-01093-5"
+      }
+    },
+    {
+      "id": "T-126",
+      "part": "P-11",
+      "title": "剰余項付きFenchel–Young不等式",
+      "goals": [
+        "対象論文：Fenchel–Young Inequality with a Remainder and Applications to Convex Duality and Optimal Transport (2023)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Fenchel–Young Inequality with a Remainder and Applications to Convex Duality and Optimal Transport (2023)",
+        "identifier": "10.1137/22M150839X",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1137/22M150839X"
+      }
+    },
+    {
+      "id": "T-127",
+      "part": "P-11",
+      "title": "Lorentzian多項式",
+      "goals": [
+        "対象論文：Brändén–Huh, Lorentzian Polynomials (2020)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Brändén–Huh, Lorentzian Polynomials (2020)",
+        "identifier": "10.4007/annals.2020.192.3.4",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.4007/annals.2020.192.3.4"
+      }
+    },
+    {
+      "id": "T-128",
+      "part": "P-11",
+      "title": "Hardy・Rellich不等式の統一",
+      "goals": [
+        "対象論文：L. D’Arca, A Unified Approach to Lᵖ Hardy and Rellich-Type Inequalities in Euclidean and Non-Euclidean Settings (2026)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "L. D’Arca, A Unified Approach to Lᵖ Hardy and Rellich-Type Inequalities in Euclidean and Non-Euclidean Settings (2026)",
+        "identifier": "10.1186/s13660-026-03449-0",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1186/s13660-026-03449-0"
+      }
+    },
+    {
+      "id": "T-129",
+      "part": "P-11",
+      "title": "Banach極限による反射性の特徴づけ",
+      "goals": [
+        "対象論文：W. Chojnacki, Reflexivity and James’ Theorem via Vector-valued Banach Limits (2026)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "W. Chojnacki, Reflexivity and James’ Theorem via Vector-valued Banach Limits (2026)",
+        "identifier": "10.1007/s00025-026-02744-y",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00025-026-02744-y"
+      }
+    },
+    {
+      "id": "T-130",
+      "part": "P-11",
+      "title": "質量転移原理と大交差性",
+      "goals": [
+        "対象論文：Y. He, A Unified Approach to Mass Transference Principle and Large Intersection Property (2025)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Y. He, A Unified Approach to Mass Transference Principle and Large Intersection Property (2025)",
+        "identifier": "10.1016/j.aim.2025.110267",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1016/j.aim.2025.110267"
+      }
+    },
+    {
+      "id": "T-131",
+      "part": "P-11",
+      "title": "Manin三つ組とLie双代数",
+      "goals": [
+        "対象論文：Liu–Bai–Guo, A Unified Approach to Manin Triples of Lie Algebras and the Corresponding Bialgebra Structures (2026, preprint)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Liu–Bai–Guo, A Unified Approach to Manin Triples of Lie Algebras and the Corresponding Bialgebra Structures (2026, preprint)",
+        "identifier": "arXiv:2611.11168",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2611.11168"
+      }
+    },
+    {
+      "id": "T-132",
+      "part": "P-11",
+      "title": "時間尺度による連続・離散解析の統一",
+      "goals": [
+        "対象論文：S. Hilger, Analysis on Measure Chains: A Unified Approach to Continuous and Discrete Calculus (1990)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "S. Hilger, Analysis on Measure Chains: A Unified Approach to Continuous and Discrete Calculus (1990)",
+        "identifier": "10.1007/BF03323153",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/BF03323153"
+      }
+    },
+    {
+      "id": "T-133",
+      "part": "P-11",
+      "title": "離散凸解析",
+      "goals": [
+        "対象論文：K. Murota, Discrete Convex Analysis (1998)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "K. Murota, Discrete Convex Analysis (1998)",
+        "identifier": "10.1007/BF02680565",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/BF02680565"
+      }
+    },
+    {
+      "id": "T-134",
+      "part": "P-11",
+      "title": "作用素スケーリングとBrascamp–Lieb不等式",
+      "goals": [
+        "対象論文：Garg–Gurvits–Oliveira–Wigderson, Algorithmic and Optimization Aspects of Brascamp–Lieb Inequalities, via Operator Scaling (2018)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Garg–Gurvits–Oliveira–Wigderson, Algorithmic and Optimization Aspects of Brascamp–Lieb Inequalities, via Operator Scaling (2018)",
+        "identifier": "10.1007/s00039-018-0434-2",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00039-018-0434-2"
+      }
+    },
+    {
+      "id": "T-135",
+      "part": "P-11",
+      "title": "Daniell積分のFubini型定理",
+      "goals": [
+        "対象論文：Kersting–Rompf, Fubini’s Theorem for Daniell Integrals (2024)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Kersting–Rompf, Fubini’s Theorem for Daniell Integrals (2024)",
+        "identifier": "10.1007/s00013-024-01988-w",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00013-024-01988-w"
+      }
+    },
+    {
+      "id": "T-136",
+      "part": "P-11",
+      "title": "Daniell積分の測度を用いない構成",
+      "goals": [
+        "対象論文：The Daniell Integral: Integration without Measure",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "The Daniell Integral: Integration without Measure",
+        "identifier": "arXiv:2211.14964",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2211.14964"
+      }
+    },
+    {
+      "id": "T-137",
+      "part": "P-11",
+      "title": "多項式による明示的解の記述",
+      "goals": [
+        "対象論文：U. Schauz, Algebraically Solvable Problems: Describing Polynomials as Equivalent to Explicit Solutions (2008)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "U. Schauz, Algebraically Solvable Problems: Describing Polynomials as Equivalent to Explicit Solutions (2008)",
+        "identifier": "Electronic Journal of Combinatorics 15 (2008)",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.37236/734"
+      }
+    },
+    {
+      "id": "T-138",
+      "part": "P-11",
+      "title": "Wilf–Zeilbergerの恒等式証明証明書",
+      "goals": [
+        "対象論文：Wilf–Zeilberger, Rational Function Certification of Multisum/Integral/“q” Identities (1992)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Wilf–Zeilberger, Rational Function Certification of Multisum/Integral/“q” Identities (1992)",
+        "identifier": "10.1090/S0273-0979-1992-00297-5",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1090/S0273-0979-1992-00297-5"
+      }
+    },
+    {
+      "id": "T-139",
+      "part": "P-11",
+      "title": "凸錐上のLorentzian多項式",
+      "goals": [
+        "対象論文：Brändén–Leake, Lorentzian Polynomials on Cones (2026)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Brändén–Leake, Lorentzian Polynomials on Cones (2026)",
+        "identifier": "https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/lorentzian-polynomials-on-cones/57F3938693B3F36832F5D32A43867E64",
+        "verification": "registered_bibliography",
+        "url": "https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/lorentzian-polynomials-on-cones/57F3938693B3F36832F5D32A43867E64"
+      }
+    },
+    {
+      "id": "T-140",
+      "part": "P-11",
+      "title": "Bimatroidの対数凹性",
+      "goals": [
+        "対象論文：Logarithmic Concavity of Bimatroids (2025)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Logarithmic Concavity of Bimatroids (2025)",
+        "identifier": "10.1007/s00026-025-00780-z",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00026-025-00780-z"
+      }
+    },
+    {
+      "id": "T-141",
+      "part": "P-11",
+      "title": "重み付きHardy・Rellich不等式の鋭い剰余公式",
+      "goals": [
+        "対象論文：Sharp Remainder Formulae for General Weighted Hardy and Rellich Type Inequalities (2026, preprint)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Sharp Remainder Formulae for General Weighted Hardy and Rellich Type Inequalities (2026, preprint)",
+        "identifier": "arXiv:2603.02381",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2603.02381"
+      }
+    },
+    {
+      "id": "T-142",
+      "part": "P-11",
+      "title": "時間尺度上の周期性",
+      "goals": [
+        "対象論文：A Unified Concept of Periodicity on Any Time Scale and Applications (2025)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "A Unified Concept of Periodicity on Any Time Scale and Applications (2025)",
+        "identifier": "10.3934/math.2025956",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.3934/math.2025956"
+      }
+    },
+    {
+      "id": "T-143",
+      "part": "P-11",
+      "title": "時間尺度上の非線形遅延動的方程式",
+      "goals": [
+        "対象論文：Oscillatory and Nonoscillatory Behavior of Nonlinear Delay Dynamic Equations on Time Scales (2026)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Oscillatory and Nonoscillatory Behavior of Nonlinear Delay Dynamic Equations on Time Scales (2026)",
+        "identifier": "10.3934/era.2026157",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.3934/era.2026157"
+      }
+    },
+    {
+      "id": "T-144",
+      "part": "P-11",
+      "title": "古典型ルート系上の離散凸解析",
+      "goals": [
+        "対象論文：Y. Iwamasa, Towards Discrete Convex Analysis over Classical Root Systems (2026, preprint)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Y. Iwamasa, Towards Discrete Convex Analysis over Classical Root Systems (2026, preprint)",
+        "identifier": "arXiv:2608.16090",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2608.16090"
+      }
+    },
+    {
+      "id": "T-145",
+      "part": "P-11",
+      "title": "作用素Sinkhorn反復の加速",
+      "goals": [
+        "対象論文：Accelerating Operator Sinkhorn Iteration with Overrelaxation (2026)",
+        "原著の全内容を照合し、証明・応用・限界を体系的に再構成する"
+      ],
+      "note_type": "unification",
+      "research_source": {
+        "title": "Accelerating Operator Sinkhorn Iteration with Overrelaxation (2026)",
+        "identifier": "10.1007/s10107-026-02361-1",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s10107-026-02361-1"
+      }
     }
   ],
   "note_aliases": {

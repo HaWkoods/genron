@@ -1,0 +1,158 @@
+% 研究論文起点の統合理論．未公開草稿．
+\section{閉函数代数によるコンパクト性の統一原理}
+本論は有界実連続函数の閉部分代数からコンパクトHausdorff空間を構成し，函数代数と空間を対応させる．Tychonoff及びStone–Weierstrassの定理を前提にしない．原著の近似零点を持つ極大部分代数の代わりに，閉単位的代数における極大イデアルと指標の対応を用いて論証を再構成する．
+
+原著．Jerzy Dydak and Nathan Feldman, Major Theorems on Compactness: a Unified Exposition, The American Mathematical Monthly 99 (1992), 220--227．https://doi.org/10.1080/00029890.1992.11995838．
+
+% genron:begin K-003262
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000249
+% genron:use K-000251
+% genron:use K-000217
+% genron:use K-000146
+% genron:use K-000956
+% genron:use K-000256
+\begin{defn}[閉単位的実函数代数と指標]
+空でない位相空間 $X$ に対し，有界実連続函数全体を $C_b(X)$ とし，一様ノルムを $\|f\|_\infty=\sup_{x\in X}|f(x)|$ とする．その実部分代数 $P$ が定数函数 $1$ を含み，一様ノルムに関して閉じているとき，閉単位的実函数代数と呼ぶ．単位元を保つ実代数準同型 $\chi:P\to\mathbb R$ を指標と呼び，指標全体を $M(P)$ とする．$M(P)$ には各函数 $\widehat f(\chi)=\chi(f)$ を連続にする最弱の位相を入れる．評価写像を $i_P:X\to M(P)$，$i_P(x)(f)=f(x)$ とする．
+\end{defn}
+% genron:end K-003262
+
+% genron:begin K-003263
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003262
+% genron:use K-000953
+% genron:use K-000956
+\begin{prop}[函数代数の逆元と束演算]
+$P\subset C_b(X)$ を閉単位的実函数代数とする．$f\in P$ が $\inf_X|f|>0$ を満たせば $1/f\in P$ である．また $f,g\in P$ に対して $|f|,\max(f,g),\min(f,g)\in P$ である．
+\end{prop}
+\begin{proof}
+$0<\delta\le |f(x)|\le M$ とすれば，$1-f^2/M^2$ の一様ノルムは $1-\delta^2/M^2<1$ 以下である．従って有限和
+\[
+\frac f{M^2}\sum_{k=0}^N(1-f^2/M^2)^k
+\]
+は $P$ に属し，一様に $1/f$ に収束する．
+
+絶対値については $0\le t\le1$ に対し多項式 $p_0(t)=0$，$p_{n+1}(t)=p_n(t)+(t-p_n(t)^2)/2$ を考える．$0\le p_n(t)\le\sqrt t$ であり，誤差 $e_n=\sqrt t-p_n(t)$ は
+\[
+e_{n+1}=e_n(1-(\sqrt t+p_n)/2)\le e_n-e_n^2/2
+\]
+を満たす．従って各 $e_n$ は非増加であり，$e_n\ge\varepsilon>0$ なら $n\varepsilon^2/2\le1$ である．これにより $p_n\to\sqrt t$ は一様収束する．$\|f\|_\infty\le M$ ($M>0$) として $Mp_n(f^2/M^2)\to |f|$ を得る．最後に $\max(f,g)=(f+g+|f-g|)/2$，$\min(f,g)=(f+g-|f-g|)/2$ を用いる．
+\end{proof}
+% genron:end K-003263
+
+% genron:begin K-003264
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003263
+% genron:use K-000327
+% genron:use K-000334
+% genron:use K-000446
+% genron:use K-000373
+% genron:use K-000888
+\begin{prop}[極大イデアルと指標の対応]
+$P$ の任意の真イデアル $I$ と有限族 $f_1,\ldots,f_m\in I$ に対し $\inf_X\sum_j f_j^2=0$ である．任意の極大イデアル $\mathfrak m$ はただ一つの指標の核であり，各指標 $\chi$ は $|\chi(f)|\le\|f\|_\infty$ を満たす．
+\end{prop}
+\begin{proof}
+もし $\sum_j f_j^2$ が正の下界を持てば \GenronRef{K-003263} によりそれは $P$ の単元である．これが $I$ に属することは真イデアル性に反する．
+
+$f\in P$ を固定し，$\mathfrak m$ の有限部分集合 $F$ と $\varepsilon>0$ に対し
+\[
+S_{F,\varepsilon}=\overline{\{f(x):x\in X,\ |h(x)|<\varepsilon\ (h\in F)\}}
+\]
+を考える．第一の主張により空でなく，全て $[-\|f\|_\infty,\|f\|_\infty]$ 内の閉集合であり，有限交叉性を持つ．従って共通元 $c$ が存在する．任意の有限族 $h_1,\ldots,h_m\in\mathfrak m$ と任意の $\eta>0$ に対し $|h_j(x)|<\eta$ かつ $|f(x)-c|<\eta$ となる $x$ が存在する．従って $\mathfrak m+(f-c)P$ が $1$ を含むことはできない．実際，$1=h+(f-c)g$ と書けるなら $|h(x)|+|f(x)-c|\|g\|_\infty<1$ となる $x$ を選べる．極大性から $f-c\in\mathfrak m$．定数 $c$ は一意であり，$P/\mathfrak m$ の各元はただ一つの実定数で表されるので $f\mapsto c$ は指標である．逆に指標は実定数を固定する全射であり核は極大イデアルである．上の構成から評価の絶対値の上界も従う．
+\end{proof}
+% genron:end K-003264
+
+% genron:begin K-003265
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003264
+% genron:use K-003263
+% genron:use K-000448
+% genron:use K-000328
+% genron:use K-000208
+% genron:use K-000293
+% genron:use K-000372
+% genron:use K-000217
+\begin{prop}[指標空間のコンパクト性と評価写像の稠密性]
+$M(P)$ はコンパクトHausdorff空間であり，$i_P$ は連続で像は稠密である．さらに $P$ が $X$ の点を分離すれば $i_P$ は単射である．$\{x:f(x)\ne0\}$ ($f\in P$) が $X$ の開基をなす場合，$i_P$ はその像への同相写像である．
+\end{prop}
+\begin{proof}
+各 $\widehat f$ は連続であり，異なる指標を分離するのでHausdorff性を得る．$\chi$ は有界であるから一様極限と可換であり，\GenronRef{K-003263} の多項式近似により $\widehat{|f|}=|\widehat f|$ となる．従って有限個の条件 $|\widehat f-c|<\varepsilon$ の共通部分は，函数 $(\varepsilon-|f-c|)_+$ の積に対応する $\widehat g\ne0$ の集合として表される．よって $U_g=\{\chi:\chi(g)\ne0\}$ は開基をなす．
+
+開基からなる被覆 $\{U_{g_\lambda}\}$ に有限部分被覆がないと仮定する．$g_\lambda$ 全体が生成するイデアルは真である．さもなければ $1$ は有限個の $g_\lambda$ の $P$ 係数の和として表され，その有限個の $U_{g_\lambda}$ が全体を覆う．極大イデアルの存在と \GenronRef{K-003264} から，全ての $g_\lambda$ を零に写す指標が得られ，被覆に反する．従ってコンパクトである．
+
+$i_P$ の連続性は $\widehat f\circ i_P=f$ による．任意の $\chi$ の基本近傍 $|\widehat f_j-\chi(f_j)|<\varepsilon$ は，核に属する有限族 $f_j-\chi(f_j)$ に \GenronRef{K-003264} を適用すれば評価指標を含む．従って像は稠密である．最後の二主張は点分離性及び $i_P^{-1}(U_g)=\{g\ne0\}$ から従う．
+\end{proof}
+% genron:end K-003265
+
+% genron:begin K-003266
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003263
+% genron:use K-003265
+% genron:use K-000954
+% genron:use K-000955
+% genron:use K-000956
+\begin{prop}[Dydak–Feldmanの函数代数表示原理]
+写像 $i_P^*:C(M(P))\to C_b(X)$，$u\mapsto u\circ i_P$ は等長単射な実代数準同型であり，その像はちょうど $P$ である．
+\end{prop}
+\begin{proof}
+評価像の稠密性から $i_P^*$ は等長単射である．写像 $f\mapsto\widehat f$ の像 $A$ は $C(M(P))$ の閉単位的部分代数である．実際，評価像の稠密性から $\|\widehat f\|=\|f\|$ であり，$P$ は一様ノルムに関し完備である．$A$ は点を分離し，\GenronRef{K-003263} により束演算で閉じている．
+
+$u\in C(M(P))$ と $\varepsilon>0$ をとる．各 $y,z\in M(P)$ について $u(y),u(z)$ に一致する値を $y,z$ でとる $a_{y,z}\in A$ が存在する．$y=z$ なら定数を用い，異なるなら点分離函数の一次式を用いる．$y$ を固定すると開集合 $\{a_{y,z}>u-\varepsilon\}$ は $z$ を動かして全空間を覆う．有限部分被覆をとり対応する函数の最大を $b_y$ とすれば $b_y(y)=u(y)$，$b_y>u-\varepsilon$ である．さらに $\{b_y<u+\varepsilon\}$ の有限部分被覆をとり対応する $b_y$ の最小を $b$ とする．すると $b\in A$，$|b-u|<\varepsilon$ である．閉性により $u\in A$．従って $A=C(M(P))$ であり，$i_P^*(\widehat f)=f$ から主張を得る．この証明ではStone–Weierstrassの定理及びTychonoffの定理を前提にしていない．
+\end{proof}
+% genron:end K-003266
+
+% genron:begin K-003267
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003265
+% genron:use K-003266
+% genron:use K-000376
+% genron:use K-000377
+% genron:use K-000378
+% genron:use K-000293
+\begin{prop}[函数代数表示の自然性と一意性]
+連続写像 $v:X\to Y$ と閉単位的実函数代数 $P\subset C_b(X)$，$Q\subset C_b(Y)$ が $g\circ v\in P$ ($g\in Q$) を満たすとする．このとき $M(v):M(P)\to M(Q)$，$\chi\mapsto[g\mapsto\chi(g\circ v)]$ は $M(v)i_P=i_Qv$ を満たす唯一の連続写像である．また $Y$ がコンパクトHausdorff空間で $C(Y)$ が点を分離し，$v(X)$ が稠密で $P=v^*C(Y)$ なら，$Y$ と $M(P)$ は評価写像と可換な同相写像により一意に同一視される．
+\end{prop}
+\begin{proof}
+第一の写像が指標に値をとることは実代数準同型の合成による．各 $g\in Q$ に対して $\widehat g\circ M(v)=\widehat{g\circ v}$ なので連続である．評価写像との等式は定義から，唯一性は評価像の稠密性とHausdorff性から従う．
+
+第二の場合，$v^*:C(Y)\to P$ は稠密性から等長同型である．従って指標空間も同相である．一方 \GenronRef{K-003265} から $i_{C(Y)}$ は単射で稠密像を持ち，コンパクト性とHausdorff性から全射かつ同相である．これらの同相写像を合成すれば主張を得る．
+\end{proof}
+% genron:end K-003267
+
+原著の主要定理と四つの帰結を分冊して再構成した．原著の各命題との逐項対応，通常理論のUrysohnの補題との正式接続，独立査読は未了である．
