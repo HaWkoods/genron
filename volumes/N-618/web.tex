@@ -1,0 +1,51 @@
+% 研究論文起点の統合理論．未公開草稿．
+\section{コンパクト性の統一原理の帰結：函数の延長}
+函数代数表示から導いたStone–Weierstrass及びStone–Čechコンパクト化を用いて延長定理を導く．Urysohnの補題は本論で再証明せず外部仮定とする．
+
+原著．Jerzy Dydak and Nathan Feldman, Major Theorems on Compactness: a Unified Exposition, The American Mathematical Monthly 99 (1992), 220--227．https://doi.org/10.1080/00029890.1992.11995838．
+
+% genron:begin K-003271
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003268
+% genron:use K-000955
+% genron:use K-000954
+% genron:use K-000375
+\begin{prop}[コンパクト空間上の函数延長の導出]
+$Y$ をコンパクトHausdorff空間，$A\subset Y$ を閉集合とし，$C(Y)$ が点を分離すると仮定する．任意の $f\in C(A)$ は $Y$ 上の連続実函数へ延長できる．
+\end{prop}
+\begin{proof}
+$A=\varnothing$ なら自明である．制限代数 $R=\{g|_A:g\in C(Y)\}$ は定数を含み点を分離するので \GenronRef{K-003268} により稠密である．$g_n\in C(Y)$ を $\|g_n|_A-f\|<2^{-n-2}$ となるよう選ぶ．$d_n=g_{n+1}-g_n$ とし，$T_n(t)=\max(-2^{-n},\min(t,2^{-n}))$ と置く．$A$ 上では $T_n(d_n)=d_n$ である．一様収束級数 $g=g_1+\sum_{n\ge1}T_n(d_n)$ は連続であり，$A$ 上では望む $f$ に一致する．
+\end{proof}
+% genron:end K-003271
+
+% genron:begin K-003272
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003269
+% genron:use K-003271
+% genron:use K-000298
+% genron:use K-000375
+% genron:use K-000377
+% genron:use K-000378
+\begin{prop}[Tietze–Urysohnの拡張定理の導出]
+$X$ を正規Hausdorff空間，$A\subset X$ を閉集合とする．Urysohnの補題（正規Hausdorff空間の互いに素な閉集合は $[0,1]$ 値連続函数によって分離できる）を仮定すれば，任意の連続函数 $f:A\to\mathbb R$ は $X$ に連続に延長される．
+\end{prop}
+\begin{proof}
+$A$ が空なら自明である．Urysohnの補題から $X,A$ は完全正則である．\GenronRef{K-003269} により包含写像から連続写像 $j:\beta A\to\beta X$ が誘導される．$p\ne q$ を $\beta A$ にとる．コンパクトHausdorff空間は正規なので，互いに素な閉近傍 $C,D$ を取れる．$C\cap A,D\cap A$ は $A$ が閉であることから $X$ の互いに素な閉集合である．Urysohnの補題により $X$ 上の連続函数 $u:X\to[0,1]$ でそれぞれ $0,1$ をとるものがある．$u$ は $\beta X$ 上へ延長され，$u|_A$ の $\beta A$ 上の延長は $p,q$ で異なる値をとる（$p,q$ は $C,D$ の内部にあり $A$ は稠密である）．唯一性により後者は前者と $j$ の合成であるから $j(p)\ne j(q)$．従って $j$ は閉埋込みである．
+
+$f$ が有界なら $\beta A$ に連続延長し，\GenronRef{K-003271} により $\beta X$ に延長して $X$ に制限すればよい．一般の $f$ については $f/(1+|f|)$ を有界な場合により延長し，切断して $h:X\to[-1,1]$ とする．閉集合 $A$ と $h^{-1}(\{-1,1\})$ は互いに素なのでUrysohnの補題により $A$ 上で $1$，後者で $0$ となる $a:X\to[0,1]$ を得る．$ah$ は $(-1,1)$ に値をとるので $(ah)/(1-|ah|)$ が $f$ の延長である．
+\end{proof}
+% genron:end K-003272
+
+原著の主要定理と四つの帰結を分冊して再構成した．原著の各命題との逐項対応，通常理論のUrysohnの補題との正式接続，独立査読は未了である．
