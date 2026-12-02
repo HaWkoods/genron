@@ -95485,7 +95485,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003127",
@@ -95515,7 +95515,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003128",
@@ -95546,7 +95546,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003129",
@@ -95578,7 +95578,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003130",
@@ -95610,7 +95610,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003131",
@@ -95620,10 +95620,10 @@
       "statement": "$L/K$ を有限Galois拡大，$G=\\operatorname{Aut}_K(L)$ とする．任意の部分群 $H\\le G$ に対して $[L^H:K]=[G:H]$ であり，写像 $H\\mapsto L^H$ と $F\\mapsto\\operatorname{Aut}_F(L)$ は部分群と中間体の間の互いに逆な包含反転対応である．",
       "assumptions": [],
       "position": [
-        575,
+        615,
         1,
         1,
-        6
+        1
       ],
       "depends_on": [
         "K-000001",
@@ -95638,11 +95638,13 @@
         "K-001416",
         "K-001513",
         "K-000667",
-        "K-000637"
+        "K-000637",
+        "K-003129",
+        "K-003128"
       ],
       "status": "draft",
-      "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "source": "volumes/N-615/web.tex",
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003132",
@@ -95652,10 +95654,10 @@
       "statement": "有限Galois拡大 $L/K$ と $a\\in L$ に対し，乗法作用素のトレース及び行列式は\n\\[\n\\operatorname{Tr}_{L/K}(a)=\\sum_{\\sigma\\in G}\\sigma(a),\\qquad\nN_{L/K}(a)=\\prod_{\\sigma\\in G}\\sigma(a)\n\\]\nで与えられる．また特性多項式は $\\prod_{\\sigma\\in G}(X-\\sigma(a))$ に等しい．",
       "assumptions": [],
       "position": [
-        575,
+        615,
         1,
         1,
-        7
+        2
       ],
       "depends_on": [
         "K-000001",
@@ -95671,8 +95673,8 @@
         "K-000839"
       ],
       "status": "draft",
-      "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "source": "volumes/N-615/web.tex",
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003133",
@@ -95682,10 +95684,10 @@
       "statement": "$d\\in\\mathbb Q$ を非平方元とすれば $L=\\mathbb Q(\\sqrt d)$ の乗法作用素は $L$ 上同時対角化可能である．一方，$K=\\mathbb F_p(t)$，$L=K(u)$，$u^p=t$ とする拡大では $m_u$ は任意の係数拡大において対角化できない．",
       "assumptions": [],
       "position": [
-        575,
+        615,
         1,
         1,
-        8
+        3
       ],
       "depends_on": [
         "K-000001",
@@ -95701,8 +95703,8 @@
         "K-001307"
       ],
       "status": "draft",
-      "source": "volumes/N-575/web.tex",
-      "review": "2026-12-02 初稿．数学的論証と直接参照候補を点検．独立査読未了．"
+      "source": "volumes/N-615/web.tex",
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003134",
@@ -95730,7 +95732,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003135",
@@ -95760,7 +95762,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003136",
@@ -95789,7 +95791,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003137",
@@ -95816,7 +95818,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003138",
@@ -95846,7 +95848,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003139",
@@ -95878,7 +95880,7 @@
       ],
       "status": "draft",
       "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003140",
@@ -95888,10 +95890,10 @@
       "statement": "$k$ を標数 $0$ の体，$x_1,\\ldots,x_n$ を代数的に独立な変数，$s_i$ をそれらの基本対称式とする．$E=k(x_1,\\ldots,x_n)$，$F=k(s_1,\\ldots,s_n)$ と置けば $E/F$ は次数 $n!$ の有限Galois拡大で，自己同型群は変数の置換によって $S_n$ と同型である．さらに $s_1,\\ldots,s_n$ は $k$ 上代数的に独立である．",
       "assumptions": [],
       "position": [
-        576,
+        616,
         1,
         1,
-        7
+        1
       ],
       "depends_on": [
         "K-000001",
@@ -95911,8 +95913,8 @@
         "K-001425"
       ],
       "status": "draft",
-      "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "source": "volumes/N-616/web.tex",
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003141",
@@ -95922,10 +95924,10 @@
       "statement": "$n\\ge5$ とし，$c_1,\\ldots,c_n$ を $\\mathbb C$ 上代数的に独立な変数とする．一般多項式 $T^n+c_1T^{n-1}+\\cdots+c_n$ のいずれの根も，$\\mathbb C(c_1,\\ldots,c_n)$ から有限回の四則演算と冪根添加によって表すことはできない．",
       "assumptions": [],
       "position": [
-        576,
+        616,
         1,
         1,
-        8
+        2
       ],
       "depends_on": [
         "K-000001",
@@ -95941,8 +95943,8 @@
         "K-001512"
       ],
       "status": "draft",
-      "source": "volumes/N-576/web.tex",
-      "review": "2026-12-02 初稿．Cheng (2025) の公開本文の関連節を参照し独自に再構成．外部冪根添加の論証を補足．独立査読未了．"
+      "source": "volumes/N-616/web.tex",
+      "review": "2026-12-02 分冊改稿．既存の恒久IDを維持．独立査読未了．"
     },
     {
       "id": "K-003142",
@@ -109985,29 +109987,25 @@
     },
     {
       "number": 575,
-      "title": "線形代数によるGalois理論の再構成",
+      "title": "乗法作用素による体拡大の線形化",
       "area": "統合理論",
       "status": "draft",
       "depends_on": [
         1,
-        97,
-        98,
-        99,
         101,
-        111,
         129,
-        130,
+        98,
         131,
         132,
+        130,
+        111,
         133,
         255
       ],
       "goals": [
         "乗法作用素と最小多項式",
-        "同時対角化によるGalois拡大の特徴づけ",
-        "埋込みと係数拡大による直積分解",
-        "Galois対応の別証明",
-        "トレース・ノルムと非分離性"
+        "同時対角化とGalois性",
+        "共通固有値函数と係数拡大による直積分解"
       ],
       "treatise": "T-111",
       "display_index": 1,
@@ -110017,30 +110015,27 @@
     },
     {
       "number": 576,
-      "title": "共通固有ベクトルによるAbel–Ruffiniの定理の証明",
+      "title": "自己同型の共通固有ベクトルと冪根可解性",
       "area": "統合理論",
       "status": "draft",
       "depends_on": [
         1,
-        19,
-        101,
-        129,
-        130,
-        131,
-        132,
         134,
-        135,
+        130,
+        615,
+        101,
+        19,
+        132,
+        131,
         575
       ],
       "goals": [
-        "冪根と共通固有ベクトル",
-        "内部冪根添加の特徴づけ",
-        "互いに素な位数の障害",
-        "外部冪根添加の障害",
-        "一般多項式とAbel–Ruffiniの定理"
+        "内部・外部冪根添加",
+        "共通固有ベクトルによる判定",
+        "互いに素な位数による障害"
       ],
       "treatise": "T-111",
-      "display_index": 2,
+      "display_index": 3,
       "web_only": true,
       "web_preview": true,
       "note_type": "unification"
@@ -110975,6 +110970,57 @@
       "web_only": true,
       "web_preview": false,
       "note_type": "unification"
+    },
+    {
+      "number": 615,
+      "area": "統合理論",
+      "status": "draft",
+      "treatise": "T-111",
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification",
+      "title": "線形化の帰結：Galois対応とトレース・ノルム",
+      "display_index": 2,
+      "goals": [
+        "直積分解からのGalois対応",
+        "固有値によるトレース・ノルム",
+        "対角化の適用限界"
+      ],
+      "depends_on": [
+        1,
+        575,
+        133,
+        131,
+        132,
+        98,
+        97,
+        99,
+        101,
+        129
+      ]
+    },
+    {
+      "number": 616,
+      "area": "統合理論",
+      "status": "draft",
+      "treatise": "T-111",
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification",
+      "title": "線形化の帰結：Abel–Ruffiniの定理",
+      "display_index": 4,
+      "goals": [
+        "一般多項式の分解体と対称群",
+        "共通固有値の障害からAbel–Ruffiniの定理を導出"
+      ],
+      "depends_on": [
+        1,
+        575,
+        132,
+        129,
+        135,
+        576
+      ]
     }
   ],
   "parts": [
@@ -112234,7 +112280,8 @@
       "research_source": {
         "title": "Shuyang Cheng, Second Linearization of Galois Theory (2025)",
         "identifier": "10.1080/00029890.2025.2495531",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1080/00029890.2025.2495531"
       }
     },
     {
@@ -112249,7 +112296,8 @@
       "research_source": {
         "title": "Sheldon Axler, Down with Determinants! (1995)",
         "identifier": "https://www.axler.net/DwD.html",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://www.axler.net/DwD.html"
       }
     },
     {
@@ -112264,7 +112312,8 @@
       "research_source": {
         "title": "Tom Leinster, Rethinking Set Theory (2014)",
         "identifier": "arXiv:1212.6543",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/1212.6543"
       }
     },
     {
@@ -112279,7 +112328,8 @@
       "research_source": {
         "title": "E. J. McShane, A Unified Theory of Integration (1973)",
         "identifier": "10.1080/00029890.1973.11993291",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1080/00029890.1973.11993291"
       }
     },
     {
@@ -112294,7 +112344,8 @@
       "research_source": {
         "title": "Dydak–Feldman, Major Theorems on Compactness: a Unified Exposition (1992)",
         "identifier": "10.1080/00029890.1992.11995838",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1080/00029890.1992.11995838"
       }
     },
     {
@@ -112309,7 +112360,8 @@
       "research_source": {
         "title": "Tobias Fritz, A Synthetic Approach to Markov Kernels, Conditional Independence and Theorems on Sufficient Statistics (2020)",
         "identifier": "arXiv:1908.07021",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/1908.07021"
       }
     },
     {
@@ -112324,7 +112376,8 @@
       "research_source": {
         "title": "Baez–Erbele, Categories in Control (2015)",
         "identifier": "arXiv:1405.6881",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/1405.6881"
       }
     },
     {
@@ -112339,7 +112392,8 @@
       "research_source": {
         "title": "P. J. Daniell, A General Form of Integral (1918)",
         "identifier": "https://www.jstor.org/stable/1967495",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://www.jstor.org/stable/1967495"
       }
     },
     {
@@ -112354,7 +112408,8 @@
       "research_source": {
         "title": "Brézis–Browder, A General Principle on Ordered Sets in Nonlinear Functional Analysis (1976)",
         "identifier": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/A-general-principle-on-ordered-sets/991031665999204646",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/A-general-principle-on-ordered-sets/991031665999204646"
       }
     },
     {
@@ -112369,7 +112424,8 @@
       "research_source": {
         "title": "Edelman–Jeong, Fifty Three Matrix Factorizations: A Systematic Approach (2023)",
         "identifier": "10.1137/21M1416035",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1137/21M1416035"
       }
     },
     {
@@ -112384,7 +112440,8 @@
       "research_source": {
         "title": "D. Zeilberger, A Holonomic Systems Approach to Special Functions Identities (1990)",
         "identifier": "10.1016/0377-0427(90)90042-X",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1016/0377-0427(90)90042-X"
       }
     },
     {
@@ -112399,7 +112456,8 @@
       "research_source": {
         "title": "Arnold–Falk–Winther, Finite Element Exterior Calculus, Homological Techniques, and Applications (2006)",
         "identifier": "10.1017/S0962492906210018",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1017/S0962492906210018"
       }
     },
     {
@@ -112414,7 +112472,8 @@
       "research_source": {
         "title": "R. T. Rockafellar, Monotone Operators Associated with Saddle-Functions and Minimax Problems (1970)",
         "identifier": "https://ndlsearch.ndl.go.jp/books/R100000136-I1363670320467859968",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1363670320467859968"
       }
     },
     {
@@ -112429,7 +112488,8 @@
       "research_source": {
         "title": "N. Alon, Combinatorial Nullstellensatz (1999)",
         "identifier": "10.1017/S0963548398003411",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1017/S0963548398003411"
       }
     },
     {
@@ -112444,7 +112504,8 @@
       "research_source": {
         "title": "Mandal–Sheikh, An Algebraic Approach to the Fundamental Theorem of Algebra (2024)",
         "identifier": "10.1007/s12215-024-01093-5",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s12215-024-01093-5"
       }
     },
     {
@@ -112459,7 +112520,8 @@
       "research_source": {
         "title": "Fenchel–Young Inequality with a Remainder and Applications to Convex Duality and Optimal Transport (2023)",
         "identifier": "10.1137/22M150839X",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1137/22M150839X"
       }
     },
     {
@@ -112474,7 +112536,8 @@
       "research_source": {
         "title": "Brändén–Huh, Lorentzian Polynomials (2020)",
         "identifier": "10.4007/annals.2020.192.3.4",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.4007/annals.2020.192.3.4"
       }
     },
     {
@@ -112489,7 +112552,8 @@
       "research_source": {
         "title": "L. D’Arca, A Unified Approach to Lᵖ Hardy and Rellich-Type Inequalities in Euclidean and Non-Euclidean Settings (2026)",
         "identifier": "10.1186/s13660-026-03449-0",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1186/s13660-026-03449-0"
       }
     },
     {
@@ -112504,7 +112568,8 @@
       "research_source": {
         "title": "W. Chojnacki, Reflexivity and James’ Theorem via Vector-valued Banach Limits (2026)",
         "identifier": "10.1007/s00025-026-02744-y",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00025-026-02744-y"
       }
     },
     {
@@ -112519,7 +112584,8 @@
       "research_source": {
         "title": "Y. He, A Unified Approach to Mass Transference Principle and Large Intersection Property (2025)",
         "identifier": "10.1016/j.aim.2025.110267",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1016/j.aim.2025.110267"
       }
     },
     {
@@ -112534,7 +112600,8 @@
       "research_source": {
         "title": "Liu–Bai–Guo, A Unified Approach to Manin Triples of Lie Algebras and the Corresponding Bialgebra Structures (2026, preprint)",
         "identifier": "arXiv:2611.11168",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2611.11168"
       }
     },
     {
@@ -112549,7 +112616,8 @@
       "research_source": {
         "title": "S. Hilger, Analysis on Measure Chains: A Unified Approach to Continuous and Discrete Calculus (1990)",
         "identifier": "10.1007/BF03323153",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/BF03323153"
       }
     },
     {
@@ -112564,7 +112632,8 @@
       "research_source": {
         "title": "K. Murota, Discrete Convex Analysis (1998)",
         "identifier": "10.1007/BF02680565",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/BF02680565"
       }
     },
     {
@@ -112579,7 +112648,8 @@
       "research_source": {
         "title": "Garg–Gurvits–Oliveira–Wigderson, Algorithmic and Optimization Aspects of Brascamp–Lieb Inequalities, via Operator Scaling (2018)",
         "identifier": "10.1007/s00039-018-0434-2",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00039-018-0434-2"
       }
     },
     {
@@ -112594,7 +112664,8 @@
       "research_source": {
         "title": "Kersting–Rompf, Fubini’s Theorem for Daniell Integrals (2024)",
         "identifier": "10.1007/s00013-024-01988-w",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00013-024-01988-w"
       }
     },
     {
@@ -112609,7 +112680,8 @@
       "research_source": {
         "title": "The Daniell Integral: Integration without Measure",
         "identifier": "arXiv:2211.14964",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2211.14964"
       }
     },
     {
@@ -112624,7 +112696,8 @@
       "research_source": {
         "title": "U. Schauz, Algebraically Solvable Problems: Describing Polynomials as Equivalent to Explicit Solutions (2008)",
         "identifier": "Electronic Journal of Combinatorics 15 (2008)",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.37236/734"
       }
     },
     {
@@ -112639,7 +112712,8 @@
       "research_source": {
         "title": "Wilf–Zeilberger, Rational Function Certification of Multisum/Integral/“q” Identities (1992)",
         "identifier": "10.1090/S0273-0979-1992-00297-5",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1090/S0273-0979-1992-00297-5"
       }
     },
     {
@@ -112654,7 +112728,8 @@
       "research_source": {
         "title": "Brändén–Leake, Lorentzian Polynomials on Cones (2026)",
         "identifier": "https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/lorentzian-polynomials-on-cones/57F3938693B3F36832F5D32A43867E64",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/lorentzian-polynomials-on-cones/57F3938693B3F36832F5D32A43867E64"
       }
     },
     {
@@ -112669,7 +112744,8 @@
       "research_source": {
         "title": "Logarithmic Concavity of Bimatroids (2025)",
         "identifier": "10.1007/s00026-025-00780-z",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00026-025-00780-z"
       }
     },
     {
@@ -112684,7 +112760,8 @@
       "research_source": {
         "title": "Sharp Remainder Formulae for General Weighted Hardy and Rellich Type Inequalities (2026, preprint)",
         "identifier": "arXiv:2603.02381",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2603.02381"
       }
     },
     {
@@ -112699,7 +112776,8 @@
       "research_source": {
         "title": "A Unified Concept of Periodicity on Any Time Scale and Applications (2025)",
         "identifier": "10.3934/math.2025956",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.3934/math.2025956"
       }
     },
     {
@@ -112714,7 +112792,8 @@
       "research_source": {
         "title": "Oscillatory and Nonoscillatory Behavior of Nonlinear Delay Dynamic Equations on Time Scales (2026)",
         "identifier": "10.3934/era.2026157",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.3934/era.2026157"
       }
     },
     {
@@ -112729,7 +112808,8 @@
       "research_source": {
         "title": "Y. Iwamasa, Towards Discrete Convex Analysis over Classical Root Systems (2026, preprint)",
         "identifier": "arXiv:2608.16090",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2608.16090"
       }
     },
     {
@@ -112744,7 +112824,8 @@
       "research_source": {
         "title": "Accelerating Operator Sinkhorn Iteration with Overrelaxation (2026)",
         "identifier": "10.1007/s10107-026-02361-1",
-        "verification": "registered_bibliography"
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s10107-026-02361-1"
       }
     }
   ],
