@@ -1,6 +1,6 @@
 % 研究論文に基づく統合理論初稿．未公開．独立査読未了．
-\section{質量転移原理によるDiophantus近似と測度論の統一}
-Diophantus近似においては，近似不等式を無限回満たす点の集合を考える．Lebesgue測度が零であっても，その集合のHausdorff次元は正となり得る．本稿ではHausdorff測度・容度の基礎，近似集合の上界，He (2025) の質量転移原理の具体的な適用までを扱う．同論文の一般主定理の証明は未完であり，引用する箇所は明示的な条件付き命題として記録する．
+\section{Hausdorff容度による統合の基礎}
+本論の目的は，Hausdorff容度の局所評価を共通の仮定として，全Hausdorff測度性と大交差性を一つの抽象的な枠組みで扱うことである．近似集合への具体的な適用は同篇の帰結ノートで扱う．まず冪函数の場合に測度と容度の関係を確立し，次いで一般の次元函数とAhlfors正則空間へ進む．一般の質量転移及び大交差類の可算交叉保存の証明は未完成であり，証明済みの範囲と区別する．
 
 % genron:begin K-003187
 % genron:use K-000001
@@ -102,51 +102,7 @@ $X=[0,1]$ を通常の距離で考える．$0<s\le1$ とし，$I\subset X$ を�
 \end{proof}
 % genron:end K-003191
 
-% genron:begin K-003192
-% genron:use K-000001
-% genron:use K-000002
-% genron:use K-000003
-% genron:use K-000004
-% genron:use K-000005
-% genron:use K-000007
-% genron:use K-000017
-% genron:use K-000706
-% genron:use K-000110
-\begin{prop}[有理数による二次近似]
-$x\in[0,1]$ ならば，無限個の正整数 $q$ に対し整数 $0\le p\le q$ が存在して $|x-p/q|<q^{-2}$ となる．
-\end{prop}
-\begin{proof}
-有理数ならその表示の分母の倍数を取る．無理数なら任意の正整数 $N$ について $0,x,\ldots,Nx$ の小数部分を $[0,1)$ の長さ $1/N$ の $N$ 個の半開区間に振り分ける．二つは同じ区間に属するから $1\le q\le N$ と整数 $p$ で $|qx-p|<1/N$．従って $|x-p/q|<1/(qN)\le1/q^2$．$x\in[0,1]$ なのでこの整数 $p$ は $0\le p\le q$ を満たす．もし分母が有限個しかなければ，それらの $q$ について $\min_{p\in\mathbb Z}|qx-p|$ は正であり，$N\to\infty$ に矛盾する．
-\end{proof}
-% genron:end K-003192
 
-% genron:begin K-003193
-% genron:use K-000001
-% genron:use K-000002
-% genron:use K-000003
-% genron:use K-000004
-% genron:use K-000005
-% genron:use K-000007
-% genron:use K-000017
-% genron:use K-003190
-% genron:use K-003191
-% genron:use K-000809
-\begin{prop}[有理数近似集合のHausdorff次元の上界]
-$v>2$ とし，
-\[
-W_v=\{x\in[0,1]: |x-p/q|<q^{-v}\text{ が無限個の正整数 }q\text{ についてある }p\in\mathbb Z\text{ で成立する}\}
-\]
-と置く．このとき $W_v$ は $G_\delta$ 集合であり，$\dim_H W_v\le 2/v$．特にLebesgue測度は零である．
-\end{prop}
-\begin{proof}
-分母 $q$ に対し $0\le p\le q$ の球 $E_{p,q}=B(p/q,q^{-v})$ を考える（$q\ge2$ とすれば範囲外の $p$ は条件を満たさない）．$W_v$ は $q$ の増加順で列挙したこれらの球の上極限である．$s>2/v$ なら
-\[
-\sum_{q\ge2}\sum_{p=0}^q(\operatorname{diam}E_{p,q})^s
-\le 2^s\sum_{q\ge2}(q+1)q^{-vs}<+\infty
-\]
-である．収束は指数 $1-vs<-1$ に対する級数の積分比較から従う．\GenronRef{K-003191} により $\mathcal H^s(W_v)=0$．特に $s=1$ でも零であり \GenronRef{K-003190} でLebesgue測度零を得る．
-\end{proof}
-% genron:end K-003193
 
 % genron:begin K-003194
 % genron:use K-000001
@@ -186,34 +142,6 @@ $I$ の中に正長の相対開球 $B$ を取る．定義と \GenronRef{K-003190
 \end{proof}
 % genron:end K-003195
 
-% genron:begin K-003196
-% genron:use K-000001
-% genron:use K-000002
-% genron:use K-000003
-% genron:use K-000004
-% genron:use K-000005
-% genron:use K-000007
-% genron:use K-000017
-% genron:use K-003190
-% genron:use K-003192
-% genron:use K-003193
-% genron:use K-003194
-% genron:use K-003195
-\begin{prop}[質量転移原理を仮定した有理数近似集合の次元の決定]
-次の二つの命題を追加仮定とする．（A）$0<s\le1$，相対開球列 $(B_n)$ の半径が零に収束し，$\mathcal H^1(\limsup B_n)=\mathcal H^1(X)$，開集合 $E_n\subset B_n$ について $\mathcal H_\infty^s(E_n)\ge c\mathcal H^1(B_n)$ が共通の $c>0$ で成立すれば $\limsup E_n\in\mathcal G^s(X)$．（B）$\mathcal G^s(X)$ は可算交叉で閉じ，各 $A\in\mathcal G^s(X)$ は $\mathcal H^s(A)=\mathcal H^s(X)$ を満たす．ここで $X=[0,1]$ である．この二仮定の下で，$v>2$ なら $W_v\in\mathcal G^{2/v}(X)$，$\dim_H W_v=2/v$，$\mathcal H^{2/v}(W_v)=+\infty$ となる．
-\end{prop}
-\begin{proof}
-$s=2/v$ とし，$B_{p,q}=B(p/q,q^{-2})$，$E_{p,q}=B(p/q,q^{-v})$ とする．\GenronRef{K-003192} から大きい球の上極限は $X$ である．各 $E_{p,q}$ の長さは少なくとも $q^{-v}$，$B_{p,q}$ の長さは高々 $2q^{-2}$ なので
-\[
-\mathcal H_\infty^s(E_{p,q})=|E_{p,q}|^s\ge q^{-2}\ge\tfrac12\mathcal H^1(B_{p,q}).
-\]
-仮定（A）から $W_v\in\mathcal G^s(X)$，\GenronRef{K-003195} により次元下界，\GenronRef{K-003193} により上界を得る．仮定（B）と \GenronRef{K-003190} により $\mathcal H^s(W_v)=\mathcal H^s(X)=+\infty$．
-
-同じ仮定（B）は独立な近似条件から得た集合の可算交叉についても次元下界を保存する．ただし（A），（B）はHeの論文の主定理（Theorem 2.5，2.4）の一次元・冪函数の場合を外部仮定として用いており，本稿で証明した結果としては扱わない．
-\end{proof}
-% genron:end K-003196
-
-参考文献．Y. He, A unified approach to mass transference principle and large intersection property, Advances in Mathematics (2025), DOI: 10.1016/j.aim.2025.110267, arXiv:2402.00513v3（2025年4月13日）．第2節のDefinitions 2.1--2.3及びTheorems 2.4--2.5を参照した．本稿で証明したのは測度論的準備と上界，外部定理を仮定した下界の導出である．論文の第3--5節に基づく容度の可算交叉保存及び質量転移そのものの証明，Ahlfors正則空間への拡張は未了であり，本稿を完成稿として扱わない．
 
 \section{一般の次元函数とAhlfors正則空間}
 
@@ -400,4 +328,8 @@ $X$ を $g$-Ahlfors正則とし $f\preceq g$，$0<\lim_{r\downarrow0}f(r)/g(r)<\
 \end{proof}
 % genron:end K-003261
 
-原著との対応．定義1.1及び2.1--2.3，命題3.7，補題3.6，定理2.4の全Hausdorff測度の部分，定理2.5の有限比の場合を収録した．補題3.5及び4.7に対応する用途の結果は球の有限分離選択によって直接論証した．原著の一般化立方体（定理3.1），ネット容度の完全性（補題3.2--3.4），無限比の場合の可算交叉保存・Frostman型補題・質量転移の証明は未収録である．第5--10節の帰結も後続課題とする．
+原著との対応．定義1.1及び2.1--2.3，命題3.7，補題3.6，定理2.4の全Hausdorff測度の部分，定理2.5の有限比の場合に対応する結果を収録した．補題3.5及び4.7に対応する用途の結果は球の有限分離選択によって直接論証した．
+
+統合の中心は，球列の上極限が全基準測度を持つことと，縮小した開集合の局所容度下界とを組み合わせ，大交差類への所属を得る点にある．所属から全Hausdorff測度性を導く段階は \GenronRef{K-003259} で確立した．有限比の場合の転移と可算交叉保存は上で証明した．無限比の場合の転移及び可算交叉保存は未証明であり，これらを既得の定理として用いない．原著の一般化立方体，ネット容度及びFrostman型補題のうちこの二定理の成立に必要なものを補う必要がある．具体的な有理数近似への導出は帰結ノートN-614に分離した．原著第5--10節に対応するその他の帰結は未収録である．
+
+参考文献．Y. He, A unified approach to mass transference principle and large intersection property, Advances in Mathematics 471 (2025), 110267, DOI: 10.1016/j.aim.2025.110267, arXiv:2402.00513v3．
