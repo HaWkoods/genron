@@ -1,0 +1,84 @@
+% 研究論文に基づく統合理論．分冊改稿．独立査読未了．
+\section{線形化の帰結：Galois対応とトレース・ノルム}
+乗法作用素の直積分解を出発点として，Galois対応及びトレース・ノルムを導く．既存の固定体理論を再証明するのではなく，置換作用の不変空間と対角成分から結論を得る．
+
+原著．Shuyang Cheng, Second Linearization of Galois Theory, The American Mathematical Monthly 132 (2025), 676--691．https://doi.org/10.1080/00029890.2025.2495531．
+
+% genron:begin K-003131
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003130
+% genron:use K-001551
+% genron:use K-001416
+% genron:use K-001513
+% genron:use K-000667
+% genron:use K-000637
+% genron:use K-003129
+% genron:use K-003128
+\begin{prop}[Galois対応の線形代数的証明]
+$L/K$ を有限Galois拡大，$G=\operatorname{Aut}_K(L)$ とする．任意の部分群 $H\le G$ に対して $[L^H:K]=[G:H]$ であり，写像 $H\mapsto L^H$ と $F\mapsto\operatorname{Aut}_F(L)$ は部分群と中間体の間の互いに逆な包含反転対応である．
+\end{prop}
+\begin{proof}
+\GenronRef{K-003130} の同型 $L\otimes_K L\simeq\prod_{g\in G}L$ のもとで，第二因子への $h\in H$ の作用は座標を $g\mapsto gh$ に従って置換する．従って不変部分空間は各左剰余類 $gH$ 上で一定な函数の空間であり，その次元は $[G:H]$ である．一方，$L^H$ は写像 $x\mapsto(h(x)-x)_{h\in H}$ の核であるから，係数拡大による階数の不変性から $L\otimes_K L^H$ がこの不変部分空間に一致する．よって $[L^H:K]=[G:H]$．
+$H\subseteq\operatorname{Aut}_{L^H}(L)$ であり，右辺の位数は $[L:L^H]=|H|$ 以下なので等号を得る．中間体 $F$ に対しては $L/F$ が有限Galois拡大であることと \GenronRef{K-003129} から $|\operatorname{Aut}_F(L)|=[L:F]$ を得る．上の次元公式を適用すれば $F=L^{\operatorname{Aut}_F(L)}$ となる．包含反転は定義による．
+\end{proof}
+% genron:end K-003131
+
+% genron:begin K-003132
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003130
+% genron:use K-000687
+% genron:use K-000689
+% genron:use K-000839
+\begin{prop}[固有値によるトレースとノルムの表示]
+有限Galois拡大 $L/K$ と $a\in L$ に対し，乗法作用素のトレース及び行列式は
+\[
+\operatorname{Tr}_{L/K}(a)=\sum_{\sigma\in G}\sigma(a),\qquad
+N_{L/K}(a)=\prod_{\sigma\in G}\sigma(a)
+\]
+で与えられる．また特性多項式は $\prod_{\sigma\in G}(X-\sigma(a))$ に等しい．
+\end{prop}
+\begin{proof}
+\GenronRef{K-003130} により $m_a$ の係数拡大は対角作用素 $\operatorname{diag}(\sigma(a))_{\sigma\in G}$ に相似である．従って特性多項式を計算すれば三つの表示が直ちに従う．固有値が重複する場合にも，各埋込みに対応する因子を一つずつ数える．
+\end{proof}
+% genron:end K-003132
+
+% genron:begin K-003133
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003128
+% genron:use K-003132
+% genron:use K-001418
+% genron:use K-001307
+\begin{example}[二次拡大の対角化と非分離性の障害]
+$d\in\mathbb Q$ を非平方元とすれば $L=\mathbb Q(\sqrt d)$ の乗法作用素は $L$ 上同時対角化可能である．一方，$K=\mathbb F_p(t)$，$L=K(u)$，$u^p=t$ とする拡大では $m_u$ は任意の係数拡大において対角化できない．
+\end{example}
+\begin{proof}
+二次拡大の基底 $1,\sqrt d$ に関し
+\[
+M_{a+b\sqrt d}=\begin{pmatrix}a&bd\\b&a\end{pmatrix}.
+\]
+列ベクトル $(\sqrt d,1)^{\mathsf T}$ と $(-\sqrt d,1)^{\mathsf T}$ は共通固有ベクトルで，固有値は $a+b\sqrt d$，$a-b\sqrt d$ である．二つの列は一次独立である．トレースは $2a$，ノルムは $a^2-db^2$ となる．
+
+後者の $X^p-t$ は $\mathbb F_p[t]$ において素元 $t$ に関するEisensteinの判定法から既約であり，最小多項式は $L$ 上 $(X-u)^p$ に等しい．係数拡大で最小多項式は変化しないため対角化できない．また分離的であっても正規でなければ $E=L$ 上の同時対角化は失敗する．例えば $\mathbb Q(\sqrt[3]{2})$ は実体で，$m_{\sqrt[3]{2}}$ の最小多項式 $X^3-2$ の非実根を含まない．
+
+\end{proof}
+% genron:end K-003133
+
+原著との対応は継続確認中である．本稿は既存原稿の再編であり，原著全節の照合完了を意味しない．
