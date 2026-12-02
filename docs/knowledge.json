@@ -110500,7 +110500,7 @@
       "treatise": "T-115",
       "display_index": 1,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification"
     },
     {
@@ -111320,7 +111320,7 @@
       "treatise": "T-130",
       "display_index": 2,
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification"
     },
     {
@@ -111329,7 +111329,7 @@
       "status": "draft",
       "treatise": "T-111",
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification",
       "title": "線形化の帰結：Galois対応とトレース・ノルム",
       "display_index": 2,
@@ -111357,7 +111357,7 @@
       "status": "draft",
       "treatise": "T-111",
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification",
       "title": "線形化の帰結：Abel–Ruffiniの定理",
       "display_index": 4,
@@ -111379,7 +111379,7 @@
       "area": "統合理論",
       "treatise": "T-115",
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification",
       "title": "コンパクト性の統一原理の帰結：近似・コンパクト化・積",
       "display_index": 2,
@@ -111403,7 +111403,7 @@
       "area": "統合理論",
       "treatise": "T-115",
       "web_only": true,
-      "web_preview": false,
+      "web_preview": true,
       "note_type": "unification",
       "title": "コンパクト性の統一原理の帰結：函数の延長",
       "display_index": 3,
