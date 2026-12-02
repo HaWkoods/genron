@@ -99442,6 +99442,356 @@
       "status": "draft",
       "source": "volumes/N-595/web.tex",
       "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003262",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "閉単位的実函数代数と指標",
+      "statement": "空でない位相空間 $X$ に対し，有界実連続函数全体を $C_b(X)$ とし，一様ノルムを $\\|f\\|_\\infty=\\sup_{x\\in X}|f(x)|$ とする．その実部分代数 $P$ が定数函数 $1$ を含み，一様ノルムに関して閉じているとき，閉単位的実函数代数と呼ぶ．単位元を保つ実代数準同型 $\\chi:P\\to\\mathbb R$ を指標と呼び，指標全体を $M(P)$ とする．$M(P)$ には各函数 $\\widehat f(\\chi)=\\chi(f)$ を連続にする最弱の位相を入れる．評価写像を $i_P:X\\to M(P)$，$i_P(x)(f)=f(x)$ とする．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-000249",
+        "K-000251",
+        "K-000217",
+        "K-000146",
+        "K-000956",
+        "K-000256"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003263",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "函数代数の逆元と束演算",
+      "statement": "$P\\subset C_b(X)$ を閉単位的実函数代数とする．$f\\in P$ が $\\inf_X|f|>0$ を満たせば $1/f\\in P$ である．また $f,g\\in P$ に対して $|f|,\\max(f,g),\\min(f,g)\\in P$ である．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003262",
+        "K-000953",
+        "K-000956"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003264",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "極大イデアルと指標の対応",
+      "statement": "$P$ の任意の真イデアル $I$ と有限族 $f_1,\\ldots,f_m\\in I$ に対し $\\inf_X\\sum_j f_j^2=0$ である．任意の極大イデアル $\\mathfrak m$ はただ一つの指標の核であり，各指標 $\\chi$ は $|\\chi(f)|\\le\\|f\\|_\\infty$ を満たす．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003263",
+        "K-000327",
+        "K-000334",
+        "K-000446",
+        "K-000373",
+        "K-000888"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003265",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "指標空間のコンパクト性と評価写像の稠密性",
+      "statement": "$M(P)$ はコンパクトHausdorff空間であり，$i_P$ は連続で像は稠密である．さらに $P$ が $X$ の点を分離すれば $i_P$ は単射である．$\\{x:f(x)\\ne0\\}$ ($f\\in P$) が $X$ の開基をなす場合，$i_P$ はその像への同相写像である．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003264",
+        "K-003263",
+        "K-000448",
+        "K-000328",
+        "K-000208",
+        "K-000293",
+        "K-000372",
+        "K-000217"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003266",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Dydak–Feldmanの函数代数表示原理",
+      "statement": "写像 $i_P^*:C(M(P))\\to C_b(X)$，$u\\mapsto u\\circ i_P$ は等長単射な実代数準同型であり，その像はちょうど $P$ である．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003263",
+        "K-003265",
+        "K-000954",
+        "K-000955",
+        "K-000956"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003267",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "函数代数表示の自然性と一意性",
+      "statement": "連続写像 $v:X\\to Y$ と閉単位的実函数代数 $P\\subset C_b(X)$，$Q\\subset C_b(Y)$ が $g\\circ v\\in P$ ($g\\in Q$) を満たすとする．このとき $M(v):M(P)\\to M(Q)$，$\\chi\\mapsto[g\\mapsto\\chi(g\\circ v)]$ は $M(v)i_P=i_Qv$ を満たす唯一の連続写像である．また $Y$ がコンパクトHausdorff空間で $C(Y)$ が点を分離し，$v(X)$ が稠密で $P=v^*C(Y)$ なら，$Y$ と $M(P)$ は評価写像と可換な同相写像により一意に同一視される．",
+      "assumptions": [],
+      "position": [
+        580,
+        1,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003265",
+        "K-003266",
+        "K-000376",
+        "K-000377",
+        "K-000378",
+        "K-000293"
+      ],
+      "status": "draft",
+      "source": "volumes/N-580/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003268",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Stone–Weierstrassの定理の導出",
+      "statement": "空でないコンパクトHausdorff空間 $X$ と点を分離する単位的実部分代数 $A\\subset C(X)$ に対し，一様閉包は $C(X)$ に一致する．",
+      "assumptions": [],
+      "position": [
+        617,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003265",
+        "K-003266",
+        "K-000377",
+        "K-000378"
+      ],
+      "status": "draft",
+      "source": "volumes/N-617/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003269",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Stone–Čechコンパクト化とコンパクト化の対応",
+      "statement": "完全正則Hausdorff空間 $X$（点とそれを含まない閉集合を $[0,1]$ 値の連続函数で分離できるもの）に対し $\\beta X=M(C_b(X))$ は $X$ のコンパクト化である．任意の連続写像 $v:X\\to Y$ が，$C(Y)$ によって点を分離できるコンパクトHausdorff空間 $Y$ に値をとるなら，$v$ は $\\beta X$ 上の連続写像に一意に延長される．さらに $X$ のコンパクト化のうち連続実函数が点を分離するものは，$X$ の点を分離し，余零集合が開基となる閉単位的実函数代数 $P\\subset C_b(X)$ と対応する．",
+      "assumptions": [
+        "コンパクトHausdorff空間の実連続函数による点分離性は一般にはUrysohnの補題から従う．その補題は通常理論N-416の予定項目であり，ここでは点分離性を明示した．"
+      ],
+      "position": [
+        617,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003265",
+        "K-003266",
+        "K-003267",
+        "K-000377",
+        "K-000378"
+      ],
+      "status": "draft",
+      "source": "volumes/N-617/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003270",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Tychonoffの定理の函数代数からの導出",
+      "statement": "$(X_\\lambda)_{\\lambda\\in\\Lambda}$ を空でないコンパクトHausdorff空間の族とし，各 $C(X_\\lambda)$ が点を分離すると仮定する．このとき積空間 $X=\\prod_\\lambda X_\\lambda$ はコンパクトHausdorff空間である．",
+      "assumptions": [
+        "各因子の点分離性はUrysohnの補題を用いれば一般のコンパクトHausdorff空間について成立する．"
+      ],
+      "position": [
+        617,
+        1,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003265",
+        "K-003267",
+        "K-000257",
+        "K-000293",
+        "K-000131"
+      ],
+      "status": "draft",
+      "source": "volumes/N-617/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003271",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "コンパクト空間上の函数延長の導出",
+      "statement": "$Y$ をコンパクトHausdorff空間，$A\\subset Y$ を閉集合とし，$C(Y)$ が点を分離すると仮定する．任意の $f\\in C(A)$ は $Y$ 上の連続実函数へ延長できる．",
+      "assumptions": [],
+      "position": [
+        618,
+        1,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003268",
+        "K-000955",
+        "K-000954",
+        "K-000375"
+      ],
+      "status": "draft",
+      "source": "volumes/N-618/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
+    },
+    {
+      "id": "K-003272",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "Tietze–Urysohnの拡張定理の導出",
+      "statement": "$X$ を正規Hausdorff空間，$A\\subset X$ を閉集合とする．Urysohnの補題（正規Hausdorff空間の互いに素な閉集合は $[0,1]$ 値連続函数によって分離できる）を仮定すれば，任意の連続函数 $f:A\\to\\mathbb R$ は $X$ に連続に延長される．",
+      "assumptions": [
+        "Urysohnの補題を外部仮定として用いる．通常理論N-416は未執筆である．コンパクトHausdorff空間の正規性も同通常理論で整備する．"
+      ],
+      "position": [
+        618,
+        1,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003269",
+        "K-003271",
+        "K-000298",
+        "K-000375",
+        "K-000377",
+        "K-000378"
+      ],
+      "status": "draft",
+      "source": "volumes/N-618/web.tex",
+      "review": "2026-12-02 原著本文の主要構成を確認し独自論証に再構成．独立査読未了．"
     }
   ],
   "notes": [
@@ -110125,25 +110475,27 @@
     },
     {
       "number": 580,
-      "title": "コンパクト性に関する主要定理の統一",
+      "title": "閉函数代数によるコンパクト性の統一原理",
       "area": "統合理論",
-      "status": "planned",
+      "status": "draft",
       "depends_on": [
-        58,
-        60,
-        91,
+        1,
+        10,
+        55,
+        8,
         146,
-        416,
-        417,
-        419,
-        420
+        56,
+        69,
+        70,
+        60,
+        145,
+        54,
+        58
       ],
       "goals": [
-        "函数族を用いた共通原理",
-        "Tychonoffの定理",
-        "Stone–Weierstrassの定理",
-        "Stone–Čechコンパクト化",
-        "Tietze–Urysohnの拡張定理と選択原理"
+        "指標空間と評価写像",
+        "コンパクト性・函数代数表示",
+        "自然性とコンパクト化の一意性"
       ],
       "treatise": "T-115",
       "display_index": 1,
@@ -111020,6 +111372,52 @@
         129,
         135,
         576
+      ]
+    },
+    {
+      "number": 617,
+      "area": "統合理論",
+      "treatise": "T-115",
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification",
+      "title": "コンパクト性の統一原理の帰結：近似・コンパクト化・積",
+      "display_index": 2,
+      "goals": [
+        "Stone–Weierstrassの定理",
+        "Stone–Čechコンパクト化と分類",
+        "Tychonoffの定理"
+      ],
+      "status": "draft",
+      "depends_on": [
+        1,
+        580,
+        60,
+        56,
+        58,
+        6
+      ]
+    },
+    {
+      "number": 618,
+      "area": "統合理論",
+      "treatise": "T-115",
+      "web_only": true,
+      "web_preview": false,
+      "note_type": "unification",
+      "title": "コンパクト性の統一原理の帰結：函数の延長",
+      "display_index": 3,
+      "goals": [
+        "コンパクト空間の閉集合からの延長",
+        "Tietze–Urysohnの拡張定理"
+      ],
+      "status": "draft",
+      "depends_on": [
+        1,
+        617,
+        146,
+        60,
+        58
       ]
     }
   ],
@@ -112342,9 +112740,9 @@
       ],
       "note_type": "unification",
       "research_source": {
-        "title": "Dydak–Feldman, Major Theorems on Compactness: a Unified Exposition (1992)",
+        "title": "Jerzy Dydak and Nathan Feldman, Major Theorems on Compactness: a Unified Exposition (1992)",
         "identifier": "10.1080/00029890.1992.11995838",
-        "verification": "registered_bibliography",
+        "verification": "public_full_text_read_main_theorem_and_four_corollaries",
         "url": "https://doi.org/10.1080/00029890.1992.11995838"
       }
     },
