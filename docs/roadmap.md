@@ -1,8 +1,8 @@
 # 数学原論：総目次
 
-部・篇は分類階層、ノートと知識の依存関係は別個のDAGである。表示番号は部.篇.篇内ノート番号。恒久ID（N-ID・K-ID）は内部で維持する。番号の大小は論理順を意味しない。予定は暫定であり、実際の依存は原稿と知識台帳で検証する。
+部・篇・論文別S分類は分類階層、ノートと知識の依存関係は別個のDAGである。表示番号は部.篇.篇内ノート番号。恒久ID（N-ID・K-ID）は内部で維持する。番号の大小は論理順を意味しない。予定は暫定であり、実際の依存は原稿と知識台帳で検証する。
 
-**全11部・145篇・614ノート（検証済み 69/614，執筆済み 429，未執筆 185）**
+**全11部・145篇・35論文別S分類・614ノート（検証済み 69/614，執筆済み 429，未執筆 185）**
 
 [電子閲覧室](https://hawkoods.github.io/genron/) · [演習問題](https://hawkoods.github.io/genron/?note=problems) · [テキスト版定義・命題一覧](statements.md)
 
@@ -1908,14 +1908,23 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 <details>
 <summary>T-111 線形代数によるGalois理論の再構成（0/4）</summary>
 
-対象論文：[Shuyang Cheng, Second Linearization of Galois Theory (2025)](https://doi.org/10.1080/00029890.2025.2495531)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-01"></a>
+<details>
+<summary>S-01 Shuyang Cheng, Second Linearization of Galois Theory (2025)（0/4）</summary>
+
+対象論文：[Shuyang Cheng, Second Linearization of Galois Theory (2025)](https://doi.org/10.1080/00029890.2025.2495531)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
 | <a id="n-575"></a>11.111.01 | 17 | 乗法作用素による体拡大の線形化 | draft | [01.01.01](#n-1), [03.15.07](#n-101), [03.20.03](#n-129), [03.15.04](#n-98), [03.20.05](#n-131), [03.20.06](#n-132), [03.20.04](#n-130), [03.17.03](#n-111), [03.20.07](#n-133), [06.36.06](#n-255) | 乗法作用素と最小多項式；同時対角化とGalois性；共通固有値函数と係数拡大による直積分解 |
-| <a id="n-576"></a>11.111.03 | 19 | 自己同型の共通固有ベクトルと冪根可解性 | draft | [01.01.01](#n-1), [03.20.08](#n-134), [03.20.04](#n-130), [11.111.02](#n-615), [03.15.07](#n-101), [03.19.01](#n-19), [03.20.06](#n-132), [03.20.05](#n-131), [11.111.01](#n-575) | 内部・外部冪根添加；共通固有ベクトルによる判定；互いに素な位数による障害 |
 | <a id="n-615"></a>11.111.02 | 18 | 線形化の帰結：Galois対応とトレース・ノルム | draft | [01.01.01](#n-1), [11.111.01](#n-575), [03.20.07](#n-133), [03.20.05](#n-131), [03.20.06](#n-132), [03.15.04](#n-98), [03.15.03](#n-97), [03.15.05](#n-99), [03.15.07](#n-101), [03.20.03](#n-129) | 直積分解からのGalois対応；固有値によるトレース・ノルム；対角化の適用限界 |
+| <a id="n-576"></a>11.111.03 | 19 | 自己同型の共通固有ベクトルと冪根可解性 | draft | [01.01.01](#n-1), [03.20.08](#n-134), [03.20.04](#n-130), [11.111.02](#n-615), [03.15.07](#n-101), [03.19.01](#n-19), [03.20.06](#n-132), [03.20.05](#n-131), [11.111.01](#n-575) | 内部・外部冪根添加；共通固有ベクトルによる判定；互いに素な位数による障害 |
 | <a id="n-616"></a>11.111.04 | 20 | 線形化の帰結：Abel–Ruffiniの定理 | draft | [01.01.01](#n-1), [11.111.01](#n-575), [03.20.06](#n-132), [03.20.03](#n-129), [03.20.09](#n-135), [11.111.03](#n-576) | 一般多項式の分解体と対称群；共通固有値の障害からAbel–Ruffiniの定理を導出 |
+
+</details>
+
 
 </details>
 
@@ -1923,7 +1932,13 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 <details>
 <summary>T-112 行列式に依存しない線形代数（0/1）</summary>
 
-対象論文：[Sheldon Axler, Down with Determinants! (1995)](https://www.axler.net/DwD.html)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-02"></a>
+<details>
+<summary>S-02 Sheldon Axler, Down with Determinants! (1995)（0/1）</summary>
+
+対象論文：[Sheldon Axler, Down with Determinants! (1995)](https://www.axler.net/DwD.html)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -1931,11 +1946,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-113"></a>
 <details>
 <summary>T-113 構造的集合論の再構築（0/1）</summary>
 
-対象論文：[Tom Leinster, Rethinking Set Theory (2014)](https://arxiv.org/abs/1212.6543)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-03"></a>
+<details>
+<summary>S-03 Tom Leinster, Rethinking Set Theory (2014)（0/1）</summary>
+
+対象論文：[Tom Leinster, Rethinking Set Theory (2014)](https://arxiv.org/abs/1212.6543)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -1943,11 +1967,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-114"></a>
 <details>
 <summary>T-114 ゲージ積分による積分論の統一（0/1）</summary>
 
-対象論文：[E. J. McShane, A Unified Theory of Integration (1973)](https://doi.org/10.1080/00029890.1973.11993291)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-04"></a>
+<details>
+<summary>S-04 E. J. McShane, A Unified Theory of Integration (1973)（0/1）</summary>
+
+対象論文：[E. J. McShane, A Unified Theory of Integration (1973)](https://doi.org/10.1080/00029890.1973.11993291)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -1955,11 +1988,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-115"></a>
 <details>
 <summary>T-115 コンパクト性の主要定理の統一（0/3）</summary>
 
-対象論文：[Jerzy Dydak and Nathan Feldman, Major Theorems on Compactness: a Unified Exposition (1992)](https://doi.org/10.1080/00029890.1992.11995838)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-05"></a>
+<details>
+<summary>S-05 Jerzy Dydak and Nathan Feldman, Major Theorems on Compactness: a Unified Exposition (1992)（0/3）</summary>
+
+対象論文：[Jerzy Dydak and Nathan Feldman, Major Theorems on Compactness: a Unified Exposition (1992)](https://doi.org/10.1080/00029890.1992.11995838)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -1969,11 +2011,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-116"></a>
 <details>
 <summary>T-116 Markov圏による確率論の統一（0/1）</summary>
 
-対象論文：[Tobias Fritz, A Synthetic Approach to Markov Kernels, Conditional Independence and Theorems on Sufficient Statistics (2020)](https://arxiv.org/abs/1908.07021)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-06"></a>
+<details>
+<summary>S-06 Tobias Fritz, A Synthetic Approach to Markov Kernels, Conditional Independence and Theorems on Sufficient Statistics (2020)（0/1）</summary>
+
+対象論文：[Tobias Fritz, A Synthetic Approach to Markov Kernels, Conditional Independence and Theorems on Sufficient Statistics (2020)](https://arxiv.org/abs/1908.07021)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -1981,11 +2032,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-117"></a>
 <details>
 <summary>T-117 線形関係と制御理論の図式化（0/1）</summary>
 
-対象論文：[Baez–Erbele, Categories in Control (2015)](https://arxiv.org/abs/1405.6881)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-07"></a>
+<details>
+<summary>S-07 Baez–Erbele, Categories in Control (2015)（0/1）</summary>
+
+対象論文：[Baez–Erbele, Categories in Control (2015)](https://arxiv.org/abs/1405.6881)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -1993,11 +2053,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-118"></a>
 <details>
 <summary>T-118 Daniellの積分論（0/1）</summary>
 
-対象論文：[P. J. Daniell, A General Form of Integral (1918)](https://www.jstor.org/stable/1967495)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-08"></a>
+<details>
+<summary>S-08 P. J. Daniell, A General Form of Integral (1918)（0/1）</summary>
+
+対象論文：[P. J. Daniell, A General Form of Integral (1918)](https://www.jstor.org/stable/1967495)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2005,11 +2074,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-119"></a>
 <details>
 <summary>T-119 順序原理による非線形解析学の統一（0/1）</summary>
 
-対象論文：[Brézis–Browder, A General Principle on Ordered Sets in Nonlinear Functional Analysis (1976)](https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/A-general-principle-on-ordered-sets/991031665999204646)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-09"></a>
+<details>
+<summary>S-09 Brézis–Browder, A General Principle on Ordered Sets in Nonlinear Functional Analysis (1976)（0/1）</summary>
+
+対象論文：[Brézis–Browder, A General Principle on Ordered Sets in Nonlinear Functional Analysis (1976)](https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/A-general-principle-on-ordered-sets/991031665999204646)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2017,11 +2095,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-120"></a>
 <details>
 <summary>T-120 行列分解のLie理論的統一（0/1）</summary>
 
-対象論文：[Edelman–Jeong, Fifty Three Matrix Factorizations: A Systematic Approach (2023)](https://doi.org/10.1137/21M1416035)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-10"></a>
+<details>
+<summary>S-10 Edelman–Jeong, Fifty Three Matrix Factorizations: A Systematic Approach (2023)（0/1）</summary>
+
+対象論文：[Edelman–Jeong, Fifty Three Matrix Factorizations: A Systematic Approach (2023)](https://doi.org/10.1137/21M1416035)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2029,11 +2116,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-121"></a>
 <details>
 <summary>T-121 ホロノミック系による恒等式の証明（0/1）</summary>
 
-対象論文：[D. Zeilberger, A Holonomic Systems Approach to Special Functions Identities (1990)](https://doi.org/10.1016/0377-0427%2890%2990042-X)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-11"></a>
+<details>
+<summary>S-11 D. Zeilberger, A Holonomic Systems Approach to Special Functions Identities (1990)（0/1）</summary>
+
+対象論文：[D. Zeilberger, A Holonomic Systems Approach to Special Functions Identities (1990)](https://doi.org/10.1016/0377-0427%2890%2990042-X)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2041,11 +2137,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-122"></a>
 <details>
 <summary>T-122 有限要素外微分法（0/1）</summary>
 
-対象論文：[Arnold–Falk–Winther, Finite Element Exterior Calculus, Homological Techniques, and Applications (2006)](https://doi.org/10.1017/S0962492906210018)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-12"></a>
+<details>
+<summary>S-12 Arnold–Falk–Winther, Finite Element Exterior Calculus, Homological Techniques, and Applications (2006)（0/1）</summary>
+
+対象論文：[Arnold–Falk–Winther, Finite Element Exterior Calculus, Homological Techniques, and Applications (2006)](https://doi.org/10.1017/S0962492906210018)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2053,11 +2158,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-123"></a>
 <details>
 <summary>T-123 鞍点函数と単調作用素（0/1）</summary>
 
-対象論文：[R. T. Rockafellar, Monotone Operators Associated with Saddle-Functions and Minimax Problems (1970)](https://ndlsearch.ndl.go.jp/books/R100000136-I1363670320467859968)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-13"></a>
+<details>
+<summary>S-13 R. T. Rockafellar, Monotone Operators Associated with Saddle-Functions and Minimax Problems (1970)（0/1）</summary>
+
+対象論文：[R. T. Rockafellar, Monotone Operators Associated with Saddle-Functions and Minimax Problems (1970)](https://ndlsearch.ndl.go.jp/books/R100000136-I1363670320467859968)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2065,11 +2179,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-124"></a>
 <details>
 <summary>T-124 組合せ論的零点定理（0/3）</summary>
 
-対象論文：[N. Alon, Combinatorial Nullstellensatz (1999)](https://doi.org/10.1017/S0963548398003411)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-14"></a>
+<details>
+<summary>S-14 N. Alon, Combinatorial Nullstellensatz (1999)（0/3）</summary>
+
+対象論文：[N. Alon, Combinatorial Nullstellensatz (1999)](https://doi.org/10.1017/S0963548398003411)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2079,11 +2202,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-125"></a>
 <details>
 <summary>T-125 代数学の基本定理の代数的証明（0/1）</summary>
 
-対象論文：[Mandal–Sheikh, An Algebraic Approach to the Fundamental Theorem of Algebra (2024)](https://doi.org/10.1007/s12215-024-01093-5)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-15"></a>
+<details>
+<summary>S-15 Mandal–Sheikh, An Algebraic Approach to the Fundamental Theorem of Algebra (2024)（0/1）</summary>
+
+対象論文：[Mandal–Sheikh, An Algebraic Approach to the Fundamental Theorem of Algebra (2024)](https://doi.org/10.1007/s12215-024-01093-5)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2091,11 +2223,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-126"></a>
 <details>
 <summary>T-126 剰余項付きFenchel–Young不等式（0/1）</summary>
 
-対象論文：[Fenchel–Young Inequality with a Remainder and Applications to Convex Duality and Optimal Transport (2023)](https://doi.org/10.1137/22M150839X)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-16"></a>
+<details>
+<summary>S-16 Fenchel–Young Inequality with a Remainder and Applications to Convex Duality and Optimal Transport (2023)（0/1）</summary>
+
+対象論文：[Fenchel–Young Inequality with a Remainder and Applications to Convex Duality and Optimal Transport (2023)](https://doi.org/10.1137/22M150839X)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2103,11 +2244,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-127"></a>
 <details>
 <summary>T-127 Lorentzian多項式（0/1）</summary>
 
-対象論文：[Brändén–Huh, Lorentzian Polynomials (2020)](https://doi.org/10.4007/annals.2020.192.3.4)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-17"></a>
+<details>
+<summary>S-17 Brändén–Huh, Lorentzian Polynomials (2020)（0/1）</summary>
+
+対象論文：[Brändén–Huh, Lorentzian Polynomials (2020)](https://doi.org/10.4007/annals.2020.192.3.4)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2115,11 +2265,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-128"></a>
 <details>
 <summary>T-128 Hardy・Rellich不等式の統一（0/1）</summary>
 
-対象論文：[L. D’Arca, A Unified Approach to Lᵖ Hardy and Rellich-Type Inequalities in Euclidean and Non-Euclidean Settings (2026)](https://doi.org/10.1186/s13660-026-03449-0)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-18"></a>
+<details>
+<summary>S-18 L. D’Arca, A Unified Approach to Lᵖ Hardy and Rellich-Type Inequalities in Euclidean and Non-Euclidean Settings (2026)（0/1）</summary>
+
+対象論文：[L. D’Arca, A Unified Approach to Lᵖ Hardy and Rellich-Type Inequalities in Euclidean and Non-Euclidean Settings (2026)](https://doi.org/10.1186/s13660-026-03449-0)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2127,11 +2286,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-129"></a>
 <details>
 <summary>T-129 Banach極限による反射性の特徴づけ（0/2）</summary>
 
-対象論文：[W. Chojnacki, Reflexivity and James’ Theorem via Vector-valued Banach Limits (2026)](https://doi.org/10.1007/s00025-026-02744-y)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-19"></a>
+<details>
+<summary>S-19 W. Chojnacki, Reflexivity and James’ Theorem via Vector-valued Banach Limits (2026)（0/2）</summary>
+
+対象論文：[W. Chojnacki, Reflexivity and James’ Theorem via Vector-valued Banach Limits (2026)](https://doi.org/10.1007/s00025-026-02744-y)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2140,11 +2308,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-130"></a>
 <details>
 <summary>T-130 質量転移原理と大交差性（0/2）</summary>
 
-対象論文：[Y. He, A Unified Approach to Mass Transference Principle and Large Intersection Property (2025)](https://doi.org/10.1016/j.aim.2025.110267)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-20"></a>
+<details>
+<summary>S-20 Y. He, A Unified Approach to Mass Transference Principle and Large Intersection Property (2025)（0/2）</summary>
+
+対象論文：[Y. He, A Unified Approach to Mass Transference Principle and Large Intersection Property (2025)](https://doi.org/10.1016/j.aim.2025.110267)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2153,11 +2330,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-131"></a>
 <details>
 <summary>T-131 Manin三つ組とLie双代数（0/1）</summary>
 
-対象論文：[Liu–Bai–Guo, A Unified Approach to Manin Triples of Lie Algebras and the Corresponding Bialgebra Structures (2026, preprint)](https://arxiv.org/abs/2611.11168)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-21"></a>
+<details>
+<summary>S-21 Liu–Bai–Guo, A Unified Approach to Manin Triples of Lie Algebras and the Corresponding Bialgebra Structures (2026, preprint)（0/1）</summary>
+
+対象論文：[Liu–Bai–Guo, A Unified Approach to Manin Triples of Lie Algebras and the Corresponding Bialgebra Structures (2026, preprint)](https://arxiv.org/abs/2611.11168)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2165,11 +2351,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-132"></a>
 <details>
 <summary>T-132 時間尺度による連続・離散解析の統一（0/1）</summary>
 
-対象論文：[S. Hilger, Analysis on Measure Chains: A Unified Approach to Continuous and Discrete Calculus (1990)](https://doi.org/10.1007/BF03323153)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-22"></a>
+<details>
+<summary>S-22 S. Hilger, Analysis on Measure Chains: A Unified Approach to Continuous and Discrete Calculus (1990)（0/1）</summary>
+
+対象論文：[S. Hilger, Analysis on Measure Chains: A Unified Approach to Continuous and Discrete Calculus (1990)](https://doi.org/10.1007/BF03323153)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2177,11 +2372,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-133"></a>
 <details>
 <summary>T-133 離散凸解析（0/1）</summary>
 
-対象論文：[K. Murota, Discrete Convex Analysis (1998)](https://doi.org/10.1007/BF02680565)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-23"></a>
+<details>
+<summary>S-23 K. Murota, Discrete Convex Analysis (1998)（0/1）</summary>
+
+対象論文：[K. Murota, Discrete Convex Analysis (1998)](https://doi.org/10.1007/BF02680565)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2189,11 +2393,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-134"></a>
 <details>
 <summary>T-134 作用素スケーリングとBrascamp–Lieb不等式（0/1）</summary>
 
-対象論文：[Garg–Gurvits–Oliveira–Wigderson, Algorithmic and Optimization Aspects of Brascamp–Lieb Inequalities, via Operator Scaling (2018)](https://doi.org/10.1007/s00039-018-0434-2)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-24"></a>
+<details>
+<summary>S-24 Garg–Gurvits–Oliveira–Wigderson, Algorithmic and Optimization Aspects of Brascamp–Lieb Inequalities, via Operator Scaling (2018)（0/1）</summary>
+
+対象論文：[Garg–Gurvits–Oliveira–Wigderson, Algorithmic and Optimization Aspects of Brascamp–Lieb Inequalities, via Operator Scaling (2018)](https://doi.org/10.1007/s00039-018-0434-2)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2201,11 +2414,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-135"></a>
 <details>
 <summary>T-135 Daniell積分のFubini型定理（0/1）</summary>
 
-対象論文：[Kersting–Rompf, Fubini’s Theorem for Daniell Integrals (2024)](https://doi.org/10.1007/s00013-024-01988-w)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-25"></a>
+<details>
+<summary>S-25 Kersting–Rompf, Fubini’s Theorem for Daniell Integrals (2024)（0/1）</summary>
+
+対象論文：[Kersting–Rompf, Fubini’s Theorem for Daniell Integrals (2024)](https://doi.org/10.1007/s00013-024-01988-w)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2213,11 +2435,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-136"></a>
 <details>
 <summary>T-136 Daniell積分の測度を用いない構成（0/1）</summary>
 
-対象論文：[The Daniell Integral: Integration without Measure](https://arxiv.org/abs/2211.14964)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-26"></a>
+<details>
+<summary>S-26 The Daniell Integral: Integration without Measure（0/1）</summary>
+
+対象論文：[The Daniell Integral: Integration without Measure](https://arxiv.org/abs/2211.14964)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2225,11 +2456,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-137"></a>
 <details>
 <summary>T-137 多項式による明示的解の記述（0/1）</summary>
 
-対象論文：[U. Schauz, Algebraically Solvable Problems: Describing Polynomials as Equivalent to Explicit Solutions (2008)](https://doi.org/10.37236/734)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-27"></a>
+<details>
+<summary>S-27 U. Schauz, Algebraically Solvable Problems: Describing Polynomials as Equivalent to Explicit Solutions (2008)（0/1）</summary>
+
+対象論文：[U. Schauz, Algebraically Solvable Problems: Describing Polynomials as Equivalent to Explicit Solutions (2008)](https://doi.org/10.37236/734)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2237,11 +2477,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-138"></a>
 <details>
 <summary>T-138 Wilf–Zeilbergerの恒等式証明証明書（0/1）</summary>
 
-対象論文：[Wilf–Zeilberger, Rational Function Certification of Multisum/Integral/“q” Identities (1992)](https://doi.org/10.1090/S0273-0979-1992-00297-5)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-28"></a>
+<details>
+<summary>S-28 Wilf–Zeilberger, Rational Function Certification of Multisum/Integral/“q” Identities (1992)（0/1）</summary>
+
+対象論文：[Wilf–Zeilberger, Rational Function Certification of Multisum/Integral/“q” Identities (1992)](https://doi.org/10.1090/S0273-0979-1992-00297-5)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2249,11 +2498,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-139"></a>
 <details>
 <summary>T-139 凸錐上のLorentzian多項式（0/1）</summary>
 
-対象論文：[Brändén–Leake, Lorentzian Polynomials on Cones (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/lorentzian-polynomials-on-cones/57F3938693B3F36832F5D32A43867E64)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-29"></a>
+<details>
+<summary>S-29 Brändén–Leake, Lorentzian Polynomials on Cones (2026)（0/1）</summary>
+
+対象論文：[Brändén–Leake, Lorentzian Polynomials on Cones (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/lorentzian-polynomials-on-cones/57F3938693B3F36832F5D32A43867E64)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2261,11 +2519,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-140"></a>
 <details>
 <summary>T-140 Bimatroidの対数凹性（0/1）</summary>
 
-対象論文：[Logarithmic Concavity of Bimatroids (2025)](https://doi.org/10.1007/s00026-025-00780-z)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-30"></a>
+<details>
+<summary>S-30 Logarithmic Concavity of Bimatroids (2025)（0/1）</summary>
+
+対象論文：[Logarithmic Concavity of Bimatroids (2025)](https://doi.org/10.1007/s00026-025-00780-z)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2273,11 +2540,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-141"></a>
 <details>
 <summary>T-141 重み付きHardy・Rellich不等式の鋭い剰余公式（0/1）</summary>
 
-対象論文：[Sharp Remainder Formulae for General Weighted Hardy and Rellich Type Inequalities (2026, preprint)](https://arxiv.org/abs/2603.02381)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-31"></a>
+<details>
+<summary>S-31 Sharp Remainder Formulae for General Weighted Hardy and Rellich Type Inequalities (2026, preprint)（0/1）</summary>
+
+対象論文：[Sharp Remainder Formulae for General Weighted Hardy and Rellich Type Inequalities (2026, preprint)](https://arxiv.org/abs/2603.02381)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2285,11 +2561,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-142"></a>
 <details>
 <summary>T-142 時間尺度上の周期性（0/1）</summary>
 
-対象論文：[A Unified Concept of Periodicity on Any Time Scale and Applications (2025)](https://doi.org/10.3934/math.2025956)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-32"></a>
+<details>
+<summary>S-32 A Unified Concept of Periodicity on Any Time Scale and Applications (2025)（0/1）</summary>
+
+対象論文：[A Unified Concept of Periodicity on Any Time Scale and Applications (2025)](https://doi.org/10.3934/math.2025956)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2297,11 +2582,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-143"></a>
 <details>
 <summary>T-143 時間尺度上の非線形遅延動的方程式（0/1）</summary>
 
-対象論文：[Oscillatory and Nonoscillatory Behavior of Nonlinear Delay Dynamic Equations on Time Scales (2026)](https://doi.org/10.3934/era.2026157)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-33"></a>
+<details>
+<summary>S-33 Oscillatory and Nonoscillatory Behavior of Nonlinear Delay Dynamic Equations on Time Scales (2026)（0/1）</summary>
+
+対象論文：[Oscillatory and Nonoscillatory Behavior of Nonlinear Delay Dynamic Equations on Time Scales (2026)](https://doi.org/10.3934/era.2026157)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2309,11 +2603,20 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-144"></a>
 <details>
 <summary>T-144 古典型ルート系上の離散凸解析（0/1）</summary>
 
-対象論文：[Y. Iwamasa, Towards Discrete Convex Analysis over Classical Root Systems (2026, preprint)](https://arxiv.org/abs/2608.16090)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-34"></a>
+<details>
+<summary>S-34 Y. Iwamasa, Towards Discrete Convex Analysis over Classical Root Systems (2026, preprint)（0/1）</summary>
+
+対象論文：[Y. Iwamasa, Towards Discrete Convex Analysis over Classical Root Systems (2026, preprint)](https://arxiv.org/abs/2608.16090)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
@@ -2321,15 +2624,27 @@ ZF・ZFCの形式的記述；順序数・基数・超限再帰の発展；モデ
 
 </details>
 
+
+</details>
+
 <a id="t-145"></a>
 <details>
 <summary>T-145 作用素Sinkhorn反復の加速（0/1）</summary>
 
-対象論文：[Accelerating Operator Sinkhorn Iteration with Overrelaxation (2026)](https://doi.org/10.1007/s10107-026-02361-1)；原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+原著の全内容を照合し、証明・応用・限界を体系的に再構成する。
+
+<a id="s-35"></a>
+<details>
+<summary>S-35 Accelerating Operator Sinkhorn Iteration with Overrelaxation (2026)（0/1）</summary>
+
+対象論文：[Accelerating Operator Sinkhorn Iteration with Overrelaxation (2026)](https://doi.org/10.1007/s10107-026-02361-1)
 
 | ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |
 |---|---:|---|---|---|---|
 | <a id="n-613"></a>11.145.01 | 28 | 作用素Sinkhorn反復の加速 | planned | [11.134.01](#n-599) | 過緩和による高速化・収束条件・原著の評価を収録する |
+
+</details>
+
 
 </details>
 
