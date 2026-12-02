@@ -320,7 +320,11 @@ function planMarkdown(ledger,published=[]){
    lines.push("",'<a id="'+p.id.toLowerCase()+'"></a>',"## "+p.id+" "+p.title+"（"+count(ns)+"）","");
    for(const t of ts){
     const items=ns.filter(n=>n.treatise===t.id).sort((a,b)=>a.number-b.number);
-    lines.push('<a id="'+t.id.toLowerCase()+'"></a>',"<details>","<summary>"+t.id+" "+t.title+"（"+count(items)+"）</summary>","",t.goals.join("；")+"。","","| ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |","|---|---:|---|---|---|---|");
+    const source=t.research_source;
+    const goals=source?.title&&source?.url?.startsWith("https://")
+     ? ["対象論文：["+source.title.replaceAll("[","\\[").replaceAll("]","\\]")+"]("+source.url.replaceAll("(","%28").replaceAll(")","%29")+")",...t.goals.filter(g=>!g.startsWith("対象論文："))]
+     : t.goals;
+    lines.push('<a id="'+t.id.toLowerCase()+'"></a>',"<details>","<summary>"+t.id+" "+t.title+"（"+count(items)+"）</summary>","",goals.join("；")+"。","","| ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |","|---|---:|---|---|---|---|");
     for(const n of items)lines.push('| <a id="n-'+n.number+'"></a>'+noteDisplayNumber(ledger,n.number)+" | "+depth.get("N-"+n.number)+" | "+noteTitle(n)+" | "+n.status+" | "+ids(n)+" | "+esc(n.goals.join("；"))+" |");
     lines.push("","</details>","");
    }
