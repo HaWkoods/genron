@@ -231,22 +231,6 @@ function validateHierarchy(ledger){
  for(const p of ledger.parts){if(!p||!/^P-\d{2,}$/.test(p.id??"")||!str(p.title)){fail("PART_SCHEMA",JSON.stringify(p));continue}if(parts.has(p.id))fail("PART_DUPLICATE",p.id);parts.set(p.id,p)}
  for(const t of ledger.treatises){if(!t||!/^T-\d{2,}$/.test(t.id??"")||!str(t.title)||!Array.isArray(t.goals)||!t.goals.length||!t.goals.every(str)){fail("TREATISE_SCHEMA",JSON.stringify(t));continue}if(treatises.has(t.id))fail("TREATISE_DUPLICATE",t.id);treatises.set(t.id,t);if(!parts.has(t.part))fail("TREATISE_UNKNOWN_PART",t.id+" -> "+t.part)}
  for(const n of ledger.notes)if(n&& !treatises.has(n.treatise))fail("NOTE_UNKNOWN_TREATISE","N-"+n.number+" -> "+n.treatise);
- if(ledger.sections!==undefined){
-  if(!Array.isArray(ledger.sections)){fail("SECTION_SCHEMA","sections must be an array");return {errors,warnings}}
-  const sections=new Map();
-  for(const s of ledger.sections){
-   if(!s||!/^S-\d{2,}$/.test(s.id??"")||!str(s.title)||!str(s.research_source?.title)||!str(s.research_source?.url)||!s.research_source.url.startsWith("https://")){fail("SECTION_SCHEMA",JSON.stringify(s));continue}
-   if(sections.has(s.id))fail("SECTION_DUPLICATE",s.id);
-   sections.set(s.id,s);
-   if(!treatises.has(s.treatise))fail("SECTION_UNKNOWN_TREATISE",s.id+" -> "+s.treatise);
-  }
-  for(const n of ledger.notes){
-   if(!n)continue;
-   if(n.section!=null){const s=sections.get(n.section);if(!s)fail("NOTE_UNKNOWN_SECTION","N-"+n.number+" -> "+n.section);else if(s.treatise!==n.treatise)fail("NOTE_SECTION_TREATISE","N-"+n.number+" -> "+n.section)}
-   else if(treatises.get(n.treatise)?.research_source||[...sections.values()].some(s=>s.treatise===n.treatise))fail("NOTE_SECTION_REQUIRED","N-"+n.number);
-  }
-  for(const s of sections.values())if(!ledger.notes.some(n=>n?.section===s.id&&n.status!=="retired"))fail("SECTION_EMPTY",s.id);
- } else if(ledger.notes.some(n=>n?.section!=null))fail("SECTION_SCHEMA","section assignments without sections");
  if(ledger.numbering_version===1){
   const seen=new Set();
   for(const n of ledger.notes){
@@ -326,7 +310,7 @@ function planMarkdown(ledger,published=[]){
   const count=ns=>ns.filter(n=>n.status==="verified").length+"/"+ns.length;
   const all=ledger.notes.filter(n=>n.status!=="retired"),byNumber=new Map(all.map(n=>[n.number,n]));
   const ready=all.filter(n=>n.status==="planned"&&n.depends_on.every(d=>["verified","draft"].includes(byNumber.get(d)?.status))).sort((a,b)=>depth.get("N-"+a.number)-depth.get("N-"+b.number)||a.number-b.number);
-  const lines=["# 数学原論：総目次","","部・篇・論文別S分類は分類階層、ノートと知識の依存関係は別個のDAGである。表示番号は部.篇.篇内ノート番号。恒久ID（N-ID・K-ID）は内部で維持する。番号の大小は論理順を意味しない。予定は暫定であり、実際の依存は原稿と知識台帳で検証する。","", "**全"+ledger.parts.length+"部・"+ledger.treatises.length+"篇・"+(ledger.sections?.length??0)+"論文別S分類・"+all.length+"ノート（検証済み "+count(all)+"，執筆済み "+all.filter(n=>n.status!=="planned").length+"，未執筆 "+all.filter(n=>n.status==="planned").length+"）**","","[電子閲覧室](https://hawkoods.github.io/genron/) · [演習問題](https://hawkoods.github.io/genron/?note=problems) · [テキスト版定義・命題一覧](statements.md)","","## 現在着手可能なノート","","草稿の前提利用を許容する現行制作方針に従う．","","| ノート番号 | ノート | 層 | 直接前提 |","|---|---|---:|---|"];
+  const lines=["# 数学原論：総目次","","部・篇は分類階層、ノートと知識の依存関係は別個のDAGである。表示番号は部.篇.篇内ノート番号。恒久ID（N-ID・K-ID）は内部で維持する。番号の大小は論理順を意味しない。予定は暫定であり、実際の依存は原稿と知識台帳で検証する。","", "**全"+ledger.parts.length+"部・"+ledger.treatises.length+"篇・"+all.length+"ノート（検証済み "+count(all)+"，執筆済み "+all.filter(n=>n.status!=="planned").length+"，未執筆 "+all.filter(n=>n.status==="planned").length+"）**","","[電子閲覧室](https://hawkoods.github.io/genron/) · [演習問題](https://hawkoods.github.io/genron/?note=problems) · [テキスト版定義・命題一覧](statements.md)","","## 現在着手可能なノート","","草稿の前提利用を許容する現行制作方針に従う．","","| ノート番号 | ノート | 層 | 直接前提 |","|---|---|---:|---|"];
   for(const n of ready)lines.push("| ["+noteDisplayNumber(ledger,n.number)+"](#n-"+n.number+") | "+esc(n.title)+" | "+depth.get("N-"+n.number)+" | "+ids(n)+" |");
   if(!ready.length)lines.push("| — | なし | — | — |");
   lines.push("","## 部別の構成","","| 部 | 篇数 | 検証済み / 計画総数 |","|---|---:|---:|");
@@ -336,25 +320,12 @@ function planMarkdown(ledger,published=[]){
    lines.push("",'<a id="'+p.id.toLowerCase()+'"></a>',"## "+p.id+" "+p.title+"（"+count(ns)+"）","");
    for(const t of ts){
     const items=ns.filter(n=>n.treatise===t.id).sort((a,b)=>a.number-b.number);
-    const sections=(ledger.sections??[]).filter(s=>s.treatise===t.id);
     const source=t.research_source;
-    const sourceLink=s=>"対象論文：["+s.title.replaceAll("[","\\[").replaceAll("]","\\]")+"]("+s.url.replaceAll("(","%28").replaceAll(")","%29")+")";
-    const goals=sections.length?t.goals.filter(g=>!g.startsWith("対象論文：")):source?.title&&source?.url?.startsWith("https://")
-     ? [sourceLink(source),...t.goals.filter(g=>!g.startsWith("対象論文："))] : t.goals;
-    lines.push('<a id="'+t.id.toLowerCase()+'"></a>',"<details>","<summary>"+t.id+" "+t.title+"（"+count(items)+"）</summary>","",goals.join("；")+"。","");
-    const table=members=>{
-     lines.push("| ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |","|---|---:|---|---|---|---|");
-     for(const n of members)lines.push('| <a id="n-'+n.number+'"></a>'+noteDisplayNumber(ledger,n.number)+" | "+depth.get("N-"+n.number)+" | "+noteTitle(n)+" | "+n.status+" | "+ids(n)+" | "+esc(n.goals.join("；"))+" |");
-    };
-    if(sections.length){
-     for(const s of sections){
-      const members=items.filter(n=>n.section===s.id).sort((a,b)=>a.display_index-b.display_index||a.number-b.number);
-      if(!members.length)continue;
-      lines.push('<a id="'+s.id.toLowerCase()+'"></a>',"<details>","<summary>"+s.id+" "+s.title+"（"+count(members)+"）</summary>","",sourceLink(s.research_source),"");
-      table(members);lines.push("","</details>","");
-     }
-     const unassigned=items.filter(n=>!n.section);if(unassigned.length)table(unassigned);
-    }else table(items);
+    const goals=source?.title&&source?.url?.startsWith("https://")
+     ? ["対象論文：["+source.title.replaceAll("[","\\[").replaceAll("]","\\]")+"]("+source.url.replaceAll("(","%28").replaceAll(")","%29")+")",...t.goals.filter(g=>!g.startsWith("対象論文："))]
+     : t.goals;
+    lines.push('<a id="'+t.id.toLowerCase()+'"></a>',"<details>","<summary>"+t.id+" "+t.title+"（"+count(items)+"）</summary>","",goals.join("；")+"。","","| ノート番号 | 層 | ノート | 状態 | 直接前提 | 到達目標 |","|---|---:|---|---|---|---|");
+    for(const n of items)lines.push('| <a id="n-'+n.number+'"></a>'+noteDisplayNumber(ledger,n.number)+" | "+depth.get("N-"+n.number)+" | "+noteTitle(n)+" | "+n.status+" | "+ids(n)+" | "+esc(n.goals.join("；"))+" |");
     lines.push("","</details>","");
    }
   }

@@ -32,13 +32,7 @@ try{
  const exerciseItems=[...planData.problems,...planData.entries.filter(e=>appNos.has(e.position[0])).map(e=>({id:e.id,treatise:appNotes.find(n=>n.number===e.position[0]).treatise}))];
  assert.equal(await page.locator(".part-group").count(),planData.parts.length);
  assert.equal(await page.locator(".treatise-group").count(),planData.treatises.filter(t=>!appT(t)).length);
- assert.equal(await page.locator(".part-group[open],.treatise-group[open],.paper-group[open]").count(),0,"Classifications initially closed");
- assert.equal(await page.locator(".paper-group").count(),(planData.sections??[]).filter(s=>ordinaryPlan.some(n=>n.section===s.id)).length);
- for(const s of planData.sections??[]){
-  const expected=ordinaryPlan.filter(n=>n.section===s.id).sort((a,b)=>a.display_number.localeCompare(b.display_number,undefined,{numeric:true})).map(n=>n.number);
-  const actual=await page.locator('.paper-group[data-section="'+s.id+'"] .note-result').evaluateAll(els=>els.map(el=>Number(el.dataset.note)));
-  assert.deepEqual(actual,expected,"Paper reading order "+s.id);
- }
+ assert.equal(await page.locator(".part-group[open],.treatise-group[open]").count(),0,"Classifications initially closed");
  await page.locator(".part-summary").first().click();
  assert.equal(await page.locator(".part-group[open]").count(),1);
  assert.equal(await page.locator(".treatise-group[open]").count(),0);
@@ -237,7 +231,7 @@ try{
  assert.equal(await page.locator(".catalogue-entry").count(),ordinaryEntries.filter(e=>["example","worked_example"].includes(e.heading_kind)).length);
  assert.equal(await page.locator("#catalogue-K-000315").count(),0);
  assert.match(await page.locator("#catalogue-K-000164 .web-statement-title").textContent(),/^例 /);
- assert.equal(await page.locator(".catalogue-group[open],.catalogue-treatise[open],.catalogue-paper[open],.catalogue-note[open]").count(),0);
+ assert.equal(await page.locator(".catalogue-group[open],.catalogue-treatise[open],.catalogue-note[open]").count(),0);
  await page.locator(".catalogue-search").fill("K-000151");
  const worked=page.locator("#catalogue-K-000151");
  assert.match(await worked.locator(".web-statement-title").innerText(),/^例題 /);
