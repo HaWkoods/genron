@@ -1,0 +1,85 @@
+% T-130 帰結ノート．未公開草稿．
+\section{有理数近似集合への適用}
+本論の抽象原理を $X=[0,1]$，$g(r)=r$，$f(r)=r^s$ に特殊化する．球の中心を有理数にとれば，近似条件を無限回満たす点の集合が球列の上極限として表される．全測度を持つ大きい球列を構成するために必要な初等的近似命題と，次元の上界に必要な被覆評価だけを補う．下界の導出は本論の一般原理の未証明部分を仮定する条件付き結果である．
+
+% genron:begin K-003192
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-000706
+% genron:use K-000110
+\begin{prop}[有理数による二次近似]
+$x\in[0,1]$ ならば，無限個の正整数 $q$ に対し整数 $0\le p\le q$ が存在して $|x-p/q|<q^{-2}$ となる．
+\end{prop}
+\begin{proof}
+有理数ならその表示の分母の倍数を取る．無理数なら任意の正整数 $N$ について $0,x,\ldots,Nx$ の小数部分を $[0,1)$ の長さ $1/N$ の $N$ 個の半開区間に振り分ける．二つは同じ区間に属するから $1\le q\le N$ と整数 $p$ で $|qx-p|<1/N$．従って $|x-p/q|<1/(qN)\le1/q^2$．$x\in[0,1]$ なのでこの整数 $p$ は $0\le p\le q$ を満たす．もし分母が有限個しかなければ，それらの $q$ について $\min_{p\in\mathbb Z}|qx-p|$ は正であり，$N\to\infty$ に矛盾する．
+\end{proof}
+% genron:end K-003192
+
+% genron:begin K-003193
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003190
+% genron:use K-003191
+% genron:use K-000809
+\begin{prop}[有理数近似集合のHausdorff次元の上界]
+$v>2$ とし，
+\[
+W_v=\{x\in[0,1]: |x-p/q|<q^{-v}\text{ が無限個の正整数 }q\text{ についてある }p\in\mathbb Z\text{ で成立する}\}
+\]
+と置く．このとき $W_v$ は $G_\delta$ 集合であり，$\dim_H W_v\le 2/v$．特にLebesgue測度は零である．
+\end{prop}
+\begin{proof}
+分母 $q$ に対し $0\le p\le q$ の球 $E_{p,q}=B(p/q,q^{-v})$ を考える（$q\ge2$ とすれば範囲外の $p$ は条件を満たさない）．$W_v$ は $q$ の増加順で列挙したこれらの球の上極限である．$s>2/v$ なら
+\[
+\sum_{q\ge2}\sum_{p=0}^q(\operatorname{diam}E_{p,q})^s
+\le 2^s\sum_{q\ge2}(q+1)q^{-vs}<+\infty
+\]
+である．収束は指数 $1-vs<-1$ に対する級数の積分比較から従う．\GenronRef{K-003191} により $\mathcal H^s(W_v)=0$．特に $s=1$ でも零であり \GenronRef{K-003190} でLebesgue測度零を得る．
+\end{proof}
+% genron:end K-003193
+
+% genron:begin K-003196
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003190
+% genron:use K-003192
+% genron:use K-003193
+% genron:use K-003194
+% genron:use K-003195
+% genron:use K-003256
+% genron:use K-003259
+\begin{prop}[質量転移原理を仮定した有理数近似集合の次元の決定]
+$X=[0,1]$ とする．$0<s\le1$ に対し，半径が零に収束する相対開球列 $(B_n)$ と開集合 $E_n\subset B_n$ が $\mathcal H^1(\limsup B_n)=\mathcal H^1(X)$ 及び $\mathcal H_\infty^s(E_n)\ge c\mathcal H^1(B_n)$ （全ての $n$ に共通の $c>0$）を満たすとき $\limsup E_n\in\mathcal G^s(X)$ となることを追加仮定とする．この仮定の下で $v>2$ なら $W_v\in\mathcal G^{2/v}(X)$，$\dim_H W_v=2/v$，$\mathcal H^{2/v}(W_v)=+\infty$ である．
+\end{prop}
+\begin{proof}
+$s=2/v$ と置く．$q\ge2$，$0\le p\le q$ に対して $B_{p,q}=B(p/q,q^{-2})$，$E_{p,q}=B(p/q,q^{-v})$ を $X$ の相対開球とし，分母の増加順に列挙する．\GenronRef{K-003192} により $\limsup B_{p,q}=X$．\GenronRef{K-003190} から
+\[
+\mathcal H_\infty^s(E_{p,q})=|E_{p,q}|^s
+\ge q^{-vs}=q^{-2}\ge\tfrac12\mathcal H^1(B_{p,q}).
+\]
+従って追加仮定を適用すると $W_v=\limsup E_{p,q}\in\mathcal G^s(X)$ となる．\GenronRef{K-003195} と \GenronRef{K-003193} から $\dim_H W_v=s$．
+
+$X$ は $g(r)=r$ に関してAhlfors正則である．実際，\GenronRef{K-003190} によって $0<r\le1$ に対し $r\le\mathcal H^1(B(x,r))\le 2r$ である．$f(r)=r^s$ とすれば $f\prec g$ であり，\GenronRef{K-003194} の類は \GenronRef{K-003256} の一般定義の特殊化に等しい．従って \GenronRef{K-003259} により $\mathcal H^s(W_v)=\mathcal H^s(X)=+\infty$ となる．
+
+追加仮定は本論で未証明の質量転移原理の一次元の場合である．全Hausdorff測度性については本論の証明済みの命題から導出したので，別個の外部仮定を要しない．
+\end{proof}
+% genron:end K-003196
+
+以上の論証において数論固有の事項は，拡大した球列が全測度を持つこと及び縮小球列の大きさの計算である．全Hausdorff測度性は本論の大交差類に関する一般命題から得られる．従って個別の近似集合に対するCantor集合の構成を繰り返す必要はない（ただし無限比の場合の一般質量転移の証明は本論において未了）．
+
+参考文献．Y. He, Advances in Mathematics 471 (2025), 110267．本ノートは質量転移の一次元への適用であり，原著の全応用を収録したものではない．
