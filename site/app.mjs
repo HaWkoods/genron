@@ -12,6 +12,13 @@ const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
 let data, entries, notes, figureIndex, disposeReader=null, closeTimer=0, active=null, pinned=false;
 const noteNumber=n=>n?.display_number??("N-"+(n?.number??""));
 const noteByNumber=n=>notes.get(n)??data.plan?.find(x=>x.number===n);
+const sectionFor=n=>data.sections?.find(s=>s.id===n?.section);
+const paperGroups=(t,items)=>{
+ const sections=(data.sections??[]).filter(s=>s.treatise===t?.id);
+ const ordered=ns=>[...ns].sort((a,b)=>noteNumber(a).localeCompare(noteNumber(b),undefined,{numeric:true})||a.number-b.number);
+ if(!sections.length)return [{section:null,notes:items}];
+ return [...sections.map(section=>({section,notes:ordered(items.filter(n=>n.section===section.id))})),{section:null,notes:ordered(items.filter(n=>!n.section))}].filter(g=>g.notes.length);
+};
 const isApplicationTreatise=t=>t?.note_type==="application"||(/^T-\d+$/.test(t?.id??"")&&Number(t.id.slice(2))>=53&&Number(t.id.slice(2))<=62);
 const isApplicationNote=n=>isApplicationTreatise(data.treatises?.find(t=>t.id===n?.treatise));
 const entryNumber=e=>e.display_number??[noteNumber(noteByNumber(e.position[0])),...e.position.slice(1)].join(".");
@@ -293,8 +300,8 @@ function showKnowledgePath(){
 function showHome(){
  const fullPlan=data.plan??data.notes.map(n=>({...n,status:"verified"})),plan=fullPlan.filter(n=>!isApplicationNote(n)),byNumber=new Map(fullPlan.map(n=>[n.number,n]));
  const parts=data.parts??[],treatises=(data.treatises??[]).filter(t=>!isApplicationTreatise(t)),byTreatise=new Map(treatises.map(t=>[t.id,t])),byPart=new Map(parts.map(p=>[p.id,p]));
- const h=node("h1","","数学原論");const intro=node("p","muted",parts.length+"部・"+treatises.length+"篇・"+"数学の諸構造");
- const search=node("input","search");search.type="search";search.placeholder="部・篇・ノート名・定義・命題・IDを検索";search.setAttribute("aria-label","検索");search.value=new URL(location.href).searchParams.get("q")??"";
+ const h=node("h1","","数学原論");const intro=node("p","muted",parts.length+"部・"+treatises.length+"篇・"+(data.sections?.length??0)+"論文別S分類・数学の諸構造");
+ const search=node("input","search");search.type="search";search.placeholder="部・篇・論文・ノート名・定義・命題・IDを検索";search.setAttribute("aria-label","検索");search.value=new URL(location.href).searchParams.get("q")??"";
  const filters=node("div","filters"),count=node("span","meta result-count"),list=node("div","results");
  const allowed=["all","note","verified","planned","entry","examples"];let mode=new URL(location.href).searchParams.get("filter")??"all";if(!allowed.includes(mode))mode="all";
  const buttons=[["all","すべて"],["note","ノート"],["verified","公開済み"],["planned","制作予定"],["entry","定義・命題・公理"],["examples","例・例題"]].map(([v,t])=>{const b=button(t,()=>{mode=v;update()});filters.append(b);return [v,b]});filters.append(count);
@@ -304,14 +311,14 @@ function showHome(){
  const partOf=n=>byPart.get(byTreatise.get(n.treatise)?.part);
  const qurl=q=>url("q",q);
  function noteCard(n,context=true){
-  const t=byTreatise.get(n.treatise),p=partOf(n),d=node("article","result note-result");
+  const t=byTreatise.get(n.treatise),p=partOf(n),s=sectionFor(n),d=node("article","result note-result");
   d.dataset.note=String(n.number);d.dataset.status=n.status;
-  const meta=node("div","result-head"),label=node("span","meta",noteNumber(n)+(context&&t?"　"+t.id+" "+t.title:""));
+  const meta=node("div","result-head"),label=node("span","meta",noteNumber(n)+(context&&t?"　"+t.id+" "+t.title:"")+(context&&s?"　"+s.id:""));
   meta.append(label,node("span","status"+(notes.has(n.number)?" published":ready(n)?" ready":""),status(n)));
   d.append(meta);
   if(notes.has(n.number)){d.append(anchor(n.title,webUrl("note",n.number)))}else d.append(node("strong","planned-title",n.title));
   d.append(node("span","summary",n.goals.join("；")));
-  appendResearchSource(d,t);
+  appendResearchSource(d,s??t);
   const pre=node("div","preconditions");if(Number.isInteger(n.depth))pre.append("依存層 "+n.depth+"　");
   pre.append("直接前提：");if(!n.depends_on.length)pre.append("なし");else n.depends_on.forEach((id,i)=>{if(i)pre.append("・");const target=byNumber.get(id);pre.append(anchor(noteNumber(target),notes.has(id)?url("note",id):qurl("N-"+id),"dep-link"));if(target)pre.lastChild.title=target.title});
   d.append(pre);return d
@@ -321,18 +328,19 @@ function showHome(){
   const match=s=>terms.every(t=>normalize(s).includes(t));
   const exactNote=q.match(/^n-(\d+)$/);
   const exactDisplay=plan.find(n=>normalize(noteNumber(n))===q);
-  const exactPart=q.match(/^p-\d{2,}$/),exactTreatise=q.match(/^t-\d{2,}$/);
+  const exactPart=q.match(/^p-\d{2,}$/),exactTreatise=q.match(/^t-\d{2,}$/),exactSection=q.match(/^s-\d{2,}$/);
   buttons.forEach(([v,b])=>b.setAttribute("aria-pressed",String(v===mode)));
   const u=new URL(root);if(search.value)u.searchParams.set("q",search.value);if(mode!=="all")u.searchParams.set("filter",mode);history.replaceState(history.state,"",u);
   list.replaceChildren();let total=0;
   const found=mode==="entry"||mode==="examples"?[]:plan.filter(n=>{
    if(mode==="verified"&&!notes.has(n.number)||mode==="planned"&&notes.has(n.number))return false;
-   const t=byTreatise.get(n.treatise),p=partOf(n);
+   const t=byTreatise.get(n.treatise),p=partOf(n),s=sectionFor(n);
+   if(exactSection)return normalize(s?.id??"")===q;
    if(exactDisplay)return n.number===exactDisplay.number;
    if(exactNote)return n.number===(data.aliases?.[exactNote[1]]?.number??Number(exactNote[1]));
    if(exactTreatise)return normalize(t?.id??"")===q;
    if(exactPart)return normalize(p?.id??"")===q;
-   return match(["N-"+n.number,noteNumber(n),n.title,n.area,...n.goals,t?.id,t?.title,p?.id,p?.title].join(" "))
+   return match(["N-"+n.number,noteNumber(n),n.title,n.area,...n.goals,t?.id,t?.title,s?.id,s?.title,s?.research_source?.identifier,p?.id,p?.title].join(" "))
   });
   if(!q&&mode!=="entry"&&mode!=="examples"&&parts.length){
    for(const p of parts){
@@ -342,18 +350,23 @@ function showHome(){
      const items=ns.filter(n=>n.treatise===t.id);if(!items.length)continue;
      const td=node("details","treatise-group"),tsum=node("summary","treatise-summary");tsum.append(node("span","group-id",t.id),node("strong","",t.title));td.append(tsum);
      td.open=false;td.append(node("p","treatise-goals",t.goals.join("；")));
-     for(const n of items)td.append(noteCard(n,false));pd.append(td)
+     for(const g of paperGroups(t,items)){
+       if(!g.section){for(const n of g.notes)td.append(noteCard(n,false));continue}
+       const sd=node("details","paper-group");sd.dataset.section=g.section.id;sd.append(node("summary","paper-summary",g.section.id+"　"+g.section.title+"（"+g.notes.length+"本）"));sd.open=false;
+       appendResearchSource(sd,g.section);for(const n of g.notes)sd.append(noteCard(n,false));td.append(sd);
+      }pd.append(td)
     }list.append(pd)
    }
    total+=found.length
-  }else{for(const n of found){list.append(noteCard(n));total++}}
+  }else{if(exactSection)found.sort((a,b)=>noteNumber(a).localeCompare(noteNumber(b),undefined,{numeric:true}));for(const n of found){list.append(noteCard(n));total++}}
   if((mode==="all"&&terms.length)||mode==="entry"||mode==="examples")for(const e of entries.values()){
    if(isApplicationNote(byNumber.get(e.position[0])))continue;
    if(mode==="entry"&&isExample(e)||mode==="examples"&&!isExample(e))continue;
-   const n=byNumber.get(e.position[0]),t=byTreatise.get(n?.treatise),p=n&&partOf(n);
-   if(!match([e.id,entryNumber(e),noteNumber(n),e.title,e.statement,...e.assumptions,n?.title,"N-"+e.position[0],t?.title,t?.id,p?.title,p?.id].join(" ")))continue;
+   const n=byNumber.get(e.position[0]),t=byTreatise.get(n?.treatise),p=n&&partOf(n),s=sectionFor(n);
+   if(!match([e.id,entryNumber(e),noteNumber(n),e.title,e.statement,...e.assumptions,n?.title,"N-"+e.position[0],t?.title,t?.id,s?.title,s?.id,p?.title,p?.id].join(" ")))continue;
    if(exactDisplay&&e.position[0]!==exactDisplay.number)continue;
    if(exactNote&&(data.aliases?.[exactNote[1]]?!data.aliases[exactNote[1]].ids.includes(e.id):e.position[0]!==Number(exactNote[1])))continue;
+   if(exactSection&&normalize(s?.id??"")!==q)continue;
    if(exactTreatise&&normalize(t?.id??"")!==q)continue;
    if(exactPart&&normalize(p?.id??"")!==q)continue;
    const d=node("article","result knowledge-result"),a=anchor(headingLabel(e)+"（"+e.title+"）",isExample(e)?webUrl("id",e.id):url("id",e.id));bindPreview(a,e);d.append(node("span","meta",entryNumber(e)),a,node("span","summary",headingKind(e)==="worked_example"?"例題：本文で問題と解答を閲覧":e.statement));if(!isExample(e))d.append(anchor("関連ノートをたどる",knowledgeRouteUrl(e.id),"knowledge-path-link"));list.append(d);total++
@@ -552,28 +565,31 @@ function showWeb(info,restore){
  const part=data.parts.find(p=>p.id===treatise?.part);
  const group=part?data.treatises.filter(t=>t.part===part.id&&isApplicationTreatise(t)===isApplicationNote(selected)):[];
  const plan=data.plan??data.notes;
- const members=(group.length?group.flatMap(t=>plan.filter(n=>n.treatise===t.id)):[selected]).filter(n=>notes.has(n.number));
+ const members=(group.length?group.flatMap(t=>paperGroups(t,plan.filter(n=>n.treatise===t.id)).flatMap(g=>g.notes)):[selected]).filter(n=>notes.has(n.number));
  const pageGroups=[...new Set(members.map(n=>n.treatise))];
  const current=pageGroups.indexOf(selected.treatise);
  const navigation=()=>{const nav=node("nav","web-page-nav");nav.setAttribute("aria-label","ノート間の移動");if(current>0)nav.append(anchor("← 前の篇",webUrl("note",members.find(n=>n.treatise===pageGroups[current-1]).number)));nav.append(node("span","meta",(current+1)+" / "+pageGroups.length));if(current+1<pageGroups.length)nav.append(anchor("次の篇 →",webUrl("note",members.find(n=>n.treatise===pageGroups[current+1]).number)));return nav};
  const layout=node("div","reader web-reader"),side=node("aside","sidebar web-toc"),article=node("article","web-article");
  side.append(node("h2","","部内目次"),anchor("← 検索・総目次",root.href));
- article.append(node("p","web-running","数学原論　｜　"+(part?.id??"")),node("h1","web-part-title",part?.title??selected.title),node("p","muted","篇（分類 T）ごとに分割表示"),navigation());
+ article.append(node("p","web-running","数学原論　｜　"+(part?.id??"")),node("h1","web-part-title",part?.title??selected.title),node("p","muted","篇（分類 T）ごとに分割表示・論文（分類 S）ごとに連続閲覧"),navigation());
  const order=compareEntryPosition;
- let previous=null;
+ let previous=null,previousSection=null,bodySection=null,container=article;
  for(const n of members){
-  const t=data.treatises.find(t=>t.id===n.treatise);
-  if(t?.id!==previous){previous=t?.id;side.append(node("h3","web-toc-group",t?t.id+"　"+t.title:""))}
+  const t=data.treatises.find(t=>t.id===n.treatise),s=sectionFor(n);
+  if(t?.id!==previous){previous=t?.id;previousSection=null;side.append(node("h3","web-toc-group",t?t.id+"　"+t.title:""))}
+  if(s&&s.id!==previousSection){side.append(node("h4","web-toc-paper",s.id+"　"+s.title));previousSection=s.id}
   const noteLink=anchor(noteNumber(n)+"　"+n.title,webUrl("note",n.number),"web-toc-note");side.append(noteLink);
   if(n.treatise!==selected.treatise)continue;
   if(n.number===selected.number)noteLink.setAttribute("aria-current","page");
   if(!article.querySelector(".web-treatise"))article.append(node("h2","web-treatise",t?t.id+"　"+t.title:""));
+  if(s&&bodySection!==s.id){container=node("section","web-paper-section");container.id=s.id;container.append(node("h3","web-paper-title",s.id+"　"+s.title));appendResearchSource(container,s);article.append(container);bodySection=s.id}
+  else if(!s){container=article;bodySection=null}
   const chapter=node("section","web-chapter");chapter.id="N-"+n.number;
 
-  chapter.append(node("h3","web-note-title",noteNumber(n)+"　"+n.title));
-  appendResearchSource(chapter,t);
+  chapter.append(node(s?"h4":"h3","web-note-title",noteNumber(n)+"　"+n.title));
+  appendResearchSource(chapter,s??t);
   if(notes.get(n.number)?.review_status==="draft")chapter.append(node("p","web-draft-status","草稿公開・査読未了"));
-  if(!notes.has(n.number)){chapter.append(node("p","muted","制作予定 — "+(n.goals??[]).join("；")));article.append(chapter);continue}
+  if(!notes.has(n.number)){chapter.append(node("p","muted","制作予定 — "+(n.goals??[]).join("；")));container.append(chapter);continue}
 
   const items=data.entries.filter(e=>e.position[0]===n.number).sort(order);
   let lastSection="";
@@ -589,7 +605,7 @@ function showWeb(info,restore){
    appendKnowledgeDependencies(section,e);
    chapter.append(section);
   }
-  article.append(chapter);
+  container.append(chapter);
  }
  article.append(navigation());
  layout.append(side,article);main.replaceChildren(layout);
@@ -640,7 +656,10 @@ function showCatalogue(info,restore){
    const subgroups=[];
    for(const t of data.treatises.filter(t=>t.part===p.id&&!isApplicationTreatise(t))){
     const treatise=node("details","catalogue-treatise");treatise.append(node("summary","web-section-title",t.id+"　"+t.title));const items=[];
-    for(const n of data.notes.filter(n=>n.treatise===t.id).sort((a,b)=>noteNumber(a).localeCompare(noteNumber(b),undefined,{numeric:true}))){
+    for(const g of paperGroups(t,data.notes.filter(n=>n.treatise===t.id).sort((a,b)=>noteNumber(a).localeCompare(noteNumber(b),undefined,{numeric:true})))){
+     const holder=g.section?node("details","catalogue-paper"):treatise,groupItems=g.section?[]:items;
+     if(g.section){holder.append(node("summary","web-section-title",g.section.id+"　"+g.section.title));appendResearchSource(holder,g.section)}
+    for(const n of g.notes){
      const chapter=node("details","catalogue-note");chapter.id="catalogue-N-"+n.number;chapter.append(node("summary","web-note-title",noteNumber(n)+"　"+n.title));
      const rows=all.filter(e=>e.position[0]===n.number).sort((a,b)=>{for(let i=0;i<4;i++){const d=a.position[i]-b.position[i];if(d)return d}return 0});
      const noteItems=[];
@@ -652,9 +671,11 @@ function showCatalogue(info,restore){
       if(examplesOnly)renderEntryContent(block,e);
       else{const statement=node("p","catalogue-statement");catalogueText(statement,e.preview?.statement,e.statement,{...e.webProof,noteNumber:e.position[0]});block.append(statement)}
       chapter.append(block);
-      noteItems.push({el:block,text:[p.title,t.title,n.title,noteNumber(n),entryNumber(e),e.id,headingLabel(e),e.title,e.statement,e.problem_tex??"",...e.assumptions].join(" ")});
+      noteItems.push({el:block,text:[p.title,t.title,g.section?.id,g.section?.title,n.title,noteNumber(n),entryNumber(e),e.id,headingLabel(e),e.title,e.statement,e.problem_tex??"",...e.assumptions].join(" ")});
      }
-     if(noteItems.length){treatise.append(chapter);items.push({el:chapter,items:noteItems})}
+     if(noteItems.length){holder.append(chapter);groupItems.push({el:chapter,items:noteItems})}
+    }
+    if(g.section&&groupItems.length){treatise.append(holder);items.push({el:holder,items:groupItems})}
     }
     if(items.length){section.append(treatise);subgroups.push({el:treatise,items})}
    }
@@ -667,7 +688,7 @@ function showCatalogue(info,restore){
   const visit=g=>{const n=g.items?g.items.reduce((sum,x)=>sum+visit(x),0):Number(terms.every(q=>normalize(g.text).includes(q)));g.el.hidden=!n;if(g.el.tagName==="DETAILS"&&terms.length)g.el.open=Boolean(n);return n};
   const n=groups.reduce((sum,g)=>sum+visit(g),0);count.textContent=n+"項目";fitMath(article);
  }
- search.addEventListener("input",()=>{if(!search.value.trim())for(const d of body.querySelectorAll("details.catalogue-group,details.catalogue-treatise,details.catalogue-note"))d.open=false;filter()});layout.append(side,article);main.replaceChildren(layout);filter();
+ search.addEventListener("input",()=>{if(!search.value.trim())for(const d of body.querySelectorAll("details.catalogue-group,details.catalogue-treatise,details.catalogue-paper,details.catalogue-note"))d.open=false;filter()});layout.append(side,article);main.replaceChildren(layout);filter();
   body.addEventListener("toggle",e=>{if(e.target.open)fitMath(e.target)},true);
  requestAnimationFrame(()=>{fitMath(article);if(restore!==null)window.scrollTo(0,restore)});
 }

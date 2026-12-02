@@ -110361,7 +110361,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-01"
     },
     {
       "number": 576,
@@ -110388,7 +110389,8 @@
       "display_index": 3,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-01"
     },
     {
       "number": 577,
@@ -110412,7 +110414,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-02"
     },
     {
       "number": 578,
@@ -110439,7 +110442,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-03"
     },
     {
       "number": 579,
@@ -110471,7 +110475,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-04"
     },
     {
       "number": 580,
@@ -110501,7 +110506,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-05"
     },
     {
       "number": 581,
@@ -110527,7 +110533,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-06"
     },
     {
       "number": 582,
@@ -110553,7 +110560,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-07"
     },
     {
       "number": 583,
@@ -110590,7 +110598,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-08"
     },
     {
       "number": 584,
@@ -110619,7 +110628,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-09"
     },
     {
       "number": 585,
@@ -110648,7 +110658,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-10"
     },
     {
       "number": 586,
@@ -110671,7 +110682,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-11"
     },
     {
       "number": 587,
@@ -110699,7 +110711,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-12"
     },
     {
       "number": 588,
@@ -110723,7 +110736,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-13"
     },
     {
       "number": 589,
@@ -110752,7 +110766,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-14"
     },
     {
       "number": 590,
@@ -110784,7 +110799,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-15"
     },
     {
       "number": 591,
@@ -110809,7 +110825,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-16"
     },
     {
       "number": 592,
@@ -110836,7 +110853,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-17"
     },
     {
       "number": 593,
@@ -110862,7 +110880,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-18"
     },
     {
       "number": 594,
@@ -110890,7 +110909,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-19"
     },
     {
       "number": 595,
@@ -110919,7 +110939,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-20"
     },
     {
       "number": 596,
@@ -110946,7 +110967,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-21"
     },
     {
       "number": 597,
@@ -110972,7 +110994,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-22"
     },
     {
       "number": 598,
@@ -110997,7 +111020,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-23"
     },
     {
       "number": 599,
@@ -111025,7 +111049,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-24"
     },
     {
       "number": 600,
@@ -111051,7 +111076,8 @@
       "display_index": 2,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-14"
     },
     {
       "number": 601,
@@ -111077,7 +111103,8 @@
       "display_index": 3,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-14"
     },
     {
       "number": 602,
@@ -111104,7 +111131,8 @@
       "display_index": 2,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-19"
     },
     {
       "number": 603,
@@ -111127,7 +111155,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-25"
     },
     {
       "number": 604,
@@ -111144,7 +111173,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-26"
     },
     {
       "number": 605,
@@ -111161,7 +111191,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-27"
     },
     {
       "number": 606,
@@ -111178,7 +111209,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-28"
     },
     {
       "number": 607,
@@ -111195,7 +111227,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-29"
     },
     {
       "number": 608,
@@ -111212,7 +111245,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-30"
     },
     {
       "number": 609,
@@ -111229,7 +111263,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-31"
     },
     {
       "number": 610,
@@ -111246,7 +111281,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-32"
     },
     {
       "number": 611,
@@ -111263,7 +111299,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-33"
     },
     {
       "number": 612,
@@ -111281,7 +111318,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-34"
     },
     {
       "number": 613,
@@ -111298,7 +111336,8 @@
       "display_index": 1,
       "web_only": true,
       "web_preview": false,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-35"
     },
     {
       "number": 614,
@@ -111321,7 +111360,8 @@
       "display_index": 2,
       "web_only": true,
       "web_preview": true,
-      "note_type": "unification"
+      "note_type": "unification",
+      "section": "S-20"
     },
     {
       "number": 615,
@@ -111349,7 +111389,8 @@
         99,
         101,
         129
-      ]
+      ],
+      "section": "S-01"
     },
     {
       "number": 616,
@@ -111372,7 +111413,8 @@
         129,
         135,
         576
-      ]
+      ],
+      "section": "S-01"
     },
     {
       "number": 617,
@@ -111396,7 +111438,8 @@
         56,
         58,
         6
-      ]
+      ],
+      "section": "S-05"
     },
     {
       "number": 618,
@@ -111418,7 +111461,8 @@
         146,
         60,
         58
-      ]
+      ],
+      "section": "S-05"
     }
   ],
   "parts": [
@@ -113346,6 +113390,393 @@
       "to": "K-001656",
       "kind": "special_case_with_strengthening",
       "description": "一般の既約表現間の準同型に関する補題と複素有限次元での自己準同型環の追加結論"
+    }
+  ],
+  "sections": [
+    {
+      "id": "S-01",
+      "treatise": "T-111",
+      "title": "Shuyang Cheng, Second Linearization of Galois Theory (2025)",
+      "research_source": {
+        "title": "Shuyang Cheng, Second Linearization of Galois Theory (2025)",
+        "identifier": "10.1080/00029890.2025.2495531",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1080/00029890.2025.2495531"
+      }
+    },
+    {
+      "id": "S-02",
+      "treatise": "T-112",
+      "title": "Sheldon Axler, Down with Determinants! (1995)",
+      "research_source": {
+        "title": "Sheldon Axler, Down with Determinants! (1995)",
+        "identifier": "https://www.axler.net/DwD.html",
+        "verification": "registered_bibliography",
+        "url": "https://www.axler.net/DwD.html"
+      }
+    },
+    {
+      "id": "S-03",
+      "treatise": "T-113",
+      "title": "Tom Leinster, Rethinking Set Theory (2014)",
+      "research_source": {
+        "title": "Tom Leinster, Rethinking Set Theory (2014)",
+        "identifier": "arXiv:1212.6543",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/1212.6543"
+      }
+    },
+    {
+      "id": "S-04",
+      "treatise": "T-114",
+      "title": "E. J. McShane, A Unified Theory of Integration (1973)",
+      "research_source": {
+        "title": "E. J. McShane, A Unified Theory of Integration (1973)",
+        "identifier": "10.1080/00029890.1973.11993291",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1080/00029890.1973.11993291"
+      }
+    },
+    {
+      "id": "S-05",
+      "treatise": "T-115",
+      "title": "Jerzy Dydak and Nathan Feldman, Major Theorems on Compactness: a Unified Exposition (1992)",
+      "research_source": {
+        "title": "Jerzy Dydak and Nathan Feldman, Major Theorems on Compactness: a Unified Exposition (1992)",
+        "identifier": "10.1080/00029890.1992.11995838",
+        "verification": "public_full_text_read_main_theorem_and_four_corollaries",
+        "url": "https://doi.org/10.1080/00029890.1992.11995838"
+      }
+    },
+    {
+      "id": "S-06",
+      "treatise": "T-116",
+      "title": "Tobias Fritz, A Synthetic Approach to Markov Kernels, Conditional Independence and Theorems on Sufficient Statistics (2020)",
+      "research_source": {
+        "title": "Tobias Fritz, A Synthetic Approach to Markov Kernels, Conditional Independence and Theorems on Sufficient Statistics (2020)",
+        "identifier": "arXiv:1908.07021",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/1908.07021"
+      }
+    },
+    {
+      "id": "S-07",
+      "treatise": "T-117",
+      "title": "Baez–Erbele, Categories in Control (2015)",
+      "research_source": {
+        "title": "Baez–Erbele, Categories in Control (2015)",
+        "identifier": "arXiv:1405.6881",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/1405.6881"
+      }
+    },
+    {
+      "id": "S-08",
+      "treatise": "T-118",
+      "title": "P. J. Daniell, A General Form of Integral (1918)",
+      "research_source": {
+        "title": "P. J. Daniell, A General Form of Integral (1918)",
+        "identifier": "https://www.jstor.org/stable/1967495",
+        "verification": "registered_bibliography",
+        "url": "https://www.jstor.org/stable/1967495"
+      }
+    },
+    {
+      "id": "S-09",
+      "treatise": "T-119",
+      "title": "Brézis–Browder, A General Principle on Ordered Sets in Nonlinear Functional Analysis (1976)",
+      "research_source": {
+        "title": "Brézis–Browder, A General Principle on Ordered Sets in Nonlinear Functional Analysis (1976)",
+        "identifier": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/A-general-principle-on-ordered-sets/991031665999204646",
+        "verification": "registered_bibliography",
+        "url": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/A-general-principle-on-ordered-sets/991031665999204646"
+      }
+    },
+    {
+      "id": "S-10",
+      "treatise": "T-120",
+      "title": "Edelman–Jeong, Fifty Three Matrix Factorizations: A Systematic Approach (2023)",
+      "research_source": {
+        "title": "Edelman–Jeong, Fifty Three Matrix Factorizations: A Systematic Approach (2023)",
+        "identifier": "10.1137/21M1416035",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1137/21M1416035"
+      }
+    },
+    {
+      "id": "S-11",
+      "treatise": "T-121",
+      "title": "D. Zeilberger, A Holonomic Systems Approach to Special Functions Identities (1990)",
+      "research_source": {
+        "title": "D. Zeilberger, A Holonomic Systems Approach to Special Functions Identities (1990)",
+        "identifier": "10.1016/0377-0427(90)90042-X",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1016/0377-0427(90)90042-X"
+      }
+    },
+    {
+      "id": "S-12",
+      "treatise": "T-122",
+      "title": "Arnold–Falk–Winther, Finite Element Exterior Calculus, Homological Techniques, and Applications (2006)",
+      "research_source": {
+        "title": "Arnold–Falk–Winther, Finite Element Exterior Calculus, Homological Techniques, and Applications (2006)",
+        "identifier": "10.1017/S0962492906210018",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1017/S0962492906210018"
+      }
+    },
+    {
+      "id": "S-13",
+      "treatise": "T-123",
+      "title": "R. T. Rockafellar, Monotone Operators Associated with Saddle-Functions and Minimax Problems (1970)",
+      "research_source": {
+        "title": "R. T. Rockafellar, Monotone Operators Associated with Saddle-Functions and Minimax Problems (1970)",
+        "identifier": "https://ndlsearch.ndl.go.jp/books/R100000136-I1363670320467859968",
+        "verification": "registered_bibliography",
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1363670320467859968"
+      }
+    },
+    {
+      "id": "S-14",
+      "treatise": "T-124",
+      "title": "N. Alon, Combinatorial Nullstellensatz (1999)",
+      "research_source": {
+        "title": "N. Alon, Combinatorial Nullstellensatz (1999)",
+        "identifier": "10.1017/S0963548398003411",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1017/S0963548398003411"
+      }
+    },
+    {
+      "id": "S-15",
+      "treatise": "T-125",
+      "title": "Mandal–Sheikh, An Algebraic Approach to the Fundamental Theorem of Algebra (2024)",
+      "research_source": {
+        "title": "Mandal–Sheikh, An Algebraic Approach to the Fundamental Theorem of Algebra (2024)",
+        "identifier": "10.1007/s12215-024-01093-5",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s12215-024-01093-5"
+      }
+    },
+    {
+      "id": "S-16",
+      "treatise": "T-126",
+      "title": "Fenchel–Young Inequality with a Remainder and Applications to Convex Duality and Optimal Transport (2023)",
+      "research_source": {
+        "title": "Fenchel–Young Inequality with a Remainder and Applications to Convex Duality and Optimal Transport (2023)",
+        "identifier": "10.1137/22M150839X",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1137/22M150839X"
+      }
+    },
+    {
+      "id": "S-17",
+      "treatise": "T-127",
+      "title": "Brändén–Huh, Lorentzian Polynomials (2020)",
+      "research_source": {
+        "title": "Brändén–Huh, Lorentzian Polynomials (2020)",
+        "identifier": "10.4007/annals.2020.192.3.4",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.4007/annals.2020.192.3.4"
+      }
+    },
+    {
+      "id": "S-18",
+      "treatise": "T-128",
+      "title": "L. D’Arca, A Unified Approach to Lᵖ Hardy and Rellich-Type Inequalities in Euclidean and Non-Euclidean Settings (2026)",
+      "research_source": {
+        "title": "L. D’Arca, A Unified Approach to Lᵖ Hardy and Rellich-Type Inequalities in Euclidean and Non-Euclidean Settings (2026)",
+        "identifier": "10.1186/s13660-026-03449-0",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1186/s13660-026-03449-0"
+      }
+    },
+    {
+      "id": "S-19",
+      "treatise": "T-129",
+      "title": "W. Chojnacki, Reflexivity and James’ Theorem via Vector-valued Banach Limits (2026)",
+      "research_source": {
+        "title": "W. Chojnacki, Reflexivity and James’ Theorem via Vector-valued Banach Limits (2026)",
+        "identifier": "10.1007/s00025-026-02744-y",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00025-026-02744-y"
+      }
+    },
+    {
+      "id": "S-20",
+      "treatise": "T-130",
+      "title": "Y. He, A Unified Approach to Mass Transference Principle and Large Intersection Property (2025)",
+      "research_source": {
+        "title": "Y. He, A Unified Approach to Mass Transference Principle and Large Intersection Property (2025)",
+        "identifier": "10.1016/j.aim.2025.110267",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1016/j.aim.2025.110267"
+      }
+    },
+    {
+      "id": "S-21",
+      "treatise": "T-131",
+      "title": "Liu–Bai–Guo, A Unified Approach to Manin Triples of Lie Algebras and the Corresponding Bialgebra Structures (2026, preprint)",
+      "research_source": {
+        "title": "Liu–Bai–Guo, A Unified Approach to Manin Triples of Lie Algebras and the Corresponding Bialgebra Structures (2026, preprint)",
+        "identifier": "arXiv:2611.11168",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2611.11168"
+      }
+    },
+    {
+      "id": "S-22",
+      "treatise": "T-132",
+      "title": "S. Hilger, Analysis on Measure Chains: A Unified Approach to Continuous and Discrete Calculus (1990)",
+      "research_source": {
+        "title": "S. Hilger, Analysis on Measure Chains: A Unified Approach to Continuous and Discrete Calculus (1990)",
+        "identifier": "10.1007/BF03323153",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/BF03323153"
+      }
+    },
+    {
+      "id": "S-23",
+      "treatise": "T-133",
+      "title": "K. Murota, Discrete Convex Analysis (1998)",
+      "research_source": {
+        "title": "K. Murota, Discrete Convex Analysis (1998)",
+        "identifier": "10.1007/BF02680565",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/BF02680565"
+      }
+    },
+    {
+      "id": "S-24",
+      "treatise": "T-134",
+      "title": "Garg–Gurvits–Oliveira–Wigderson, Algorithmic and Optimization Aspects of Brascamp–Lieb Inequalities, via Operator Scaling (2018)",
+      "research_source": {
+        "title": "Garg–Gurvits–Oliveira–Wigderson, Algorithmic and Optimization Aspects of Brascamp–Lieb Inequalities, via Operator Scaling (2018)",
+        "identifier": "10.1007/s00039-018-0434-2",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00039-018-0434-2"
+      }
+    },
+    {
+      "id": "S-25",
+      "treatise": "T-135",
+      "title": "Kersting–Rompf, Fubini’s Theorem for Daniell Integrals (2024)",
+      "research_source": {
+        "title": "Kersting–Rompf, Fubini’s Theorem for Daniell Integrals (2024)",
+        "identifier": "10.1007/s00013-024-01988-w",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00013-024-01988-w"
+      }
+    },
+    {
+      "id": "S-26",
+      "treatise": "T-136",
+      "title": "The Daniell Integral: Integration without Measure",
+      "research_source": {
+        "title": "The Daniell Integral: Integration without Measure",
+        "identifier": "arXiv:2211.14964",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2211.14964"
+      }
+    },
+    {
+      "id": "S-27",
+      "treatise": "T-137",
+      "title": "U. Schauz, Algebraically Solvable Problems: Describing Polynomials as Equivalent to Explicit Solutions (2008)",
+      "research_source": {
+        "title": "U. Schauz, Algebraically Solvable Problems: Describing Polynomials as Equivalent to Explicit Solutions (2008)",
+        "identifier": "Electronic Journal of Combinatorics 15 (2008)",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.37236/734"
+      }
+    },
+    {
+      "id": "S-28",
+      "treatise": "T-138",
+      "title": "Wilf–Zeilberger, Rational Function Certification of Multisum/Integral/“q” Identities (1992)",
+      "research_source": {
+        "title": "Wilf–Zeilberger, Rational Function Certification of Multisum/Integral/“q” Identities (1992)",
+        "identifier": "10.1090/S0273-0979-1992-00297-5",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1090/S0273-0979-1992-00297-5"
+      }
+    },
+    {
+      "id": "S-29",
+      "treatise": "T-139",
+      "title": "Brändén–Leake, Lorentzian Polynomials on Cones (2026)",
+      "research_source": {
+        "title": "Brändén–Leake, Lorentzian Polynomials on Cones (2026)",
+        "identifier": "https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/lorentzian-polynomials-on-cones/57F3938693B3F36832F5D32A43867E64",
+        "verification": "registered_bibliography",
+        "url": "https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/lorentzian-polynomials-on-cones/57F3938693B3F36832F5D32A43867E64"
+      }
+    },
+    {
+      "id": "S-30",
+      "treatise": "T-140",
+      "title": "Logarithmic Concavity of Bimatroids (2025)",
+      "research_source": {
+        "title": "Logarithmic Concavity of Bimatroids (2025)",
+        "identifier": "10.1007/s00026-025-00780-z",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s00026-025-00780-z"
+      }
+    },
+    {
+      "id": "S-31",
+      "treatise": "T-141",
+      "title": "Sharp Remainder Formulae for General Weighted Hardy and Rellich Type Inequalities (2026, preprint)",
+      "research_source": {
+        "title": "Sharp Remainder Formulae for General Weighted Hardy and Rellich Type Inequalities (2026, preprint)",
+        "identifier": "arXiv:2603.02381",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2603.02381"
+      }
+    },
+    {
+      "id": "S-32",
+      "treatise": "T-142",
+      "title": "A Unified Concept of Periodicity on Any Time Scale and Applications (2025)",
+      "research_source": {
+        "title": "A Unified Concept of Periodicity on Any Time Scale and Applications (2025)",
+        "identifier": "10.3934/math.2025956",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.3934/math.2025956"
+      }
+    },
+    {
+      "id": "S-33",
+      "treatise": "T-143",
+      "title": "Oscillatory and Nonoscillatory Behavior of Nonlinear Delay Dynamic Equations on Time Scales (2026)",
+      "research_source": {
+        "title": "Oscillatory and Nonoscillatory Behavior of Nonlinear Delay Dynamic Equations on Time Scales (2026)",
+        "identifier": "10.3934/era.2026157",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.3934/era.2026157"
+      }
+    },
+    {
+      "id": "S-34",
+      "treatise": "T-144",
+      "title": "Y. Iwamasa, Towards Discrete Convex Analysis over Classical Root Systems (2026, preprint)",
+      "research_source": {
+        "title": "Y. Iwamasa, Towards Discrete Convex Analysis over Classical Root Systems (2026, preprint)",
+        "identifier": "arXiv:2608.16090",
+        "verification": "registered_bibliography",
+        "url": "https://arxiv.org/abs/2608.16090"
+      }
+    },
+    {
+      "id": "S-35",
+      "treatise": "T-145",
+      "title": "Accelerating Operator Sinkhorn Iteration with Overrelaxation (2026)",
+      "research_source": {
+        "title": "Accelerating Operator Sinkhorn Iteration with Overrelaxation (2026)",
+        "identifier": "10.1007/s10107-026-02361-1",
+        "verification": "registered_bibliography",
+        "url": "https://doi.org/10.1007/s10107-026-02361-1"
+      }
     }
   ]
 }
