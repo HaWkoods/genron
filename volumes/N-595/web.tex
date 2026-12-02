@@ -214,3 +214,190 @@ $s=2/v$ とし，$B_{p,q}=B(p/q,q^{-2})$，$E_{p,q}=B(p/q,q^{-v})$ とする．\
 % genron:end K-003196
 
 参考文献．Y. He, A unified approach to mass transference principle and large intersection property, Advances in Mathematics (2025), DOI: 10.1016/j.aim.2025.110267, arXiv:2402.00513v3（2025年4月13日）．第2節のDefinitions 2.1--2.3及びTheorems 2.4--2.5を参照した．本稿で証明したのは測度論的準備と上界，外部定理を仮定した下界の導出である．論文の第3--5節に基づく容度の可算交叉保存及び質量転移そのものの証明，Ahlfors正則空間への拡張は未了であり，本稿を完成稿として扱わない．
+
+\section{一般の次元函数とAhlfors正則空間}
+
+以下では原著の定義1.1，2.1--2.3及び定理2.4--2.5に向けた準備を一般の距離空間で行う．有限比の場合と無限比の場合を区別する．
+
+% genron:begin K-003254
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003187
+% genron:use K-000725
+\begin{defn}[一般の次元函数とHausdorff測度]
+連続な非減少函数 $f:[0,+\infty)\to[0,+\infty)$ で $f(0)=0$，$f(r)>0$ ($r>0$) を満たすものを次元函数という．$f(2r)\le Df(r)$ を満たす定数 $D$ が存在するとき倍加的という．$\mathcal H_\eta^f(A)$ を直径 $\eta$ 以下の可算開球被覆の費用 $\sum_j f(\operatorname{diam}B_j)$ の下限とし，$\mathcal H^f=\lim_{\eta\downarrow0}\mathcal H_\eta^f$，$\mathcal H_\infty^f$ をそれぞれHausdorff測度及び容度とする．$f\preceq g$ は $f/g$ が単調で $\lim_{r\downarrow0}f(r)/g(r)\in(0,+\infty]$ となることを表す．極限が無限大の場合 $f\prec g$ と記す．
+\end{defn}
+% genron:end K-003254
+
+% genron:begin K-003255
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003254
+% genron:use K-003188
+% genron:use K-003189
+% genron:use K-000776
+% genron:use K-000779
+\begin{prop}[一般Hausdorff測度のBorel可測性]
+任意の次元函数 $f$ に対して $\mathcal H_\eta^f$ 及び $\mathcal H^f$ は外測度である．$\mathcal H^f$ はBorel集合上の測度である．また $\mathcal H_\infty^f(A)=0$ と $\mathcal H^f(A)=0$ は同値である．
+\end{prop}
+\begin{proof}
+被覆費用の下限による外測度の構成を各 $\eta$ に適用する．$\mathcal H_\eta^f(\bigcup_i A_i)\le\sum_i\mathcal H^f(A_i)$ を極限に移せば劣加法性を得る．正距離だけ離れた二集合については，十分小さい直径の球は両集合と交わらないため加法性が成り立つ．\GenronRef{K-003189} の距離帯による論証は費用函数の形を用いず，この加法性と劣加法性のみを用いているのでそのまま適用できる．従って閉集合は可測であり，Borel可測性を得る．最後に容度が零なら費用総和を $\min(\varepsilon,f(\eta))$ 未満とする被覆を選べる．各球の直径は $\eta$ 未満であるから $\mathcal H_\eta^f(A)=0$．逆は単調性による．
+\end{proof}
+% genron:end K-003255
+
+% genron:begin K-003256
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003254
+% genron:use K-003255
+% genron:use K-003194
+% genron:use K-000372
+% genron:use K-000993
+\begin{defn}[Ahlfors正則性と大交差類]
+直径 $R>0$ のコンパクト距離空間 $X$ と倍加的な次元函数 $g$ を考える．$\mu=\mathcal H^g|_{\mathcal B(X)}$ が $0<\mu(X)<+\infty$ を満たし，ある $C\ge1$ に対して $C^{-1}g(r)\le\mu(B(x,r))\le Cg(r)$ ($x\in X,\ 0<r\le R$) となるとき，$X$ を $g$-Ahlfors正則と呼ぶ．次元函数 $f$ に対し $\mathcal G^f(X)$ を，ある $c>0$ に対して全ての開球 $B$ で $\mathcal H_\infty^f(A\cap B)\ge c\mathcal H_\infty^f(B)$ となる $G_\delta$ 集合 $A$ 全体とする．さらに $\mathcal G_1^s(X)$ は同じ条件を全ての $0<t<s$ に対する $r^t$ について，$\mathcal G_2^f(X)$ は全ての $h\prec f$ について要求する類とする．後二者の定数は原著の定義に従い比較する次元函数にも共通とする．
+\end{defn}
+% genron:end K-003256
+
+% genron:begin K-003257
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003256
+% genron:use K-000749
+% genron:use K-000725
+\begin{prop}[測度分布原理とHausdorff容度の比較]
+$X$ を $g$-Ahlfors正則とし，$f\preceq g$ とする．有限Borel測度 $\nu$ がBorel集合 $A$ に集中し，全ての開球で $\nu(B)\le M f(\operatorname{diam}B)$ なら $\mathcal H_\infty^f(A)\ge\nu(A)/M$．また $0<d=\operatorname{diam}A\le R$ なら $\mathcal H_\infty^f(A)\ge c_0[f(d)/g(d)]\mu(A)$ となる定数 $c_0>0$ が存在する．定数は $A$ に依存しない．特に $0<r\le R$ に対して $\mathcal H_\infty^f(B(x,r))\asymp f(r)$ が一様に成り立つ．
+\end{prop}
+\begin{proof}
+第一の主張は任意の可算球被覆に対する $\nu(A)\le\sum_j\nu(B_j)\le M\sum_j f(\operatorname{diam}B_j)$ から従う．
+
+以下，定数は $X,f,g$ のみに依存してよい．$f/g$ が非増加なら $0<t\le d$ で $f(t)/g(t)\ge f(d)/g(d)$．非減少の場合は原点での正の有限極限と $R$ における有限値により，この不等式が一定の正の係数を掛けて成立する．いずれの場合も $f/g$ は正の一様下界を持ち，倍加性 $f(2t)\le C_1 f(t)$ が $2t\le R$ の範囲で従う（非増加の場合は $g$ の倍加性，非減少の場合は比の有界性を用いる）．直径 $t>0$ の球又はBorel集合 $U$ はその一点を中心とする半径 $2t$ の球に含まれるから $\mu(U)\le C_2g(t)$．$2t>R$ のときは $\mu(X)<\infty$ と $g(R/2)>0$ を使う．直径零の集合の測度は零である．
+
+$\nu=\mu|_A$ と置く．直径 $t\le d$ の球について上記の評価より $\nu(B)\le C_3g(d)f(t)/f(d)$．$t>d$ の球については $\nu(B)\le\mu(A)\le C_2g(d)\le C_2g(d)f(t)/f(d)$．測度分布原理から第二の主張が従う．
+
+球の容度の上界は球自身による被覆と $f$ の倍加性から得る（$r>R/2$ では $f(R)/f(R/2)$ で評価する）．下界については球 $B=B(x,r)$ を任意の球列で覆う．直径 $r$ 以上の被覆球が存在すれば費用は $f(r)$ 以上である．そうでなければ各直径 $t<r$ に対して $f(t)\ge c_1 f(r)g(t)/g(r)$ であり，$\sum_j g(t_j)\ge C_2^{-1}\mu(B)\ge C_2^{-1}C^{-1}g(r)$ となる．よって下界も得られる．
+\end{proof}
+% genron:end K-003257
+
+% genron:begin K-003258
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003256
+% genron:use K-000752
+% genron:use K-000751
+% genron:use K-000749
+% genron:use K-000372
+% genron:use K-000744
+% genron:use K-000993
+\begin{prop}[有限Borel測度の正則性と局所測度下界]
+コンパクト距離空間上の有限Borel測度は内外正則である．さらに $g$-Ahlfors正則空間上でBorel集合 $A$ がある $c>0$ について全ての開球で $\mu(A\cap B)\ge c\mu(B)$ を満たせば $\mu(X\setminus A)=0$ である．
+\end{prop}
+\begin{proof}
+有限Borel測度を $\lambda$ とする．閉集合 $F$ はコンパクトであり，開近傍 $\{x:d(x,F)<1/n\}$ は $F$ に減少するので外正則でもある．空集合は自明である．任意の $\varepsilon>0$ に対して $K\subset E\subset U$ なる閉集合 $K$ と開集合 $U$ が存在し $\lambda(U\setminus K)<\varepsilon$ となるBorel集合の類を考える．補集合で閉じる．可算和については各集合の誤差を $\varepsilon 2^{-i-2}$ 未満に取り，開集合の可算和で外側を近似し，閉集合は有限和を用いる．有限部分和の測度は可算和の測度に増加するため，有限和を十分大きくすれば全誤差を $\varepsilon$ 未満にできる．従ってこの類は閉集合を含む加法族であり，全Borel集合を含む．
+
+後半について $\mu(X\setminus A)>0$ と仮定し，内正則性から正測度のコンパクト集合 $F\subset X\setminus A$ を取る．外正則性から $F$ を含み $\mu(U\setminus F)$ が任意に小さい開集合 $U$ を取れる．十分小さい $r>0$ を固定し，$F$ 内で距離が互いに $r$ 以上の極大な有限点集合 $\{x_i\}$ を取る．全有界性により選択は有限回で終わる．$B(x_i,r)$ は $F$ を覆い，$B(x_i,r/2)$ は互いに交わらず $U$ に含まれる．Ahlfors正則性と倍加性によって $\mu(F)\le C_4\sum_i\mu(B(x_i,r/2))$ である．従って $\mu(A\cap U)\ge(c/C_4)\mu(F)$．一方 $A\cap U\subset U\setminus F$ であるから外側近似の誤差を十分小さく取れば矛盾する．
+\end{proof}
+% genron:end K-003258
+
+% genron:begin K-003259
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003255
+% genron:use K-003256
+% genron:use K-003257
+% genron:use K-003258
+% genron:use K-000749
+% genron:use K-000744
+\begin{prop}[大交差類に属する集合の全Hausdorff測度]
+$X$ を $g$-Ahlfors正則とし $f\preceq g$ とする．$A\in\mathcal G^f(X)$ なら $\mathcal H^f(A)=\mathcal H^f(X)$ である．さらに $0<\lim_{r\downarrow0}f(r)/g(r)<\infty$ の場合，$\mathcal G^f(X)$ は全 $\mu$ 測度を持つ $G_\delta$ 集合全体と一致し，可算交叉で閉じる．
+\end{prop}
+\begin{proof}
+$L=\lim_{r\downarrow0}f(r)/g(r)$ と置く．$L$ が有限なら任意の $\varepsilon\in(0,L)$ に対し十分小さい直径で $(L-\varepsilon)g\le f\le(L+\varepsilon)g$ であるから，制限付き被覆を比較して $\mathcal H^f=L\mathcal H^g$ を得る．また $f/g$ は $(0,R]$ で上下から正定数で抑えられ，\GenronRef{K-003257} により $\mathcal H_\infty^f(E)\asymp\mu(E)$ が全Borel集合について一様に成立する（直径零の場合も零）．従って $A\in\mathcal G^f(X)$ なら局所測度下界が成立し，\GenronRef{K-003258} によって全測度を持つ．逆に全測度なら各球との交叉は球と同じ $\mu$ 測度を持つため，上記の比較から局所容度条件を得る．可算交叉で閉じることも明らかである．
+
+$L=+\infty$ の場合を考える．十分小さい $r>0$ について $X$ 内に距離が互いに $2r$ 以上の極大な有限点集合 $\{x_1,\ldots,x_N\}$ を取る．半径 $2r$ の球が $X$ を覆うから $N\ge c_2/g(r)$．半径 $r$ の球 $B_i$ は互いに交わらない．Borel可測性及び \GenronRef{K-003257} から
+\[
+\mathcal H^f(A)\ge\sum_i\mathcal H^f(A\cap B_i)
+\ge\sum_i\mathcal H_\infty^f(A\cap B_i)
+\ge c_3Nf(r)\ge c_4 f(r)/g(r).
+\]
+$r\downarrow0$ とすれば $\mathcal H^f(A)=+\infty=\mathcal H^f(X)$ となる．この場合の可算交叉保存は別途証明する必要がある．
+\end{proof}
+% genron:end K-003259
+
+% genron:begin K-003260
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003256
+% genron:use K-000751
+% genron:use K-000749
+\begin{prop}[全測度を持つ球列からの有限分離選択]
+$X$ を $g$-Ahlfors正則とし，開球列 $B_n=B(x_n,r_n)$ が $r_n\to0$ と $\mu(\limsup_n B_n)=\mu(X)$ を満たすとする．任意の開球 $B=B(x,R_0)$，$0<R_0\le\operatorname{diam}X$，任意の $N$ と $\eta>0$ に対し，$n\ge N$，$r_n<\eta$，$B_n\subset B$ となる有限個の互いに交わらない球を選んで，それらの測度の総和を $c_5\mu(B)$ 以上にできる．$c_5>0$ は $B,N,\eta$ に依存しない．
+\end{prop}
+\begin{proof}
+$B(x,R_0/2)$ のほとんど全ての点は無限個の $B_n$ に属する．十分大きい添字では $r_n<\min(\eta,R_0/4)$ であるから，その点を含む $B_n$ は $B$ に含まれる．従って条件を満たす球の可算和は半径半分の球を測度零集合を除いて覆う．下からの連続性により有限部分族の和の測度を $\mu(B(x,R_0/2))/2$ 以上にできる．
+
+有限部分族を半径の非増加順に並べ，既に選んだ球と交わらないものだけ順に選ぶ．除外した球は半径がそれ以上の選択球と交わるので，その選択球の三倍球に含まれる．従って初めの有限和の測度は選択球の三倍球の測度の総和以下である．Ahlfors正則性と倍加性により $\mu(3B_n)\le C_6\mu(B_n)$（三倍半径が空間の直径を超える場合も $\mu(X)<\infty$ により一様に評価できる）である．同じ比較で $\mu(B(x,R_0/2))\ge c_6\mu(B)$．結論を得る．
+\end{proof}
+% genron:end K-003260
+
+% genron:begin K-003261
+% genron:use K-000001
+% genron:use K-000002
+% genron:use K-000003
+% genron:use K-000004
+% genron:use K-000005
+% genron:use K-000007
+% genron:use K-000017
+% genron:use K-003259
+% genron:use K-003260
+% genron:use K-000752
+% genron:use K-000749
+% genron:use K-003258
+% genron:use K-003191
+\begin{prop}[有限比の場合の球から開集合への質量転移]
+$X$ を $g$-Ahlfors正則とし $f\preceq g$，$0<\lim_{r\downarrow0}f(r)/g(r)<\infty$ とする．半径が零に収束する球列 $B_n$ が $\mu(\limsup B_n)=\mu(X)$ を満たし，開集合 $E_n\subset B_n$ についてある $c>0$ に対し $\mathcal H_\infty^f(E_n)\ge c\mu(B_n)$ が全ての $n$ で成り立つなら $\limsup E_n\in\mathcal G^f(X)$ である．
+\end{prop}
+\begin{proof}
+\GenronRef{K-003259} の証明における有限比の場合の比較 $\mathcal H_\infty^f(E_n)\asymp\mu(E_n)$ から $\mu(E_n)\ge c_7\mu(B_n)$ を得る．任意の開球 $B$ と $N$ について \GenronRef{K-003260} を用い，$B$ 内に互いに交わらない有限個の $B_n$ ($n\ge N$) を取れば，
+\[
+\mu\left(B\cap\bigcup_{n\ge N}E_n\right)\ge c_7\sum_{\text{選択した }n}\mu(B_n)\ge c_8\mu(B).
+\]
+定数は $B,N$ に依存しない．測度の上からの連続性により $N\to\infty$ とすれば $\mu(B\cap\limsup E_n)\ge c_8\mu(B)$．直径より大きい半径の球についても，空間を有限個の小球で覆えば全測度性の結論に十分である．\GenronRef{K-003258} の局所測度下界の証明は十分小さい球だけで成立するので，$\mu(\limsup E_n)=\mu(X)$ となる．上極限は $G_\delta$ であるから \GenronRef{K-003259} により所望の所属を得る．
+\end{proof}
+% genron:end K-003261
+
+原著との対応．定義1.1及び2.1--2.3，命題3.7，補題3.6，定理2.4の全Hausdorff測度の部分，定理2.5の有限比の場合を収録した．補題3.5及び4.7に対応する用途の結果は球の有限分離選択によって直接論証した．原著の一般化立方体（定理3.1），ネット容度の完全性（補題3.2--3.4），無限比の場合の可算交叉保存・Frostman型補題・質量転移の証明は未収録である．第5--10節の帰結も後続課題とする．

@@ -99193,6 +99193,251 @@
       "status": "draft",
       "source": "volumes/N-584/web.tex",
       "review": "Brézis–Browder (1976), Corollary 3, pp. 360–361 の抽出本文を照合し独自証明を記述．頁画像取得不可，独立査読・CLI検査未了．"
+    },
+    {
+      "id": "K-003254",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "一般の次元函数とHausdorff測度",
+      "statement": "連続な非減少函数 $f:[0,+\\infty)\\to[0,+\\infty)$ で $f(0)=0$，$f(r)>0$ ($r>0$) を満たすものを次元函数という．$f(2r)\\le Df(r)$ を満たす定数 $D$ が存在するとき倍加的という．$\\mathcal H_\\eta^f(A)$ を直径 $\\eta$ 以下の可算開球被覆の費用 $\\sum_j f(\\operatorname{diam}B_j)$ の下限とし，$\\mathcal H^f=\\lim_{\\eta\\downarrow0}\\mathcal H_\\eta^f$，$\\mathcal H_\\infty^f$ をそれぞれHausdorff測度及び容度とする．$f\\preceq g$ は $f/g$ が単調で $\\lim_{r\\downarrow0}f(r)/g(r)\\in(0,+\\infty]$ となることを表す．極限が無限大の場合 $f\\prec g$ と記す．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        1
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003187",
+        "K-000725"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003255",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "一般Hausdorff測度のBorel可測性",
+      "statement": "任意の次元函数 $f$ に対して $\\mathcal H_\\eta^f$ 及び $\\mathcal H^f$ は外測度である．$\\mathcal H^f$ はBorel集合上の測度である．また $\\mathcal H_\\infty^f(A)=0$ と $\\mathcal H^f(A)=0$ は同値である．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        2
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003254",
+        "K-003188",
+        "K-003189",
+        "K-000776",
+        "K-000779"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003256",
+      "kind": "definition",
+      "heading_kind": "definition",
+      "title": "Ahlfors正則性と大交差類",
+      "statement": "直径 $R>0$ のコンパクト距離空間 $X$ と倍加的な次元函数 $g$ を考える．$\\mu=\\mathcal H^g|_{\\mathcal B(X)}$ が $0<\\mu(X)<+\\infty$ を満たし，ある $C\\ge1$ に対して $C^{-1}g(r)\\le\\mu(B(x,r))\\le Cg(r)$ ($x\\in X,\\ 0<r\\le R$) となるとき，$X$ を $g$-Ahlfors正則と呼ぶ．次元函数 $f$ に対し $\\mathcal G^f(X)$ を，ある $c>0$ に対して全ての開球 $B$ で $\\mathcal H_\\infty^f(A\\cap B)\\ge c\\mathcal H_\\infty^f(B)$ となる $G_\\delta$ 集合 $A$ 全体とする．さらに $\\mathcal G_1^s(X)$ は同じ条件を全ての $0<t<s$ に対する $r^t$ について，$\\mathcal G_2^f(X)$ は全ての $h\\prec f$ について要求する類とする．後二者の定数は原著の定義に従い比較する次元函数にも共通とする．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        3
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003254",
+        "K-003255",
+        "K-003194",
+        "K-000372",
+        "K-000993"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003257",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "測度分布原理とHausdorff容度の比較",
+      "statement": "$X$ を $g$-Ahlfors正則とし，$f\\preceq g$ とする．有限Borel測度 $\\nu$ がBorel集合 $A$ に集中し，全ての開球で $\\nu(B)\\le M f(\\operatorname{diam}B)$ なら $\\mathcal H_\\infty^f(A)\\ge\\nu(A)/M$．また $0<d=\\operatorname{diam}A\\le R$ なら $\\mathcal H_\\infty^f(A)\\ge c_0[f(d)/g(d)]\\mu(A)$ となる定数 $c_0>0$ が存在する．定数は $A$ に依存しない．特に $0<r\\le R$ に対して $\\mathcal H_\\infty^f(B(x,r))\\asymp f(r)$ が一様に成り立つ．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        4
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003256",
+        "K-000749",
+        "K-000725"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003258",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限Borel測度の正則性と局所測度下界",
+      "statement": "コンパクト距離空間上の有限Borel測度は内外正則である．さらに $g$-Ahlfors正則空間上でBorel集合 $A$ がある $c>0$ について全ての開球で $\\mu(A\\cap B)\\ge c\\mu(B)$ を満たせば $\\mu(X\\setminus A)=0$ である．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        5
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003256",
+        "K-000752",
+        "K-000751",
+        "K-000749",
+        "K-000372",
+        "K-000744",
+        "K-000993"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003259",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "大交差類に属する集合の全Hausdorff測度",
+      "statement": "$X$ を $g$-Ahlfors正則とし $f\\preceq g$ とする．$A\\in\\mathcal G^f(X)$ なら $\\mathcal H^f(A)=\\mathcal H^f(X)$ である．さらに $0<\\lim_{r\\downarrow0}f(r)/g(r)<\\infty$ の場合，$\\mathcal G^f(X)$ は全 $\\mu$ 測度を持つ $G_\\delta$ 集合全体と一致し，可算交叉で閉じる．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        6
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003255",
+        "K-003256",
+        "K-003257",
+        "K-003258",
+        "K-000749",
+        "K-000744"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003260",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "全測度を持つ球列からの有限分離選択",
+      "statement": "$X$ を $g$-Ahlfors正則とし，開球列 $B_n=B(x_n,r_n)$ が $r_n\\to0$ と $\\mu(\\limsup_n B_n)=\\mu(X)$ を満たすとする．任意の開球 $B=B(x,R_0)$，$0<R_0\\le\\operatorname{diam}X$，任意の $N$ と $\\eta>0$ に対し，$n\\ge N$，$r_n<\\eta$，$B_n\\subset B$ となる有限個の互いに交わらない球を選んで，それらの測度の総和を $c_5\\mu(B)$ 以上にできる．$c_5>0$ は $B,N,\\eta$ に依存しない．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        7
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003256",
+        "K-000751",
+        "K-000749"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
+    },
+    {
+      "id": "K-003261",
+      "kind": "proposition",
+      "heading_kind": "proposition",
+      "title": "有限比の場合の球から開集合への質量転移",
+      "statement": "$X$ を $g$-Ahlfors正則とし $f\\preceq g$，$0<\\lim_{r\\downarrow0}f(r)/g(r)<\\infty$ とする．半径が零に収束する球列 $B_n$ が $\\mu(\\limsup B_n)=\\mu(X)$ を満たし，開集合 $E_n\\subset B_n$ についてある $c>0$ に対し $\\mathcal H_\\infty^f(E_n)\\ge c\\mu(B_n)$ が全ての $n$ で成り立つなら $\\limsup E_n\\in\\mathcal G^f(X)$ である．",
+      "assumptions": [],
+      "position": [
+        595,
+        2,
+        1,
+        8
+      ],
+      "depends_on": [
+        "K-000001",
+        "K-000002",
+        "K-000003",
+        "K-000004",
+        "K-000005",
+        "K-000007",
+        "K-000017",
+        "K-003259",
+        "K-003260",
+        "K-000752",
+        "K-000749",
+        "K-003258",
+        "K-003191"
+      ],
+      "status": "draft",
+      "source": "volumes/N-595/web.tex",
+      "review": "He (2025), arXiv:2402.00513v3, §§1–4 の該当本文・頁画像を確認．独自論証．独立査読未了．"
     }
   ],
   "notes": [
