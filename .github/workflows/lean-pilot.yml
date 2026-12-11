@@ -1,0 +1,44 @@
+name: Lean formalization pilot
+on:
+  push:
+    branches: [lean-formalization]
+    paths: ['lean/**', '.github/workflows/lean-pilot.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          set -o pipefail
+          curl -sSfL https://github.com/leanprover/elan/releases/download/v4.2.2/elan-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile and check axiom output
+        working-directory: lean
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version
+          lean Genron/N1.lean | tee axioms.log
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          source = Path("Genron/N1.lean").read_text()
+          expected = {"Genron.N1." + n for n in re.findall(r"^#print axioms (\w+)$", source, re.M)}
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          seen = set()
+          for line in Path("axioms.log").read_text().splitlines():
+              m = re.fullmatch(r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[(.*)\])", line)
+              if m:
+                  seen.add(m[1])
+                  axioms = {a.strip() for a in (m[2] or "").split(",") if a.strip()}
+                  if axioms - allowed:
+                      raise SystemExit(f"Unexpected axioms: {m[1]} {axioms - allowed}")
+          if not expected or seen != expected:
+              raise SystemExit(f"Incomplete axiom report: expected={expected}, seen={seen}")
+          PY
