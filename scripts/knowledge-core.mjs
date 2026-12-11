@@ -346,7 +346,7 @@ function statementsMarkdown(ledger){
  const notes=new Map((ledger.notes??[]).map(n=>[n.number,n.title]));
  const groups=new Map();
  for(const e of entries){const n=e.position[0];if(!groups.has(n))groups.set(n,[]);groups.get(n).push(e)}
- const lines=["# 数学原論　定義・命題一覧","","[Web版](https://hawkoods.github.io/genron/?note=statements) · [例・例題一覧](https://hawkoods.github.io/genron/?note=examples) · [旧版PDF](statements.pdf) · [総目次](roadmap.md) · [知識台帳](knowledge.json)","","知識台帳から自動生成した復習・確認用の一覧。検証済みの公理・定義・命題のみを、各ノート内の掲載順に掲げる（全"+entries.length+"項目）。証明・解説は収録しない。本文の厳密な記述と照合するには総目次から該当ノートを参照する。","","## ノート別索引",""];
+ const lines=["# 数学原論　定義・命題一覧","","[Web版](https://hawkoods.github.io/genron/?note=statements) · [例・例題一覧](https://hawkoods.github.io/genron/?note=examples) · [再執筆前の旧版PDF](https://github.com/HaWkoods/genron/blob/archive-before-rewrite-2026-12-11/docs/statements.pdf) · [総目次](roadmap.md) · [知識台帳](knowledge.json)","","知識台帳から自動生成した復習・確認用の一覧。検証済みの公理・定義・命題のみを、各ノート内の掲載順に掲げる（全"+entries.length+"項目）。証明・解説は収録しない。本文の厳密な記述と照合するには総目次から該当ノートを参照する。","","## ノート別索引",""];
  for(const [n,items] of groups)lines.push("- ["+noteDisplayNumber(ledger,n)+" "+escape(notes.get(n)??"")+"（"+items.length+"項目）](#n-"+n+")");
  for(const [n,items] of groups){
   lines.push("","---","",'<a id="n-'+n+'"></a>',"## "+noteDisplayNumber(ledger,n)+" "+escape(notes.get(n)??""),"");

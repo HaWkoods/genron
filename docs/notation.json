@@ -5,257 +5,257 @@
       {
         "tex": "\\forall",
         "label": "全称量化",
-        "id": "K-000002"
+        "id": null
       },
       {
         "tex": "\\exists",
         "label": "存在量化",
-        "id": "K-000002"
+        "id": null
       },
       {
         "tex": "\\exists!",
         "label": "一意存在",
-        "id": "K-000006"
+        "id": null
       },
       {
         "tex": "\\neg",
         "label": "否定",
-        "id": "K-000001"
+        "id": null
       },
       {
         "tex": "\\land",
         "label": "連言",
-        "id": "K-000001"
+        "id": null
       },
       {
         "tex": "\\lor",
         "label": "選言",
-        "id": "K-000001"
+        "id": null
       },
       {
         "tex": "\\Rightarrow",
         "label": "含意",
-        "id": "K-000001"
+        "id": null
       },
       {
         "tex": "\\Leftrightarrow",
         "label": "同値",
-        "id": "K-000001"
+        "id": null
       },
       {
         "tex": "\\varnothing",
         "label": "空集合",
-        "id": "K-000021"
+        "id": null
       },
       {
         "tex": "x\\in A",
         "label": "所属",
-        "id": "K-000018"
+        "id": null
       },
       {
         "tex": "x\\notin A",
         "label": "非所属",
-        "id": "K-000018"
+        "id": null
       },
       {
         "tex": "A\\subseteq B",
         "label": "部分集合",
-        "id": "K-000019"
+        "id": null
       },
       {
         "tex": "A\\subsetneq B",
         "label": "真部分集合",
-        "id": "K-000019"
+        "id": null
       },
       {
         "tex": "\\mathcal P(X)",
         "label": "冪集合",
-        "id": "K-000027"
+        "id": null
       },
       {
         "tex": "\\{x\\in X\\mid P(x)\\}",
         "label": "部分集合の指定",
-        "id": "K-000024"
+        "id": null
       },
       {
         "tex": "A\\cup B",
         "label": "合併",
-        "id": "K-000029"
+        "id": null
       },
       {
         "tex": "A\\cap B",
         "label": "共通部分",
-        "id": "K-000029"
+        "id": null
       },
       {
         "tex": "A\\setminus B",
         "label": "差集合",
-        "id": "K-000029"
+        "id": null
       },
       {
         "tex": "(A_i)_{i\\in I}",
         "label": "集合族",
-        "id": "K-000044"
+        "id": null
       },
       {
         "tex": "\\bigcup_{i\\in I}A_i",
         "label": "集合族の合併",
-        "id": "K-000045"
+        "id": null
       },
       {
         "tex": "\\bigcap_{i\\in I}A_i",
         "label": "集合族の共通部分",
-        "id": "K-000045"
+        "id": null
       },
       {
         "tex": "A\\times B",
         "label": "直積",
-        "id": "K-000033"
+        "id": null
       },
       {
         "tex": "\\prod_{i\\in I}A_i",
         "label": "直積族",
-        "id": "K-000047"
+        "id": null
       },
       {
         "tex": "\\coprod_{i\\in I}A_i",
         "label": "非交和",
-        "id": "K-000049"
+        "id": null
       },
       {
         "tex": "(a,b)",
         "label": "順序対",
-        "id": "K-000032"
+        "id": null
       },
       {
         "tex": "f:X\\to Y",
         "label": "写像",
-        "id": "K-000034"
+        "id": null
       },
       {
         "tex": "x\\mapsto f(x)",
         "label": "写像の指定",
-        "id": "K-000035"
+        "id": null
       },
       {
         "tex": "f(A)",
         "label": "像",
-        "id": "K-000037"
+        "id": null
       },
       {
         "tex": "f^{-1}(B)",
         "label": "逆像",
-        "id": "K-000037"
+        "id": null
       },
       {
         "tex": "f^{-1}",
         "label": "逆写像",
-        "id": "K-000041"
+        "id": null
       },
       {
         "tex": "f\\vert_A",
         "label": "制限",
-        "id": "K-000042"
+        "id": null
       },
       {
         "tex": "g\\circ f",
         "label": "合成",
-        "id": "K-000036"
+        "id": null
       },
       {
         "tex": "\\mathrm{id}_X",
         "label": "恒等写像",
-        "id": "K-000036"
+        "id": null
       },
       {
         "tex": "Y^X",
         "label": "写像全体",
-        "id": "K-000047"
+        "id": null
       },
       {
         "tex": "x\\sim y",
         "label": "同値関係",
-        "id": "K-000052"
+        "id": null
       },
       {
         "tex": "[x]",
         "label": "同値類",
-        "id": "K-000053"
+        "id": null
       },
       {
         "tex": "X/{\\sim}",
         "label": "商集合",
-        "id": "K-000053"
+        "id": null
       },
       {
         "tex": "\\pi",
         "label": "標準全射",
-        "id": "K-000053"
+        "id": null
       },
       {
         "tex": "\\lvert X\\rvert",
         "label": "有限集合の元の個数",
-        "id": "K-000111"
+        "id": null
       },
       {
         "tex": "\\mathbb N",
         "label": "自然数集合（0を含む）",
-        "id": "K-000099"
+        "id": null
       },
       {
         "tex": "\\leq",
         "label": "半順序",
-        "id": "K-000068"
+        "id": null
       },
       {
         "tex": "<",
         "label": "狭義順序",
-        "id": "K-000069"
+        "id": null
       },
       {
         "tex": "\\sup",
         "label": "上限",
-        "id": "K-000073"
+        "id": null
       },
       {
         "tex": "\\inf",
         "label": "下限",
-        "id": "K-000073"
+        "id": null
       },
       {
         "tex": "\\vee",
         "label": "結び",
-        "id": "K-000079"
+        "id": null
       },
       {
         "tex": "\\wedge",
         "label": "交わり",
-        "id": "K-000079"
+        "id": null
       },
       {
         "tex": "P^{\\mathrm{op}}",
         "label": "双対順序",
-        "id": "K-000070"
+        "id": null
       },
       {
         "tex": "\\operatorname{Fix}(c)",
         "label": "閉包作用素の固定元集合",
-        "id": "K-000091"
+        "id": null
       },
       {
         "tex": "c",
         "label": "順序集合の閉包作用素",
-        "id": "K-000091"
+        "id": null
       },
       {
         "tex": "f\\dashv g",
         "label": "随伴（順序保存型）",
-        "id": "K-000093"
+        "id": null
       },
       {
         "tex": "x^c",
         "label": "Boolean束の補元",
-        "id": "K-000090"
+        "id": null
       },
       {
         "tex": "\\aleph_0",
@@ -270,7 +270,7 @@
       {
         "tex": "\\omega",
         "label": "最小無限順序数",
-        "id": "K-001576"
+        "id": null
       }
     ]
   },
@@ -280,87 +280,87 @@
       {
         "tex": "\\mathcal O",
         "label": "開集合系",
-        "id": "K-000146"
+        "id": null
       },
       {
         "tex": "(X,\\mathcal O)",
         "label": "位相空間",
-        "id": "K-000146"
+        "id": null
       },
       {
         "tex": "U\\in\\mathcal O",
         "label": "開集合",
-        "id": "K-000146"
+        "id": null
       },
       {
         "tex": "X\\setminus U",
         "label": "開集合の補集合（閉集合）",
-        "id": "K-000148"
+        "id": null
       },
       {
         "tex": "\\mathcal C",
         "label": "閉集合系",
-        "id": "K-000149"
+        "id": null
       },
       {
         "tex": "\\mathcal O(\\mathcal S)",
         "label": "生成位相",
-        "id": "K-000154"
+        "id": null
       },
       {
         "tex": "\\mathcal O_X",
         "label": "空間Xの位相",
-        "id": "K-000146"
+        "id": null
       },
       {
         "tex": "\\mathcal O_1\\subseteq\\mathcal O_2",
         "label": "位相の粗密",
-        "id": "K-000152"
+        "id": null
       },
       {
         "tex": "\\mathcal N(x)",
         "label": "近傍系",
-        "id": "K-000194"
+        "id": null
       },
       {
         "tex": "\\mathcal B_x",
         "label": "近傍基",
-        "id": "K-000214"
+        "id": null
       },
       {
         "tex": "\\mathcal B",
         "label": "開基",
-        "id": "K-000208"
+        "id": null
       },
       {
         "tex": "\\mathcal S",
         "label": "部分基",
-        "id": "K-000212"
+        "id": null
       },
       {
         "tex": "\\operatorname{Int}(A)",
         "label": "内部",
-        "id": "K-000198"
+        "id": null
       },
       {
         "tex": "\\overline A",
         "label": "閉包",
-        "id": "K-000198"
+        "id": null
       },
       {
         "tex": "\\partial A",
         "label": "境界",
-        "id": "K-000203"
+        "id": null
       },
       {
         "tex": "A'",
         "label": "集積点集合",
-        "id": "K-000205"
+        "id": null
       },
       {
         "tex": "\\operatorname{Ext}(A)",
         "label": "外部",
-        "id": "K-000203"
+        "id": null
       },
       {
         "tex": "\\mathcal O\\vert_A",
@@ -395,7 +395,7 @@
       {
         "tex": "\\mathcal F",
         "label": "フィルター",
-        "id": "K-000233"
+        "id": null
       },
       {
         "tex": "x_i\\to x",
@@ -410,7 +410,7 @@
       {
         "tex": "X\\cong Y",
         "label": "同相",
-        "id": "K-000223"
+        "id": null
       },
       {
         "tex": "X/{\\sim}",
@@ -450,12 +450,12 @@
       {
         "tex": "\\mathbb Z",
         "label": "整数環",
-        "id": "K-000321"
+        "id": null
       },
       {
         "tex": "\\mathbb Q",
         "label": "有理数体",
-        "id": "K-000621"
+        "id": null
       },
       {
         "tex": "\\mathbb R",
@@ -470,32 +470,32 @@
       {
         "tex": "M",
         "label": "モノイド",
-        "id": "K-000163"
+        "id": null
       },
       {
         "tex": "1_M",
         "label": "モノイドの単位元",
-        "id": "K-000163"
+        "id": null
       },
       {
         "tex": "xy",
         "label": "二項演算の値",
-        "id": "K-000159"
+        "id": null
       },
       {
         "tex": "x^n",
         "label": "自然数冪",
-        "id": "K-000168"
+        "id": null
       },
       {
         "tex": "G",
         "label": "群",
-        "id": "K-000225"
+        "id": null
       },
       {
         "tex": "H\\leq G",
         "label": "部分群",
-        "id": "K-000228"
+        "id": null
       },
       {
         "tex": "N\\trianglelefteq G",
@@ -505,17 +505,17 @@
       {
         "tex": "1_G",
         "label": "群の単位元",
-        "id": "K-000225"
+        "id": null
       },
       {
         "tex": "x^{-1}",
         "label": "群の逆元",
-        "id": "K-000226"
+        "id": null
       },
       {
         "tex": "\\langle S\\rangle",
         "label": "生成部分群",
-        "id": "K-000231"
+        "id": null
       },
       {
         "tex": "G/N",
@@ -525,42 +525,42 @@
       {
         "tex": "G/H",
         "label": "左剰余類集合",
-        "id": "K-000313"
+        "id": null
       },
       {
         "tex": "[G:H]",
         "label": "部分群の指数",
-        "id": "K-000313"
+        "id": null
       },
       {
         "tex": "Z(G)",
         "label": "群の中心",
-        "id": "K-000357"
+        "id": null
       },
       {
         "tex": "C_G(S)",
         "label": "中心化群",
-        "id": "K-000357"
+        "id": null
       },
       {
         "tex": "N_G(H)",
         "label": "正規化群",
-        "id": "K-000362"
+        "id": null
       },
       {
         "tex": "[G,G]",
         "label": "導来部分群",
-        "id": "K-000435"
+        "id": null
       },
       {
         "tex": "[x,y]",
         "label": "交換子",
-        "id": "K-000435"
+        "id": null
       },
       {
         "tex": "\\operatorname{ord}(x)",
         "label": "元の位数",
-        "id": "K-000317"
+        "id": null
       },
       {
         "tex": "\\operatorname{Aut}(G)",
@@ -575,12 +575,12 @@
       {
         "tex": "\\ker f",
         "label": "準同型の核",
-        "id": "K-000339"
+        "id": null
       },
       {
         "tex": "\\operatorname{Im}f",
         "label": "準同型の像",
-        "id": "K-000339"
+        "id": null
       },
       {
         "tex": "A,\\ R",
@@ -605,37 +605,37 @@
       {
         "tex": "\\mathfrak a",
         "label": "イデアル",
-        "id": "K-000327"
+        "id": null
       },
       {
         "tex": "\\mathfrak p",
         "label": "素イデアル",
-        "id": "K-000446"
+        "id": null
       },
       {
         "tex": "\\mathfrak m",
         "label": "極大イデアル",
-        "id": "K-000446"
+        "id": null
       },
       {
         "tex": "(0)",
         "label": "零イデアル",
-        "id": "K-000327"
+        "id": null
       },
       {
         "tex": "(a_1,\\ldots,a_n)",
         "label": "生成イデアル",
-        "id": "K-000328"
+        "id": null
       },
       {
         "tex": "A^\\times",
         "label": "単元群",
-        "id": "K-000442"
+        "id": null
       },
       {
         "tex": "A/\\mathfrak a",
         "label": "商環",
-        "id": "K-000330"
+        "id": null
       },
       {
         "tex": "\\sqrt{\\mathfrak a}",
@@ -665,7 +665,7 @@
       {
         "tex": "S^{-1}A",
         "label": "局所化",
-        "id": "K-000451"
+        "id": null
       },
       {
         "tex": "A_{\\mathfrak p}",
@@ -675,12 +675,12 @@
       {
         "tex": "\\operatorname{Frac}(A)",
         "label": "分数体",
-        "id": "K-000454"
+        "id": null
       },
       {
         "tex": "A[X_1,\\ldots,X_n]",
         "label": "多項式環",
-        "id": "K-000351"
+        "id": null
       },
       {
         "tex": "A[[X]]",
@@ -690,7 +690,7 @@
       {
         "tex": "\\deg f",
         "label": "多項式の次数",
-        "id": "K-000354"
+        "id": null
       },
       {
         "tex": "\\operatorname{char}K",
@@ -700,12 +700,12 @@
       {
         "tex": "\\operatorname{Gal}(L/K)",
         "label": "Galois群",
-        "id": "K-001515"
+        "id": null
       },
       {
         "tex": "\\overline K",
         "label": "代数閉包",
-        "id": "K-001410"
+        "id": null
       },
       {
         "tex": "\\mathcal O_K",
@@ -750,17 +750,17 @@
       {
         "tex": "\\operatorname{Hom}_A(M,N)",
         "label": "加群準同型全体",
-        "id": "K-000338"
+        "id": null
       },
       {
         "tex": "\\operatorname{End}_A(M)",
         "label": "加群自己準同型環",
-        "id": "K-000460"
+        "id": null
       },
       {
         "tex": "M\\oplus N",
         "label": "直和",
-        "id": "K-000457"
+        "id": null
       },
       {
         "tex": "M\\otimes_A N",
@@ -785,62 +785,62 @@
       {
         "tex": "V,\\ W",
         "label": "線形空間（変数）",
-        "id": "K-000560"
+        "id": null
       },
       {
         "tex": "\\dim_K V",
         "label": "次元",
-        "id": "K-000604"
+        "id": null
       },
       {
         "tex": "\\operatorname{span}_K S",
         "label": "線形包",
-        "id": "K-000563"
+        "id": null
       },
       {
         "tex": "\\mathcal L_K(V,W)",
         "label": "線形写像全体（純代数）",
-        "id": "K-000561"
+        "id": null
       },
       {
         "tex": "V^*",
         "label": "双対空間",
-        "id": "K-000649"
+        "id": null
       },
       {
         "tex": "V^{**}",
         "label": "二重双対空間",
-        "id": "K-000655"
+        "id": null
       },
       {
         "tex": "T^\\vee",
         "label": "双対写像",
-        "id": "K-000650"
+        "id": null
       },
       {
         "tex": "A=(a_{ij})",
         "label": "行列",
-        "id": "K-000657"
+        "id": null
       },
       {
         "tex": "M_{m,n}(K)",
         "label": "m行n列行列全体",
-        "id": "K-000657"
+        "id": null
       },
       {
         "tex": "M_n(K)",
         "label": "n次正方行列全体",
-        "id": "K-000657"
+        "id": null
       },
       {
         "tex": "I_n",
         "label": "単位行列",
-        "id": "K-000658"
+        "id": null
       },
       {
         "tex": "0_{m,n}",
         "label": "零行列",
-        "id": "K-000657"
+        "id": null
       },
       {
         "tex": "E_{ij}",
@@ -850,7 +850,7 @@
       {
         "tex": "A^{\\mathsf T}",
         "label": "転置行列",
-        "id": "K-000664"
+        "id": null
       },
       {
         "tex": "\\overline A",
@@ -865,7 +865,7 @@
       {
         "tex": "A^{-1}",
         "label": "逆行列",
-        "id": "K-000662"
+        "id": null
       },
       {
         "tex": "\\det A",
@@ -880,7 +880,7 @@
       {
         "tex": "\\operatorname{rank}A",
         "label": "階数",
-        "id": "K-000667"
+        "id": null
       },
       {
         "tex": "\\operatorname{adj}A",
@@ -895,12 +895,12 @@
       {
         "tex": "[T]_{\\mathcal B,\\mathcal C}",
         "label": "線形写像の行列（始域基底B、終域基底C）",
-        "id": "K-000660"
+        "id": null
       },
       {
         "tex": "[v]_{\\mathcal B}",
         "label": "基底Bに関する座標列",
-        "id": "K-000659"
+        "id": null
       },
       {
         "tex": "\\chi_A(t)",
@@ -960,12 +960,12 @@
       {
         "tex": "\\bigwedge^k V",
         "label": "外冪",
-        "id": "K-001400"
+        "id": null
       },
       {
         "tex": "\\operatorname{Sym}^k V",
         "label": "対称冪",
-        "id": "K-001395"
+        "id": null
       },
       {
         "tex": "T(V)",
@@ -1245,7 +1245,7 @@
       {
         "tex": "\\mathcal A",
         "label": "σ-加法族",
-        "id": "K-000182"
+        "id": null
       },
       {
         "tex": "(X,\\mathcal A)",
@@ -1255,7 +1255,7 @@
       {
         "tex": "\\sigma(\\mathcal S)",
         "label": "生成σ-加法族",
-        "id": "K-000187"
+        "id": null
       },
       {
         "tex": "\\mathcal B(X)",
@@ -1395,22 +1395,22 @@
       {
         "tex": "\\mathcal C,\\mathcal D",
         "label": "圏（変数）",
-        "id": "K-000241"
+        "id": null
       },
       {
         "tex": "\\operatorname{Ob}(\\mathcal C)",
         "label": "対象全体",
-        "id": "K-000241"
+        "id": null
       },
       {
         "tex": "\\operatorname{Hom}_{\\mathcal C}(X,Y)",
         "label": "射集合",
-        "id": "K-000241"
+        "id": null
       },
       {
         "tex": "F:\\mathcal C\\to\\mathcal D",
         "label": "函手",
-        "id": "K-000245"
+        "id": null
       },
       {
         "tex": "\\mathcal C^{\\mathrm{op}}",
@@ -1425,17 +1425,17 @@
       {
         "tex": "\\varprojlim",
         "label": "射影極限",
-        "id": "K-000511"
+        "id": null
       },
       {
         "tex": "\\varinjlim",
         "label": "帰納極限",
-        "id": "K-000511"
+        "id": null
       },
       {
         "tex": "F\\dashv G",
         "label": "随伴函手",
-        "id": "K-000520"
+        "id": null
       },
       {
         "tex": "(M,\\mathcal A)",
@@ -1595,12 +1595,12 @@
       {
         "tex": "\\operatorname{Ext}_A^n(M,N)",
         "label": "Ext函手",
-        "id": "K-001444"
+        "id": null
       },
       {
         "tex": "\\operatorname{Tor}_n^A(M,N)",
         "label": "Tor函手",
-        "id": "K-001449"
+        "id": null
       },
       {
         "tex": "(X,\\mathcal O_X)",
@@ -1610,7 +1610,7 @@
       {
         "tex": "\\mathcal F(U)",
         "label": "層の切断集合",
-        "id": "K-000526"
+        "id": null
       },
       {
         "tex": "\\mathcal F_x",

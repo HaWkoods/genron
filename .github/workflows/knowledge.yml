@@ -32,7 +32,7 @@ jobs:
         run: |
           node scripts/test-statements-tex.mjs
           # The PDF catalogue is a historical snapshot; Web-only entries are in statements.md.
-          test "$(head -c 5 docs/statements.pdf)" = '%PDF-'
+          if [ -f docs/statements.pdf ]; then test "$(head -c 5 docs/statements.pdf)" = '%PDF-'; fi
       - name: Verify figure math on manuscript branches
         if: github.ref != 'refs/heads/main'
         run: |
