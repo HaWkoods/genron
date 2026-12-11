@@ -25,11 +25,14 @@ jobs:
           set -euo pipefail
           lean --version
           lean Genron/N1.lean | tee axioms.log
+          lean Genron/N2.lean | tee -a axioms.log
           python3 - <<'PY'
           import re
           from pathlib import Path
-          source = Path("Genron/N1.lean").read_text()
-          expected = {"Genron.N1." + n for n in re.findall(r"^#print axioms (\w+)$", source, re.M)}
+          expected = set()
+          for module in ("N1", "N2"):
+              source = Path(f"Genron/{module}.lean").read_text()
+              expected.update(f"Genron.{module}." + n for n in re.findall(r"^#print axioms (\w+)$", source, re.M))
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           seen = set()
           for line in Path("axioms.log").read_text().splitlines():
