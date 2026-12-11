@@ -110,7 +110,8 @@ theorem k000022_nonempty {α : Type u} (a : S α) : a ≠ empty ↔ ∃ x, a x :
   classical
   constructor
   · intro h
-    by_contra hn
+    apply Classical.byContradiction
+    intro hn
     apply h
     exact k000021_empty_unique a (fun x hx => hn ⟨x,hx⟩)
   · intro ⟨x,hx⟩ h
@@ -249,7 +250,7 @@ theorem k000038_image_preimage {α : Type u} {β : Type v} (f : α → β) (b : 
   apply k000018_ext; intro y
   constructor
   · intro ⟨x,h,hxy⟩; exact ⟨hxy ▸ h,⟨x,True.intro,hxy⟩⟩
-  · intro ⟨hy,x,_,hxy⟩; exact ⟨x,hxy.symm ▸ hy,hxy⟩
+  · intro ⟨hy,x,_,hxy⟩; exact ⟨x,(show b (f x) from hxy.symm ▸ hy),hxy⟩
 
 -- K-000039–041
 def inj {α : Type u} {β : Type v} (f : α → β) := ∀ x y, f x = f y → x = y
@@ -332,10 +333,12 @@ theorem k000046_demorgan2 {ι : Type u} {α : Type v} (e : S α) (a : ι → S �
   constructor
   · intro h
     have hn : ¬ ∀ i, a i x := fun ha => h.2 ⟨h.1,ha⟩
-    by_contra hc
+    apply Classical.byContradiction
+    intro hc
     apply hn
     intro i
-    by_contra hi
+    apply Classical.byContradiction
+    intro hi
     exact hc ⟨i,h.1,hi⟩
   · intro ⟨i,he,hi⟩
     exact ⟨he,fun h => hi (h.2 i)⟩
@@ -350,12 +353,12 @@ theorem k000047_empty_factor {ι : Type u} (a : ι → Type v) (i : ι) (h : a i
 theorem k000048_product_universal {ι : Type u} {x : Type w} (a : ι → Type v) (g : (i : ι) → x → a i) :
     ∃ f : x → product a, (∀ t i, f t i = g i t) ∧
       ∀ h : x → product a, (∀ t i, h t i = g i t) → h = f :=
-  ⟨fun t i => g i t,fun _ _ => rfl,fun h hh => funext (fun t => funext (hh t))⟩
+  ⟨fun t i => g i t,fun _ _ => rfl,fun _ hh => funext (fun t => funext (hh t))⟩
 def disjointUnion {ι : Type u} (a : ι → Type v) := Sigma a
 theorem k000049_union_universal {ι : Type u} {x : Type w} (a : ι → Type v) (g : (i : ι) → a i → x) :
     ∃ f : disjointUnion a → x, (∀ i t, f ⟨i,t⟩ = g i t) ∧
       ∀ h : disjointUnion a → x, (∀ i t, h ⟨i,t⟩ = g i t) → h = f :=
-  ⟨fun z => g z.1 z.2,fun _ _ => rfl,fun h hh => funext (fun z => hh z.1 z.2)⟩
+  ⟨fun z => g z.1 z.2,fun _ _ => rfl,fun _ hh => funext (fun z => hh z.1 z.2)⟩
 
 -- K-000050–052
 def Rel (α : Type u) (β : Type v) := α → β → Prop
@@ -384,7 +387,7 @@ theorem k000053_class_eq {α : Type u} (r : Rel α α) (h : EqRel r) (x y : α) 
     exact ⟨fun hx => h.trans y x z (h.symm x y hxy) hx,fun hy => h.trans x y z hxy hy⟩
   · intro he
     have hy : cls r y y := h.refl y
-    exact he.symm ▸ hy
+    exact (show cls r x y from he.symm ▸ hy)
 theorem k000053_class_inter {α : Type u} (r : Rel α α) (h : EqRel r) (x y : α) :
     r x y ↔ ∃ z, cls r x z ∧ cls r y z :=
   ⟨fun hxy => ⟨y,hxy,h.refl y⟩,fun ⟨z,hxz,hyz⟩ => h.trans x z y hxz (h.symm y z hyz)⟩
